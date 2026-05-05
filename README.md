@@ -38,6 +38,13 @@ Limbus Company тут не є метою дослідження сама по с
 - API endpoint для видачі рекомендацій (`api/main.py`);
 - демонстраційний запуск через `run_demo.py` і notebook `notebooks/02_first_recommendations.ipynb`.
 
+## Що додано в MVP 0.2
+
+- фільтрацію рекомендацій за `archetype` (`burn`, `bleed`, `rupture`, `sinking`, `poise`, `tremor`, `charge`);
+- endpoint `GET /archetypes` для списку доступних архетипів;
+- пояснення (`explanation`) для кожної рекомендованої команди;
+- підтримку запиту `GET /recommend?top_k=5&archetype=bleed`.
+
 ## Як запустити
 
 1) Встановити залежності:
@@ -64,6 +71,8 @@ uvicorn api.main:app --reload
 - У браузері можна перевірити API:
   - http://127.0.0.1:8000/
   - http://127.0.0.1:8000/recommend?top_k=5
+  - http://127.0.0.1:8000/archetypes
+  - http://127.0.0.1:8000/recommend?top_k=5&archetype=bleed
 - У notebook `notebooks/02_first_recommendations.ipynb` є покрокова демонстрація: від завантаження датасету до top-10 рекомендацій.
 
 ## Що буде наступним етапом

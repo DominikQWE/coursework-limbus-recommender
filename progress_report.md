@@ -14,6 +14,9 @@ Limbus Company використовую як демонстраційну пре
 - feature engineering для команди з 5 ID;
 - pseudo-score з субметриками `syn`, `aff`, `clh`, `sta`, `spd`;
 - генерація 1000 кандидатних команд і ранжування за `final_score`;
+- фільтрація рекомендацій за archetype;
+- пояснення рекомендацій (`explanation`) для кожної команди;
+- endpoint `/archetypes` для списку доступних архетипів;
 - CLI-демо `run_demo.py`, FastAPI endpoint `/recommend`, notebook `02_first_recommendations.ipynb`.
 
 ## 3) Як працює pipeline

@@ -1,10 +1,12 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Optional
 
-from fastapi import FastAPI, Query
+from fastapi import FastAPI, HTTPException, Query
 
 from src.data_loader import load_identities
+from src.feature_engineering import STATUS_TYPES
 from src.recommender import recommend_top_teams
 
 
@@ -40,19 +42,40 @@ def root() -> dict:
     }
 
 
+@app.get("/archetypes")
+def archetypes() -> dict:
+    return {"archetypes": STATUS_TYPES}
+
+
 @app.get("/recommend")
-def recommend(top_k: int = Query(5, ge=1, le=100)) -> dict:
+def recommend(
+    top_k: int = Query(5, ge=1, le=100),
+    archetype: Optional[str] = Query(None),
+) -> dict:
     project_root = Path(__file__).resolve().parent.parent
     dataset_path = project_root / "data" / "raw" / "identities_sample.csv"
 
+    if archetype is not None and archetype not in STATUS_TYPES:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unsupported archetype '{archetype}'. Allowed: {STATUS_TYPES}",
+        )
+
     df = load_identities(str(dataset_path))
-    recs_df = recommend_top_teams(df, n_teams=1000, top_k=top_k, random_state=42)
+    recs_df = recommend_top_teams(
+        df,
+        n_teams=1000,
+        top_k=top_k,
+        random_state=42,
+        archetype=archetype,
+    )
 
     recommendations = recs_df.to_dict(orient="records")
     recommendations = _format_recommendations(recommendations)
 
     return {
         "top_k": top_k,
+        "archetype_filter": archetype,
         "dataset_rows": int(len(df)),
         "recommendations": recommendations,
     }
