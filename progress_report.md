@@ -113,3 +113,12 @@ URL:
 Окремо описано схему й правила заповнення в `data/interim/identities_seed_schema.md`.  
 Додано перевірку структури через `scripts/check_seed_schema.py` (валідація наявності/відсутності очікуваних колонок).  
 Поточний recommender і demo dataset не змінювалися.
+
+## MVP 0.6.2 — Розширення seed schema під skill mechanics
+
+На цьому етапі seed schema розширено під skill-level механіки (base power, coin power, coin count, offense level, attack weight, skill copies).  
+Додано окремі поля для `unbreakable coins` як майбутньої механіки та структуровані `effect_tags` для кожного скіла.  
+Створено перший seed-запис: `The Ring Pointillist Student Yi Sang`, із коректним `unbreakable_coin_count = 0` на всіх skills за наданими матеріалами.  
+Додано нотатки щодо `Sanity` як глобальної бойової механіки (`docs/game_mechanics_notes.md`), а не як поля конкретної Identity.  
+Поточний demo dataset і recommender не змінювалися.  
+Це підготовка до точнішого feature engineering і майбутнього ML.

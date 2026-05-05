@@ -60,3 +60,23 @@
 Це потрібно для прозорості походження даних і контролю якості.  
 На цьому етапі не потрібно створювати враження, що повний реальний dataset уже зібрано.
 
+## Skill-level mechanics у реальному dataset
+
+Для переходу до реалістичного dataset потрібно збирати не лише загальні поля Identity, а й детальні skill-level характеристики:
+
+- `base power`
+- `coin power`
+- `coin count`
+- `offense level`
+- `attack weight`
+- `skill copies`
+- `unbreakable coin count`
+- `effect tags`
+- `short effect description`
+- `attack type`
+- `sin affinity`
+
+Ці поля є критичними для точнішого feature engineering і майбутнього ранжування.
+
+Окремо важливо: глобальні бойові механіки (наприклад, `Sanity`) потрібно документувати окремо від Identity dataset, а не змішувати в один CSV-рівень із полями конкретного скіла/Identity.
+
