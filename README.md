@@ -69,6 +69,22 @@ Limbus Company тут не є метою дослідження сама по с
 
 Важливо: поточний dataset у проєкті **все ще демонстраційний**, і на цьому етапі не заявляється повний реальний набір даних.
 
+## Що додано в MVP 0.6
+
+- розширено `feature engineering` новими доменними ознаками синергії:
+  - `sin_generation_vector`
+  - `attack_type_distribution`
+  - `status_distribution`
+  - `passive_activation_score`
+  - `faction_coherence`
+  - `ego_activation_score`
+  - `enemy_matchup_score`
+- додано інтегруючу функцію `build_extended_team_features(team_df, enemy_profile=None)`;
+- додано перевірочний скрипт `scripts/check_extended_features.py`.
+
+Це **не** ML-модель і не зміна pseudo-score.  
+MVP 0.6 готує новий шар ознак як основу для наступних етапів: content-based similarity та Learning-to-Rank.
+
 ## Веб-демо
 
 - Запустити API:
