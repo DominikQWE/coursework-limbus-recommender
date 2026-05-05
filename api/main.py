@@ -122,6 +122,11 @@ def demo_page() -> HTMLResponse:
       color: #b91c1c;
       font-weight: 600;
     }
+    .hint {
+      margin: 0 0 14px;
+      color: #4b5563;
+      font-size: 14px;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -154,7 +159,7 @@ def demo_page() -> HTMLResponse:
 
     <div class="controls">
       <div>
-        <label for="archetype">Archetype</label>
+        <label for="archetype">Архетип команди</label>
         <select id="archetype">
           <option value="">без фільтра</option>
           <option value="burn">burn</option>
@@ -167,13 +172,14 @@ def demo_page() -> HTMLResponse:
         </select>
       </div>
       <div>
-        <label for="topk">top_k</label>
+        <label for="topk">Кількість рекомендацій</label>
         <input id="topk" type="number" min="1" max="20" value="5" />
       </div>
       <div>
         <button id="loadBtn" type="button">Отримати рекомендації</button>
       </div>
     </div>
+    <p class="hint">Оберіть архетип або залиште без фільтра, щоб отримати найкращі команди за поточною rule-based MVP-моделлю.</p>
 
     <div id="status"></div>
     <div id="results"></div>
@@ -201,7 +207,7 @@ def demo_page() -> HTMLResponse:
         return;
       }
 
-      const headers = ["#", "team_id", "members", "dominant_status", "final_score", "syn", "aff", "clh", "sta", "spd", "explanation"];
+      const headers = ["#", "ID команди", "Склад команди", "Архетип", "Оцінка", "Синергія", "Ресурси", "Clash", "Стійкість", "Швидкість", "Пояснення"];
       let html = "<table><thead><tr>";
       html += headers.map((h) => `<th class="${h === "explanation" ? "expl" : ""}">${h}</th>`).join("");
       html += "</tr></thead><tbody>";
