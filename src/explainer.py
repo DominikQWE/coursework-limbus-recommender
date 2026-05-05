@@ -14,22 +14,22 @@ def explain_recommendation(row: dict) -> str:
     top_metric = max(metric_values, key=metric_values.get)
 
     if top_metric == "syn":
-        parts.append(f"{dominant_status} synergy")
+        parts.append(f"синергії навколо статусу {dominant_status}")
 
     if clh >= 0.6:
-        parts.append("strong clash potential")
+        parts.append("сильному clash potential")
     if sta >= 0.55:
-        parts.append("good stability")
+        parts.append("хорошій стабільності")
     if aff >= 0.55:
-        parts.append("resource coverage")
+        parts.append("хорошому покриттю ресурсів")
     if spd >= 0.55:
-        parts.append("high speed")
+        parts.append("достатній швидкості")
 
     if not parts:
-        return "This team has a balanced score across the core submetrics."
+        return "Команда отримала збалансований результат за сукупністю основних субметрик."
 
     if len(parts) == 1:
-        return f"This team scores well mainly due to {parts[0]}."
+        return f"Команда отримала хороший результат завдяки {parts[0]}."
 
-    joined = ", ".join(parts[:-1]) + f" and {parts[-1]}"
-    return f"This team scores well due to {joined}."
+    joined = ", ".join(parts[:-1]) + f" і {parts[-1]}"
+    return f"Команда має високий бал завдяки {joined}."

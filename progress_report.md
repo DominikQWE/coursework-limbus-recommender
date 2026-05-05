@@ -17,6 +17,7 @@ Limbus Company використовую як демонстраційну пре
 - фільтрація рекомендацій за archetype;
 - пояснення рекомендацій (`explanation`) для кожної команди;
 - endpoint `/archetypes` для списку доступних архетипів;
+- проста HTML-сторінка `/demo` для демонстрації рекомендацій у табличному вигляді;
 - CLI-демо `run_demo.py`, FastAPI endpoint `/recommend`, notebook `02_first_recommendations.ipynb`.
 
 ## 3) Як працює pipeline

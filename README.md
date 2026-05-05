@@ -45,6 +45,19 @@ Limbus Company тут не є метою дослідження сама по с
 - пояснення (`explanation`) для кожної рекомендованої команди;
 - підтримку запиту `GET /recommend?top_k=5&archetype=bleed`.
 
+## Веб-демо
+
+- Запустити API:
+
+```bash
+uvicorn api.main:app --reload
+```
+
+- Відкрити у браузері:
+  - http://127.0.0.1:8000/demo
+
+На сторінці можна обрати `archetype` і `top_k`, після чого отримати таблицю рекомендацій без перезавантаження сторінки.
+
 ## Як запустити
 
 1) Встановити залежності:
@@ -73,6 +86,7 @@ uvicorn api.main:app --reload
   - http://127.0.0.1:8000/recommend?top_k=5
   - http://127.0.0.1:8000/archetypes
   - http://127.0.0.1:8000/recommend?top_k=5&archetype=bleed
+  - http://127.0.0.1:8000/demo
 - У notebook `notebooks/02_first_recommendations.ipynb` є покрокова демонстрація: від завантаження датасету до top-10 рекомендацій.
 
 ## Що буде наступним етапом
