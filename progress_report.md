@@ -106,3 +106,10 @@ URL:
 Додано нові доменні ознаки: вектори генерації sin, розподіл типів атак, розподіл статусів, baseline-оцінки пасивок, EGO-покриття та enemy-matchup.  
 Також додано інтегруючу функцію `build_extended_team_features(...)` і окремий перевірочний скрипт `scripts/check_extended_features.py`.  
 Ці зміни готують технічну основу для майбутніх етапів: content-based similarity та Learning-to-Rank.
+
+## MVP 0.6.1 — Підготовка seed dataset schema
+
+На цьому етапі створено `CSV`-шаблон для майбутніх перевірених записів: `data/interim/identities_seed_template.csv`.  
+Окремо описано схему й правила заповнення в `data/interim/identities_seed_schema.md`.  
+Додано перевірку структури через `scripts/check_seed_schema.py` (валідація наявності/відсутності очікуваних колонок).  
+Поточний recommender і demo dataset не змінювалися.

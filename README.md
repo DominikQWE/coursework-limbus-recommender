@@ -85,6 +85,15 @@ Limbus Company тут не є метою дослідження сама по с
 Це **не** ML-модель і не зміна pseudo-score.  
 MVP 0.6 готує новий шар ознак як основу для наступних етапів: content-based similarity та Learning-to-Rank.
 
+## Що додано в MVP 0.6.1
+
+- додано шаблон `data/interim/identities_seed_template.csv` для перших перевірених seed-записів;
+- додано опис схеми `data/interim/identities_seed_schema.md`;
+- додано скрипт `scripts/check_seed_schema.py` для перевірки структури шаблону.
+
+Важливо: реальний повний dataset ще не зібрано.  
+MVP 0.6.1 лише готує контрольовану основу для поступового заповнення seed dataset вручну або напівавтоматично.
+
 ## Веб-демо
 
 - Запустити API:
