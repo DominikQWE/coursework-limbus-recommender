@@ -92,3 +92,10 @@ URL:
 6. `docs/screenshots/06_notebook_top10.png` — демонстрація top-10 рекомендацій у notebook.
 
 Наведені матеріали підтверджують, що MVP-версія системи має робочий pipeline: демонстраційний dataset → feature engineering → pseudo-score → ranking → CLI/API/notebook output.
+
+## MVP 0.5 — Проєктування pipeline збору даних
+
+На цьому етапі додано саме структуру і заготовки для безпечного збору даних, без повного scraper.  
+Створено `src/scraping/` і директорії `data/cache/html/`, `data/interim/`, `data/processed/`.  
+Додано модуль для обережного ручного кешування HTML (з timeout, delay і ввічливими заголовками) та базову заготовку parser pipeline для роботи з кешованими файлами.  
+Поточний dataset залишається демонстраційним: мета MVP 0.5 — підготувати надійну основу, а не виконати масовий автоматичний збір.
