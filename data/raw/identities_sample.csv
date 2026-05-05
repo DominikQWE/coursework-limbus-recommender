@@ -1,31 +1,31 @@
-id_code,sinner,faction,hp,speed_min,speed_max,clash_power,wrath,lust,gluttony,sloth,gloom,pride,envy,burn,bleed,rupture,sinking,poise,tremor,charge,tier_score
-ID001,YiSang,LCB,152,2,6,13,2,1,0,1,2,1,0,0,1,2,1,0,0,0,0.68
-ID002,Faust,NCorp,168,2,5,14,1,2,0,1,1,2,0,1,2,0,0,0,1,0,0.73
-ID003,DonQuixote,BladeLineage,145,3,7,12,2,0,1,0,1,1,2,0,2,1,0,2,0,0,0.66
-ID004,Ryoshu,Liu,158,2,6,15,3,0,0,0,1,1,1,2,0,0,0,1,0,0,0.74
-ID005,Meursault,WCorp,190,1,4,13,0,1,1,2,1,0,1,0,1,2,0,0,1,1,0.69
-ID006,HongLu,RCorp,160,3,7,14,1,2,1,0,0,1,1,0,2,0,1,2,0,0,0.72
-ID007,Heathcliff,Seven,176,2,6,15,1,0,0,1,2,1,1,0,3,0,0,0,0,0,0.75
-ID008,Ishmael,LCB,162,2,6,14,1,1,1,0,2,1,0,0,1,1,2,0,0,0,0.71
-ID009,Rodion,NCorp,170,2,5,13,0,2,1,1,1,1,1,1,1,0,0,1,1,0,0.67
-ID010,Sinclair,BladeLineage,150,3,7,12,1,1,0,0,2,1,1,0,0,2,1,1,0,0,0.65
-ID011,Outis,Liu,166,2,6,14,2,0,1,0,1,2,0,2,0,0,0,1,0,0,0.7
-ID012,Gregor,WCorp,172,2,5,13,0,1,1,2,0,1,1,0,2,1,0,0,1,1,0.68
-ID013,YiSang,RCorp,155,3,7,15,1,1,0,0,1,2,1,0,1,0,1,2,0,0,0.76
-ID014,Faust,Seven,164,2,6,14,0,2,1,1,1,1,1,0,1,2,0,0,1,0,0.7
-ID015,DonQuixote,LCB,148,3,7,13,2,1,0,0,1,1,2,0,2,1,0,2,0,0,0.69
-ID016,Ryoshu,NCorp,161,2,6,15,2,0,0,1,1,2,0,1,1,0,0,1,0,0,0.74
-ID017,Meursault,BladeLineage,194,1,4,12,0,1,1,2,1,0,1,0,0,3,0,0,1,1,0.67
-ID018,HongLu,Liu,158,3,7,14,1,2,1,0,0,1,1,2,1,0,0,2,0,0,0.73
-ID019,Heathcliff,WCorp,182,2,5,15,1,0,1,1,1,1,1,0,3,0,0,0,0,1,0.77
-ID020,Ishmael,RCorp,165,3,7,14,1,1,1,0,1,1,1,0,1,1,2,0,0,0,0.72
-ID021,Rodion,Seven,168,2,6,13,0,2,1,1,1,1,1,1,2,0,0,0,1,0,0.69
-ID022,Sinclair,LCB,152,3,7,12,1,1,0,0,2,1,1,0,0,2,1,1,0,0,0.66
-ID023,Outis,NCorp,170,2,6,15,2,0,1,1,1,2,0,1,0,1,0,1,0,0,0.75
-ID024,Gregor,BladeLineage,175,2,5,13,0,1,1,2,0,1,1,0,1,2,0,0,1,1,0.68
-ID025,YiSang,Liu,157,3,7,14,2,1,0,0,1,2,0,2,0,0,1,1,0,0,0.73
-ID026,Faust,WCorp,171,2,5,14,1,2,1,1,0,1,1,0,1,1,0,0,1,1,0.71
-ID027,DonQuixote,RCorp,149,3,7,13,2,0,1,0,1,1,2,0,2,0,0,2,0,0,0.68
-ID028,Ryoshu,Seven,163,2,6,15,3,0,0,0,1,2,1,2,1,0,0,1,0,0,0.76
-ID029,Meursault,LCB,196,1,4,12,0,1,1,2,1,0,1,0,0,2,0,0,2,0,0.65
-ID030,Gregor,NCorp,173,2,5,14,1,1,1,1,1,1,1,1,2,0,0,0,1,0,0.7
+id_code,sinner,faction,display_name,skill_1_attack_type,skill_2_attack_type,skill_3_attack_type,skill_1_sin,skill_2_sin,skill_3_sin,passive_tags,ego_focus,hp,speed_min,speed_max,clash_power,wrath,lust,gluttony,sloth,gloom,pride,envy,burn,bleed,rupture,sinking,poise,tremor,charge,tier_score
+ID001,YiSang,LCB,LCB Sinner Yi Sang,slash,pierce,blunt,gloom,pride,wrath,"rupture_support,resource_gain","gloom,pride",152,2,6,13,2,1,0,1,2,1,0,0,1,2,1,0,0,0,0.68
+ID002,Faust,NCorp,The One Who Grips Faust,blunt,pierce,slash,wrath,envy,lust,"bleed_support,clash_boost","wrath,lust",168,2,5,14,1,2,0,1,1,2,0,1,2,0,0,0,1,0,0.73
+ID003,DonQuixote,BladeLineage,Blade Lineage Don Quixote,pierce,slash,pierce,pride,wrath,gluttony,"poise_support,crit_boost","pride,wrath",145,3,7,12,2,0,1,0,1,1,2,0,2,1,0,2,0,0,0.66
+ID004,Ryoshu,Liu,Liu Association Ryoshu,slash,blunt,slash,wrath,gloom,pride,"burn_support,clash_boost","wrath,gloom",158,2,6,15,3,0,0,0,1,1,1,2,0,0,0,1,0,0,0.74
+ID005,Meursault,WCorp,W Corp Cleanup Agent Meursault,blunt,blunt,pierce,sloth,gluttony,envy,"charge_support,defense_boost","sloth,envy",190,1,4,13,0,1,1,2,1,0,1,0,1,2,0,0,1,1,0.69
+ID006,HongLu,RCorp,R Corp Hong Lu,pierce,slash,pierce,lust,pride,gloom,"poise_support,speed_boost","pride,gloom",160,3,7,14,1,2,1,0,0,1,1,0,2,0,1,2,0,0,0.72
+ID007,Heathcliff,Seven,Seven Association Heathcliff,blunt,slash,blunt,wrath,envy,gloom,"bleed_support,resource_gain","wrath,gloom",176,2,6,15,1,0,0,1,2,1,1,0,3,0,0,0,0,0,0.75
+ID008,Ishmael,LCB,LCB Sinner Ishmael,pierce,pierce,slash,gloom,sloth,lust,"sinking_support,resource_gain","gloom,sloth",162,2,6,14,1,1,1,0,2,1,0,0,1,1,2,0,0,0,0.71
+ID009,Rodion,NCorp,N Corp Rodion,blunt,slash,pierce,lust,envy,wrath,"bleed_support,resource_gain","lust,envy",170,2,5,13,0,2,1,1,1,1,1,1,1,0,0,1,1,0,0.67
+ID010,Sinclair,BladeLineage,Blade Lineage Sinclair,pierce,slash,pierce,pride,gloom,wrath,"rupture_support,debuff","pride,gloom",150,3,7,12,1,1,0,0,2,1,1,0,0,2,1,1,0,0,0.65
+ID011,Outis,Liu,Liu Association Outis,slash,blunt,slash,wrath,pride,envy,"burn_support,clash_boost","wrath,pride",166,2,6,14,2,0,1,0,1,2,0,2,0,0,0,1,0,0,0.7
+ID012,Gregor,WCorp,W Corp Cleanup Agent Gregor,blunt,pierce,blunt,sloth,gluttony,envy,"charge_support,speed_boost","sloth,envy",172,2,5,13,0,1,1,2,0,1,1,0,2,1,0,0,1,1,0.68
+ID013,YiSang,RCorp,R Corp Yi Sang,pierce,slash,pierce,pride,gloom,envy,"poise_support,crit_boost","gloom,pride",155,3,7,15,1,1,0,0,1,2,1,0,1,0,1,2,0,0,0.76
+ID014,Faust,Seven,Seven Association Faust,slash,pierce,blunt,lust,sloth,gloom,"rupture_support,debuff","sloth,gloom",164,2,6,14,0,2,1,1,1,1,1,0,1,2,0,0,1,0,0.7
+ID015,DonQuixote,LCB,LCB Sinner Don Quixote,pierce,pierce,slash,pride,wrath,envy,"poise_support,speed_boost","pride,envy",148,3,7,13,2,1,0,0,1,1,2,0,2,1,0,2,0,0,0.69
+ID016,Ryoshu,NCorp,N Corp Ryoshu,slash,blunt,slash,wrath,envy,pride,"bleed_support,clash_boost","wrath,envy",161,2,6,15,2,0,0,1,1,2,0,1,1,0,0,1,0,0,0.74
+ID017,Meursault,BladeLineage,Blade Lineage Meursault,blunt,slash,blunt,sloth,gluttony,envy,"rupture_support,defense_boost","sloth,gluttony",194,1,4,12,0,1,1,2,1,0,1,0,0,3,0,0,1,1,0.67
+ID018,HongLu,Liu,Liu Association Hong Lu,slash,pierce,slash,wrath,lust,pride,"burn_support,resource_gain","wrath,pride",158,3,7,14,1,2,1,0,0,1,1,2,1,0,0,2,0,0,0.73
+ID019,Heathcliff,WCorp,W Corp Heathcliff,blunt,blunt,slash,wrath,envy,gluttony,"bleed_support,charge_support","wrath,envy",182,2,5,15,1,0,1,1,1,1,1,0,3,0,0,0,0,1,0.77
+ID020,Ishmael,RCorp,R Corp Ishmael,pierce,pierce,slash,gloom,lust,pride,"sinking_support,speed_boost","gloom,pride",165,3,7,14,1,1,1,0,1,1,1,0,1,1,2,0,0,0,0.72
+ID021,Rodion,Seven,Seven Association Rodion,slash,blunt,pierce,lust,sloth,envy,"bleed_support,resource_gain","lust,envy",168,2,6,13,0,2,1,1,1,1,1,1,2,0,0,0,1,0,0.69
+ID022,Sinclair,LCB,LCB Sinner Sinclair,pierce,slash,pierce,gloom,pride,wrath,"rupture_support,resource_gain","gloom,wrath",152,3,7,12,1,1,0,0,2,1,1,0,0,2,1,1,0,0,0.66
+ID023,Outis,NCorp,The One Who Guides Outis,slash,blunt,slash,wrath,pride,sloth,"burn_support,debuff","wrath,sloth",170,2,6,15,2,0,1,1,1,2,0,1,0,1,0,1,0,0,0.75
+ID024,Gregor,BladeLineage,Blade Lineage Gregor,blunt,pierce,slash,sloth,gluttony,envy,"rupture_support,resource_gain","sloth,envy",175,2,5,13,0,1,1,2,0,1,1,0,1,2,0,0,1,1,0.68
+ID025,YiSang,Liu,Liu Association Yi Sang,slash,pierce,slash,wrath,pride,gloom,"burn_support,clash_boost","wrath,gloom",157,3,7,14,2,1,0,0,1,2,0,2,0,0,1,1,0,0,0.73
+ID026,Faust,WCorp,W Corp Faust,pierce,blunt,pierce,lust,sloth,envy,"charge_support,resource_gain","lust,envy",171,2,5,14,1,2,1,1,0,1,1,0,1,1,0,0,1,1,0.71
+ID027,DonQuixote,RCorp,N Corp Don Quixote,pierce,slash,pierce,wrath,pride,envy,"poise_support,speed_boost","wrath,pride",149,3,7,13,2,0,1,0,1,1,2,0,2,0,0,2,0,0,0.68
+ID028,Ryoshu,Seven,Seven Association Ryoshu,slash,blunt,slash,wrath,pride,gloom,"burn_support,crit_boost","wrath,pride",163,2,6,15,3,0,0,0,1,2,1,2,1,0,0,1,0,0,0.76
+ID029,Meursault,LCB,LCB Sinner Meursault,blunt,blunt,pierce,sloth,gluttony,gloom,"tremor_support,defense_boost","sloth,gloom",196,1,4,12,0,1,1,2,1,0,1,0,0,2,0,0,2,0,0.65
+ID030,Gregor,NCorp,N Corp Gregor,slash,blunt,pierce,wrath,gloom,envy,"bleed_support,debuff","envy,gloom",173,2,5,14,1,1,1,1,1,1,1,1,2,0,0,0,1,0,0.7

@@ -127,28 +127,84 @@ def demo_page() -> HTMLResponse:
       color: #4b5563;
       font-size: 14px;
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      table-layout: fixed;
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
     }
-    th, td {
+    .card {
       border: 1px solid #e5e7eb;
-      padding: 8px;
-      text-align: left;
-      vertical-align: top;
-      word-wrap: break-word;
+      border-radius: 10px;
+      padding: 14px;
+      background: #fafafa;
     }
-    th {
-      background: #f3f4f6;
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: #111827;
+    }
+    .card-rank {
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .meta {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #374151;
+    }
+    .score-final {
       font-weight: 700;
     }
-    td.score-final {
+    .members-title,
+    .subs-title,
+    .expl-title {
+      margin-top: 10px;
+      margin-bottom: 6px;
       font-weight: 700;
+      font-size: 13px;
+      color: #374151;
     }
-    th.expl, td.expl {
-      width: 280px;
+    .members-list {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.5;
+      word-break: normal;
+      overflow-wrap: normal;
+    }
+    .members-list li {
+      margin-bottom: 4px;
+    }
+    .subs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .sub-pill {
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 12px;
+      background: #ffffff;
+      color: #374151;
+    }
+    .explanation {
+      font-size: 14px;
+      color: #1f2937;
+      line-height: 1.45;
+    }
+    .tech-ids {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #6b7280;
+      border-top: 1px dashed #d1d5db;
+      padding-top: 6px;
     }
   </style>
 </head>
@@ -201,34 +257,76 @@ def demo_page() -> HTMLResponse:
         .replace(/'/g, "&#39;");
     }
 
-    function renderTable(rows) {
+    function toNameList(row) {
+      const raw = row.member_names;
+      if (Array.isArray(raw)) {
+        return raw.map((x) => String(x).trim()).filter((x) => x.length > 0);
+      }
+      if (typeof raw === "string") {
+        return raw.split(",").map((x) => x.trim()).filter((x) => x.length > 0);
+      }
+      const fallback = row.members;
+      if (Array.isArray(fallback)) {
+        return fallback.map((x) => String(x).trim()).filter((x) => x.length > 0);
+      }
+      if (typeof fallback === "string") {
+        return fallback.split(",").map((x) => x.trim()).filter((x) => x.length > 0);
+      }
+      return [];
+    }
+
+    function toIdText(row) {
+      if (Array.isArray(row.members)) {
+        return row.members.join(", ");
+      }
+      if (typeof row.members === "string") {
+        return row.members;
+      }
+      return "";
+    }
+
+    function renderCards(rows) {
       if (!rows || rows.length === 0) {
         resultsEl.innerHTML = "<p>Рекомендації не знайдено для заданого фільтра.</p>";
         return;
       }
 
-      const headers = ["#", "ID команди", "Склад команди", "Архетип", "Оцінка", "Синергія", "Ресурси", "Clash", "Стійкість", "Швидкість", "Пояснення"];
-      let html = "<table><thead><tr>";
-      html += headers.map((h) => `<th class="${h === "explanation" ? "expl" : ""}">${h}</th>`).join("");
-      html += "</tr></thead><tbody>";
+      let html = '<div class="cards">';
 
       rows.forEach((row, idx) => {
-        html += "<tr>";
-        html += `<td>${idx + 1}</td>`;
-        html += `<td>${escapeHtml(row.team_id ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.members ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.dominant_status ?? "")}</td>`;
-        html += `<td class="score-final">${escapeHtml(row.final_score ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.syn ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.aff ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.clh ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.sta ?? "")}</td>`;
-        html += `<td>${escapeHtml(row.spd ?? "")}</td>`;
-        html += `<td class="expl">${escapeHtml(row.explanation ?? "")}</td>`;
-        html += "</tr>";
+        const names = toNameList(row)
+          .map((name) => `<li>${escapeHtml(name)}</li>`)
+          .join("");
+        const idText = escapeHtml(toIdText(row));
+
+        html += '<section class="card">';
+        html += '<div class="card-head">';
+        html += `<div class="card-title">${escapeHtml(row.team_id ?? "")}</div>`;
+        html += `<div class="card-rank">#${idx + 1}</div>`;
+        html += "</div>";
+        html += `<div class="meta"><strong>Архетип:</strong> ${escapeHtml(row.dominant_status ?? "")}</div>`;
+        html += `<div class="meta"><strong>Оцінка:</strong> <span class="score-final">${escapeHtml(row.final_score ?? "")}</span></div>`;
+
+        html += '<div class="members-title">Склад команди</div>';
+        html += `<ul class="members-list">${names}</ul>`;
+
+        html += '<div class="subs-title">Субметрики</div>';
+        html += '<div class="subs">';
+        html += `<span class="sub-pill">syn: ${escapeHtml(row.syn ?? "")}</span>`;
+        html += `<span class="sub-pill">aff: ${escapeHtml(row.aff ?? "")}</span>`;
+        html += `<span class="sub-pill">clh: ${escapeHtml(row.clh ?? "")}</span>`;
+        html += `<span class="sub-pill">sta: ${escapeHtml(row.sta ?? "")}</span>`;
+        html += `<span class="sub-pill">spd: ${escapeHtml(row.spd ?? "")}</span>`;
+        html += "</div>";
+
+        html += '<div class="expl-title">Пояснення</div>';
+        html += `<div class="explanation">${escapeHtml(row.explanation ?? "")}</div>`;
+
+        html += `<div class="tech-ids">IDs: ${idText}</div>`;
+        html += "</section>";
       });
 
-      html += "</tbody></table>";
+      html += "</div>";
       resultsEl.innerHTML = html;
     }
 
@@ -254,7 +352,7 @@ def demo_page() -> HTMLResponse:
           throw new Error(data.detail || "Помилка запиту до API");
         }
         statusEl.textContent = `Знайдено рекомендацій: ${data.recommendations.length}`;
-        renderTable(data.recommendations);
+        renderCards(data.recommendations);
       } catch (error) {
         statusEl.classList.add("error");
         statusEl.textContent = `Помилка: ${error.message}`;

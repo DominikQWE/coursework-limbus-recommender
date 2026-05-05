@@ -45,6 +45,16 @@ Limbus Company тут не є метою дослідження сама по с
 - пояснення (`explanation`) для кожної рекомендованої команди;
 - підтримку запиту `GET /recommend?top_k=5&archetype=bleed`.
 
+## Що додано в MVP 0.4
+
+- додано поле `display_name` для людських назв Identity;
+- додано базові поля для майбутнього розширення датасету:
+  - `skill_1_attack_type`, `skill_2_attack_type`, `skill_3_attack_type`;
+  - `skill_1_sin`, `skill_2_sin`, `skill_3_sin`;
+  - `passive_tags`, `ego_focus`;
+- у рекомендаціях збережено технічне поле `members`, і додано `member_names` із читабельними назвами;
+- на `/demo` склад команди показується людськими назвами, а технічні `id_code` винесені у другорядний текст.
+
 ## Веб-демо
 
 - Запустити API:

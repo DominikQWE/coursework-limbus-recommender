@@ -31,11 +31,13 @@ def generate_candidate_teams(df, n_teams=1000, team_size=5, random_state=42) -> 
         features = team_feature_vector(team_df)
         scores = pseudo_score(features)
 
-        members = ",".join(team_df["id_code"].astype(str).tolist())
+        members = team_df["id_code"].astype(str).tolist()
+        member_names = team_df["display_name"].astype(str).tolist()
         records.append(
             {
                 "team_id": f"team_{team_idx + 1}",
                 "members": members,
+                "member_names": member_names,
                 "dominant_status": features["dominant_status"],
                 "final_score": scores["final_score"],
                 "syn": scores["syn"],

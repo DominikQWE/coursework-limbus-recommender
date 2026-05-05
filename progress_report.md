@@ -18,6 +18,8 @@ Limbus Company використовую як демонстраційну пре
 - пояснення рекомендацій (`explanation`) для кожної команди;
 - endpoint `/archetypes` для списку доступних архетипів;
 - проста HTML-сторінка `/demo` для демонстрації рекомендацій у табличному вигляді;
+- додано `display_name` та базові поля для attack types, sin skills, passive tags і ego focus;
+- у demo склад команд показується людськими назвами, а не лише технічними `id_code`;
 - CLI-демо `run_demo.py`, FastAPI endpoint `/recommend`, notebook `02_first_recommendations.ipynb`.
 
 ## 3) Як працює pipeline
