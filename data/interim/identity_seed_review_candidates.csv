@@ -98,22 +98,22 @@ n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,False,62,0,0
 n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault
 n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff
 n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote
-n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
+n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
 night_awls_capitano_gregor,Night Awls Capitano Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
 perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,True,62,43,0,0,0,0,0,12,12,12,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
 perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
 perky_penguins_sinnerling_meursault,Perky Penguins Sinnerling Meursault,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Meursault
-perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Rodion
+perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Rodion
 r_b_chef_de_cuisine_ry_sh,R.B. Chef de Cuisine Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R.B._Chef_de_Cuisine_Ry%C5%8Dsh%C5%AB
 r_b_sous_chef_gregor,R.B. Sous-chef Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
 r_corp_4th_pack_rabbit_heathcliff,R Corp. 4th Pack Rabbit Heathcliff,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rabbit_Heathcliff
 r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
 r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
-r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
+r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
 r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rhino_Meursault
 rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
 rosespanner_workshop_fixer_meursault,Rosespanner Workshop Fixer Meursault,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Meursault
-rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
+rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
 seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
 seven_assoc_south_section_4_heathcliff,Seven Assoc. South Section 4 Heathcliff,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Heathcliff
 seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
@@ -123,7 +123,7 @@ shi_assoc_east_section_3_faust,Shi Assoc. East Section 3 Faust,True,62,44,0,0,0,
 shi_assoc_south_section_5_director_don_quixote,Shi Assoc. South Section 5 Director Don Quixote,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Director_Don_Quixote
 shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Heathcliff
 shi_assoc_south_section_5_ishmael,Shi Assoc. South Section 5 Ishmael,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Ishmael
-t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_2_Collection_Staff_Rodion
+t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_2_Collection_Staff_Rodion
 t_corp_class_3_collection_staff_don_quixote,T Corp. Class 3 Collection Staff Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_Collection_Staff_Don_Quixote
 t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
 the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
