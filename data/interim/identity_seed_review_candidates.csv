@@ -1,5 +1,5 @@
 id_code,display_name,exists_in_manual,total_fields_compared,same_count,conflict_count,manual_empty_auto_filled_count,manual_filled_auto_empty_count,auto_unknown_count,manual_unknown_count,both_unknown_count,unknown_count,meaningful_unknown_count,expected_difference_count,auto_source_available_count,tag_set_same_count,text_similar_count,high_severity_count,review_priority,recommended_action,source_url_auto
-blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault
+blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault
 blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote
 blade_lineage_salsu_faust,Blade Lineage Salsu Faust,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
 blade_lineage_salsu_outis,Blade Lineage Salsu Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
@@ -122,13 +122,13 @@ seven_assoc_south_section_6_yi_sang,Seven Assoc. South Section 6 Yi Sang,False,6
 shi_assoc_east_section_3_faust,Shi Assoc. East Section 3 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._East_Section_3_Faust
 shi_assoc_south_section_5_director_don_quixote,Shi Assoc. South Section 5 Director Don Quixote,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Director_Don_Quixote
 shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Heathcliff
-shi_assoc_south_section_5_ishmael,Shi Assoc. South Section 5 Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Ishmael
+shi_assoc_south_section_5_ishmael,Shi Assoc. South Section 5 Ishmael,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Ishmael
 t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_2_Collection_Staff_Rodion
 t_corp_class_3_collection_staff_don_quixote,T Corp. Class 3 Collection Staff Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_Collection_Staff_Don_Quixote
 t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
 the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
 the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Index Nursefather Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Index_Nursefather_Yi_Sang
-the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
+the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
 the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pinky Apprentice Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Pinky_Apprentice_Sinclair
 the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Apprentice_Faust
 the_house_of_spiders_the_ring_nursefather_hong_lu,The House of Spiders: The Ring Nursefather Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Nursefather_Hong_Lu
@@ -142,7 +142,7 @@ the_middle_little_brother_sinclair,The Middle Little Brother Sinclair,False,62,0
 the_middle_little_sister_don_quixote,The Middle Little Sister Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Sister_Don_Quixote
 the_one_who_grips_faust,The One Who Grips Faust,True,62,35,13,0,0,8,0,0,8,8,1,1,1,0,13,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust
 the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair
-the_pequod_captain_ishmael,The Pequod Captain Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
+the_pequod_captain_ishmael,The Pequod Captain Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
 the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
 the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
 the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
@@ -172,5 +172,5 @@ zwei_assoc_south_section_4_faust,Zwei Assoc. South Section 4 Faust,True,62,40,0,
 zwei_assoc_south_section_4_gregor,Zwei Assoc. South Section 4 Gregor,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Gregor
 zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
 zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_6_Sinclair
-zwei_assoc_west_section_3_ishmael,Zwei Assoc. West Section 3 Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Ishmael
+zwei_assoc_west_section_3_ishmael,Zwei Assoc. West Section 3 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Ishmael
 zwei_assoc_west_section_3_sinclair,Zwei Assoc. West Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Sinclair
