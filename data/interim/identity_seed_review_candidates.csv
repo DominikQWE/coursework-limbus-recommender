@@ -94,7 +94,7 @@ molar_office_fixer_yi_sang,Molar Office Fixer Yi Sang,True,62,43,0,0,0,0,0,10,10
 multicrack_office_fixer_heathcliff,MultiCrack Office Fixer Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Fixer_Heathcliff
 multicrack_office_rep_faust,MultiCrack Office Rep Faust,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Rep_Faust
 n_corp_e_g_o_contempt_awe_ry_sh,"N Corp. E.G.O::Contempt, Awe Ryōshū",True,62,42,0,0,0,0,0,10,10,10,1,0,8,0,0,medium,keep_manual,"https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Contempt,_Awe_Ry%C5%8Dsh%C5%AB"
-n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Fell_Bullet_Yi_Sang
+n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Fell_Bullet_Yi_Sang
 n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault
 n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff
 n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote
@@ -118,7 +118,7 @@ seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,
 seven_assoc_south_section_4_heathcliff,Seven Assoc. South Section 4 Heathcliff,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Heathcliff
 seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
 seven_assoc_south_section_6_ry_sh,Seven Assoc. South Section 6 Ryōshū,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Ry%C5%8Dsh%C5%AB
-seven_assoc_south_section_6_yi_sang,Seven Assoc. South Section 6 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Yi_Sang
+seven_assoc_south_section_6_yi_sang,Seven Assoc. South Section 6 Yi Sang,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Yi_Sang
 shi_assoc_east_section_3_faust,Shi Assoc. East Section 3 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._East_Section_3_Faust
 shi_assoc_south_section_5_director_don_quixote,Shi Assoc. South Section 5 Director Don Quixote,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Director_Don_Quixote
 shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Heathcliff
@@ -127,7 +127,7 @@ t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,T
 t_corp_class_3_collection_staff_don_quixote,T Corp. Class 3 Collection Staff Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_Collection_Staff_Don_Quixote
 t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
 the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
-the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Index Nursefather Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Index_Nursefather_Yi_Sang
+the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Index Nursefather Yi Sang,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Index_Nursefather_Yi_Sang
 the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
 the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pinky Apprentice Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Pinky_Apprentice_Sinclair
 the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Apprentice_Faust
@@ -143,7 +143,7 @@ the_middle_little_sister_don_quixote,The Middle Little Sister Don Quixote,True,6
 the_one_who_grips_faust,The One Who Grips Faust,True,62,35,13,0,0,8,0,0,8,8,1,1,1,0,13,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust
 the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,True,62,41,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair
 the_pequod_captain_ishmael,The Pequod Captain Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
-the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
+the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
 the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
 the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
 the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
@@ -162,7 +162,7 @@ w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,True,62,41,0,0,
 w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
 w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
 w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,True,62,42,0,0,0,0,0,13,13,13,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
-w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
+w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
 w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Captain_Outis
 w_corp_l4_cleanup_agent_cca_heathcliff,W Corp. L4 Cleanup Agent - CCA Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L4_Cleanup_Agent_-_CCA_Heathcliff
 wild_hunt_heathcliff,Wild Hunt Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wild_Hunt_Heathcliff
