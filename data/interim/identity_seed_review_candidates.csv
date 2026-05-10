@@ -107,7 +107,7 @@ perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,False,62,0,0,0
 r_b_chef_de_cuisine_ry_sh,R.B. Chef de Cuisine Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R.B._Chef_de_Cuisine_Ry%C5%8Dsh%C5%AB
 r_b_sous_chef_gregor,R.B. Sous-chef Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
 r_corp_4th_pack_rabbit_heathcliff,R Corp. 4th Pack Rabbit Heathcliff,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rabbit_Heathcliff
-r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
+r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
 r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
 r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
 r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rhino_Meursault
@@ -131,10 +131,10 @@ the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Ind
 the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
 the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pinky Apprentice Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Pinky_Apprentice_Sinclair
 the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Apprentice_Faust
-the_house_of_spiders_the_ring_nursefather_hong_lu,The House of Spiders: The Ring Nursefather Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Nursefather_Hong_Lu
+the_house_of_spiders_the_ring_nursefather_hong_lu,The House of Spiders: The Ring Nursefather Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Nursefather_Hong_Lu
 the_index_proselyte_paper_slip_faust,The Index Proselyte:【Paper Slip】Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Index_Proselyte:%E3%80%90Paper_Slip%E3%80%91Faust
 the_index_proxy_effloresced_e_g_o_procuration_don_quixote,The Index Proxy - Effloresced E.G.O::Procuration Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Index_Proxy_-_Effloresced_E.G.O::Procuration_Don_Quixote
-the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu
+the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu
 the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,True,62,34,14,0,0,8,0,0,8,8,1,1,1,0,14,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote
 the_middle_big_brother_heathcliff,The Middle Big Brother Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Big_Brother_Heathcliff
 the_middle_little_brother_meursault,The Middle Little Brother Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Brother_Meursault
@@ -154,11 +154,11 @@ the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,False,62,0
 the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
 the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
 the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
-tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
+tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
 twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
 ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
 w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,True,62,39,0,0,0,0,0,16,16,16,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
-w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
+w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
 w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
 w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
 w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
