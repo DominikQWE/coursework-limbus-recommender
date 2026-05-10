@@ -10,14 +10,14 @@ cheery_chickies_sinnerling_heathcliff,Cheery Chickies Sinnerling Heathcliff,True
 cheery_chickies_sinnerling_ishmael,Cheery Chickies Sinnerling Ishmael,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Ishmael
 cheery_chickies_sinnerling_sinclair,Cheery Chickies Sinnerling Sinclair,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Sinclair
 cinq_assoc_east_section_3_don_quixote,Cinq Assoc. East Section 3 Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._East_Section_3_Don_Quixote
-cinq_assoc_south_section_4_director_sinclair,Cinq Assoc. South Section 4 Director Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Director_Sinclair
+cinq_assoc_south_section_4_director_sinclair,Cinq Assoc. South Section 4 Director Sinclair,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Director_Sinclair
 cinq_assoc_south_section_4_outis,Cinq Assoc. South Section 4 Outis,True,62,40,0,0,0,0,0,12,12,12,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Outis
 cinq_assoc_south_section_5_director_don_quixote,Cinq Assoc. South Section 5 Director Don Quixote,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_5_Director_Don_Quixote
 cinq_assoc_west_section_3_meursault,Cinq Assoc. West Section 3 Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._West_Section_3_Meursault
-dawn_office_fixer_sinclair,Dawn Office Fixer Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair
+dawn_office_fixer_sinclair,Dawn Office Fixer Sinclair,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair
 dead_rabbits_boss_meursault,Dead Rabbits Boss Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dead_Rabbits_Boss_Meursault
 devyat_assoc_north_section_3_rodion,Devyat' Assoc. North Section 3 Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Rodion
-devyat_assoc_north_section_3_sinclair,Devyat' Assoc. North Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Sinclair
+devyat_assoc_north_section_3_sinclair,Devyat' Assoc. North Section 3 Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Sinclair
 dieci_assoc_south_section_4_director_meursault,Dieci Assoc. South Section 4 Director Meursault,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Director_Meursault
 dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu
 dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
@@ -48,7 +48,7 @@ heishou_pack_si_branch_rodion,Heishou Pack - Si Branch Rodion,True,62,44,0,0,0,0
 heishou_pack_wei_branch_don_quixote,Heishou Pack - Wei Branch Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wei_Branch_Don_Quixote
 heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,True,62,28,18,0,0,8,3,0,11,11,1,1,0,0,18,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang
 heishou_pack_you_branch_adept_heathcliff,Heishou Pack - You Branch Adept Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Adept_Heathcliff
-heishou_pack_you_branch_sinclair,Heishou Pack - You Branch Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Sinclair
+heishou_pack_you_branch_sinclair,Heishou Pack - You Branch Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Sinclair
 hook_office_fixer_hong_lu,Hook Office Fixer Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Hook_Office_Fixer_Hong_Lu
 jeong_s_office_rep_ishmael,Jeong's Office Rep Ishmael,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Jeong%27s_Office_Rep_Ishmael
 k_corp_class_3_excision_staff_hong_lu,K Corp. Class 3 Excision Staff Hong Lu,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/K_Corp._Class_3_Excision_Staff_Hong_Lu
@@ -80,7 +80,7 @@ lobotomy_e_g_o_lamp_gregor,Lobotomy E.G.O::Lamp Gregor,True,62,44,0,0,0,0,0,8,8,
 lobotomy_e_g_o_lantern_don_quixote,Lobotomy E.G.O::Lantern Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lantern_Don_Quixote
 lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
 lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
-lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
+lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
 lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
 lobotomy_e_g_o_sloshing_ishmael,Lobotomy E.G.O::Sloshing Ishmael,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sloshing_Ishmael
 lobotomy_e_g_o_solemn_lament_yi_sang,Lobotomy E.G.O::Solemn Lament Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Solemn_Lament_Yi_Sang
