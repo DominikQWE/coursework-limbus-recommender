@@ -2,7 +2,7 @@ id_code,display_name,exists_in_manual,total_fields_compared,same_count,conflict_
 blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault
 blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote
 blade_lineage_salsu_faust,Blade Lineage Salsu Faust,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
-blade_lineage_salsu_outis,Blade Lineage Salsu Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
+blade_lineage_salsu_outis,Blade Lineage Salsu Outis,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
 blade_lineage_salsu_sinclair,Blade Lineage Salsu Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Sinclair
 blade_lineage_salsu_yi_sang,Blade Lineage Salsu Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Yi_Sang
 cheery_chickies_class_captain_yi_sang,Cheery Chickies Class Captain Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Class_Captain_Yi_Sang
@@ -146,20 +146,20 @@ the_pequod_captain_ishmael,The Pequod Captain Ishmael,True,62,44,0,0,0,0,0,8,8,8
 the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
 the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
 the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
-the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
+the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
 the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
 the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
-the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Student_Meursault
+the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Student_Meursault
 the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
 the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
-the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
+the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
 the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
 tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
 twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
 ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
 w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,True,62,39,0,0,0,0,0,16,16,16,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
 w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
-w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
+w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
 w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
 w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
 w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
