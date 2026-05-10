@@ -102,6 +102,34 @@ MVP 0.6.1 лише готує контрольовану основу для п�
 
 Важливо: повний реальний dataset ще не зібрано.
 
+## Що додано в MVP 0.6.4
+
+**Автоматизований імпорт seed — proof-of-concept (POC) завершено.** Це стосується шару даних / pipeline для seed-файлів, а не логіки рекомендацій і не `pseudo-score`.
+
+- Додано скрипт `scripts/import_identities_from_web.py` (Python, **requests**, **BeautifulSoup**): з виклику з кореня проєкту `python scripts/import_identities_from_web.py`.
+- Джерела за пріоритетом: **wiki.gg** → **fandom** → **limbusdeck**.
+- Вихідні артефакти:
+  - кандидати автоімпорту: `data/interim/identities_seed_auto.csv` (колонки як у `data/interim/identities_seed_template.csv`, `is_verified=False`, є `source_url` та `source_note`);
+  - метадані/діагностика: `data/interim/identity_import_sources.csv`.
+- Джерело істини для перевірених записів залишається: `data/interim/identities_seed.csv`. Імпортер **не** перезаписує й **не** зливає її з автофайлом.
+- У `requirements.txt` додано залежності: `requests`, `beautifulsoup4`.
+
+Детальний статус майлстоунів, правила нормалізації полів і заборона автоматичного merge описані в **`docs/project_status.md`** та **`docs/data_pipeline.md`**.
+
+## Що додано в MVP 0.6.5
+
+**Шар порівняння та рев’ю «manual vs auto»** — лише звіти CSV, **без** зміни логіки рекомендацій і **без** злиття в перевірений seed.
+
+- Додано скрипт `scripts/compare_identity_seed_rows.py`: з кореня проєкту  
+  `python scripts/compare_identity_seed_rows.py`
+- Вхідні файли: `data/interim/identities_seed.csv` (manual), `data/interim/identities_seed_auto.csv` (auto), `data/interim/identities_seed_template.csv`; опційно завантажується `data/interim/identity_import_sources.csv`.
+- Вихідні звіти:
+  - `data/interim/identity_seed_comparison_report.csv` — порівняння полів по `id_code` (статуси `same`, `conflict`, `manual_empty_auto_filled`, невідомі маркери тощо);
+  - `data/interim/identity_seed_review_candidates.csv` — зведення по кожній Identity для пріоритизації рев’ю.
+- Скрипт **не** записує й **не** перезаписує `identities_seed.csv`; джерело істини для перевірених даних лишається manual seed.
+
+Деталі порівняння тегів (semicolon sets), пріоритетних полів і правил `severity` — у `docs/data_pipeline.md`.
+
 ## Веб-демо
 
 - Запустити API:
@@ -148,7 +176,9 @@ uvicorn api.main:app --reload
 
 ## Що буде наступним етапом
 
-Далі план такий:
+На рівні **seed / data pipeline** завершено **MVP 0.6.5** (порівняння / рев’ю; див. `docs/project_status.md`). Подальші кроки — ручне рев’ю звітів і точкові оновлення manual seed; **автоматичне злиття** auto у verified seed **не** виконується скриптами проєкту.
+
+Загальний план розвитку рекомендаційної частини:
 - перейти від демонстраційного dataset до реальних або розширених даних;
 - додати content-based model;
 - перейти до Learning-to-Rank (LightGBM LambdaRank);

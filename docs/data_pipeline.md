@@ -1,0 +1,132 @@
+# Data pipeline та seed-шар
+
+Цей документ описує **шар підготовки даних** для Identity seed у курсовому проєкті. Він **не** описує реалізацію рекомендацій, API-маршрутів, frontend або формул `pseudo-score`.
+
+---
+
+## Ролі файлів (поточний стан після MVP 0.6.5 / 0.6.5.2 / 0.6.5.3 / 0.6.6 / **0.6.7**)
+
+| Файл | Призначення |
+|------|-------------|
+| `data/interim/identities_seed_template.csv` | Еталонний порядок і набір колонок CSV для seed-рядків. |
+| `data/interim/identities_seed.csv` | **Перевірений вручну seed** — джерело істини для продакшн-логіки курсового MVP. |
+| `data/interim/identities_seed_auto.csv` | Кандидати після **автоматичного** імпорту з фан-ресурсів; у режимі **bulk** містить повний набір Identity з wiki.gg listing (після фільтрації хабів); усі рядки з `is_verified=False`. |
+| `data/interim/identity_import_sources.csv` | Метадані та діагностика імпорту (URL, статус HTTP, `parsed_fields_count`, `missing_fields_count`, **`unknown_fields_count`**, `import_status`, `limitations_summary`). |
+| `data/interim/identity_import_discovered_sources.csv` | Аудит bulk-discovery: `id_code_guess`, `display_name_guess`, `sinner_guess`, `source_priority`, `source_url`, `discovery_source_url`, `discovery_status`, `notes`. |
+| `scripts/import_identities_from_web.py` | POC-скрипт імпорту: **requests** + **BeautifulSoup**; **`--mode test`** (три ідентіті) або **`--mode bulk`** (Category:Identities + опційний Fandom merge + метрики limbusdeck listing). Пріоритет URL на сторінку ідентіті: wiki.gg → fandom → limbusdeck (лише fallback; верстка deck не MediaWiki). |
+| `scripts/compare_identity_seed_rows.py` | Порівняння manual vs auto за `id_code`; генерує лише звіти CSV, **не** змінює verified seed. |
+| `scripts/merge_reviewed_identities.py` | **MVP 0.6.7:** переносить **обрані** рядки з auto у manual за явним `--id` / `--ids`; **`--dry-run`** без запису; **`--update-existing`** потрібен для перезапису наявного `id_code`; перед записом **`identities_seed_before_merge_<utc>.csv`** у `data/interim/backups/`. |
+| `data/interim/merge_review_log.csv` | Дописуваний журнал merge/dry-run/skip: timestamp, action, id_code, backup_path, `marked_verified`, тощо. |
+| `data/interim/identity_seed_comparison_report.csv` | Звіт по кожному полю: `manual_value`, `auto_value`, `comparison_status`, `severity`, `recommendation`. |
+| `data/interim/identity_seed_review_candidates.csv` | Зведення по Identity: лічильники конфліктів, невідомих значень, пріоритет рев’ю. |
+| `data/interim/identity_seed_conflict_inspection.csv` | Лише `conflict` / `tag_set_inclusion_diff`: `field_group`, `likely_reason`, рекомендоване джерело й дія для рев’ю (MVP 0.6.5.2). |
+| `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` | **Резервна копія** перевіреного manual seed після відновлення (байт-в-байт знімок `identities_seed.csv` на момент checkpoint); **не** замінює робочий файл і **не** джерело істини для runtime — джерело істини лишається `identities_seed.csv`. |
+
+Демонстраційний датасет для рекомендера (`data/raw/identities_sample.csv` тощо) — окремий контур; він **не** замінює seed pipeline вище.
+
+**MVP 0.6.6 (bulk):** Усі bulk-рядки лишаються **`is_verified=False`**; **`identities_seed.csv` не змінюється** і **не зливається** з auto автоматично. Перед перезаписом `identities_seed_auto.csv` / `identity_import_sources.csv` створюються резервні копії в `data/interim/backups/` з префіксами `identities_seed_auto_before_bulk_*` та `identity_import_sources_before_bulk_*`.
+
+**MVP 0.6.7 (reviewed merge):** Перенесення в **`identities_seed.csv`** лише через **`merge_reviewed_identities.py`** і лише для зазначених **`id_code`**. За замовчуванням нові рядки мають **`is_verified=False`**; **`--mark-verified`** встановлює **`True`** після явної перевірки людиною. Автоматичний повний merge усіх auto-рядків **заборонений**.
+
+**Safety checkpoint (2026):** verified seed було відновлено після випадкового `git checkout` на `identities_seed.csv` (повернення до одного рядка в HEAD). Відновлений стан: **5** verified рядків, **62** колонки в тому ж порядку, що й у шаблоні; **без** auto merge і **без** перезапису з `identities_seed_auto.csv`. Копія збережена за шляхом вище.
+
+---
+
+## MVP 0.6.4 — що зроблено
+
+1. Додано runnable Python-імпортер: `scripts/import_identities_from_web.py`.
+2. Імпортер записує кандидатів у `identities_seed_auto.csv` з тим самим порядком колонок, що й у `identities_seed_template.csv`.
+3. Для кожного авто-рядка: `is_verified=False`, заповнені `source_url` та `source_note` (метадані імпорту та обмеження).
+4. Імпортер **не** перезаписує і **не** зливається з `identities_seed.csv`.
+5. У `requirements.txt` додано: `requests`, `beautifulsoup4`.
+
+---
+
+## Правила нормалізації та семантики полів (для документації й рев’ю)
+
+Ці правила узгоджені з доменними нотатками проєкту; технічні імена колонок лишаються **англійськими**.
+
+- **`x3` / `x2` / `x1` / `x0` біля назви скілу** — це **кількість копій скілу в колоді** (`skill_*_copies`), а **не** кількість монет (`skill_*_coin_count`).
+- **Кількість монет** визначається за іконками монет або за секціями **Coin I / Coin II / Coin III / Coin IV** у структурованому описі скілу.
+- Якщо монета **існує**, але для неї **немає окремого переліченого ефекту**, записувати як **«no additional listed effect»**, а не як `UNKNOWN_FROM_SCREENSHOT`.
+- **`UNKNOWN_FROM_SOURCE`** — поле з фан-ресурсу **не** видно або **не** інтерпретується однозначно з HTML/тексту без здогадок.
+- **`UNKNOWN_FROM_SCREENSHOT`** — скрін обрізаний, нечитабельний або неповний (типово для ручного шляху з ігрових знімків).
+- **«Res» під назвою passive / support passive біля іконки гріха** нормалізується як вимога ресурсу **«X [Sin] owned»**, а **не** як опір від шкоди.
+- **Опір від шкоди (damage resistances)** береться **лише** з блоку Summary / Resistances, а не з пасивів.
+- **Звичайні combat passives** — область застосування **`active_combat_only`**.
+- **Support passive** — **`support_slot_only`**.
+- Інтерпретація іконок захисту:
+  - лише щит → **Guard**;
+  - щит + меч → **Counter**;
+  - кругова стрілка → **Evade**.
+
+---
+
+## Відомі обмеження автоімпорту (POC)
+
+- Поле **`atk`** часто навмисно залишається **порожнім**, якщо джерело його явно не дає в тій же формі, що й seed.
+- **`skill_*_base_power`** у авто-рядках може залишатися **`UNKNOWN_FROM_SOURCE`**, якщо HTML не дає однозначного значення без здогадок.
+- Рядки з `identities_seed_auto.csv` — **кандидати**; перед будь-яким merge потрібне **людське рев’ю**.
+
+---
+
+## MVP 0.6.5 — порівняння та рев’ю (завершено)
+
+1. Скрипт `scripts/compare_identity_seed_rows.py` завантажує **pandas**-таблиці з manual seed, auto seed і шаблону; опційно — `identity_import_sources.csv`.
+2. Перевіряється наявність `id_code` та **точна відповідність** списку колонок шаблону для manual і auto.
+3. Для кожного `id_code` з auto: якщо рядка немає в manual — у звіті статус **`new_auto_candidate`** по всіх полях; якщо є — порівняння поле за полем.
+4. **Шумозниження:** частина відмінностей класифікується не як `conflict`, а як очікувані або технічні (див. статуси нижче). У **`identity_seed_review_candidates.csv`** поле **`conflict_count`** і **`review_priority=high`** базуються лише на **реальних** `conflict`; додано лічильники `expected_difference_count`, `auto_source_available_count`, `tag_set_same_count`, `text_similar_count`, `meaningful_unknown_count`.
+
+Додаткові статуси порівняння (англійські імена — як у CSV **`comparison_status`**):
+
+- **`manual_verified_auto_unverified`** — для поля `is_verified`: manual `True`, auto `False` (очікувано для кандидатів auto).
+- **`expected_difference`** — наприклад різні HTTP `source_url`, різниця довгих `source_note`, доменні метадані.
+- **`auto_source_available`** — у manual немає придатного URL (порожньо / UNKNOWN), у auto є HTTP-посилання (можна розглянути копіювання після рев’ю).
+- **`tag_set_same`** — множини тегів збігаються після нормалізації (trim, lowercase, пробіли → `_`, порядок неважливий).
+- **`tag_set_inclusion_diff`** — одна множина тегів є **строгим підмножиною** іншої (не класифікується як повний симетричний конфлікт); у рекомендації вказані `manual_only_tags` / `auto_only_tags`.
+- **`text_similar`** — рядки збігаються після простої нормалізації (lowercase, згортання пробілів, апострофи/тире без fuzzy-бібліотек).
+
+Числові поля (список у скрипті): порівняння після приведення до числа (`4` ≡ `4.0`). Для **`auto_unknown`** при наявності перевіреного значення в manual **`severity`** знижено до **`low`** (manual лишається джерелом істини). **`UNKNOWN_OR_NOT_APPLICABLE`** дає м’якший **`severity`**, ніж “сильні” невідомі маркери.
+
+5. Текстові поля (за замовчуванням): спочатку точний рядок після `strip()`, інакше проста текстова нормалізація → **`text_similar`** або **`conflict`**.
+6. Порожні значення: `""`, `NaN`, `None`. Невідомі маркери: `UNKNOWN_FROM_SOURCE`, `UNKNOWN_FROM_SCREENSHOT`, `UNKNOWN_OR_NOT_APPLICABLE`.
+7. **`severity`**: для пріоритетних полів лише справжній **`conflict`** підсилюється до **`high`**; для пріоритетних полів `manual_empty_auto_filled` та включних відмінностей тегів — до **`medium`** де передбачено правилами скрипта.
+8. Скрипт **не записує** `identities_seed.csv`; auto-merge у перевірений seed **заборонений**. **`source_url`** з auto можна використовувати як підказку джерела при рев’ю.
+
+Запуск:
+
+```bash
+python scripts/compare_identity_seed_rows.py
+```
+
+---
+
+### MVP 0.6.5.2 — conflict inspection
+
+Після побудови основних звітів той самий скрипт створює **`data/interim/identity_seed_conflict_inspection.csv`** — підмножина рядків із **`comparison_status`** у множині **`{conflict, tag_set_inclusion_diff}`**.
+
+Призначення:
+
+- згрупувати поля за **`field_group`** (`core_identity`, `stats`, `skill_*`, `defense`, `tags`, `source`, `other`);
+- запропонувати **`likely_reason`** (формулювання ефектів, парсинг монет/копій, нормалізація тегів тощо);
+- вказати **`recommended_source`** (типово **`manual_verified_seed`**; **`auto_after_review`** для `source_url` тощо) та **`recommended_action`** (перегляд, доробка парсера, перевірка вікики тощо).
+
+Це допомагає відокремити **реальні розходження даних** від уже відфільтрованого «шуму» в основному звіті й прийняти рішення без автоматичного злиття у **`identities_seed.csv`**.
+
+---
+
+### MVP 0.6.5.3 — уточнення парсера за conflict inspection
+
+Зміни лише в **`scripts/import_identities_from_web.py`** та повторній генерації **`identities_seed_auto.csv`** / **`identity_import_sources.csv`**.
+
+Коротко про правила (узгоджено з `source_note` auto-рядків):
+
+- **`uptie_tier`:** римські (`IV`→`4` тощо) + парсинг лише з тексту **до** заголовка **`Skills`** (щоб відсікти «Uptie Tier III+», «Uptie N Animation», `Hardblood III` тощо); без впевненого значення — `UNKNOWN_FROM_SOURCE`.
+- **`skill_*_attack_weight` / `defense_skill_attack_weight`:** тільки явне число біля *Atk Weight* у тексті; без цифри (лише іконка) не підбирається з HTML-«хвоста» після `SkillAttack.png`.
+- **`skill_*_coin_count`:** останній блок іконок `Coin.png` перед маркером атаки; **`Amt. x0`** відсікає альтернативний опис у тій же панелі після базового **`Amt. xN`**.
+- **`skill_*_unbreakable_coin_count`:** лічильник за HTML **`<img alt="…Unbreakable…Coin…">`** у обрізаній панелі.
+- **`extract_effect_tags`:** розширені ключові слова / regex; обрізання тултип-енциклопедії Bloodfeast/Hardblood; **`atk_weight_scaling`** лише за умовами на кшталт «Before Attack … Atk Weight +».
+- **`faction` / `ego_focus`:** dedupe, trim, зняття крапки в кінці сегмента для ключа, сортування для стабільності.
+- **`source_note`:** `importer_parser_version: 0.6.5.3`, `source_type: web_auto_import`, правила **skill_copy_vs_coin**, **passive_scope**, **passive_res_requirement**, **defense_icon**.
+
+**`identities_seed.csv`** не змінюється імпортером і не зливається з auto автоматично.

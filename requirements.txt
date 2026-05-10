@@ -3,3 +3,5 @@ numpy
 scikit-learn
 fastapi
 uvicorn
+requests
+beautifulsoup4
