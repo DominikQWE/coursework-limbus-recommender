@@ -59,7 +59,7 @@ kurokumo_clan_wakashu_hong_lu,Kurokumo Clan Wakashu Hong Lu,True,62,44,0,0,0,0,0
 kurokumo_clan_wakashu_rodion,Kurokumo Clan Wakashu Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion
 kurokumo_clan_wakashu_ry_sh,Kurokumo Clan Wakashu Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Ry%C5%8Dsh%C5%AB
 lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCA_Udjat_Vanguard_Team_3_Leader_Outis
-lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
+lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,True,62,41,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
 lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
 lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
 lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
@@ -67,7 +67,7 @@ lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,True,62,4
 lce_e_g_o_lantern_yi_sang,LCE E.G.O::Lantern Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Lantern_Yi_Sang
 liu_assoc_south_section_3_yi_sang,Liu Assoc. South Section 3 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_3_Yi_Sang
 liu_assoc_south_section_4_director_rodion,Liu Assoc. South Section 4 Director Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Director_Rodion
-liu_assoc_south_section_4_ishmael,Liu Assoc. South Section 4 Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ishmael
+liu_assoc_south_section_4_ishmael,Liu Assoc. South Section 4 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ishmael
 liu_assoc_south_section_4_ry_sh,Liu Assoc. South Section 4 Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ry%C5%8Dsh%C5%AB
 liu_assoc_south_section_5_hong_lu,Liu Assoc. South Section 5 Hong Lu,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_5_Hong_Lu
 liu_assoc_south_section_6_gregor,Liu Assoc. South Section 6 Gregor,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Gregor
@@ -82,12 +82,12 @@ lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,False,62,0,
 lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
 lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
 lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
-lobotomy_e_g_o_sloshing_ishmael,Lobotomy E.G.O::Sloshing Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sloshing_Ishmael
+lobotomy_e_g_o_sloshing_ishmael,Lobotomy E.G.O::Sloshing Ishmael,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sloshing_Ishmael
 lobotomy_e_g_o_solemn_lament_yi_sang,Lobotomy E.G.O::Solemn Lament Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Solemn_Lament_Yi_Sang
 lobotomy_e_g_o_sunshower_heathcliff,Lobotomy E.G.O::Sunshower Heathcliff,True,62,40,0,0,0,0,0,12,12,12,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sunshower_Heathcliff
 lobotomy_e_g_o_the_sword_sharpened_with_tears_rodion,Lobotomy E.G.O::The Sword Sharpened with Tears Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::The_Sword_Sharpened_with_Tears_Rodion
 los_mariachis_jefe_sinclair,Los Mariachis Jefe Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Los_Mariachis_Jefe_Sinclair
-molar_boatworks_fixer_ishmael,Molar Boatworks Fixer Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Ishmael
+molar_boatworks_fixer_ishmael,Molar Boatworks Fixer Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Ishmael
 molar_boatworks_fixer_sinclair,Molar Boatworks Fixer Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Sinclair
 molar_office_fixer_outis,Molar Office Fixer Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Outis
 molar_office_fixer_yi_sang,Molar Office Fixer Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Yi_Sang
@@ -108,7 +108,7 @@ r_b_chef_de_cuisine_ry_sh,R.B. Chef de Cuisine Ryōshū,False,62,0,0,0,0,0,0,0,0
 r_b_sous_chef_gregor,R.B. Sous-chef Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
 r_corp_4th_pack_rabbit_heathcliff,R Corp. 4th Pack Rabbit Heathcliff,True,62,44,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rabbit_Heathcliff
 r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
-r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
+r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
 r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
 r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rhino_Meursault
 rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
