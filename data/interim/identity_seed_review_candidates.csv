@@ -28,9 +28,9 @@ drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,True,62,43,
 early_elephants_class_captain_faust,Early Elephants Class Captain Faust,True,62,39,0,0,0,0,0,17,17,17,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
 early_elephants_sinnerling_don_quixote,Early Elephants Sinnerling Don Quixote,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Don_Quixote
 early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
-early_elephants_sinnerling_ry_sh,Early Elephants Sinnerling Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Ry%C5%8Dsh%C5%AB
+early_elephants_sinnerling_ry_sh,Early Elephants Sinnerling Ryōshū,True,62,42,0,0,0,0,0,13,13,13,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Ry%C5%8Dsh%C5%AB
 edgar_family_butler_ishmael,Edgar Family Butler Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Butler_Ishmael
-edgar_family_chief_butler_ry_sh,Edgar Family Chief Butler Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Chief_Butler_Ry%C5%8Dsh%C5%AB
+edgar_family_chief_butler_ry_sh,Edgar Family Chief Butler Ryōshū,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Chief_Butler_Ry%C5%8Dsh%C5%AB
 edgar_family_heir_gregor,Edgar Family Heir Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Heir_Gregor
 effloresced_e_g_o_spicebush_yi_sang,Effloresced E.G.O::Spicebush Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Effloresced_E.G.O::Spicebush_Yi_Sang
 family_hierarch_candidate_ishmael,Family Hierarch Candidate Ishmael,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Family_Hierarch_Candidate_Ishmael
@@ -42,7 +42,7 @@ g_corp_head_manager_outis,G Corp. Head Manager Outis,True,62,40,0,0,0,0,0,13,13,
 g_corp_manager_corporal_gregor,G Corp. Manager Corporal Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/G_Corp._Manager_Corporal_Gregor
 heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,True,62,31,14,0,0,8,3,0,11,11,1,1,0,0,14,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust
 heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis
-heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB
+heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryōshū,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB
 heishou_pack_si_branch_gregor,Heishou Pack - Si Branch Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Gregor
 heishou_pack_si_branch_rodion,Heishou Pack - Si Branch Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Rodion
 heishou_pack_wei_branch_don_quixote,Heishou Pack - Wei Branch Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wei_Branch_Don_Quixote
@@ -57,11 +57,11 @@ kurokumo_clan_captain_ishmael,Kurokumo Clan Captain Ishmael,True,62,45,0,0,0,0,0
 kurokumo_clan_wakashu_heathcliff,Kurokumo Clan Wakashu Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Heathcliff
 kurokumo_clan_wakashu_hong_lu,Kurokumo Clan Wakashu Hong Lu,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Hong_Lu
 kurokumo_clan_wakashu_rodion,Kurokumo Clan Wakashu Rodion,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion
-kurokumo_clan_wakashu_ry_sh,Kurokumo Clan Wakashu Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Ry%C5%8Dsh%C5%AB
+kurokumo_clan_wakashu_ry_sh,Kurokumo Clan Wakashu Ryōshū,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Ry%C5%8Dsh%C5%AB
 lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCA_Udjat_Vanguard_Team_3_Leader_Outis
 lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,True,62,41,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
 lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,True,62,42,0,0,0,0,0,12,12,12,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
-lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
+lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
 lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
 lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Ardor_Blossom_Star_Faust
 lce_e_g_o_lantern_yi_sang,LCE E.G.O::Lantern Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Lantern_Yi_Sang
