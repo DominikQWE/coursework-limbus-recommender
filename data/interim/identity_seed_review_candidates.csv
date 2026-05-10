@@ -19,22 +19,22 @@ dead_rabbits_boss_meursault,Dead Rabbits Boss Meursault,False,62,0,0,0,0,0,0,0,0
 devyat_assoc_north_section_3_rodion,Devyat' Assoc. North Section 3 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Rodion
 devyat_assoc_north_section_3_sinclair,Devyat' Assoc. North Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Sinclair
 dieci_assoc_south_section_4_director_meursault,Dieci Assoc. South Section 4 Director Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Director_Meursault
-dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu
+dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu
 dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
 dieci_assoc_south_section_4_yi_sang,Dieci Assoc. South Section 4 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Yi_Sang
-district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
+district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
 district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
 drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Drifting_Blade_of_Hongyuan_Ry%C5%8Dsh%C5%AB
 early_elephants_class_captain_faust,Early Elephants Class Captain Faust,True,62,39,0,0,0,0,0,17,17,17,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
 early_elephants_sinnerling_don_quixote,Early Elephants Sinnerling Don Quixote,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Don_Quixote
-early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
+early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
 early_elephants_sinnerling_ry_sh,Early Elephants Sinnerling Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Ry%C5%8Dsh%C5%AB
 edgar_family_butler_ishmael,Edgar Family Butler Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Butler_Ishmael
 edgar_family_chief_butler_ry_sh,Edgar Family Chief Butler Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Chief_Butler_Ry%C5%8Dsh%C5%AB
 edgar_family_heir_gregor,Edgar Family Heir Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Heir_Gregor
 effloresced_e_g_o_spicebush_yi_sang,Effloresced E.G.O::Spicebush Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Effloresced_E.G.O::Spicebush_Yi_Sang
 family_hierarch_candidate_ishmael,Family Hierarch Candidate Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Family_Hierarch_Candidate_Ishmael
-fanghunt_office_fixer_hong_lu,Fanghunt Office Fixer Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Fanghunt_Office_Fixer_Hong_Lu
+fanghunt_office_fixer_hong_lu,Fanghunt Office Fixer Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Fanghunt_Office_Fixer_Hong_Lu
 firefist_office_survivor_gregor,Firefist Office Survivor Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor
 full_stop_office_fixer_heathcliff,Full-Stop Office Fixer Heathcliff,True,62,46,0,0,0,0,0,6,6,6,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Fixer_Heathcliff
 full_stop_office_rep_hong_lu,Full-Stop Office Rep Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Rep_Hong_Lu
@@ -156,7 +156,7 @@ the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,False,62,0
 the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
 tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
 twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
-ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
+ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
 w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,True,62,39,0,0,0,0,0,16,16,16,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
 w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
 w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
