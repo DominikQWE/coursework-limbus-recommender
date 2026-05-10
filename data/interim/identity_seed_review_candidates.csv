@@ -63,7 +63,7 @@ lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,False,62,0,0,0,0,0
 lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
 lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
 lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
-lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Ardor_Blossom_Star_Faust
+lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Ardor_Blossom_Star_Faust
 lce_e_g_o_lantern_yi_sang,LCE E.G.O::Lantern Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Lantern_Yi_Sang
 liu_assoc_south_section_3_yi_sang,Liu Assoc. South Section 3 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_3_Yi_Sang
 liu_assoc_south_section_4_director_rodion,Liu Assoc. South Section 4 Director Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Director_Rodion
@@ -72,7 +72,7 @@ liu_assoc_south_section_4_ry_sh,Liu Assoc. South Section 4 Ryōshū,False,62,0,0
 liu_assoc_south_section_5_hong_lu,Liu Assoc. South Section 5 Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_5_Hong_Lu
 liu_assoc_south_section_6_gregor,Liu Assoc. South Section 6 Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Gregor
 liu_assoc_south_section_6_meursault,Liu Assoc. South Section 6 Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Meursault
-lobotomy_corp_remnant_faust,Lobotomy Corp. Remnant Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_Corp._Remnant_Faust
+lobotomy_corp_remnant_faust,Lobotomy Corp. Remnant Faust,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_Corp._Remnant_Faust
 lobotomy_e_g_o_faint_aroma_solitude_ry_sh,Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Faint_Aroma_%26_Solitude_Ry%C5%8Dsh%C5%AB
 lobotomy_e_g_o_hornet_alteration_meursault,Lobotomy E.G.O::Hornet【Alteration】Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Hornet%E3%80%90Alteration%E3%80%91Meursault
 lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote
@@ -81,7 +81,7 @@ lobotomy_e_g_o_lantern_don_quixote,Lobotomy E.G.O::Lantern Don Quixote,True,62,4
 lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
 lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
 lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
-lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
+lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
 lobotomy_e_g_o_sloshing_ishmael,Lobotomy E.G.O::Sloshing Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sloshing_Ishmael
 lobotomy_e_g_o_solemn_lament_yi_sang,Lobotomy E.G.O::Solemn Lament Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Solemn_Lament_Yi_Sang
 lobotomy_e_g_o_sunshower_heathcliff,Lobotomy E.G.O::Sunshower Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sunshower_Heathcliff
@@ -92,7 +92,7 @@ molar_boatworks_fixer_sinclair,Molar Boatworks Fixer Sinclair,False,62,0,0,0,0,0
 molar_office_fixer_outis,Molar Office Fixer Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Outis
 molar_office_fixer_yi_sang,Molar Office Fixer Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Yi_Sang
 multicrack_office_fixer_heathcliff,MultiCrack Office Fixer Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Fixer_Heathcliff
-multicrack_office_rep_faust,MultiCrack Office Rep Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Rep_Faust
+multicrack_office_rep_faust,MultiCrack Office Rep Faust,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Rep_Faust
 n_corp_e_g_o_contempt_awe_ry_sh,"N Corp. E.G.O::Contempt, Awe Ryōshū",False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,"https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Contempt,_Awe_Ry%C5%8Dsh%C5%AB"
 n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Fell_Bullet_Yi_Sang
 n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault
@@ -114,7 +114,7 @@ r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,False,62,0,0,0,
 rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
 rosespanner_workshop_fixer_meursault,Rosespanner Workshop Fixer Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Meursault
 rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
-seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
+seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
 seven_assoc_south_section_4_heathcliff,Seven Assoc. South Section 4 Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Heathcliff
 seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
 seven_assoc_south_section_6_ry_sh,Seven Assoc. South Section 6 Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Ry%C5%8Dsh%C5%AB
