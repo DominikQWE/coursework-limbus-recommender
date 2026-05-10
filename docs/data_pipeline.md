@@ -4,7 +4,7 @@
 
 ---
 
-## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.6.10** / **0.6.12.1** / **0.6.12.3** / **0.6.12.4** / **0.6.13** / **0.6.14** / **0.6.14.1** / **0.6.14.2** / **0.6.14.3**)
+## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.6.10** / **0.6.12.1** / **0.6.12.3** / **0.6.12.4** / **0.6.13** / **0.6.14** / **0.6.14.1** / **0.6.14.2** / **0.6.14.3** / **0.6.15**)
 
 | Файл | Призначення |
 |------|-------------|
@@ -37,6 +37,11 @@
 | `data/interim/effect_tag_taxonomy_auto.csv` | **MVP 0.6.13:** авто-рядки (`is_verified=False`) з краулу wiki.gg / резервних шляхів / правил імпортера / видобування тегів із колонок seed — **без** автоматичного merge у verified taxonomy. |
 | `data/interim/effect_tag_taxonomy_sources.csv` | **MVP 0.6.13:** журнал спроб завантаження (HTTP, тип джерела, короткий detail). |
 | `scripts/import_tag_taxonomy_from_web.py` | **MVP 0.6.13:** `--mode seed` \| `web` \| `audit-tags`; перед `--mode web` створюються backups **`effect_tag_taxonomy_*_before_web_<utc>.csv`** у `data/interim/backups/`. **MVP 0.6.14.3:** **`TAXONOMY_COLUMNS`** включає **`audit_strength`**, **`audit_expected_when`**, **`audit_notes`**; **`--mode seed`** нормалізує CSV і **не перезаписує** наявні audit-поля manual; auto-рядки отримують **`audit_notes`** (джерело імпорту). |
+| `scripts/finalize_identity_dataset_report.py` | **MVP 0.6.15:** одноразова валідація seed/template/taxonomy, регенерація **`audit_identity_effects.py`** + **`build_identity_review_queue.py`**, запис **`identity_dataset_final_report.csv`**, **`identity_dataset_quality_summary.csv`**, **`identity_dataset_unresolved_issues.csv`**; SHA256 **`identities_seed.csv`** до/після; **`identities_seed*.csv` не змінює**; merge **не** виконується. |
+| `data/interim/identity_dataset_final_report.csv` | **MVP 0.6.15:** один рядок на **`id_code`**: підсумок аудиту, **`quality_tier`**, **`recommended_future_action`**. |
+| `data/interim/identity_dataset_quality_summary.csv` | **MVP 0.6.15:** метрики якості та **`current_identity_layer_status`**. |
+| `data/interim/identity_dataset_unresolved_issues.csv` | **MVP 0.6.15:** агреговані теми обмежень (не кожен рядок аудиту). |
+| `docs/identity_dataset_final_status.md` | **MVP 0.6.15:** опис заморозки identity шару українською. |
 
 Демонстраційний датасет для рекомендера (`data/raw/identities_sample.csv` тощо) — окремий контур; він **не** замінює seed pipeline вище.
 
@@ -65,6 +70,8 @@
 **MVP 0.6.14.2 (tag vs text support corpus):** Перевірка **`tag_without_text_support`** використовує розширений контекст (полевий короткий текст + сегменти **`source_note`** за skill/defense + **`status_tags`**/**`passive_tags`** + суміжні стислі описи ефектів), додаткові regex-еквіваленти слів для частих тегів і правила суворості за **`audit_strength`** (без **`high`** лише від цього типу порушення). Seed не змінюється; merge **не** виконується.
 
 **MVP 0.6.14.3 (taxonomy importer + audit columns):** **`import_tag_taxonomy_from_web.py`** читає/писати taxonomy CSV з колонками **`audit_*`**; майбутні **`--mode seed`/`web`** не відкидають ці поля; **`identities_seed.csv`** не чіпається.
+
+**MVP 0.6.15 (identity dataset freeze — лише звіти):** **`finalize_identity_dataset_report.py`** підтверджує структурну цілісність seed і таксономії, оновлює аудит і черги рев’ю, формує три підсумкові CSV та консольний звіт; **`identities_seed.csv`** і **`identities_seed_auto.csv`** лишаються незмінними; **`is_verified`** не змінюється; автоматичний merge **не** виконується. Відома розбіжність одного **`id_code`** між manual (**`liu_assoc_south_section_4_ry_sh`**) та auto (**`unknown_from_source`**) документована в **`identity_dataset_unresolved_issues.csv`** та **`docs/identity_dataset_final_status.md`** (не виправлялась у межах 0.6.15).
 
 **Safety checkpoint (2026):** verified seed було відновлено після випадкового `git checkout` на `identities_seed.csv` (повернення до одного рядка в HEAD). Відновлений стан: **5** verified рядків, **62** колонки в тому ж порядку, що й у шаблоні; **без** auto merge і **без** перезапису з `identities_seed_auto.csv`. Копія збережена за шляхом вище.
 

@@ -1,0 +1,25 @@
+metric,value
+manual_seed_rows,175
+auto_seed_rows,175
+template_column_count,62
+duplicate_id_code_count,0
+duplicate_id_code_count_manual,0
+duplicate_id_code_count_auto,0
+auto_only_count,1
+manual_only_count,1
+manual_only_id_codes,"[""liu_assoc_south_section_4_ry_sh""]"
+auto_only_id_codes,"[""unknown_from_source""]"
+verified_true_count,5
+verified_false_count,170
+taxonomy_manual_rows,67
+taxonomy_auto_rows,54
+taxonomy_missing_seed_tags,0
+total_audit_issues,1312
+high_audit_issues,43
+medium_audit_issues,190
+low_audit_issues,1079
+audit_priority_distribution,"{""low"": 78, ""medium"": 54, ""high"": 43}"
+issue_type_counts,"{""missing_expected_tag"": 989, ""tag_without_text_support"": 186, ""missing_effect_tags"": 119, ""optional_unique_mechanic_tag_missing"": 14, ""suspicious_generic_text"": 2, ""passive_source_note_weak"": 1, ""text_too_short"": 1}"
+high_review_queue_count,43
+quality_tier_counts,"{""unverified_low_risk"": 74, ""unverified_medium_risk"": 53, ""unverified_high_risk"": 43, ""verified_clean"": 4, ""verified_needs_minor_cleanup"": 1}"
+current_identity_layer_status,identity_dataset_frozen_for_mvp_with_known_limitations

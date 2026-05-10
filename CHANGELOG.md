@@ -2,6 +2,15 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.6.15 — identity dataset freeze / final quality report
+
+- Додано **`scripts/finalize_identity_dataset_report.py`**: запуск з кореня репозиторію; перевірки **`identities_seed.csv`**, **`identities_seed_auto.csv`**, шаблону колонок, таксономії (**`effect_tag_taxonomy*.csv`**); підпроцес **`audit_identity_effects.py`** та **`build_identity_review_queue.py`** для актуальних аудиту й черги; SHA256 **`identities_seed.csv`** до/після та порівняння **`is_verified`** по **`id_code`** (очікується без змін); **merge/patch seed не виконується**.
+- Нові артефакти у **`data/interim/`**: **`identity_dataset_final_report.csv`** (рядок на **`id_code`** з **`quality_tier`**, **`recommended_future_action`**, підсумком аудиту); **`identity_dataset_quality_summary.csv`** (**`current_identity_layer_status=identity_dataset_frozen_for_mvp_with_known_limitations`**); **`identity_dataset_unresolved_issues.csv`** (агреговані теми обмежень).
+- Документація: **`docs/identity_dataset_final_status.md`** (українською); оновлено **`docs/project_status.md`**, **`docs/data_pipeline.md`**, **`CHANGELOG.md`**.
+- Відома розбіжність manual vs auto за **`id_code`** (один placeholder у auto): зафіксовано у звітах та документації; **seed CSV не змінювались** цим майлстоуном.
+
+---
+
 ## MVP 0.6.12.3 — passive_tags patch (ручно схвалено, 4 ідентичності)
 
 - Контекст: MVP **0.6.12.2** сформував файли пасивних пропозицій (**`identity_review_passive_proposal_next_5.csv`** тощо). З п’яти ідентичностей **чотири** мали **`apply_recommendation=apply_after_manual_review`** (людина вирішила застосувати після перегляду), одна — **`improve_importer_first`** (**Lobotomy Don Quixote** — не застосовано).

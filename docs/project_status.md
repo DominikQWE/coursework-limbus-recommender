@@ -6,7 +6,9 @@
 
 ## Поточний статус
 
-**Останній майлстоун інструментарію даних: MVP 0.6.14.3 — імпортер таксономії й колонки ``audit_*``:** **`scripts/import_tag_taxonomy_from_web.py`** використовує повний список колонок (**18**, включно з **`audit_strength`** / **`audit_expected_when`** / **`audit_notes`**); **`--mode seed`** зберігає наявні значення audit у manual CSV; **`--mode web`** записує audit-колонки в auto та маркує **`audit_notes`** для автоматичних рядків; **`identities_seed.csv`** скрипт **не** змінює.
+**Останній майлстоун інструментарію даних: MVP 0.6.15 — identity dataset freeze / final quality report:** додано **`scripts/finalize_identity_dataset_report.py`** (валідація seed/template/taxonomy, регенерація **`identity_effects_audit_*.csv`** та **`identity_review_queue_*.csv`**, CSV **`identity_dataset_final_report.csv`**, **`identity_dataset_quality_summary.csv`**, **`identity_dataset_unresolved_issues.csv`**); **`identities_seed.csv`** та **`identities_seed_auto.csv`** скрипт **не** змінює; **`is_verified`** не чіпається; merge **не** виконується. Детальний статус шару — **`docs/identity_dataset_final_status.md`**.
+
+Раніше: **MVP 0.6.14.3 — імпортер таксономії й колонки ``audit_*``:** **`scripts/import_tag_taxonomy_from_web.py`** використовує повний список колонок (**18**, включно з **`audit_strength`** / **`audit_expected_when`** / **`audit_notes`**); **`--mode seed`** зберігає наявні значення audit у manual CSV; **`--mode web`** записує audit-колонки в auto та маркує **`audit_notes`** для автоматичних рядків; **`identities_seed.csv`** скрипт **не** змінює.
 
 Раніше: **MVP 0.6.14.2** — зниження шуму **`tag_without_text_support`**: полевий корпус (**короткий текст + релевантні рядки `source_note` + `status_tags`/`passive_tags` + інші стислі ефекти**), розширені regex-звільнення та **`audit_strength`**; без підвищення **`high`** лише від цього типу порушення; Love/Hate vs **`charge`** та інші жорсткі перевірки не послаблені.
 
@@ -72,6 +74,11 @@
 | Авто-таксономія тегів (wiki/importer/mined) | `data/interim/effect_tag_taxonomy_auto.csv` |
 | Джерела / crawl taxonomy | `data/interim/effect_tag_taxonomy_sources.csv` |
 | Імпорт та аудит taxonomy | `scripts/import_tag_taxonomy_from_web.py` |
+| Фіналізація звітів identity freeze (MVP **0.6.15**) | `scripts/finalize_identity_dataset_report.py` |
+| Фінальний звіт по ідентичностях (tier / рекомендації) | `data/interim/identity_dataset_final_report.csv` |
+| Зведення метрик якості identity шару | `data/interim/identity_dataset_quality_summary.csv` |
+| Агреговані невирішені теми quality | `data/interim/identity_dataset_unresolved_issues.csv` |
+| Документ статусу identity freeze | `docs/identity_dataset_final_status.md` |
 | Резервна копія verified seed (checkpoint після відновлення) | `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` |
 
 Файл **`identity_seed_conflict_inspection.csv`** (MVP **0.6.5.2**) містить лише рядки зі статусами **`conflict`** або **`tag_set_inclusion_diff`**, з колонками **`field_group`**, **`likely_reason`**, **`recommended_source`**, **`recommended_action`** — щоб швидко вирішити, чи варто виправляти імпортер, чи оновлювати manual seed вручну. Автоматичний merge **не** виконується.
