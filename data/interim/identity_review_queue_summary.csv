@@ -1,0 +1,16 @@
+metric,value
+total_identities,175
+high_priority_identities,47
+verified_high_priority,0
+unverified_high_priority,47
+total_high_queue_field_issues,202
+high_severity_field_issues,47
+medium_severity_field_issues,155
+top_issue_type_1,missing_expected_tag
+top_issue_type_1_count,117
+top_issue_type_2,missing_effect_tags
+top_issue_type_2_count,85
+top_issue_type_3,
+top_issue_type_3_count,0
+top_sinner_by_high_queue_count,Outis (6)
+source_url_invalid_count,0

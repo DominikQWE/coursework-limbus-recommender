@@ -2,6 +2,34 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.6.10 — high-priority manual review queue (CSV only)
+
+- **`scripts/build_identity_review_queue.py`:** збирає **`identity_review_queue_high.csv`** (ідентіті з `audit_priority=high` або `high_issues>0`), **`identity_review_queue_fields.csv`** (лише **high/medium** порушення для цих ідентичностей із підказками `suggested_manual_check`), **`identity_review_queue_summary.csv`** (метрики `metric`/`value`).
+- Вхід: `identities_seed.csv`, `identity_effects_audit_report.csv`, `identity_effects_audit_summary.csv`. **Seed не змінюється**; **`is_verified`** не чіпається; **merge не виконується**.
+- Запуск: `python scripts/build_identity_review_queue.py` (перевірка SHA256 seed до/після у консолі).
+
+---
+
+## MVP 0.6.9 — effect tag extraction + audit alignment (no manual seed changes)
+
+- **`scripts/import_identities_from_web.py`:** розширено `extract_effect_tags` — фрази та regex для bleed/rupture/tremor/sinking counts, charge, slash/pierce/blunt dmg up, offense/defense level up, base/final power, concussion, linebreaker, strider, tremor reverb, fanatic, Mark of Decay, responsibility, shimmering, bloodfiend, hp heal / SP heal / SP loss тощо; **`importer_parser_version`** для bulk → **`0.6.9_bulk`**.
+- **`scripts/audit_identity_effects.py`:** очікувані теги з тексту ефекту беруться через **`extract_effect_tags`** (без розходження з імпортером); аліаси satisfaction (`atk_weight` ↔ `atk_weight_scaling`, `hp_heal` ↔ `healing` ↔ `self_heal_on_hit`, `damage_up` ↔ `damage_bonus`); regex-waiver для `tag_without_text_support`; passive/support passive у `source_note` лише як **low**, коли `passive_tags` уже заповнені — без вимоги підтримки під усі ідентіті.
+- Після bulk: перегенеровано **`identities_seed_auto.csv`**, **`identity_import_sources.csv`**, звіти **`compare_identity_seed_rows.py`**, **`identity_effects_audit_*.csv`** (повторний прогін аудиту).
+- **`identities_seed.csv` не змінюється**, **`is_verified`** не чіпається, **merge не виконується**.
+
+---
+
+## MVP 0.6.8 — skill / passive effects audit (reports only)
+
+**Аудит якості полів ефектів і пасивів** для розширеного manual seed після merge з auto (`175` рядків): `scripts/audit_identity_effects.py`.
+
+- **Вхід:** `data/interim/identities_seed.csv`, `data/interim/identities_seed_template.csv` (перевірка схеми; seed **не** змінюється).
+- **Вихід:** `data/interim/identity_effects_audit_report.csv` (рядки-порушення), `data/interim/identity_effects_audit_summary.csv` (зведення на `id_code`).
+- Перевірки: пропуски текстів/тегів ефектів, підозріло короткий або шаблонний текст, узгодженість ключових слів у тексті з тегами (`missing_expected_tag`, `tag_without_text_support`), покриття passive/support passive у `source_note`, валідність `source_url`, маркери імпорту в `source_note` для `is_verified=False`.
+- **Без автоматичних виправлень** полів seed; **без** зміни `is_verified`; **без** merge. Лише звіти для подальшого рев’ю імпортера або ручної правки.
+
+---
+
 ## MVP 0.6.7 — safe reviewed merge tool
 
 **Окремий CLI для перенесення обраних кандидатів з auto у manual seed:** `scripts/merge_reviewed_identities.py`.

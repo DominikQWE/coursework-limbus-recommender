@@ -4,7 +4,7 @@
 
 ---
 
-## Ролі файлів (поточний стан після MVP 0.6.5 / 0.6.5.2 / 0.6.5.3 / 0.6.6 / **0.6.7**)
+## Ролі файлів (поточний стан після MVP 0.6.5 / 0.6.5.2 / 0.6.5.3 / 0.6.6 / 0.6.7 / 0.6.8 / 0.6.9 / **0.6.10**)
 
 | Файл | Призначення |
 |------|-------------|
@@ -20,6 +20,13 @@
 | `data/interim/identity_seed_comparison_report.csv` | Звіт по кожному полю: `manual_value`, `auto_value`, `comparison_status`, `severity`, `recommendation`. |
 | `data/interim/identity_seed_review_candidates.csv` | Зведення по Identity: лічильники конфліктів, невідомих значень, пріоритет рев’ю. |
 | `data/interim/identity_seed_conflict_inspection.csv` | Лише `conflict` / `tag_set_inclusion_diff`: `field_group`, `likely_reason`, рекомендоване джерело й дія для рев’ю (MVP 0.6.5.2). |
+| `scripts/audit_identity_effects.py` | **MVP 0.6.8:** аудит полів skill/defense effect text/tags, `passive_tags`, `status_tags`, фрагментів `source_note` та `source_url`; **не** змінює `identities_seed.csv`. |
+| `data/interim/identity_effects_audit_report.csv` | Детальні знахідки аудиту (поле, `issue_type`, `severity`, рекомендація). |
+| `data/interim/identity_effects_audit_summary.csv` | Одне зведення на `id_code`: лічильники порушень і `audit_priority`. |
+| `scripts/build_identity_review_queue.py` | **MVP 0.6.10:** будує CSV-черги ручного рев’ю за результатами аудиту; **не** змінює seed. |
+| `data/interim/identity_review_queue_high.csv` | Ідентіті з високим пріоритетом рев’ю (`audit_priority=high` або `high_issues>0`), відсортовані для роботи людини. |
+| `data/interim/identity_review_queue_fields.csv` | Лише **high/medium** знахідки аудиту для ідентичностей із high-черги + колонка підказки перевірки. |
+| `data/interim/identity_review_queue_summary.csv` | Зведення метрик черги (`metric`, `value`). |
 | `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` | **Резервна копія** перевіреного manual seed після відновлення (байт-в-байт знімок `identities_seed.csv` на момент checkpoint); **не** замінює робочий файл і **не** джерело істини для runtime — джерело істини лишається `identities_seed.csv`. |
 
 Демонстраційний датасет для рекомендера (`data/raw/identities_sample.csv` тощо) — окремий контур; він **не** замінює seed pipeline вище.
@@ -27,6 +34,12 @@
 **MVP 0.6.6 (bulk):** Усі bulk-рядки лишаються **`is_verified=False`**; **`identities_seed.csv` не змінюється** і **не зливається** з auto автоматично. Перед перезаписом `identities_seed_auto.csv` / `identity_import_sources.csv` створюються резервні копії в `data/interim/backups/` з префіксами `identities_seed_auto_before_bulk_*` та `identity_import_sources_before_bulk_*`.
 
 **MVP 0.6.7 (reviewed merge):** Перенесення в **`identities_seed.csv`** лише через **`merge_reviewed_identities.py`** і лише для зазначених **`id_code`**. За замовчуванням нові рядки мають **`is_verified=False`**; **`--mark-verified`** встановлює **`True`** після явної перевірки людиною. Автоматичний повний merge усіх auto-рядків **заборонений**.
+
+**MVP 0.6.8 (effects audit):** Після того як усі `id_code` присутні в seed, окремо відстежується **якість коротких описів ефектів і тегів** (на відміну від наявності рядка або збігу manual/auto). Скрипт аудиту генерує лише звіти CSV; покращення парсера або ручне редагування seed виконуються в окремих кроках і **не** робляться автоматично цим майлстоуном.
+
+**MVP 0.6.9 (tag extraction + audit alignment):** У **`import_identities_from_web.py`** розширено правила **`extract_effect_tags`** (фрази + regex). **`audit_identity_effects.py`** для перевірки «текст ↔ теги» використовує той самий **`extract_effect_tags`**, щоб уникнути хибних `missing_expected_tag`; додано аліаси та пом’якшені перевірки passive/support passive у `source_note`. Після **`--mode bulk`** оновлюються **`identities_seed_auto.csv`** та **`identity_import_sources.csv`**; manual seed і **`is_verified`** лишаються недоторканими; merge **не** виконується.
+
+**MVP 0.6.10 (review queue):** Після **`audit_identity_effects.py`** скрипт **`build_identity_review_queue.py`** формує три CSV для пріоритизації ручного перегляду ефектів/пасивів; seed і **`is_verified`** не змінюються.
 
 **Safety checkpoint (2026):** verified seed було відновлено після випадкового `git checkout` на `identities_seed.csv` (повернення до одного рядка в HEAD). Відновлений стан: **5** verified рядків, **62** колонки в тому ж порядку, що й у шаблоні; **без** auto merge і **без** перезапису з `identities_seed_auto.csv`. Копія збережена за шляхом вище.
 
@@ -97,6 +110,18 @@
 
 ```bash
 python scripts/compare_identity_seed_rows.py
+```
+
+Аудит ефектів і пасивів (після розширення seed):
+
+```bash
+python scripts/audit_identity_effects.py
+```
+
+Черга ручного рев’ю за результатами аудиту:
+
+```bash
+python scripts/build_identity_review_queue.py
 ```
 
 ---
