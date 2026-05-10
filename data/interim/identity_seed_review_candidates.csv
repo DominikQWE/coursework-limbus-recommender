@@ -3,12 +3,12 @@ blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,True,62,43,0,0,0,0
 blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote
 blade_lineage_salsu_faust,Blade Lineage Salsu Faust,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
 blade_lineage_salsu_outis,Blade Lineage Salsu Outis,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
-blade_lineage_salsu_sinclair,Blade Lineage Salsu Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Sinclair
+blade_lineage_salsu_sinclair,Blade Lineage Salsu Sinclair,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Sinclair
 blade_lineage_salsu_yi_sang,Blade Lineage Salsu Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Yi_Sang
 cheery_chickies_class_captain_yi_sang,Cheery Chickies Class Captain Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Class_Captain_Yi_Sang
 cheery_chickies_sinnerling_heathcliff,Cheery Chickies Sinnerling Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Heathcliff
 cheery_chickies_sinnerling_ishmael,Cheery Chickies Sinnerling Ishmael,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Ishmael
-cheery_chickies_sinnerling_sinclair,Cheery Chickies Sinnerling Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Sinclair
+cheery_chickies_sinnerling_sinclair,Cheery Chickies Sinnerling Sinclair,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Sinclair
 cinq_assoc_east_section_3_don_quixote,Cinq Assoc. East Section 3 Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._East_Section_3_Don_Quixote
 cinq_assoc_south_section_4_director_sinclair,Cinq Assoc. South Section 4 Director Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Director_Sinclair
 cinq_assoc_south_section_4_outis,Cinq Assoc. South Section 4 Outis,True,62,40,0,0,0,0,0,12,12,12,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Outis
@@ -147,8 +147,8 @@ the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,False,62,0,0,0,0,0,0
 the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
 the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
 the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
-the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
-the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
+the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
+the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
 the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Student_Meursault
 the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
 the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
@@ -170,7 +170,7 @@ wuthering_heights_butler_faust,Wuthering Heights Butler Faust,True,62,44,0,0,0,0
 wuthering_heights_chief_butler_outis,Wuthering Heights Chief Butler Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Chief_Butler_Outis
 zwei_assoc_south_section_4_faust,Zwei Assoc. South Section 4 Faust,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Faust
 zwei_assoc_south_section_4_gregor,Zwei Assoc. South Section 4 Gregor,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Gregor
-zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
+zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
 zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_6_Sinclair
 zwei_assoc_west_section_3_ishmael,Zwei Assoc. West Section 3 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Ishmael
 zwei_assoc_west_section_3_sinclair,Zwei Assoc. West Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Sinclair
