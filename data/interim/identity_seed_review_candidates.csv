@@ -52,7 +52,7 @@ heishou_pack_you_branch_sinclair,Heishou Pack - You Branch Sinclair,False,62,0,0
 hook_office_fixer_hong_lu,Hook Office Fixer Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Hook_Office_Fixer_Hong_Lu
 jeong_s_office_rep_ishmael,Jeong's Office Rep Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Jeong%27s_Office_Rep_Ishmael
 k_corp_class_3_excision_staff_hong_lu,K Corp. Class 3 Excision Staff Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/K_Corp._Class_3_Excision_Staff_Hong_Lu
-kurokumo_clan_captain_gregor,Kurokumo Clan Captain Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Captain_Gregor
+kurokumo_clan_captain_gregor,Kurokumo Clan Captain Gregor,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Captain_Gregor
 kurokumo_clan_captain_ishmael,Kurokumo Clan Captain Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Captain_Ishmael
 kurokumo_clan_wakashu_heathcliff,Kurokumo Clan Wakashu Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Heathcliff
 kurokumo_clan_wakashu_hong_lu,Kurokumo Clan Wakashu Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Hong_Lu
@@ -62,7 +62,7 @@ lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,Fa
 lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
 lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
 lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
-lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
+lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
 lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Ardor_Blossom_Star_Faust
 lce_e_g_o_lantern_yi_sang,LCE E.G.O::Lantern Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Lantern_Yi_Sang
 liu_assoc_south_section_3_yi_sang,Liu Assoc. South Section 3 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_3_Yi_Sang
@@ -70,13 +70,13 @@ liu_assoc_south_section_4_director_rodion,Liu Assoc. South Section 4 Director Ro
 liu_assoc_south_section_4_ishmael,Liu Assoc. South Section 4 Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ishmael
 liu_assoc_south_section_4_ry_sh,Liu Assoc. South Section 4 Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ry%C5%8Dsh%C5%AB
 liu_assoc_south_section_5_hong_lu,Liu Assoc. South Section 5 Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_5_Hong_Lu
-liu_assoc_south_section_6_gregor,Liu Assoc. South Section 6 Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Gregor
+liu_assoc_south_section_6_gregor,Liu Assoc. South Section 6 Gregor,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Gregor
 liu_assoc_south_section_6_meursault,Liu Assoc. South Section 6 Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Meursault
 lobotomy_corp_remnant_faust,Lobotomy Corp. Remnant Faust,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_Corp._Remnant_Faust
 lobotomy_e_g_o_faint_aroma_solitude_ry_sh,Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Faint_Aroma_%26_Solitude_Ry%C5%8Dsh%C5%AB
 lobotomy_e_g_o_hornet_alteration_meursault,Lobotomy E.G.O::Hornet【Alteration】Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Hornet%E3%80%90Alteration%E3%80%91Meursault
 lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote
-lobotomy_e_g_o_lamp_gregor,Lobotomy E.G.O::Lamp Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lamp_Gregor
+lobotomy_e_g_o_lamp_gregor,Lobotomy E.G.O::Lamp Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lamp_Gregor
 lobotomy_e_g_o_lantern_don_quixote,Lobotomy E.G.O::Lantern Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lantern_Don_Quixote
 lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
 lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
@@ -99,7 +99,7 @@ n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,False,62,0,0,0,0,0,0,0
 n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff
 n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote
 n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
-night_awls_capitano_gregor,Night Awls Capitano Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
+night_awls_capitano_gregor,Night Awls Capitano Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
 perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
 perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
 perky_penguins_sinnerling_meursault,Perky Penguins Sinnerling Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Meursault
