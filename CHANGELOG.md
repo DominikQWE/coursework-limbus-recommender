@@ -2,6 +2,86 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.6.12.3 — passive_tags patch (ручно схвалено, 4 ідентичності)
+
+- Контекст: MVP **0.6.12.2** сформував файли пасивних пропозицій (**`identity_review_passive_proposal_next_5.csv`** тощо). З п’яти ідентичностей **чотири** мали **`apply_recommendation=apply_after_manual_review`** (людина вирішила застосувати після перегляду), одна — **`improve_importer_first`** (**Lobotomy Don Quixote** — не застосовано).
+- У **`data/interim/identities_seed.csv`** оновлено лише **`passive_tags`** (та дописано **`source_note`**) для **`id_code`**: `t_corp_class_3_vdcu_staff_outis`; `r_corp_4th_pack_reindeer_hong_lu`; `w_corp_l3_cleanup_captain_outis`; `the_one_who_shall_grip_sinclair`. Якщо попереднє значення було порожнім або **`UNKNOWN_FROM_SOURCE`** — замінено на затверджений набір тегів; інакше теги **дописані** через **`;`**, без дублікатів, **lowercase snake_case**.
+- Для кожної з чотирьох ідентичностей у **`source_note`** дописано: **`passive_review_patch_mvp_0_6_12_3: manually approved passive_tags patch from wiki-backed proposal; is_verified unchanged.`**
+- **`lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote`** не змінювався (пасив потребує розбору імпортером / ручної декомпозиції); **`improve_importer_first`** не застосовувався.
+- **`is_verified`** для жодного рядка не змінювався; ідентичності **не** позначалися як перевірені; **merge не виконувався** (ні з auto seed, ні масово).
+- Резервна копія перед записом: **`data/interim/backups/identities_seed_before_passive_patch_next_5_<utc>.csv`** (конкретний timestamp — у звіті виконання / `project_status`).
+- Після запису: **`python scripts/audit_identity_effects.py`**, **`python scripts/build_identity_review_queue.py`** (оновлення **`identity_effects_audit_*.csv`**, **`identity_review_queue_*.csv`**).
+
+---
+
+## MVP 0.6.12.4 — аудит: Love/Hate vs загальний Charge (лише звіти)
+
+- **`scripts/audit_identity_effects.py`:** коли текст ефекту містить маркери унікальних механік (**Love/Hate**, **Love-Hate**, **Love and Hate**, **Love/Hate Count**, **Hysteria**, **Magical Arcana**), **`missing_expected_tag`** більше **не вимагає** загальних **`charge`** / **`charge_count`**, якщо після маскування вікі-бойлерплейту (**Unique Charge**, порівняльний блок *«Interacts the same way as normal Charge…»* включно з обрізаною закривною дужкою, **Charge Potency**) у тексті **не лишається** явного загального Charge / Charge Count.
+- Додано опційні підказки тегів (**audit-only**, без автодопису в seed): **`love_hate`**, **`love_hate_count`**, **`hysteria`**, **`magical_arcana`** у **`TAG_TEXT_HINTS`**; якщо текст явно містить відповідний механізм, а тегів немає — **`optional_unique_mechanic_tag_missing`** з **`severity=low`** і рекомендацією *consider adding unique mechanic tag after manual review*.
+- Після перегенерації: **`identity_effects_audit_report.csv`**, **`identity_effects_audit_summary.csv`**, **`identity_review_queue_*.csv`**. **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; **merge не виконується**; загальний **`charge`** у seed **не** додається автоматично.
+
+---
+
+## MVP 0.6.14 — аудит ефектів таксономічно (taxonomy-aware audit)
+
+- **`scripts/audit_identity_effects.py`:** під час старту завантажує **`effect_tag_taxonomy.csv`** та **`effect_tag_taxonomy_auto.csv`**, об’єднує їх у один словник із **`drop_duplicates(tag, keep="first")`** після конкатенації (**manual перед auto** — перевірений шар має пріоритет при однаковому **`tag`**).
+- Очікувані теги з короткого тексту ефекту: **`extract_effect_tags`** (імпортер) **∪** збіги фраз із таксономії (**`tag`**, **`display_name`**, **`aliases`** як **`;`‑розділений** список, без регістру). Короткі занадто загальні аліаси відфільтровані окремою логікою індексу фраз; збережено захист MVP **0.6.12.4** (**Love/Hate** vs загальний **`charge`** / **`charge_count`** після маскування вікі-бойлерплейту про Charge).
+- Суворість **`missing_expected_tag`** залежить від **`category`** / **`scope`** таксономії та множини **`unique_mechanic`**: широкі модифікатори (**`damage_bonus`**, **`speed`***, **`healing`** тощо) знижуються до **`low`** там, де це закодовано; **`unique_mechanic`** здебільшого **`low`/опційно**; **`tag_missing_from_taxonomy`** (**`severity=medium`**) для токенів із seed‑полів тегів, яких немає в union таксономії (на поточному seed очікується **0** після MVP **0.6.13**).
+- **Схема CSV не ламалась:** **`identity_effects_audit_report.csv`** / **`identity_effects_audit_summary.csv`** лишаються з тими ж колонками, що й раніше (**опційні taxonomy\_*** колонки не додавались**, щоб не чіпати downstream без потреби).
+- Після прогону (**регенерація звітів**): **`identity_effects_audit_report.csv`** (**1843** рядки-порушення порівняно з консольним baseline **1049** для MVP **0.6.12.4** — зростання через збагачений набір очікувань із таксономії), **`identity_effects_audit_summary.csv`**, **`identity_review_queue_*.csv`**.
+- **`identities_seed.csv` не змінюється`**; **`is_verified`** аудит не чіпає; **merge не виконується**; SHA256 seed до/після аудиту збігається (**`06d4acc3…`** у згенерованому прогоні).
+
+---
+
+## MVP 0.6.14.1 — зниження шуму taxonomy-aware аудиту
+
+- **Шаблон і CSV таксономії:** до **`effect_tag_taxonomy_template.csv`**, **`effect_tag_taxonomy.csv`**, **`effect_tag_taxonomy_auto.csv`** додано опційні колонки **`audit_strength`**, **`audit_expected_when`**, **`audit_notes`** (значення сили: **`required`** / **`recommended`** / **`optional`** / **`context_only`**; для тегів **`*_count`** у manual за замовчуванням **`audit_expected_when=explicit_count`** — очікування лічильника лише за явним «Count» / «N+ Status» у тексті).
+- **`scripts/audit_identity_effects.py`:** очікування з тексту фільтруються за **`audit_strength`**; **`context_only`** не потрапляє до індексу фраз і не створює **`missing_expected_tag`**; **`recommended`** знижує суворість на один рівень; **`optional`** для **`unique_mechanic`** дає **`optional_unique_mechanic_tag_missing`** (**`low`**), для інших категорій — **`missing_expected_tag`** (**`low`**); збережено маскування Love/Hate vs загального **`charge`** та **`tag_missing_from_taxonomy`**.
+- Додаткове приглушення хибних збігів: маскування «пояснювальних» дужок у тексті перед taxonomy-scan; розширені стоп-слова для коротких аліасів (**`speed`**, **`heal`** тощо).
+- Після прогону (**регенеровані звіти**): порівняно з MVP **0.6.14** (**1843** рядки загалом; **`missing_expected_tag`**: **1163**) — **`1683`** рядки загалом; **`missing_expected_tag`**: **989**; **`optional_unique_mechanic_tag_missing`**: **14**; **`high`**: **43** (без зростання); **`tag_missing_from_taxonomy`**: **0**; хибний **`charge`** для **Lobotomy Don Quixote** не повернувся.
+- **`identities_seed.csv` не змінюється`**; **`is_verified`** не чіпається; **merge не виконується**.
+
+---
+
+## MVP 0.6.14.3 — імпортер таксономії зберігає колонки ``audit_*``
+
+- **`scripts/import_tag_taxonomy_from_web.py`:** **`TAXONOMY_COLUMNS`** розширено до **18** колонок (**`audit_strength`**, **`audit_expected_when`**, **`audit_notes`** після **`is_verified`**).
+- **`--mode seed`:** при наявному **`effect_tag_taxonomy.csv`** нормалізує порядок/набір колонок і **додає порожні ``audit_*`` лише якщо колонки бракувало**; існуючі значення **`audit_*` не перезаписуються**; нові рядки з **`manual_core_rows`** додаються лише для відсутніх **`tag`**.
+- **`--mode web`:** **`effect_tag_taxonomy_auto.csv`** / **`effect_tag_taxonomy_sources.csv`** перед перезаписом копіюються в **`data/interim/backups/`**; авто-рядки містять **`audit_notes`** з маркерами (**`auto_imported_*`**, **`mined_from_seed_columns_*`**); **`audit_strength`**/**`audit_expected_when`** лишаються порожніми, якщо не задані.
+- **`--mode audit-tags`:** перевірка наявності всіх колонок схеми, дублікатів **`tag`** у manual/auto, покриття тегів seed, окремий sanity-check **Love/Hate** vs **`charge`** у **`aliases`**; SHA256 **`identities_seed.csv`** до/після — без змін.
+- **`identities_seed.csv` не змінюється`**; merge **не виконується**.
+
+---
+
+## MVP 0.6.14.2 — менше шуму ``tag_without_text_support``
+
+- **`scripts/audit_identity_effects.py`:** для перевірки підтримки тега у тексті використовується **розширений корпус**: відповідний **`skill_*_effect_text_short`** / **`defense_skill_effect_text_short`**, **рядки `source_note`** за патернами skill_1…3 / defense_skill (включно з alt), значення **`status_tags`** та **`passive_tags`**, а також **інші** стислі тексти скілів/захисту на тому ж рядку seed (без повного сліпого скану всієї нотатки).
+- Розширено **`TAG_TEXT_WAIVER_REGEX`** / аліаси (**`unbreakable`** ↔ **`unbreakable_coin`**, додаткові патерни для **coin/clash/base/final power**, **SP heal/loss**, **shield**, **speed**, **assist_defense**, **bloodfiend**, **shimmering_bloodfiend**, **damage_bonus**, **speed_scaling_damage**, **hp_heal**, тощо).
+- **`tag_without_text_support`** не випускається для тегів з **`audit_strength`** **`optional`** / **`context_only`**; для **`recommended`** — **`low`**; для **`required`** і ядрового статусу (**`is_core_status`** у таксономії) без підтримки ніде в корпусі — **`medium`** (не **`high`**).
+- Після прогону: **`1312`** рядки звіту (було **1683** у MVP **0.6.14.1**); **`tag_without_text_support`**: **186** (було **557**); **`high`**: **43** (без зростання); **`tag_missing_from_taxonomy`**: **0**; **Lobotomy Don Quixote** — без хибного **`charge`** **`missing_expected_tag`**.
+- **`identities_seed.csv` не змінюється`**; **`is_verified`** не чіпається; **merge не виконується**.
+
+---
+
+## MVP 0.6.13 — taxonomy ефектів / статусів / унікальних механік
+
+- **Шар таксономії:** **`data/interim/effect_tag_taxonomy_template.csv`** (15 колонок схеми); перевірений ядровий словник **`effect_tag_taxonomy.csv`** (**`is_verified=True`** для ручних рядків MVP); авто-артефакти **`effect_tag_taxonomy_auto.csv`** та діагностика **`effect_tag_taxonomy_sources.csv`**.
+- **`scripts/import_tag_taxonomy_from_web.py`:** режими **`--mode seed`** (шаблон + базова manual-таксономія без перезапису наявних перевірених рядків), **`--mode web`** (спроба краулу wiki.gg через MediaWiki API з браузерним UA та фільтром **`ns=0`**; резерв HTML; fallback **неавтоматичного злиття** — доповнення рядками з **`EFFECT_TAG_RULES`** / regex імпортера та «mining» унікальних токенів із колонок тегів **`identities_seed*.csv`**), **`--mode audit-tags`** (порівняння тегів seed/auto з union taxonomy). Авто-файли перед перезаписом копіюються в **`data/interim/backups/`**.
+- **Love/Hate** у manual-таксономії окремо від **`charge`** / **`charge_count`** (без небезпечного аліасування унікального ресурсу до загального Charge).
+- **`identities_seed.csv`** та **`identities_seed_auto.csv` не змінюються**; рекомендер, аудит і **`pseudo-score`** у цьому майлстоуні **не** підключались до нової таблиці — лише підготовка даних для наступних кроків.
+
+---
+
+## MVP 0.6.12.1 — review patch (high-confidence `apply_safe` only)
+
+- **`scripts/apply_review_patch_mvp_0_6_12_1.py`:** на основі **`identity_review_patch_proposal_next_5.csv`** застосовує **лише** рядки з **`confidence=high`** і **`apply_recommendation=apply_safe`** (**24** з **38** пропозицій MVP 0.6.12). Поля з тегами (`*_effect_tags`, `passive_tags`, `status_tags`, `ego_focus`): **`proposed_added_tags`** дописуються до наявних через **`;`**, без дублікатів і без видалення існуючих тегів (блок **`UNKNOWN_FROM_SOURCE`** як база для merge прибирається).
+- До **`source_note`** для кожної із задіяних ідентичностей дописано маркер: **`review_patch_mvp_0_6_12_1: applied high-confidence apply_safe effect/passive tag proposals; is_verified unchanged.`**
+- Резервна копія перед записом: **`data/interim/backups/identities_seed_before_review_patch_next_5_<utc>.csv`**. Цільові **`id_code`**: перші п’ять з review batch next-5 (без змін інших рядків seed).
+- Після запису: **`python scripts/audit_identity_effects.py`**, **`python scripts/build_identity_review_queue.py`** (оновлення **`identity_effects_audit_*.csv`** та **`identity_review_queue_*.csv`**).
+- **Не застосовано:** medium/low confidence, **`apply_after_manual_review`**, **`do_not_apply_yet`**, **`improve_importer_first`**. **`is_verified`** для жодного рядка не змінювався; **merge не виконувався**; перевірені ідентичності не розширювались.
+
+---
+
 ## MVP 0.6.10 — high-priority manual review queue (CSV only)
 
 - **`scripts/build_identity_review_queue.py`:** збирає **`identity_review_queue_high.csv`** (ідентіті з `audit_priority=high` або `high_issues>0`), **`identity_review_queue_fields.csv`** (лише **high/medium** порушення для цих ідентичностей із підказками `suggested_manual_check`), **`identity_review_queue_summary.csv`** (метрики `metric`/`value`).

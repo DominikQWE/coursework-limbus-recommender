@@ -1,0 +1,20 @@
+source_url,source_kind,http_status,fetch_ok,pages_found,detail,fetched_utc
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Mechanics&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:16Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Passive_Effects&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:16Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Status_Effects&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:29Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Buffs&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:30Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Debuffs&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:30Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Keywords&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:30Z
+https://limbuscompany.wiki.gg/api.php?action=query&list=categorymembers&cmtitle=Category:Combat_Mechanics&format=json,wiki_gg_api_category,200,False,0,ok,2026-05-10T16:55:31Z
+https://limbuscompany.wiki.gg/wiki/Category:Mechanics,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:31Z
+https://limbuscompany.wiki.gg/wiki/Category:Passive_Effects,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:32Z
+https://limbuscompany.wiki.gg/wiki/Category:Status_Effects,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:32Z
+https://limbuscompany.wiki.gg/wiki/Category:Buffs,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:32Z
+https://limbuscompany.wiki.gg/wiki/Category:Debuffs,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:33Z
+https://limbuscompany.wiki.gg/wiki/Category:Keywords,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:33Z
+https://limbuscompany.wiki.gg/wiki/Category:Combat_Mechanics,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:33Z
+https://limbuscompany.wiki.gg/wiki/Mechanics,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:34Z
+https://limbuscompany.wiki.gg/wiki/Status_Effects,wiki_gg_category_html,403,False,0,http_403,2026-05-10T16:55:34Z
+https://limbuscompany.fandom.com/wiki/Category:Mechanics,fandom_category,403,False,,skip,2026-05-10T16:55:34Z
+C:\Users\feost\OneDrive\Документи\CNU Education\coursework_limbus_recommender\scripts\import_identities_from_web.py,importer_vocab,200,True,2,EFFECT_TAG_RULES + _EFFECT_TAG_REGEX tag sweep,2026-05-10T16:55:34Z
+C:\Users\feost\OneDrive\Документи\CNU Education\coursework_limbus_recommender\data\interim\identities_seed.csv,seed_tag_columns,200,True,52,Union tag tokens from seed CSV tag fields,2026-05-10T16:55:34Z

@@ -6,7 +6,23 @@
 
 ## Поточний статус
 
-**Останній майлстоун інструментарію даних: MVP 0.6.10 — практична черга ручного рев’ю для ефектів/пасивів (`scripts/build_identity_review_queue.py`): три CSV на основі seed + аудиту; **без змін** `identities_seed.csv`, без зміни **`is_verified`**, без merge.**
+**Останній майлстоун інструментарію даних: MVP 0.6.14.3 — імпортер таксономії й колонки ``audit_*``:** **`scripts/import_tag_taxonomy_from_web.py`** використовує повний список колонок (**18**, включно з **`audit_strength`** / **`audit_expected_when`** / **`audit_notes`**); **`--mode seed`** зберігає наявні значення audit у manual CSV; **`--mode web`** записує audit-колонки в auto та маркує **`audit_notes`** для автоматичних рядків; **`identities_seed.csv`** скрипт **не** змінює.
+
+Раніше: **MVP 0.6.14.2** — зниження шуму **`tag_without_text_support`**: полевий корпус (**короткий текст + релевантні рядки `source_note` + `status_tags`/`passive_tags` + інші стислі ефекти**), розширені regex-звільнення та **`audit_strength`**; без підвищення **`high`** лише від цього типу порушення; Love/Hate vs **`charge`** та інші жорсткі перевірки не послаблені.
+
+Раніше: **MVP 0.6.14.1** — колонки **`audit_strength`** / **`audit_expected_when`** у таксономії та пом’якшення **`missing_expected_tag`**.
+
+Раніше: **MVP 0.6.14** — taxonomy-aware аудит на базі **`effect_tag_taxonomy.csv`** + **`effect_tag_taxonomy_auto.csv`** (manual має пріоритет при однаковому **`tag`**).
+
+Раніше: **MVP 0.6.13** — таксономія тегів ефектів / статусів / унікальних механік (**`effect_tag_taxonomy*.csv`**, **`scripts/import_tag_taxonomy_from_web.py`**). У manual-таксономії **Love/Hate** окремо від **Charge**. **`identities_seed.csv`** і **`identities_seed_auto.csv` не змінюються**; авто-таксономія **не** зливається з перевіреною автоматично; резервні копії перед **`--mode web`** у **`data/interim/backups/`**.
+
+Раніше: **MVP 0.6.12.4** — аудит: Love/Hate vs загальний Charge (**`audit_identity_effects.py`**).
+
+Раніше: **MVP 0.6.12.3** — патч **`passive_tags`** для чотирьох ідентичностей (passive proposal batch); Lobotomy Don Quixote без змін пасива.
+
+Раніше: **MVP 0.6.12.1** — патч за **`high` + `apply_safe`** з **`identity_review_patch_proposal_next_5.csv`** (`scripts/apply_review_patch_mvp_0_6_12_1.py`).
+
+Раніше: **MVP 0.6.10** — черга ручного рев’ю для ефектів/пасивів (`scripts/build_identity_review_queue.py`): три CSV на основі seed + аудиту.
 
 Перед цим: **MVP 0.6.9** — покращення `extract_effect_tags` і узгодження **`audit_identity_effects`** з імпортером.
 
@@ -38,13 +54,24 @@
 | Детальний звіт по полях | `data/interim/identity_seed_comparison_report.csv` |
 | Зведення для рев’ю | `data/interim/identity_seed_review_candidates.csv` |
 | Перегляд конфліктів і включень тегів | `data/interim/identity_seed_conflict_inspection.csv` |
-| Аудит ефектів / пасивів (MVP 0.6.8 / оновлено **0.6.9**) | `scripts/audit_identity_effects.py` |
+| Аудит ефектів / пасивів (MVP 0.6.8 → **0.6.9** → taxonomy **0.6.14** → **0.6.14.1** → **0.6.14.2**) | `scripts/audit_identity_effects.py` |
 | Детальний аудит полів effects/passive | `data/interim/identity_effects_audit_report.csv` |
 | Зведення аудиту на ідентіті | `data/interim/identity_effects_audit_summary.csv` |
 | Черга рев’ю high-пріоритет (MVP 0.6.10) | `scripts/build_identity_review_queue.py` |
 | High-черга ідентичностей для рев’ю | `data/interim/identity_review_queue_high.csv` |
 | Полева черга (high/medium) | `data/interim/identity_review_queue_fields.csv` |
 | Зведення черги рев’ю | `data/interim/identity_review_queue_summary.csv` |
+| Пропозиції патчу next-5 (звіт MVP 0.6.12) | `data/interim/identity_review_patch_proposal_next_5.csv` |
+| Застосування лише high/`apply_safe` (MVP 0.6.12.1) | `scripts/apply_review_patch_mvp_0_6_12_1.py` |
+| Passive proposal batch (MVP 0.6.12.2, звіти) | `data/interim/identity_review_passive_proposal_next_5.csv` (та пов’язані CSV) |
+| Backup перед пасивним патчем next-5 (MVP 0.6.12.3) | `data/interim/backups/identities_seed_before_passive_patch_next_5_<utc>.csv` |
+| Backup перед патчем next-5 | `data/interim/backups/identities_seed_before_review_patch_next_5_<utc>.csv` |
+| Backup перед перезаписом taxonomy auto/sources (MVP **0.6.13**) | `data/interim/backups/effect_tag_taxonomy_auto_before_web_<utc>.csv`, **`effect_tag_taxonomy_sources_before_web_<utc>.csv`** |
+| Шаблон таксономії тегів (MVP **0.6.13**) | `data/interim/effect_tag_taxonomy_template.csv` |
+| Ядрова таксономія тегів (verified manual) | `data/interim/effect_tag_taxonomy.csv` |
+| Авто-таксономія тегів (wiki/importer/mined) | `data/interim/effect_tag_taxonomy_auto.csv` |
+| Джерела / crawl taxonomy | `data/interim/effect_tag_taxonomy_sources.csv` |
+| Імпорт та аудит taxonomy | `scripts/import_tag_taxonomy_from_web.py` |
 | Резервна копія verified seed (checkpoint після відновлення) | `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` |
 
 Файл **`identity_seed_conflict_inspection.csv`** (MVP **0.6.5.2**) містить лише рядки зі статусами **`conflict`** або **`tag_set_inclusion_diff`**, з колонками **`field_group`**, **`likely_reason`**, **`recommended_source`**, **`recommended_action`** — щоб швидко вирішити, чи варто виправляти імпортер, чи оновлювати manual seed вручну. Автоматичний merge **не** виконується.
