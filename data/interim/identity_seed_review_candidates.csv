@@ -89,7 +89,7 @@ lobotomy_e_g_o_the_sword_sharpened_with_tears_rodion,Lobotomy E.G.O::The Sword S
 los_mariachis_jefe_sinclair,Los Mariachis Jefe Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Los_Mariachis_Jefe_Sinclair
 molar_boatworks_fixer_ishmael,Molar Boatworks Fixer Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Ishmael
 molar_boatworks_fixer_sinclair,Molar Boatworks Fixer Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Sinclair
-molar_office_fixer_outis,Molar Office Fixer Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Outis
+molar_office_fixer_outis,Molar Office Fixer Outis,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Outis
 molar_office_fixer_yi_sang,Molar Office Fixer Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Yi_Sang
 multicrack_office_fixer_heathcliff,MultiCrack Office Fixer Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Fixer_Heathcliff
 multicrack_office_rep_faust,MultiCrack Office Rep Faust,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Rep_Faust
@@ -100,7 +100,7 @@ n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,True,62,44,0,0,0,0,
 n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote
 n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
 night_awls_capitano_gregor,Night Awls Capitano Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
-perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
+perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,True,62,43,0,0,0,0,0,12,12,12,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
 perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
 perky_penguins_sinnerling_meursault,Perky Penguins Sinnerling Meursault,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Meursault
 perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Rodion
@@ -116,7 +116,7 @@ rosespanner_workshop_fixer_meursault,Rosespanner Workshop Fixer Meursault,True,6
 rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
 seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
 seven_assoc_south_section_4_heathcliff,Seven Assoc. South Section 4 Heathcliff,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Heathcliff
-seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
+seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
 seven_assoc_south_section_6_ry_sh,Seven Assoc. South Section 6 Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Ry%C5%8Dsh%C5%AB
 seven_assoc_south_section_6_yi_sang,Seven Assoc. South Section 6 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Yi_Sang
 shi_assoc_east_section_3_faust,Shi Assoc. East Section 3 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._East_Section_3_Faust
@@ -125,8 +125,8 @@ shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,True,
 shi_assoc_south_section_5_ishmael,Shi Assoc. South Section 5 Ishmael,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Ishmael
 t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_2_Collection_Staff_Rodion
 t_corp_class_3_collection_staff_don_quixote,T Corp. Class 3 Collection Staff Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_Collection_Staff_Don_Quixote
-t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
-the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
+t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
+the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
 the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Index Nursefather Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Index_Nursefather_Yi_Sang
 the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
 the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pinky Apprentice Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Pinky_Apprentice_Sinclair
