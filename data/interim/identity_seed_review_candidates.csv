@@ -1,7 +1,7 @@
 id_code,display_name,exists_in_manual,total_fields_compared,same_count,conflict_count,manual_empty_auto_filled_count,manual_filled_auto_empty_count,auto_unknown_count,manual_unknown_count,both_unknown_count,unknown_count,meaningful_unknown_count,expected_difference_count,auto_source_available_count,tag_set_same_count,text_similar_count,high_severity_count,review_priority,recommended_action,source_url_auto
 blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault
 blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote
-blade_lineage_salsu_faust,Blade Lineage Salsu Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
+blade_lineage_salsu_faust,Blade Lineage Salsu Faust,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
 blade_lineage_salsu_outis,Blade Lineage Salsu Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
 blade_lineage_salsu_sinclair,Blade Lineage Salsu Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Sinclair
 blade_lineage_salsu_yi_sang,Blade Lineage Salsu Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Yi_Sang
@@ -25,7 +25,7 @@ dieci_assoc_south_section_4_yi_sang,Dieci Assoc. South Section 4 Yi Sang,False,6
 district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
 district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
 drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Drifting_Blade_of_Hongyuan_Ry%C5%8Dsh%C5%AB
-early_elephants_class_captain_faust,Early Elephants Class Captain Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
+early_elephants_class_captain_faust,Early Elephants Class Captain Faust,True,62,39,0,0,0,0,0,17,17,17,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
 early_elephants_sinnerling_don_quixote,Early Elephants Sinnerling Don Quixote,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Don_Quixote
 early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
 early_elephants_sinnerling_ry_sh,Early Elephants Sinnerling Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Ry%C5%8Dsh%C5%AB
@@ -133,13 +133,13 @@ the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pin
 the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Apprentice_Faust
 the_house_of_spiders_the_ring_nursefather_hong_lu,The House of Spiders: The Ring Nursefather Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Nursefather_Hong_Lu
 the_index_proselyte_paper_slip_faust,The Index Proselyte:【Paper Slip】Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Index_Proselyte:%E3%80%90Paper_Slip%E3%80%91Faust
-the_index_proxy_effloresced_e_g_o_procuration_don_quixote,The Index Proxy - Effloresced E.G.O::Procuration Don Quixote,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Index_Proxy_-_Effloresced_E.G.O::Procuration_Don_Quixote
+the_index_proxy_effloresced_e_g_o_procuration_don_quixote,The Index Proxy - Effloresced E.G.O::Procuration Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Index_Proxy_-_Effloresced_E.G.O::Procuration_Don_Quixote
 the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu
 the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,True,62,34,14,0,0,8,0,0,8,8,1,1,1,0,14,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote
 the_middle_big_brother_heathcliff,The Middle Big Brother Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Middle_Big_Brother_Heathcliff
 the_middle_little_brother_meursault,The Middle Little Brother Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Brother_Meursault
 the_middle_little_brother_sinclair,The Middle Little Brother Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Brother_Sinclair
-the_middle_little_sister_don_quixote,The Middle Little Sister Don Quixote,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Sister_Don_Quixote
+the_middle_little_sister_don_quixote,The Middle Little Sister Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Sister_Don_Quixote
 the_one_who_grips_faust,The One Who Grips Faust,True,62,35,13,0,0,8,0,0,8,8,1,1,1,0,13,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust
 the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair
 the_pequod_captain_ishmael,The Pequod Captain Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
@@ -160,7 +160,7 @@ ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,Fal
 w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
 w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
 w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
-w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
+w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
 w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
 w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
 w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Captain_Outis
