@@ -101,17 +101,17 @@ n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,
 n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
 night_awls_capitano_gregor,Night Awls Capitano Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
 perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
-perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
+perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
 perky_penguins_sinnerling_meursault,Perky Penguins Sinnerling Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Meursault
 perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Rodion
 r_b_chef_de_cuisine_ry_sh,R.B. Chef de Cuisine Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R.B._Chef_de_Cuisine_Ry%C5%8Dsh%C5%AB
-r_b_sous_chef_gregor,R.B. Sous-chef Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
+r_b_sous_chef_gregor,R.B. Sous-chef Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
 r_corp_4th_pack_rabbit_heathcliff,R Corp. 4th Pack Rabbit Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rabbit_Heathcliff
 r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
 r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
 r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
 r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rhino_Meursault
-rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
+rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
 rosespanner_workshop_fixer_meursault,Rosespanner Workshop Fixer Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Meursault
 rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
 seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
@@ -145,7 +145,7 @@ the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,False,62,0,0,0,0
 the_pequod_captain_ishmael,The Pequod Captain Ishmael,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
 the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
 the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
-the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
+the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
 the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
 the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
 the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
@@ -155,7 +155,7 @@ the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,6
 the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
 the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
 tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
-twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
+twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
 ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
 w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,True,62,39,0,0,0,0,0,16,16,16,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
 w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
