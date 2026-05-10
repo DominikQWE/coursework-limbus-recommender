@@ -16,11 +16,11 @@ cinq_assoc_south_section_5_director_don_quixote,Cinq Assoc. South Section 5 Dire
 cinq_assoc_west_section_3_meursault,Cinq Assoc. West Section 3 Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._West_Section_3_Meursault
 dawn_office_fixer_sinclair,Dawn Office Fixer Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair
 dead_rabbits_boss_meursault,Dead Rabbits Boss Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dead_Rabbits_Boss_Meursault
-devyat_assoc_north_section_3_rodion,Devyat' Assoc. North Section 3 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Rodion
+devyat_assoc_north_section_3_rodion,Devyat' Assoc. North Section 3 Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Rodion
 devyat_assoc_north_section_3_sinclair,Devyat' Assoc. North Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Sinclair
 dieci_assoc_south_section_4_director_meursault,Dieci Assoc. South Section 4 Director Meursault,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Director_Meursault
 dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu
-dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
+dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
 dieci_assoc_south_section_4_yi_sang,Dieci Assoc. South Section 4 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Yi_Sang
 district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
 district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
@@ -150,7 +150,7 @@ the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,True
 the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
 the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
 the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Student_Meursault
-the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
+the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
 the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
 the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
 the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
@@ -163,11 +163,11 @@ w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,True,62,45,
 w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
 w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
 w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
-w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Captain_Outis
+w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,True,62,45,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Captain_Outis
 w_corp_l4_cleanup_agent_cca_heathcliff,W Corp. L4 Cleanup Agent - CCA Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L4_Cleanup_Agent_-_CCA_Heathcliff
 wild_hunt_heathcliff,Wild Hunt Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wild_Hunt_Heathcliff
 wuthering_heights_butler_faust,Wuthering Heights Butler Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Butler_Faust
-wuthering_heights_chief_butler_outis,Wuthering Heights Chief Butler Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Chief_Butler_Outis
+wuthering_heights_chief_butler_outis,Wuthering Heights Chief Butler Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Chief_Butler_Outis
 zwei_assoc_south_section_4_faust,Zwei Assoc. South Section 4 Faust,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Faust
 zwei_assoc_south_section_4_gregor,Zwei Assoc. South Section 4 Gregor,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Gregor
 zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
