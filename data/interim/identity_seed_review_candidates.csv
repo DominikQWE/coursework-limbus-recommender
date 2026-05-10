@@ -11,7 +11,7 @@ cheery_chickies_sinnerling_ishmael,Cheery Chickies Sinnerling Ishmael,True,62,40
 cheery_chickies_sinnerling_sinclair,Cheery Chickies Sinnerling Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Sinclair
 cinq_assoc_east_section_3_don_quixote,Cinq Assoc. East Section 3 Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._East_Section_3_Don_Quixote
 cinq_assoc_south_section_4_director_sinclair,Cinq Assoc. South Section 4 Director Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Director_Sinclair
-cinq_assoc_south_section_4_outis,Cinq Assoc. South Section 4 Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Outis
+cinq_assoc_south_section_4_outis,Cinq Assoc. South Section 4 Outis,True,62,40,0,0,0,0,0,12,12,12,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Outis
 cinq_assoc_south_section_5_director_don_quixote,Cinq Assoc. South Section 5 Director Don Quixote,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_5_Director_Don_Quixote
 cinq_assoc_west_section_3_meursault,Cinq Assoc. West Section 3 Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._West_Section_3_Meursault
 dawn_office_fixer_sinclair,Dawn Office Fixer Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair
@@ -38,10 +38,10 @@ fanghunt_office_fixer_hong_lu,Fanghunt Office Fixer Hong Lu,True,62,45,0,0,0,0,0
 firefist_office_survivor_gregor,Firefist Office Survivor Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor
 full_stop_office_fixer_heathcliff,Full-Stop Office Fixer Heathcliff,True,62,46,0,0,0,0,0,6,6,6,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Fixer_Heathcliff
 full_stop_office_rep_hong_lu,Full-Stop Office Rep Hong Lu,True,62,46,0,0,0,0,0,6,6,6,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Rep_Hong_Lu
-g_corp_head_manager_outis,G Corp. Head Manager Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/G_Corp._Head_Manager_Outis
+g_corp_head_manager_outis,G Corp. Head Manager Outis,True,62,40,0,0,0,0,0,13,13,13,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/G_Corp._Head_Manager_Outis
 g_corp_manager_corporal_gregor,G Corp. Manager Corporal Gregor,True,62,44,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/G_Corp._Manager_Corporal_Gregor
 heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,True,62,31,14,0,0,8,3,0,11,11,1,1,0,0,14,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust
-heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis
+heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis
 heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryﾅ行hﾅｫ,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB
 heishou_pack_si_branch_gregor,Heishou Pack - Si Branch Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Gregor
 heishou_pack_si_branch_rodion,Heishou Pack - Si Branch Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Rodion
@@ -58,7 +58,7 @@ kurokumo_clan_wakashu_heathcliff,Kurokumo Clan Wakashu Heathcliff,True,62,44,0,0
 kurokumo_clan_wakashu_hong_lu,Kurokumo Clan Wakashu Hong Lu,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Hong_Lu
 kurokumo_clan_wakashu_rodion,Kurokumo Clan Wakashu Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion
 kurokumo_clan_wakashu_ry_sh,Kurokumo Clan Wakashu Ryﾅ行hﾅｫ,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Ry%C5%8Dsh%C5%AB
-lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCA_Udjat_Vanguard_Team_3_Leader_Outis
+lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCA_Udjat_Vanguard_Team_3_Leader_Outis
 lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,True,62,41,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
 lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
 lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryﾅ行hﾅｫ,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
@@ -78,7 +78,7 @@ lobotomy_e_g_o_hornet_alteration_meursault,Lobotomy E.G.O::Hornet縲植lteration縲
 lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote
 lobotomy_e_g_o_lamp_gregor,Lobotomy E.G.O::Lamp Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lamp_Gregor
 lobotomy_e_g_o_lantern_don_quixote,Lobotomy E.G.O::Lantern Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lantern_Don_Quixote
-lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
+lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
 lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryﾅ行hﾅｫ,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
 lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
 lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
