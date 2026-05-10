@@ -23,8 +23,8 @@ dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,True,62
 dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
 dieci_assoc_south_section_4_yi_sang,Dieci Assoc. South Section 4 Yi Sang,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Yi_Sang
 district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
-district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
-drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Drifting_Blade_of_Hongyuan_Ry%C5%8Dsh%C5%AB
+district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
+drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Drifting_Blade_of_Hongyuan_Ry%C5%8Dsh%C5%AB
 early_elephants_class_captain_faust,Early Elephants Class Captain Faust,True,62,39,0,0,0,0,0,17,17,17,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
 early_elephants_sinnerling_don_quixote,Early Elephants Sinnerling Don Quixote,True,62,43,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Don_Quixote
 early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
@@ -153,7 +153,7 @@ the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,True,62,44
 the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
 the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
 the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
-the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
+the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,True,62,46,0,0,0,0,0,6,6,6,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
 tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
 twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
 ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
@@ -171,6 +171,6 @@ wuthering_heights_chief_butler_outis,Wuthering Heights Chief Butler Outis,True,6
 zwei_assoc_south_section_4_faust,Zwei Assoc. South Section 4 Faust,True,62,40,0,0,0,0,0,14,14,14,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Faust
 zwei_assoc_south_section_4_gregor,Zwei Assoc. South Section 4 Gregor,True,62,43,0,0,0,0,0,9,9,9,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Gregor
 zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
-zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_6_Sinclair
+zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,True,62,41,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_6_Sinclair
 zwei_assoc_west_section_3_ishmael,Zwei Assoc. West Section 3 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Ishmael
-zwei_assoc_west_section_3_sinclair,Zwei Assoc. West Section 3 Sinclair,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Sinclair
+zwei_assoc_west_section_3_sinclair,Zwei Assoc. West Section 3 Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Sinclair
