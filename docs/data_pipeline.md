@@ -4,7 +4,7 @@
 
 ---
 
-## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.6.15** / **0.6.16**)
+## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.8.0** / **0.7.0**)
 
 | Файл | Призначення |
 |------|-------------|
@@ -48,6 +48,17 @@
 | `data/interim/identity_passive_tag_proposals.csv` | **MVP 0.6.16:** пропозиції **`passive_tags`** (`confidence`, `apply_recommendation`); без автопатчу seed. |
 | `data/interim/identity_passive_unique_mechanics.csv` | **MVP 0.6.16:** рядок на кожну виявлену унікальну механіку в passive тексті. |
 | `data/interim/identity_passives_audit_summary.csv` | **MVP 0.6.16:** метрики passive extraction/proposals. |
+| `scripts/collect_coursework_metrics.py` | **MVP 0.8.0:** агрегує метрики з interim CSV для курсового звіту; seed **не** змінює. |
+| `data/interim/coursework_dataset_metrics.csv` | **MVP 0.8.0:** `metric` / `value` / `source_file` / `notes` для таблиць у звіті. |
+| `docs/coursework_report_outline.md` | **MVP 0.8.0:** зміст пояснювальної записки (українською, 40–60 с.). |
+| `docs/coursework_report_materials.md` | **MVP 0.8.0:** готові формулювання та пояснення метрик. |
+| `docs/coursework_figures_plan.md` | **MVP 0.8.0:** план рисунків (архітектура, pipeline, passive, E.G.O). |
+| `docs/coursework_tables_plan.md` | **MVP 0.8.0:** план таблиць і джерела CSV. |
+| `src/recommender/build_profiles.py` | **MVP 0.7.0:** профілі збірок (bleed, rupture, …). |
+| `src/recommender/quality_aware_recommender.py` | **MVP 0.7.0:** quality-aware скоринг і recommend_identities / recommend_team. |
+| `scripts/demo_recommend_build.py` | **MVP 0.7.0:** CLI-демо рекомендацій; seed **не** змінює. |
+| `data/interim/recommendation_demo_results.csv` | **MVP 0.7.0:** експорт демо-рекомендацій. |
+| `docs/recommender_mvp_0_7.md` | **MVP 0.7.0:** опис recommender українською. |
 
 Демонстраційний датасет для рекомендера (`data/raw/identities_sample.csv` тощо) — окремий контур; він **не** замінює seed pipeline вище.
 
@@ -78,6 +89,22 @@
 **MVP 0.6.14.3 (taxonomy importer + audit columns):** **`import_tag_taxonomy_from_web.py`** читає/писати taxonomy CSV з колонками **`audit_*`**; майбутні **`--mode seed`/`web`** не відкидають ці поля; **`identities_seed.csv`** не чіпається.
 
 **MVP 0.6.15 (identity dataset freeze — лише звіти):** **`finalize_identity_dataset_report.py`** підтверджує структурну цілісність seed і таксономії, оновлює аудит і черги рев’ю, формує три підсумкові CSV та консольний звіт; **`identities_seed.csv`** і **`identities_seed_auto.csv`** лишаються незмінними; **`is_verified`** не змінюється; автоматичний merge **не** виконується. Відома розбіжність одного **`id_code`** між manual (**`liu_assoc_south_section_4_ry_sh`**) та auto (**`unknown_from_source`**) документована в **`identity_dataset_unresolved_issues.csv`** та **`docs/identity_dataset_final_status.md`** (не виправлялась у межах 0.6.15).
+
+**MVP 0.7.0 (quality-aware recommender):** Читає **`identities_seed.csv`** + **`identity_dataset_final_report.csv`** (+ passive proposals для ваги пасивів). Не вимагає ідеальних `passive_tags`. **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge **не** виконується. Legacy **`src/recommender.py`** (pseudo-score) — окремий контур.
+
+```bash
+python scripts/demo_recommend_build.py --profile bleed --top-n 10
+python scripts/demo_recommend_build.py --profile tremor --team-size 6
+python scripts/demo_recommend_build.py --all-demos
+```
+
+**MVP 0.8.0 (coursework report package — лише документація та метрики):** **`collect_coursework_metrics.py`** збирає показники з наявних CSV у **`coursework_dataset_metrics.csv`**; готує outline/materials/figures/tables plans для звіту **40–60 сторінок**. **`identities_seed.csv`**, **`identities_seed_auto.csv`**, recommender, API, frontend, demo dataset **не** змінюються; **`is_verified`** не чіпається; merge/patch **не** виконується. Identity шар — **frozen**; E.G.O — **schema_created_but_not_populated**.
+
+Запуск:
+
+```bash
+python scripts/collect_coursework_metrics.py
+```
 
 **MVP 0.6.16 (passive extraction / proposals — без зміни seed):** **`extract_identity_passives_from_sources.py`** читає **`identities_seed.csv`** і таксономію, витягує passive текст (спочатку **`source_note`**, потім **wiki.gg** за **`source_url`**), записує **`identity_passives_extracted.csv`**. **`audit_identity_passives.py`** будує taxonomy-aware пропозиції **`passive_tags`** (без видалення наявних тегів; заміна лише коли поточне значення **`UNKNOWN_FROM_SOURCE`**), звіт унікальних механік і **`identity_passives_audit_summary.csv`**. Love/Hate **не** нормалізується до generic **`charge`**. Scope: **`active_combat_only`** для combat passives, **`support_slot_only`** для support passive. **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge **не** виконується.
 

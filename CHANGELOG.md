@@ -2,6 +2,24 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.7.0 — quality-aware recommendation engine
+
+- **`src/recommender/build_profiles.py`:** профілі збірок (bleed, rupture, tremor, sinking, burn, poise, charge) з core/secondary/passive/unique tags; Love/Hate **не** зводиться до charge.
+- **`src/recommender/quality_aware_recommender.py`:** `load_identity_dataset`, `load_quality_report`, скоринг з урахуванням `quality_tier`, `audit_priority`, `is_verified`, зниженої ваги `passive_tags` (UNKNOWN / proposals); `recommend_identities`, `recommend_team`.
+- **`scripts/demo_recommend_build.py`:** CLI-демо, український вивід, **`data/interim/recommendation_demo_results.csv`**.
+- **`docs/recommender_mvp_0_7.md`:** опис алгоритму, обмежень і команд запуску.
+- **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge/patch **не** виконується. Legacy **`src/recommender.py`** / **pseudo-score** не змінювались.
+
+---
+
+## MVP 0.8.0 — coursework report preparation package
+
+- **`scripts/collect_coursework_metrics.py`:** зчитує interim CSV (seed, taxonomy, audit, passive, ego) і формує **`data/interim/coursework_dataset_metrics.csv`** (`metric`, `value`, `source_file`, `notes`); фіксує статуси шарів: **`current_identity_layer_status=frozen_for_mvp_with_known_limitations`**, **`current_ego_layer_status=schema_created_but_not_populated`**, **`current_recommender_status=data_pipeline_ready_for_quality_aware_scoring`**.
+- Документація для пояснювальної записки (**40–60 сторінок**, українською): **`docs/coursework_report_outline.md`**, **`docs/coursework_report_materials.md`**, **`docs/coursework_figures_plan.md`**, **`docs/coursework_tables_plan.md`**.
+- **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge/patch датасету **не** виконується; identity шар лишається **замороженим**; E.G.O — **лише схема** (`ego_seed.csv` без рядків даних).
+
+---
+
 ## MVP 0.6.16 — passive tags extraction / audit / proposals (без зміни seed)
 
 - **`scripts/extract_identity_passives_from_sources.py`:** витяг combat/support passive тексту з **`source_note`** (структуровані `passive_*` / `support_passive_*` поля) та, за наявності HTTP **`wiki.gg`**, з секцій **Combat Passive(s)** / **Support Passive**; записує **`data/interim/identity_passives_extracted.csv`**; визначає scope (**`active_combat_only`**, **`support_slot_only`**), унікальні механіки та team-synergy маркери; помилка однієї ідентичності **не** зупиняє весь прогін.

@@ -6,7 +6,11 @@
 
 ## Поточний статус
 
-**Останній майлстоун інструментарію даних: MVP 0.6.16 — passive tags extraction / audit / proposals:** додано **`scripts/extract_identity_passives_from_sources.py`** та **`scripts/audit_identity_passives.py`**; артефакти **`identity_passives_extracted.csv`**, **`identity_passive_tag_proposals.csv`**, **`identity_passive_unique_mechanics.csv`**, **`identity_passives_audit_summary.csv`**; **`identities_seed.csv`** скрипти **не** змінюють; **`is_verified`** не чіпається; merge **не** виконується; passive patch у seed — лише після ручного рев’ю пропозицій.
+**Останній майлстоун рекомендацій: MVP 0.7.0 — quality-aware recommendation engine:** **`src/recommender/build_profiles.py`**, **`src/recommender/quality_aware_recommender.py`**, **`scripts/demo_recommend_build.py`** → **`recommendation_demo_results.csv`**; скоринг з `quality_tier` / `is_verified` / зниженою вагою imperfect `passive_tags`; **`identities_seed.csv` не змінюється**. Деталі — **`docs/recommender_mvp_0_7.md`**.
+
+Раніше: **MVP 0.8.0 — coursework report preparation package:** **`scripts/collect_coursework_metrics.py`** → **`coursework_dataset_metrics.csv`**; документи **`docs/coursework_report_outline.md`**, **`coursework_report_materials.md`**, **`coursework_figures_plan.md`**, **`coursework_tables_plan.md`** для пояснювальної записки **40–60 сторінок**; **`identities_seed.csv`** не змінюється; merge/patch **не** виконується; identity шар **заморожений**; E.G.O — **schema only**.
+
+Раніше: **MVP 0.6.16 — passive tags extraction / audit / proposals:** додано **`scripts/extract_identity_passives_from_sources.py`** та **`scripts/audit_identity_passives.py`**; артефакти **`identity_passives_extracted.csv`**, **`identity_passive_tag_proposals.csv`**, **`identity_passive_unique_mechanics.csv`**, **`identity_passives_audit_summary.csv`**; **`identities_seed.csv`** скрипти **не** змінюють; **`is_verified`** не чіпається; merge **не** виконується; passive patch у seed — лише після ручного рев’ю пропозицій.
 
 Раніше: **MVP 0.6.15 — identity dataset freeze / final quality report:** додано **`scripts/finalize_identity_dataset_report.py`** (валідація seed/template/taxonomy, регенерація **`identity_effects_audit_*.csv`** та **`identity_review_queue_*.csv`**, CSV **`identity_dataset_final_report.csv`**, **`identity_dataset_quality_summary.csv`**, **`identity_dataset_unresolved_issues.csv`**); **`identities_seed.csv`** та **`identities_seed_auto.csv`** скрипт **не** змінює; **`is_verified`** не чіпається; merge **не** виконується. Детальний статус шару — **`docs/identity_dataset_final_status.md`**.
 
@@ -87,6 +91,18 @@
 | Пропозиції passive_tags (без патчу seed) | `data/interim/identity_passive_tag_proposals.csv` |
 | Звіт унікальних механік у passives | `data/interim/identity_passive_unique_mechanics.csv` |
 | Зведення passive audit | `data/interim/identity_passives_audit_summary.csv` |
+| Метрики для курсового звіту (MVP **0.8.0**) | `scripts/collect_coursework_metrics.py` |
+| Зведені метрики coursework | `data/interim/coursework_dataset_metrics.csv` |
+| Зміст звіту (40–60 с.) | `docs/coursework_report_outline.md` |
+| Матеріали / формулювання для тексту | `docs/coursework_report_materials.md` |
+| План рисунків | `docs/coursework_figures_plan.md` |
+| План таблиць | `docs/coursework_tables_plan.md` |
+| Профілі збірок (MVP **0.7.0**) | `src/recommender/build_profiles.py` |
+| Quality-aware recommender | `src/recommender/quality_aware_recommender.py` |
+| Демо рекомендацій збірок | `scripts/demo_recommend_build.py` |
+| Результати демо рекомендацій | `data/interim/recommendation_demo_results.csv` |
+| Документація recommender 0.7 | `docs/recommender_mvp_0_7.md` |
+| Legacy pseudo-score recommender (не змінювався в 0.7) | `src/recommender.py`, `src/simulator.py` |
 | Резервна копія verified seed (checkpoint після відновлення) | `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` |
 
 Файл **`identity_seed_conflict_inspection.csv`** (MVP **0.6.5.2**) містить лише рядки зі статусами **`conflict`** або **`tag_set_inclusion_diff`**, з колонками **`field_group`**, **`likely_reason`**, **`recommended_source`**, **`recommended_action`** — щоб швидко вирішити, чи варто виправляти імпортер, чи оновлювати manual seed вручну. Автоматичний merge **не** виконується.
