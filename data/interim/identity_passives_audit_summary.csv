@@ -1,0 +1,15 @@
+metric,value
+total_identities,175
+passive_tags_unknown_count,43
+passive_text_extracted_count,170
+support_passive_extracted_count,170
+high_confidence_proposals,2
+medium_confidence_proposals,105
+low_confidence_proposals,65
+apply_safe_count,0
+apply_after_manual_review_count,107
+improve_passive_parser_first_count,63
+do_not_apply_yet_count,2
+unique_mechanics_detected_count,56
+top_unique_mechanics,"deathrite(6), fanatic(6), heishou_bolus_contamination(5), nails(5), bloodfeast(5), hardblood(5), n_corp_fanatic(4), strider(3), bloodfiend(3), la_manchaland(3), responsibility(3), commanding_cry(1)"
+top_sinners_with_unknown_passives,"Don Quixote(5), Faust(5), Heathcliff(5), Gregor(4), Outis(4), Sinclair(4), Hong Lu(3), Ishmael(3), Rodion(3), UNKNOWN_FROM_SOURCE(3)"

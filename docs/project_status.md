@@ -6,7 +6,9 @@
 
 ## Поточний статус
 
-**Останній майлстоун інструментарію даних: MVP 0.6.15 — identity dataset freeze / final quality report:** додано **`scripts/finalize_identity_dataset_report.py`** (валідація seed/template/taxonomy, регенерація **`identity_effects_audit_*.csv`** та **`identity_review_queue_*.csv`**, CSV **`identity_dataset_final_report.csv`**, **`identity_dataset_quality_summary.csv`**, **`identity_dataset_unresolved_issues.csv`**); **`identities_seed.csv`** та **`identities_seed_auto.csv`** скрипт **не** змінює; **`is_verified`** не чіпається; merge **не** виконується. Детальний статус шару — **`docs/identity_dataset_final_status.md`**.
+**Останній майлстоун інструментарію даних: MVP 0.6.16 — passive tags extraction / audit / proposals:** додано **`scripts/extract_identity_passives_from_sources.py`** та **`scripts/audit_identity_passives.py`**; артефакти **`identity_passives_extracted.csv`**, **`identity_passive_tag_proposals.csv`**, **`identity_passive_unique_mechanics.csv`**, **`identity_passives_audit_summary.csv`**; **`identities_seed.csv`** скрипти **не** змінюють; **`is_verified`** не чіпається; merge **не** виконується; passive patch у seed — лише після ручного рев’ю пропозицій.
+
+Раніше: **MVP 0.6.15 — identity dataset freeze / final quality report:** додано **`scripts/finalize_identity_dataset_report.py`** (валідація seed/template/taxonomy, регенерація **`identity_effects_audit_*.csv`** та **`identity_review_queue_*.csv`**, CSV **`identity_dataset_final_report.csv`**, **`identity_dataset_quality_summary.csv`**, **`identity_dataset_unresolved_issues.csv`**); **`identities_seed.csv`** та **`identities_seed_auto.csv`** скрипт **не** змінює; **`is_verified`** не чіпається; merge **не** виконується. Детальний статус шару — **`docs/identity_dataset_final_status.md`**.
 
 Раніше: **MVP 0.6.14.3 — імпортер таксономії й колонки ``audit_*``:** **`scripts/import_tag_taxonomy_from_web.py`** використовує повний список колонок (**18**, включно з **`audit_strength`** / **`audit_expected_when`** / **`audit_notes`**); **`--mode seed`** зберігає наявні значення audit у manual CSV; **`--mode web`** записує audit-колонки в auto та маркує **`audit_notes`** для автоматичних рядків; **`identities_seed.csv`** скрипт **не** змінює.
 
@@ -79,6 +81,12 @@
 | Зведення метрик якості identity шару | `data/interim/identity_dataset_quality_summary.csv` |
 | Агреговані невирішені теми quality | `data/interim/identity_dataset_unresolved_issues.csv` |
 | Документ статусу identity freeze | `docs/identity_dataset_final_status.md` |
+| Витяг passive/support passive (MVP **0.6.16**) | `scripts/extract_identity_passives_from_sources.py` |
+| Аудит passive tags / пропозиції (MVP **0.6.16**) | `scripts/audit_identity_passives.py` |
+| Витягнуті passive поля | `data/interim/identity_passives_extracted.csv` |
+| Пропозиції passive_tags (без патчу seed) | `data/interim/identity_passive_tag_proposals.csv` |
+| Звіт унікальних механік у passives | `data/interim/identity_passive_unique_mechanics.csv` |
+| Зведення passive audit | `data/interim/identity_passives_audit_summary.csv` |
 | Резервна копія verified seed (checkpoint після відновлення) | `data/interim/backups/identities_seed_recovered_mvp_0_6_5_3.csv` |
 
 Файл **`identity_seed_conflict_inspection.csv`** (MVP **0.6.5.2**) містить лише рядки зі статусами **`conflict`** або **`tag_set_inclusion_diff`**, з колонками **`field_group`**, **`likely_reason`**, **`recommended_source`**, **`recommended_action`** — щоб швидко вирішити, чи варто виправляти імпортер, чи оновлювати manual seed вручну. Автоматичний merge **не** виконується.

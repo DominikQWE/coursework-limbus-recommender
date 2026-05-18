@@ -2,6 +2,14 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.6.16 — passive tags extraction / audit / proposals (без зміни seed)
+
+- **`scripts/extract_identity_passives_from_sources.py`:** витяг combat/support passive тексту з **`source_note`** (структуровані `passive_*` / `support_passive_*` поля) та, за наявності HTTP **`wiki.gg`**, з секцій **Combat Passive(s)** / **Support Passive**; записує **`data/interim/identity_passives_extracted.csv`**; визначає scope (**`active_combat_only`**, **`support_slot_only`**), унікальні механіки та team-synergy маркери; помилка однієї ідентичності **не** зупиняє весь прогін.
+- **`scripts/audit_identity_passives.py`:** taxonomy-aware детектор passive tags (manual∪auto **`effect_tag_taxonomy*.csv`** + **`collect_expected_tags_from_text`** з правилом Love/Hate vs generic **`charge`**); формує **`identity_passive_tag_proposals.csv`** (лише допис/заміна з **`UNKNOWN_FROM_SOURCE`**, без видалення наявних тегів), **`identity_passive_unique_mechanics.csv`**, **`identity_passives_audit_summary.csv`**.
+- **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge/patch seed **не** виконується; пропозиції готують майбутній безпечний passive patch після ручного рев’ю.
+
+---
+
 ## MVP 0.6.15 — identity dataset freeze / final quality report
 
 - Додано **`scripts/finalize_identity_dataset_report.py`**: запуск з кореня репозиторію; перевірки **`identities_seed.csv`**, **`identities_seed_auto.csv`**, шаблону колонок, таксономії (**`effect_tag_taxonomy*.csv`**); підпроцес **`audit_identity_effects.py`** та **`build_identity_review_queue.py`** для актуальних аудиту й черги; SHA256 **`identities_seed.csv`** до/після та порівняння **`is_verified`** по **`id_code`** (очікується без змін); **merge/patch seed не виконується**.

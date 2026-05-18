@@ -4,7 +4,7 @@
 
 ---
 
-## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.6.10** / **0.6.12.1** / **0.6.12.3** / **0.6.12.4** / **0.6.13** / **0.6.14** / **0.6.14.1** / **0.6.14.2** / **0.6.14.3** / **0.6.15**)
+## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.6.15** / **0.6.16**)
 
 | Файл | Призначення |
 |------|-------------|
@@ -42,6 +42,12 @@
 | `data/interim/identity_dataset_quality_summary.csv` | **MVP 0.6.15:** метрики якості та **`current_identity_layer_status`**. |
 | `data/interim/identity_dataset_unresolved_issues.csv` | **MVP 0.6.15:** агреговані теми обмежень (не кожен рядок аудиту). |
 | `docs/identity_dataset_final_status.md` | **MVP 0.6.15:** опис заморозки identity шару українською. |
+| `scripts/extract_identity_passives_from_sources.py` | **MVP 0.6.16:** витяг passive/support passive з **`source_note`** і **wiki.gg**; **`identity_passives_extracted.csv`**; seed **не** змінює. |
+| `scripts/audit_identity_passives.py` | **MVP 0.6.16:** taxonomy-aware passive tag proposals, unique mechanics report, audit summary; seed **не** змінює. |
+| `data/interim/identity_passives_extracted.csv` | **MVP 0.6.16:** витягнуті імена/вимоги/тексти passives, scope, унікальні механіки. |
+| `data/interim/identity_passive_tag_proposals.csv` | **MVP 0.6.16:** пропозиції **`passive_tags`** (`confidence`, `apply_recommendation`); без автопатчу seed. |
+| `data/interim/identity_passive_unique_mechanics.csv` | **MVP 0.6.16:** рядок на кожну виявлену унікальну механіку в passive тексті. |
+| `data/interim/identity_passives_audit_summary.csv` | **MVP 0.6.16:** метрики passive extraction/proposals. |
 
 Демонстраційний датасет для рекомендера (`data/raw/identities_sample.csv` тощо) — окремий контур; він **не** замінює seed pipeline вище.
 
@@ -72,6 +78,15 @@
 **MVP 0.6.14.3 (taxonomy importer + audit columns):** **`import_tag_taxonomy_from_web.py`** читає/писати taxonomy CSV з колонками **`audit_*`**; майбутні **`--mode seed`/`web`** не відкидають ці поля; **`identities_seed.csv`** не чіпається.
 
 **MVP 0.6.15 (identity dataset freeze — лише звіти):** **`finalize_identity_dataset_report.py`** підтверджує структурну цілісність seed і таксономії, оновлює аудит і черги рев’ю, формує три підсумкові CSV та консольний звіт; **`identities_seed.csv`** і **`identities_seed_auto.csv`** лишаються незмінними; **`is_verified`** не змінюється; автоматичний merge **не** виконується. Відома розбіжність одного **`id_code`** між manual (**`liu_assoc_south_section_4_ry_sh`**) та auto (**`unknown_from_source`**) документована в **`identity_dataset_unresolved_issues.csv`** та **`docs/identity_dataset_final_status.md`** (не виправлялась у межах 0.6.15).
+
+**MVP 0.6.16 (passive extraction / proposals — без зміни seed):** **`extract_identity_passives_from_sources.py`** читає **`identities_seed.csv`** і таксономію, витягує passive текст (спочатку **`source_note`**, потім **wiki.gg** за **`source_url`**), записує **`identity_passives_extracted.csv`**. **`audit_identity_passives.py`** будує taxonomy-aware пропозиції **`passive_tags`** (без видалення наявних тегів; заміна лише коли поточне значення **`UNKNOWN_FROM_SOURCE`**), звіт унікальних механік і **`identity_passives_audit_summary.csv`**. Love/Hate **не** нормалізується до generic **`charge`**. Scope: **`active_combat_only`** для combat passives, **`support_slot_only`** для support passive. **`identities_seed.csv` не змінюється**; **`is_verified`** не чіпається; merge **не** виконується.
+
+Запуск (з кореня репозиторію):
+
+```bash
+python scripts/extract_identity_passives_from_sources.py
+python scripts/audit_identity_passives.py
+```
 
 **Safety checkpoint (2026):** verified seed було відновлено після випадкового `git checkout` на `identities_seed.csv` (повернення до одного рядка в HEAD). Відновлений стан: **5** verified рядків, **62** колонки в тому ж порядку, що й у шаблоні; **без** auto merge і **без** перезапису з `identities_seed_auto.csv`. Копія збережена за шляхом вище.
 
