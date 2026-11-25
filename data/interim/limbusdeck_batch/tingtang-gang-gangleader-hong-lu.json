@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/tingtang-gang-gangleader-hong-lu",
+  "identity_name": "Tingtang Gang Gangleader Hong Lu",
+  "meta_description": "Tingtang Gang Gangleader Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Bleed). See skills, passives, resistances, HP 245 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Throat Slit",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 8,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [Heads Hit] Inflict 4 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=5,8,1&alv=68&aid=tingtang-gang-gangleader-hong-lu~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Shank",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,5,3&alv=68&aid=tingtang-gang-gangleader-hong-lu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Mutilate",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 25,
+      "shown_max": 30,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,25,1&alv=68&aid=tingtang-gang-gangleader-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Gluttony Evade Evade Base Power 2 Coin × 1 + 14 Max 16 If target has 5+ Bleed , Coin Power +2 [On Evade] Heal 3 SP"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Gaiety",
+      "text": "Combat Gaiety Gluttony x 2 Res , 2-skill Gluttony Resonance Heal (2x Gluttony Reson.) SP next turn."
+    },
+    {
+      "type": "support",
+      "name": "Gambit",
+      "text": "Support Gambit Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Ally ] DMG +20% 1 ally with the most SP deals +20% damage with Heads Coins."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/tingtang-gang-gangleader-hong-lu",
+    "retrieved_at_utc": "2026-11-17T20:37:05.104287+00:00",
+    "sha256": "d0f9faa86ac106308e86e0856ae3297691758d7b65dee62fb8e9c4a622d5a49d",
+    "html_file": "data/external/limbusdeck/html/tingtang-gang-gangleader-hong-lu.html"
+  },
+  "collection_issues": []
+}

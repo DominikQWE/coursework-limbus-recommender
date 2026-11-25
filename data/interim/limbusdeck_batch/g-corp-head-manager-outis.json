@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/g-corp-head-manager-outis",
+  "identity_name": "G Corp. Head Manager Outis",
+  "meta_description": "G Corp. Head Manager Outis is a ★★ Outis identity in Limbus Company (Sinking). See skills, passives, resistances, HP 245 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Order",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,1&alv=64&aid=g-corp-head-manager-outis~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Onslaught Command",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 10,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,10,1&alv=64&aid=g-corp-head-manager-outis~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Focus",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 16,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 5 Sinking [On Hit] Inflict 2 Attack Power Down [Heads Hit] Inflict 4 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=6,16,1&alv=64&aid=g-corp-head-manager-outis~s3",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Sloth Guard Guard Base Power 9 Coin × 1 + 4 Max 13"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Morale Boost",
+      "text": "Combat Morale Boost Sloth x 2 Res , 2-skill Sloth Resonance Next turn, apply 2 Haste to self and allies who are adjacent to this unit on the Dashboard this turn."
+    },
+    {
+      "type": "support",
+      "name": "Valor",
+      "text": "Support Valor Sloth x 4 Owned , Own 4+ Sloth sin resources 1 ally with the most HP randomly gains 1 Attack Power Up , 1 Defense Power Up , or 1 Protection at the start of the combat phase."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/g-corp-head-manager-outis",
+    "retrieved_at_utc": "2026-11-17T19:52:18.039117+00:00",
+    "sha256": "738b18fd3b4928e2f479b40f681d4001c839325084628aaffb5e69dce1935b3c",
+    "html_file": "data/external/limbusdeck/html/g-corp-head-manager-outis.html"
+  },
+  "collection_issues": []
+}

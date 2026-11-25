@@ -1,0 +1,80 @@
+{
+  "source_slug": "hex-nail-rodion",
+  "index_metadata": {
+    "display_name": "Hex Nail Rodion",
+    "sinner": "Rodion",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:46.698596+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hex Nail Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/hex-nail-rodion",
+    "source_html_sha256": "c4026b52ae668b9eca30ae6fc3a82df0964255b43d70b72f7bb3f5a87dfb53f7",
+    "awakening": {
+      "name": "Hex Nail",
+      "description_raw": "Skills Hex Nail Envy Slash Base Power 8 + Coin x + 8 = Max 24 [Attack End] Heal self and 2 other allies with the least HP percentage for 15% of this unit's max HP - Each heal-receiving unit heals +2.5% more HP for every negative effect on themselves (max 10%) - At 4+ Envy Reson. including this Skill, heal 1 additional ally 1 . [On Hit] Inflict 4 Bleed 2 . [On Hit] Inflict 3 Curse [Heads Hit] Inflict 3 Nails Bleed (Inflict)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 8,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Hex Nail",
+      "description_raw": "Corrosion Skill Corrosion Hex Nail Envy Slash Base Power 28 + Coin x -6 = Max 16 [Indiscriminate] Targets randomly [Attack End] Heal 3 other allies with the least HP percentage for 20% of this unit's max HP - Each heal-receiving unit gains 1 Offense Level Up until next turn for every negative effect on themselves (max 3) - At 4+ Envy Reson. including this Skill, heal 1 additional ally 1 . [On Hit] Inflict 4 Bleed [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Inflict 3 Curse [Tails Hit] Inflict 3 Nails Bleed (Inflict) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -6,
+        "coin_count": 2,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Iron Stake against the Heart",
+      "description_raw": "When inflicting Bleed or 'Unique Bleed ' against an enemy with Base Attack Skills, inflict 1 Defense Level Down (once per turn) - If the target has Bleed or 'Unique Bleed ', inflict additional 2 Bleed (once per turn) If an ally, including this unit, takes direct HP damage from the enemy, inflict 1 Curse against the target enemy (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "pride": 1,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

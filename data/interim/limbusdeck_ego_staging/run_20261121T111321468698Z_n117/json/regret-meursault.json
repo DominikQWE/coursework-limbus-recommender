@@ -1,0 +1,79 @@
+{
+  "source_slug": "regret-meursault",
+  "index_metadata": {
+    "display_name": "Regret Meursault",
+    "sinner": "Meursault",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:01.067298+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Regret Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/regret-meursault",
+    "source_html_sha256": "9bf0a9219737e52838b6367290975c8e90e476d1753079bded7640a6aab86122",
+    "awakening": {
+      "name": "Regret",
+      "description_raw": "Skills Regret Wrath Blunt Base Power 20 + Coin x + 10 = Max 30 [Before Attack] Remove 2 random removable negative effects applied to self 1 . [On Hit] Inflict +3 Tremor Count; Inflict (Wrath A-Reson. /3) additional Tremor Count [On Hit] Trigger Tremor Burst If target does not have a Stagger Threshold upon Tremor Burst , Deal Wrath Damage by (12 + 3x(Wrath A-Reson.))% of the final Stagger Threshold raised. Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Regret",
+      "description_raw": "Corrosion Skill Corrosion Regret Wrath Blunt Base Power 30 + Coin x -10 = Max 20 [Indiscriminate] Targets Randomly [Before Attack] If this unit has a negative status effect, Atk Weight +2 1 . [On Hit] Trigger Tremor Burst Amount of Stagger Threshold raised by Tremor Burst increases by 50% of Tremor on target. If target does not have a Stagger Threshold upon Tremor Burst , Deal Wrath Damage by (12 + 3x(Wrath A-Reson.))% of the final Stagger Threshold raised Reduce Tremor Count by 1 [Attack End] Gain 3 Bind and 1 Blunt Power Up next turn. Tremor (Consume)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Bound Wrath",
+      "description_raw": "This unit's leftmost skill on the Dashboard loses 1 Base Power and gains 2 Coin Power At the start of the turn, if at 4- Speed, gain 1 Blunt Power Up",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Fatal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

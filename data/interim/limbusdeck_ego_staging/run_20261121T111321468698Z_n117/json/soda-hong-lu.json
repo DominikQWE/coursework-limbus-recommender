@@ -1,0 +1,80 @@
+{
+  "source_slug": "soda-hong-lu",
+  "index_metadata": {
+    "display_name": "Soda Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:05.807133+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Soda Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/soda-hong-lu",
+    "source_html_sha256": "5e69957853ddbe7af0c46a5959d87dfe7a03f408317c51753556dca6511b7120",
+    "awakening": {
+      "name": "Soda",
+      "description_raw": "Skills Soda Envy Blunt Base Power 20 + Coin x + 7 = Max 27 1 . [Heads Attack End] Heal 2 allies with the lowest HP percentages for 15 HP [Tails Attack End] Heal 15 SP for 2 allies with the least SP [Crit Attack End] Heal the ally with the lowest HP percentage for 8 HP; Heal the ally with the least SP for 8 SP",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Soda",
+      "description_raw": "Corrosion Skill Corrosion Soda Envy Blunt Base Power 25 + Coin x -15 = Max 10 [Indiscriminate] Targets the unit with the least HP 1 . [On Hit] Inflict 1 Bind next turn [On Hit] Inflict 5 Tremor Tremor (Inflict)",
+      "numeric": {
+        "base_power": 25,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Seagull Squawking Of The Distant Seas",
+      "description_raw": "When an enemy is defeated, the ally with the least SP heals 1 SP. Whenever an enemy is defeated, the amount of SP healed increases by 2. (Max 9) The amount is reset at the start of a new wave.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gluttony": 3,
+      "gloom": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "source_slug": "ill-go-fer-scissors-how-bout-you-don-quixote",
+  "index_metadata": {
+    "display_name": "I'll Go fer Scissors. How 'Bout You? Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "ZAYIN",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:50.001120+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "I'll Go fer Scissors. How 'Bout You? Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/ill-go-fer-scissors-how-bout-you-don-quixote",
+    "source_html_sha256": "277e0a7ba2141525b83f3885ea90e2356afc252f21d3e084128475c8c24f328e",
+    "awakening": {
+      "name": "I'll Go fer Scissors. How 'Bout You?",
+      "description_raw": "Skills I'll Go fer Scissors. How 'Bout You? Envy Slash Base Power 12 + Coin x + 12 = Max 24 [Attack End After Clash Win] Heal 6% HP and 5 SP each for (2 + Envy Reson. / 2) allies that have the lowest current HP percentages (max 4 units) [Clash Lose] Gain (Envy Reson. x 5) Shield (max 30) [Clash Lose] Deal +200% damage to the main target 1 . Unbreakable Coin [Hit After Clash Win] Inflict 1 Power Down next turn (once per turn per target) [On Hit] Inflict 4 Bleed Bleed (Inflict)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 12,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "I'll Go fer Scissors. How 'Bout You?",
+      "description_raw": "Corrosion Skill Corrosion I'll Go fer Scissors. How 'Bout You? Envy Slash Base Power 4 + Coin x + 4 = Max 16 [Indiscriminate] Targets randomly Final Power +1 for every 2 Envy Reson. (max 3) [Clash Win] Deal +100% damage to the main target [Clash Lose] Gain Shield equal to (Envy Reson. x 5) (max 30) [Clash Lose] This Skill inflicts +1 more Power Down 1 . Unbreakable Coin 2 . Unbreakable Coin 3 . Unbreakable Coin [On Hit] Inflict 1 Power Down next turn (once per turn per target) [On Hit] Inflict 6 Bleed Bleed (Inflict)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 4,
+        "coin_count": 3,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "'Tis Thy Turn to Swallow the Needle!",
+      "description_raw": "Envy Skills deal +10% damage - Said Skills deal +1% more damage for every 1 Envy Reson. (max 7%) Turn Start: Gain Offense Level Up equal to (cumulative HP damage taken by this unit in this Encounter (including Shield damage) / 20) (max 3) Combat Start: On Envy A-Reson., inflict 1 Needle to all enemies (in Focused Encounters, all Parts)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "envy": 5
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

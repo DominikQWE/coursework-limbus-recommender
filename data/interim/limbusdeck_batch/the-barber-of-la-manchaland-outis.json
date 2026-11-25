@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-barber-of-la-manchaland-outis",
+  "identity_name": "The Barber of La Manchaland Outis",
+  "meta_description": "The Barber of La Manchaland Outis is a ★★★ Outis identity in Limbus Company (Bleed). See skills, passives, resistances, HP 218 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Sewing",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 10% of the HP damage dealt (max 10) [On Use] Consume up to 40 Bloodfeast and gain 1 Blood-tinged Scissorblades (Ally) for every 8 Bloodfeast this unit consumed - If this unit failed to consume Bloodfeast , gain +2 Bleed Count [On Use] Coin Power +1 for every 6 Bleed on target (max 2) 1 . [On Hit] Inflict 1 Bleed [On Hit] If target has Sewing Target (Ally), inflict +1 Bleed Count 2 . [On Hit] Inflict 1 Bleed [On Hit] If target has Sewing Target (Ally), inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=the-barber-of-la-manchaland-outis~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Scission",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 20% of the HP damage dealt (max 20) [On Use] Consume up to 60 Bloodfeast and gain 1 Blood-tinged Scissorblades (Ally) for every 6 Bloodfeast this unit consumed - If this unit failed to consume Bloodfeast , gain 5 Bleed [On Use] If target has 6+ Bleed , Coin Power +1 1 . [On Hit] Inflict 1 Bleed [On Hit] If target has Sewing Target (Ally), inflict 2 Bleed 2 . [On Hit] Inflict 1 Bleed [On Hit] If target has Sewing Target (Ally), inflict 2 Bleed 3 . [On Hit] Inflict 1 Sewing Target (Ally) on target next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-barber-of-la-manchaland-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I'll Make You a New Dress!",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 30% of the HP damage dealt (max 20) [Before Attack] At 10+ Blood-tinged Scissorblades (Ally), Atk Weight +1 - At 20+ Blood-tinged Scissorblades (Ally), replace the above effect with Atk Weight +2 instead [On Use] If target has 5+ Bleed , Coin Power +1 [On Use] Clash Power +1 for every 6 Bleed on target (max 2) [Attack End] Consume 10 Blood-tinged Scissorblades (Ally) for every Atk Weight gained [Attack End] If target is killed, increase Bloodfeast by 20. Regain half of Blood-tinged Scissorblades (Ally) consumed by this Skill (once per turn) - If target is Sewing Target (Ally), additionally increase Bloodfeast by 20 more, and gain 5 Blood-tinged Scissorblades (Ally) (once per turn) 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 2 Bleed 3 . [On Hit] Inflict 2 Bleed 4 . [On Hit] At 10+ Blood-tinged Scissorblades (Ally), deal +( Blood-tinged Scissorblades (Ally) x 3)% damage (max 57%) - At 20+ Blood-tinged Scissorblades (Ally), deal +( Blood-tinged Scissorblades (Ally) x 4)% damage instead (max 120%)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=70&aid=the-barber-of-la-manchaland-outis~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Quite Discourteous!",
+      "text": "Gluttony Quite Discourteous! Counter Base Power 7 Coin × 1 + 6 Max 13 Bleed (Inflict) [On Use] At 10+ Blood-tinged Scissorblades (Ally), Base Power +1 - At 20+ Blood-tinged Scissorblades (Ally), Base Power +2 instead [On Use] Coin Power +1 for every 5 Bleed on self (max 3) 1 . [On Hit] Inflict +1 Bleed Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bloodfeast",
+      "text": "Combat Bloodfeast If this unit is on field, or is one of the units that can appear on this Stage, increase Bloodfeast value by the amount of Bleed damage collectively received by every unit. When this unit enters the field, the sleeping blood drenching the battlefield will rise above the surface."
+    },
+    {
+      "type": "combat",
+      "name": "WRONG COSTUME!!!",
+      "text": "Combat WRONG COSTUME!!! Lust x 3 Res , 3-skill Lust Resonance In a Clash against Sewing Target (Ally), Clash Power +1 On Hit, deal +1.5% damage for every 10 Bloodfeast Consumed by self (max 30%) On Hit, deal +0.5% damage for every Bleed on the target (max 10%)"
+    },
+    {
+      "type": "support",
+      "name": "Don Quixote Hardblood Arts 8: Scissors",
+      "text": "Support Don Quixote Hardblood Arts 8: Scissors Lust x 5 Owned , Own 5+ Lust sin resources [ Enemy ] Bleed Count +1 1 ally with the fastest Speed: If the enemy is killed at Attack End, heal 10 HP (2 times per turn) 1 ally with the fastest Speed: If the enemy is killed at Attack End, inflict +1 Bleed Count when inflicting Bleed Potency with Skill or Coin effects for the next turn (3 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-barber-of-la-manchaland-outis",
+    "retrieved_at_utc": "2026-11-17T20:35:12.421195+00:00",
+    "sha256": "2a4d8f76f679b70354ebef46d888a2917d3a8eb69c6511f4062fe5e7af279065",
+    "html_file": "data/external/limbusdeck/html/the-barber-of-la-manchaland-outis.html"
+  },
+  "collection_issues": []
+}

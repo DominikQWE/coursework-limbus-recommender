@@ -1,0 +1,89 @@
+{
+  "source_slug": "hollow-faust",
+  "index_metadata": {
+    "display_name": "Hollow Faust",
+    "sinner": "Faust",
+    "grade": "WAW",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:48.579471+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hollow Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/hollow-faust",
+    "source_html_sha256": "42dcc3a5e496dc39f300f602da5309ce46f5c31bf1ea9e9427a79aa5264a05ca",
+    "awakening": {
+      "name": "Le Trou",
+      "description_raw": "Le Trou Pride Pierce Base Power 6 + Coin x + 5 = Max 11 [Unclashable] When used for the first time in an Encounter, consume 5 less SP, 2 fewer Gloom, 2 fewer Pride, and 2 fewer Envy E.G.O Resources At 1+ Ashen Bullet , activates as \"Boucher un trou\" instead This Skill does not hit an enemy, does not trigger Defense Skills, and external effects cannot trigger this Skill to be Reused [Attack End] Gain 5 Ashen Bullet [Attack End] Gain 5 Poise Potency [Attack End] Gain +3 Poise Count [Attack End] Gain +5 Charge Count [Attack End] Gain 4 Black Wings Poise (Boost) Charge (Boost)",
+      "numeric": {
+        "base_power": 6,
+        "coin_power": 5,
+        "coin_count": 1,
+        "max_power_displayed": 11,
+        "max_power_calculated": 11,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [
+      {
+        "name": "Boucher un trou",
+        "description_raw": null,
+        "numeric": null,
+        "extraction_status": "pending_review"
+      }
+    ],
+    "corrosion": {
+      "name": "Hollow",
+      "description_raw": "Corrosion Skill Corrosion Hollow Pride Pierce Base Power 16 + Coin x -3 = Max 7 [Indiscriminate] Targets randomly Clash Power +1 for every 4 ( Poise Potency + Charge Count) on self (max 10) [Before Attack] Gain +3 Poise Count and +5 Charge Count [Before Attack] Consume up to 15 excess Charge Count beyond 10 on self to deal +( Charge Count consumed x 5)% damage [Before Attack] At max Ashen Bullet , spend all Ashen Bullet to apply the following effects on all allies next turn: - 1 Offense Level Up - 1 Damage Up (once per turn) - 1 Crit DMG Up (once per turn) [Before Attack] Base Power -3 for every Cracked Coin (max -9) [Attack End] Gain 1 Ashen Bullet and 2 Black Wings [Attack End] Apply 5 Poise Potency, +2 Poise Count, and 2 Black Wings on (2 + highest Reson.) random allies (max 7 units) 1 . Unbreakable Coin [On Hit] Inflict +2 Sinking Count 2 . Unbreakable Coin [On Hit] Inflict 2 Sinking 3 . Unbreakable Coin Sinking (Inflict) Sinking (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": -3,
+        "coin_count": 3,
+        "max_power_displayed": 7,
+        "max_power_calculated": 7,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Le Trou de Vidange",
+      "description_raw": "If this unit has 5 Ashen Bullet , does not consume E.G.O Resource when using \"Hollow\" E.G.O Skills (both Awakening and Corrosion) Turn Start: Gain 1 Ashen Bullet and 1 Black Wings When an ally defeats an enemy, the said ally heals 5 SP and gains 1 Attack Power Up next turn (once per turn) Charge Count max cap +5 If this unit gains Charge Count past the max Charge Count Cap, this unit randomly gains Poise Potency or Count equal to the surplus Charge Count gained (max 6 Charge Count converted per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gloom": 2,
+      "pride": 4,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Endured",
+      "pride": "Ineffective",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "alternative_skill_not_rendered:Boucher un trou"
+    ]
+  }
+}

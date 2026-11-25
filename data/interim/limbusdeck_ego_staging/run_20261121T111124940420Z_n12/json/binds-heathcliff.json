@@ -1,0 +1,81 @@
+{
+  "source_slug": "binds-heathcliff",
+  "index_metadata": {
+    "display_name": "Binds Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:30.079618+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Binds Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/binds-heathcliff",
+    "source_html_sha256": "1fc68b312bd7dd5afd5cabc0eddb3eb41166c412d2e1093814bbb1e185de7559",
+    "awakening": {
+      "name": "Binds",
+      "description_raw": "Skills Binds Gloom Blunt Base Power 18 + Coin x + 15 = Max 33 [Attack End] For 3 turns, lose 10 SP at Turn End [Attack End] Next turn, gain 20 Bind , 1 Before the King in Binds , and 2 Attack Power Up 1 . [On Hit] Inflict 1 Bind next turn [On Hit] Inflict 4 Sinking [On Hit] Inflict 4 Tremor [On Hit] Trigger Tremor Burst Sinking (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 33,
+        "max_power_calculated": 33,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Binds",
+      "description_raw": "Corrosion Skill Corrosion Binds Gloom Blunt Base Power 35 + Coin x -15 = Max 20 [Indiscriminate] Targets randomly [Attack End] Next turn, gain 20 Bind , 1 Before the King , and 3 Attack Power Up [Attack End] Next turn, apply 20 Bind , 3 Attack Power Up , and 2 Gloom DMG Up to 2 other allies in the order of Deployment - The number of affected allies grows by (highest Gloom or Pride Reson. - 2) (max 4) 1 . [On Hit] Inflict 3 Bind next turn [On Hit] Inflict 4 Sinking [On Hit] Inflict 4 Tremor [On Hit] Trigger Tremor Burst Sinking (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 35,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Chains of Binding",
+      "description_raw": "- Combat Start: At 4+ highest Reson. that includes this unit's Skills, apply 3 Offense Level Up and 3 Defense Level Up to self and all allies who were a part of the Reson. - If the said Reson. was an A-Reson., apply 2 additional Offense Level Up and Defense Level Up",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "gloom": 4,
+      "pride": 2,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Ineffective",
+      "pride": "Ineffective",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

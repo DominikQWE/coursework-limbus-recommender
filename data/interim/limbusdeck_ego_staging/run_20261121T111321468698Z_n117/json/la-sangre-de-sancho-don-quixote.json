@@ -1,0 +1,72 @@
+{
+  "source_slug": "la-sangre-de-sancho-don-quixote",
+  "index_metadata": {
+    "display_name": "La Sangre de Sancho Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:52.727741+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "La Sangre de Sancho Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/la-sangre-de-sancho-don-quixote",
+    "source_html_sha256": "9e0dd57fe9dff60ef4a61025174da2f253112da7a56db13bb90c7fa4f7fb0989",
+    "awakening": {
+      "name": "La Sangre de Sancho",
+      "description_raw": "Skills La Sangre de Sancho Lust Pierce Base Power 12 + Coin x + 14 = Max 26 1 . [On Hit] Inflict 8 Bleed [On Hit] Heal by 50% of damage dealt Bleed (Inflict)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 14,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Immoderate Passion",
+      "description_raw": "On Hit, if the target has Bleed , heal 3 HP",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

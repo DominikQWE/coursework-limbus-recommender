@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-4-heathcliff",
+  "identity_name": "Seven Assoc. South Section 4 Heathcliff",
+  "meta_description": "Seven Assoc. South Section 4 Heathcliff is a ★★ Heathcliff identity in Limbus Company (Rupture). See skills, passives, resistances, HP 252 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Intuition",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Rupture , Coin Power +1 1 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=seven-assoc-south-section-4-heathcliff~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "The Wrap-up",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 10,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[Clash Win] Inflict +1 Rupture Count 1 . [On Hit] Inflict 3 Defense Level Down next turn [On Hit] Inflict +2 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=6,10,1&alv=66&aid=seven-assoc-south-section-4-heathcliff~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Forensics",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Rupture , Coin Power +1 1 . [On Hit] Inflict +3 Rupture Count 2 . [Heads Hit] Inflict 1 Rupture 3 . [Heads Hit] Inflict 1 Rupture 4 . [Heads Hit] Inflict 1 Rupture [On Kill] Inflict +2 Rupture Count against the enemy that has the least Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=66&aid=seven-assoc-south-section-4-heathcliff~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Wrath Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Instinctive Read",
+      "text": "Combat Instinctive Read Gluttony x 4 Owned , Own 4+ Gluttony sin resources When attacking a target with a damage type the target is \"Fatal\" (Resistance>x1.5) to, inflict +1 more Rupture with Skill effects If 4 or more surviving units, including this unit, are Seven Association Fixers, additional +1 more Rupture"
+    },
+    {
+      "type": "support",
+      "name": "Connect The Dots",
+      "text": "Support Connect The Dots Gluttony x 4 Owned , Own 4+ Gluttony sin resources 1 ally that has the highest Max HP inflicts +1 more Rupture with Skill effects when attacking a target with a damage type that the target is \"Fatal\" (Resistance>x1.5) to If the ally is a Seven Association Fixer, additional +1 more Rupture"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-4-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:34:35.269706+00:00",
+    "sha256": "7b7cda6251c1dbb95dbb66ba1dd37a58987c58fce119ed000fc3cd67d97acc1b",
+    "html_file": "data/external/limbusdeck/html/seven-assoc-south-section-4-heathcliff.html"
+  },
+  "collection_issues": []
+}

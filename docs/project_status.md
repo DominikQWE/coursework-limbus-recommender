@@ -6,9 +6,25 @@
 
 ## Поточний статус
 
-**Останній майлстоун рекомендацій: MVP 0.7.0 — quality-aware recommendation engine:** **`src/recommender/build_profiles.py`**, **`src/recommender/quality_aware_recommender.py`**, **`scripts/demo_recommend_build.py`** → **`recommendation_demo_results.csv`**; скоринг з `quality_tier` / `is_verified` / зниженою вагою imperfect `passive_tags`; **`identities_seed.csv` не змінюється**. Деталі — **`docs/recommender_mvp_0_7.md`**.
+**Останній майлстоун рекомендацій: MVP 0.7.5 — demo readiness package:** **`scripts/run_full_demo.py`** (recommend → optimize → evaluate); **`final_demo_summary.csv`**, **`final_demo_profile_results.csv`**; **`docs/demo_scenario.md`**, **`docs/demo_commands.md`**, **`docs/demo_explanation_for_supervisor.md`**; seed **не** змінюється.
 
-Раніше: **MVP 0.8.0 — coursework report preparation package:** **`scripts/collect_coursework_metrics.py`** → **`coursework_dataset_metrics.csv`**; документи **`docs/coursework_report_outline.md`**, **`coursework_report_materials.md`**, **`coursework_figures_plan.md`**, **`coursework_tables_plan.md`** для пояснювальної записки **40–60 сторінок**; **`identities_seed.csv`** не змінюється; merge/patch **не** виконується; identity шар **заморожений**; E.G.O — **schema only**.
+**MVP 0.7.4 — recommendation evaluation metrics:** **`src/recommender/evaluation.py`**; offline **proxy** evaluation (coverage, diversity, quality risk, E.G.O, explainability); **`scripts/evaluate_recommendations.py`** → **`recommendation_evaluation_summary.csv`**, **`recommendation_evaluation_profile_details.csv`**; **немає** labeled ground truth; **`identities_seed.csv`** / **`ego_seed*.csv` не змінюються**.
+
+**MVP 0.7.3 — combinatorial build optimizer:** **`src/recommender/combinatorial_optimizer.py`**; beam/greedy пошук команд з team-level synergy bonuses + опційний E.G.O; **`scripts/demo_optimize_build.py`** → **`build_optimization_demo_results.csv`**, **`build_optimization_team_details.csv`**; евристика, не exhaustive search; **`identities_seed.csv`** / **`ego_seed*.csv` не змінюються**.
+
+**MVP 0.7.2 — E.G.O integration in quality-aware recommender:** **`src/recommender/ego_recommender.py`**; **`include_ego`** у **`recommend_team`**; **`ego_recommendation_demo_results.csv`**; **5** POC E.G.O.
+
+Раніше: **MVP 0.7.1 — E.G.O dataset import POC:** **`scripts/import_ego_from_web.py`** → **`ego_seed_auto.csv`** (test: 5 рядків), **`ego_import_sources.csv`**, **`ego_import_discovered_sources.csv`** (~112 discover); схема **`ego_seed_template.csv`** (24 колонки); **`ego_seed.csv`** лишається порожнім verified-шаром; **`identities_seed.csv` не змінюється**; merge auto → verified E.G.O **не** виконується. Деталі — **`docs/ego_data_layer.md`**.
+
+**Останній майлстоун документації: MVP 0.8.2 — coursework draft updated with recommender 0.7.3–0.7.5:** **`coursework_full_draft.md`** — combinatorial optimizer, proxy evaluation, `run_full_demo.py`, таблиці tremor 87.58 … sinking 69.76; **`coursework_source_map.md`**, checklist, word export notes.
+
+**MVP 0.8.2 (Word export) — `scripts/export_coursework_docx.py`** → **`reports/coursework_limbus_recommender_draft.docx`**; після оновлення чернетки — **перегенерувати DOCX** і додати Рис. 3.3, 4.1 вручну.
+
+Раніше: **MVP 0.8.1 — coursework full draft preparation:** **`docs/coursework_full_draft.md`** (повна чернетка записки українською, 40–60 стор. після верстки); **`docs/coursework_source_map.md`**, **`docs/coursework_report_checklist.md`**, **`docs/coursework_terminology.md`**; метрики з **`coursework_dataset_metrics.csv`** вбудовані в текст; **`identities_seed.csv` не змінюється**.
+
+Раніше: **MVP 0.8.0 — coursework report preparation package:** **`scripts/collect_coursework_metrics.py`** → **`coursework_dataset_metrics.csv`**; **`docs/coursework_report_outline.md`**, **`coursework_report_materials.md`**, **`coursework_figures_plan.md`**, **`coursework_tables_plan.md`**.
+
+**MVP 0.7.0 — quality-aware recommendation engine:** **`src/recommender/build_profiles.py`**, **`src/recommender/quality_aware_recommender.py`**, **`scripts/demo_recommend_build.py`** → **`recommendation_demo_results.csv`**; скоринг з `quality_tier` / `is_verified` / зниженою вагою imperfect `passive_tags`; **`identities_seed.csv` не змінюється**. Деталі — **`docs/recommender_mvp_0_7.md`**.
 
 Раніше: **MVP 0.6.16 — passive tags extraction / audit / proposals:** додано **`scripts/extract_identity_passives_from_sources.py`** та **`scripts/audit_identity_passives.py`**; артефакти **`identity_passives_extracted.csv`**, **`identity_passive_tag_proposals.csv`**, **`identity_passive_unique_mechanics.csv`**, **`identity_passives_audit_summary.csv`**; **`identities_seed.csv`** скрипти **не** змінюють; **`is_verified`** не чіпається; merge **не** виконується; passive patch у seed — лише після ручного рев’ю пропозицій.
 
@@ -91,12 +107,36 @@
 | Пропозиції passive_tags (без патчу seed) | `data/interim/identity_passive_tag_proposals.csv` |
 | Звіт унікальних механік у passives | `data/interim/identity_passive_unique_mechanics.csv` |
 | Зведення passive audit | `data/interim/identity_passives_audit_summary.csv` |
+| Шаблон E.G.O (MVP **0.7.1**) | `data/interim/ego_seed_template.csv` |
+| Verified E.G.O seed | `data/interim/ego_seed.csv` |
+| Auto E.G.O import | `data/interim/ego_seed_auto.csv` |
+| Імпорт E.G.O з wiki (MVP **0.7.1**) | `scripts/import_ego_from_web.py` |
+| Діагностика імпорту E.G.O | `data/interim/ego_import_sources.csv` |
+| Discovery E.G.O | `data/interim/ego_import_discovered_sources.csv` |
+| Документація шару E.G.O | `docs/ego_data_layer.md` |
+| E.G.O recommender (MVP **0.7.2**) | `src/recommender/ego_recommender.py` |
+| Combinatorial optimizer (MVP **0.7.3**) | `src/recommender/combinatorial_optimizer.py` |
+| Демо оптимізації збірок | `data/interim/build_optimization_demo_results.csv` |
+| Proxy evaluation (MVP **0.7.4**) | `src/recommender/evaluation.py` |
+| Звіти оцінки рекомендацій | `data/interim/recommendation_evaluation_summary.csv` |
+| Повний демо-прогон (MVP **0.7.5**) | `scripts/run_full_demo.py` |
+| Підсумок демо | `data/interim/final_demo_summary.csv` |
+| Демо по профілях | `data/interim/final_demo_profile_results.csv` |
+| Сценарій / команди демо | `docs/demo_scenario.md`, `docs/demo_commands.md` |
+| Демо E.G.O рекомендацій | `data/interim/ego_recommendation_demo_results.csv` |
 | Метрики для курсового звіту (MVP **0.8.0**) | `scripts/collect_coursework_metrics.py` |
 | Зведені метрики coursework | `data/interim/coursework_dataset_metrics.csv` |
 | Зміст звіту (40–60 с.) | `docs/coursework_report_outline.md` |
 | Матеріали / формулювання для тексту | `docs/coursework_report_materials.md` |
 | План рисунків | `docs/coursework_figures_plan.md` |
 | План таблиць | `docs/coursework_tables_plan.md` |
+| Повна чернетка записки (MVP **0.8.1**) | `docs/coursework_full_draft.md` |
+| Експорт DOCX (MVP **0.8.2**) | `scripts/export_coursework_docx.py` |
+| Word-чернетка звіту | `reports/coursework_limbus_recommender_draft.docx` |
+| Звіт генерації DOCX | `docs/coursework_docx_generation_report.md` |
+| Карта джерел для звіту | `docs/coursework_source_map.md` |
+| Чекліст звіту | `docs/coursework_report_checklist.md` |
+| Термінологія (укр.) | `docs/coursework_terminology.md` |
 | Профілі збірок (MVP **0.7.0**) | `src/recommender/build_profiles.py` |
 | Quality-aware recommender | `src/recommender/quality_aware_recommender.py` |
 | Демо рекомендацій збірок | `scripts/demo_recommend_build.py` |

@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-5-hong-lu",
+  "identity_name": "Liu Assoc. South Section 5 Hong Lu",
+  "meta_description": "Liu Assoc. South Section 5 Hong Lu is a ★★ Hong Lu identity in Limbus Company (Burn). See skills, passives, resistances, HP 245 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Warm Up",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] Heal 3 SP 2 . [On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=liu-assoc-south-section-5-hong-lu~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Flowing Flame",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn Count, Coin Power +2 1 . [On Hit] Inflict 1 Burn ; if target already has Burn , inflict 1 more 2 . [On Hit] Inflict +1 Burn Count; at 30+ SP, inflict 1 more; at 45+ SP, inflict 2 more",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,2&alv=65&aid=liu-assoc-south-section-5-hong-lu~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Crimson Blaze Fist",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn Count, Coin Power +1 1 . [On Hit] Inflict 1 Burn ; if target already has Burn , inflict +1 Burn Count 2 . [Heads Hit] Heal 6 SP [On Hit] If target has 6+ Burn Count, raise Stagger Threshold by 30% of damage dealt",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=65&aid=liu-assoc-south-section-5-hong-lu~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gloom Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Flaring Up~",
+      "text": "Combat Flaring Up~ Wrath x 4 Owned , Own 4+ Wrath sin resources [ Enemy ] Burn Count +1 At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins."
+    },
+    {
+      "type": "support",
+      "name": "Isn’t It Warm?",
+      "text": "Support Isn’t It Warm? Wrath x 4 Owned , Own 4+ Wrath sin resources [ Enemy ] Burn Count +1 1 ally with the most SP inflicts +1 Burn Count with the effects of their attack skills/coins."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-5-hong-lu",
+    "retrieved_at_utc": "2026-11-17T20:29:24.584243+00:00",
+    "sha256": "6b986ba7c0169c4dedc31c7e3796bc9f4a6fb3604dc3b7d142206c30b5ce5394",
+    "html_file": "data/external/limbusdeck/html/liu-assoc-south-section-5-hong-lu.html"
+  },
+  "collection_issues": []
+}

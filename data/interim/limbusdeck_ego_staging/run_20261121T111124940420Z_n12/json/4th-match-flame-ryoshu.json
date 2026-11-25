@@ -1,0 +1,79 @@
+{
+  "source_slug": "4th-match-flame-ryoshu",
+  "index_metadata": {
+    "display_name": "4th Match Flame Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:25.867019+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "4th Match Flame Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/4th-match-flame-ryoshu",
+    "source_html_sha256": "bf91b4144d1849685131a201f0c94a6199e83341e690e499d88fff00a884cde7",
+    "awakening": {
+      "name": "4th Match Flame",
+      "description_raw": "Skills 4th Match Flame Wrath Slash Base Power 21 + Coin x + 16 = Max 37 Skill Power +2 against units that have Burn [Before Attack] Deal +5% damage for every 1 total sum of Burn on all targets (max 100%) [On Kill] Gain 2 Attack Power Up next turn 1 . [On Hit] Deal (( Burn on target x 2)% of this Coin's final damage) Wrath damage (max 20%) [On Hit] Inflict 4 Burn Burn (Inflict)",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 16,
+        "coin_count": 1,
+        "max_power_displayed": 37,
+        "max_power_calculated": 37,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "4th Match Flame",
+      "description_raw": "Corrosion Skill Corrosion 4th Match Flame Wrath Slash Base Power 42 + Coin x -22 = Max 20 [Indiscriminate] Targets randomly Skill Power +4 against units that have Burn [Before Attack] Deal +5% damage for every 1 total sum of Burn on all targets (max 100%) [Clash Lose] Base Power -16 [On Kill] Gain 3 Attack Power Up next turn [Failed Kill] Gain 3 Attack Power Up and 10 Burn next turn 1 . Unbreakable Coin [On Hit] Deal (( Burn on target x 3)% of this Coin's final damage) Wrath damage (max 30%) [On Hit] Inflict 4 Burn Burn (Inflict)",
+      "numeric": {
+        "base_power": 42,
+        "coin_power": -22,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "4th Match Flame",
+      "description_raw": "Every 4th Skill this unit uses gains Final Power +4 and inflicts 4 Burn On Hit\n- If the said Skill is a Wrath Skill, deal +( Burn Potency on all targets / 2)% additional damage (max 20%)\n- If the said Skill is an E.G.O Skill, apply the following effects at Coin Start of the first Coin:\n· If the said Coin is a Plus Coin, heal 10 SP\n· If the said Coin is a Minus Coin, lose 15 SP (this effect cannot reduce this unit's SP below -40)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 4,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "source_slug": "crushbound-past-meursault",
+  "index_metadata": {
+    "display_name": "Crushbound Past Meursault",
+    "sinner": "Meursault",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:37.142013+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Crushbound Past Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/crushbound-past-meursault",
+    "source_html_sha256": "4e88f9e90c028f46f8b5f6dbe67f442b64d565e568e7657fc886fb9bae82725e",
+    "awakening": {
+      "name": "Crushbound Past",
+      "description_raw": "Skills Crushbound Past Sloth Blunt Base Power 4 + Coin x + 4 = Max 20 [Before Attack] If the main target has 30+ ( Tremor + Tremor Count), gain +1 Atk Weight - At 100+, gain +3 Atk Weight instead [Before Attack] For every 2 highest Reson., inflict 1 Tremor against all targets this unit attacks (max 3) [Attack End] For 3 turns, lose 10 SP at Turn End [Attack End] Heal ( Accumulated Past (E.G.O) x 2)% HP [Attack End] When activating odd-numbered (Sloth Reson.) in odd-numbered turns, or when activating even-numbered (Sloth Reson.) in even-numbered turns, heal 10 SP 1 . [On Hit] Inflict +2 Tremor Count [On Hit] Inflict +(Sloth Reson. / 2) Tremor Count (max 3) [On Hit] If it's the main target, trigger Amplitude Entanglement into the target's current Tremor type 2 . [On Hit] Inflict 4 Tremor 3 . [Coin Start] This Coin deals +1% damage for every Tremor on the main target (max 50%) 4 . [Coin Start] This Coin deals +1% damage for every ( Tremor + Tremor Count) on the main target (max 100%) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If this Coin's effects raised the damage dealt by +50% or more, trigger Tremor Burst once. [On Hit] If this Coin's effects raised the damage dealt by +100% or more, trigger Tremor Burst 2 times; then, reduce target's Tremor Count by 2 Tremor (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 4,
+        "coin_count": 4,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Crushbound Past",
+      "description_raw": "Corrosion Skill Corrosion Crushbound Past Sloth Blunt Base Power 30 + Coin x -10 = Max 20 [Indiscriminate] Targets randomly Deal +10% damage for every highest Reson. (max 100%) - If the highest Reson. was a Sloth Reson., deal +20% damage for every highest Reson. instead (max 100%) [Before Attack] If the main target has 30+ ( Tremor + Tremor Count), gain +2 Atk Weight [Before Attack] When activating even-numbered (Sloth Reson.) in odd-numbered turns, or when activating odd-numbered (Sloth Reson.) in even-numbered turns, deal +12% damage [Attack End] Heal ( Accumulated Past (E.G.O) x 3)% HP 1 . [Coin Start] This Coin deals +2% damage for every ( Tremor on the main target + Tremor Count on the main target) (max 100%) [On Hit] Inflict 5 Tremor and +2 Tremor Count [On Hit] Inflict +(Sloth Reson.) Tremor Count (max 6) [On Hit] If it's the main target, trigger Amplitude Entanglement into the target's current Tremor type [On Hit] Trigger Tremor Burst 2 times; then, reduce target's Tremor Count by 2 [On Hit] If this Coin's effects raised the damage dealt by +100% or more, trigger Tremor Burst 2 times; then, reduce target's Tremor Count by 2 Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Metronome",
+      "description_raw": "Turn Start: in odd-numbered turns, gain 1 Damage Up ; in even-numbered turns, gain 1 Protection - Does not stack with the Metronome E.G.O Gift. (If the said E.G.O Gift is at an enhanced state, its effect subtracts the values gained from this effect) - Does not affect the instances of its effect applied to other allies When using E.G.O Skill, gain 1 Accumulated Past (E.G.O) next turn (once per Encounter) - Gain 1 Accumulated Past (E.G.O) at every subsequent Turn End",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 6,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Ineffective",
+      "gluttony": "Fatal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source_slug": "legerdemain-gregor",
+  "index_metadata": {
+    "display_name": "Legerdemain Gregor",
+    "sinner": "Gregor",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:55.480389+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Legerdemain Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/legerdemain-gregor",
+    "source_html_sha256": "cbcf7a1efe294ff6573c836921a5fe0ea92948b0ed9ab26bd798c3afd122276b",
+    "awakening": {
+      "name": "Legerdemain",
+      "description_raw": "Skills Legerdemain Gluttony Blunt Base Power 18 + Coin x + 5 = Max 23 1 . [On Hit] Trigger Tremor Burst [On Hit] Inflict 6 Tremor [On Hit] Inflict 4 Paralyze Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 5,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Legerdemain",
+      "description_raw": "Corrosion Skill Corrosion Legerdemain Gluttony Blunt Base Power 28 + Coin x -14 = Max 14 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 4 Bleed [On Hit] Inflict 4 Paralyze [On Hit] Inflict 6 Maggots Bleed (Inflict)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -14,
+        "coin_count": 1,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Maggots",
+      "description_raw": "On hit, inflict 5 Maggots at a (Gluttony A-Reson. x8)% chance.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gluttony": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Endured",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

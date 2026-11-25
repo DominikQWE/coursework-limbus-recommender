@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+  "identity_name": "The Princess of La Manchaland Rodion",
+  "meta_description": "The Princess of La Manchaland Rodion is a ★★★ Rodion identity in Limbus Company (Bleed, Rupture). See skills, passives, resistances, HP 256 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Begone...",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[Combat Start] On self and 1 ally that has the highest max HP: consume up to 20 Bloodfeast and apply 1 Blooming Thorn (Ally) for every 10 Bloodfeast this unit consumed (2 times per turn) - Prioritizes allies - If the affected ally is a , this unit applies 1 additional Blooming Thorn (Ally) - If this unit failed to consume Bloodfeast , gain 5 Bleed [On Use] Coin Power +1 for every 6 Bleed on target (max 2) 2 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=the-princess-of-la-manchaland-rodion~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "In Finely Ground Mistfall",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Combat Start] On self and 1 ally that has the lowest max HP: apply 1 Attack Power Up , consume up to 30 Bloodfeast and apply 1 Blooming Thorn (Ally) for every 10 Bloodfeast this unit consumed (2 times per turn) - Prioritizes allies - If the affected ally is a , this unit applies additional 1 Attack Power Up and 2 Blooming Thorn (Ally) - If this unit failed to consume Bloodfeast , gain 5 Bleed [On Use] Coin Power +1 for every 6 Bleed on target (max 2) 1 . [On Hit] Inflict +2 Rupture Count [On Hit] Inflict +2 Bleed Count 3 . [On Hit] Inflict 1 Rupture [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=the-princess-of-la-manchaland-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "The Festival Will End",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Before Use] At 25+ Blooming Thorn (Ally), activate 'Ascendant Don Quixote Hardblood Arts - The Finale' instead [On Use] If target has 6+ Bleed , Coin Power +1 [On Use] To self and (highest Reson.) allies: apply (3 + (1 for every 50 Bloodfeast Consumed by this unit)) Festive Fever (Ally) this turn and next turn (max 10) [On Use] To self and (highest Reson.) allies: apply 3 Blooming Thorn (Ally) 1 . [On Hit] Inflict +1 Rupture Count [On Hit] Inflict +1 Bleed Count 2 . [On Hit] Inflict 1 Rupture [On Hit] Inflict 1 Bleed 3 . [On Hit] Inflict 1 Rupture [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-princess-of-la-manchaland-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Don Quixote Hardblood Arts 15: Parasol",
+      "text": "Lust Don Quixote Hardblood Arts 15: Parasol Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) [Clashable Counter] [On Use] Reduce Bleed Count by 3 for 2 other allies that have the highest ( Bleed Potency x Count) value, and increase Bloodfeast by (pre-reduction Bleed Potency x Count reduced) - If this effect reduces Bleed Count to 0, Bleed expires - If the affected ally is a , reduce their Bleed Count by 2 more [Clash Win] Gain 4 Blooming Thorn (Ally) 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict +1 Bleed Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bloodfeast",
+      "text": "Combat Bloodfeast If this unit is on field, or is one of the units that can appear on this Stage, increase Bloodfeast value by the amount of Bleed damage collectively received by every unit. When this unit enters the field, the sleeping blood drenching the battlefield will rise above the surface."
+    },
+    {
+      "type": "combat",
+      "name": "Hardblood Thorn",
+      "text": "Combat Hardblood Thorn Lust x 3 Owned , Own 3+ Lust sin resources Envy x 2 Owned , Own 2+ Envy sin resources When another ally takes Bleed damage or consumes Bloodfeast , this unit gains 1 Blooming Thorn (Ally) (5 times per turn) Heal HP on self by 20% of the damage dealt using base Skills (max 10 per Skill) - At max HP, heal 1 ally that has the lowest HP percentage by excess healing"
+    },
+    {
+      "type": "support",
+      "name": "\"Blossom with Blood...\"",
+      "text": "Support \"Blossom with Blood...\" Lust x 3 Owned , Own 3+ Lust sin resources Envy x 3 Owned , Own 3+ Envy sin resources To 1 ally that has the highest Bleed Potency at Turn End: Reduce the ally's Bleed Potency by 6 max, and apply ( Bleed Potency reduced / 2) Blooming Thorn (Ally) (rounded down)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+    "retrieved_at_utc": "2026-11-17T20:36:41.600926+00:00",
+    "sha256": "63e166980cb9f9fd3faa44e08a80f470ff5a86ad3a6dd1a07e2fe05fc6f095f0",
+    "html_file": "data/external/limbusdeck/html/the-princess-of-la-manchaland-rodion.html"
+  },
+  "collection_issues": []
+}

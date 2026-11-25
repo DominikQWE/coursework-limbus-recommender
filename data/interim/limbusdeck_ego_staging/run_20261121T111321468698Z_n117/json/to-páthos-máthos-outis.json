@@ -1,0 +1,72 @@
+{
+  "source_slug": "to-páthos-máthos-outis",
+  "index_metadata": {
+    "display_name": "To Páthos Máthos Outis",
+    "sinner": "Outis",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:13.409476+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "To Páthos Máthos Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/to-páthos-máthos-outis",
+    "source_html_sha256": "d3b20527ddacec156e9df05c5113b8ffa7e0c15dcf9edc009a7e1b4794e2b8a7",
+    "awakening": {
+      "name": "To Páthos Máthos",
+      "description_raw": "Skills To Páthos Máthos Pride Pierce Base Power 20 + Coin x + 3 = Max 23 If target has less than 50% HP, deal +30% damage 1 . [On Hit] Inflict 4 Rupture [On Kill] Give 1 Damage Up to a random ally Rupture (Inflict)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 3,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Tactical Perfection",
+      "description_raw": "Gain 1 Damage Up next turn if this unit isn't hit during a turn. Gain 1 more Damage Up with every consecutive turn this unit isn't hit (max 3)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

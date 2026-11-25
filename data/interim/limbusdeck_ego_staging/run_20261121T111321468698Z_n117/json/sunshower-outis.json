@@ -1,0 +1,80 @@
+{
+  "source_slug": "sunshower-outis",
+  "index_metadata": {
+    "display_name": "Sunshower Outis",
+    "sinner": "Outis",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:08.203806+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Sunshower Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/sunshower-outis",
+    "source_html_sha256": "26833e34ba8f5f108384593f8c8b8cb3fe3163be24942cc785294821ac6ea5bc",
+    "awakening": {
+      "name": "Sunshower",
+      "description_raw": "Skills Sunshower Gluttony Pierce Base Power 26 + Coin x + 7 = Max 33 [Before Attack] Gain +7 Poise Count 1 . On Hit Inflict 6 Sinking On Hit Inflict 3 Bind next turn [On Crit] Trigger Tremor Burst ; Inflict +3 Sinking Count Sinking (Inflict) Sinking (Inflict) Poise (Boost) Tremor (Consume)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 33,
+        "max_power_calculated": 33,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Sunshower",
+      "description_raw": "Corrosion Skill Corrosion Sunshower Gluttony Pierce Base Power 29 + Coin x -7 = Max 22 [Indiscriminate] Targets the unit with the least HP [Before Attack] Gain +7 Poise Count 1 . On Hit Inflict 6 Sinking On Hit Inflict 6 Rupture On Hit Inflict 3 Bind next turn On Crit Trigger Tremor Burst ; Inflict +3 Sinking Count and Rupture Count Sinking (Inflict) Sinking (Inflict) Rupture (Inflict) Poise (Boost) Tremor (Consume)",
+      "numeric": {
+        "base_power": 29,
+        "coin_power": -7,
+        "coin_count": 1,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Breath of the Hunt",
+      "description_raw": "After a clash, gain 2 Poise When staggered, gain 2 Protection ; when recovering from stagger, gain 5 Poise",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

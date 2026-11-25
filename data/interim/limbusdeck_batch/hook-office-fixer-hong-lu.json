@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/hook-office-fixer-hong-lu",
+  "identity_name": "Hook Office Fixer Hong Lu",
+  "meta_description": "Hook Office Fixer Hong Lu is a ★★ Hong Lu identity in Limbus Company (Bleed). See skills, passives, resistances, HP 222 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Track",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "At 2+ Haste , Final Power +1 2 . [On Hit] Inflict 1 Bleed [Heads Hit] Inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=hook-office-fixer-hong-lu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Goin' First",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "At 6+ Speed, Coin Power +1 [On Use] Gain 2 Haste next turn 1 . [Heads Hit] Inflict 1 Bleed 2 . [Heads Hit] Inflict 1 Bleed 3 . [On Hit] If this unit is faster than the target, inflict Bleed Count equal to their Speed difference (Max 4)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=67&aid=hook-office-fixer-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rampage",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "At 6+ Speed, Coin Power +1 Deal more damage based on target's missing HP (+0.5% damage per 1% missing HP) 1 . [Heads Hit] Heal 1 SP per Bleed on target (Max 10) 3 . [On Hit] Inflict 1 Bleed 4 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=68&aid=hook-office-fixer-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Quickness",
+      "text": "Pride Quickness Evade Base Power 3 Coin × 1 + 10 Max 13 If target has 7+ Bleed , gain +2 Coin Power [On Evade] Gain 1 Haste next turn (3 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Hook",
+      "text": "Combat Hook Lust x 5 Owned , Own 5+ Lust sin resources Upon defeating an enemy, gain 1 Attack Power Up next turn (Once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Mass-produced Bionic Gear",
+      "text": "Support Mass-produced Bionic Gear Lust x 5 Owned , Own 5+ Lust sin resources When 1 ally with the fastest Speed defeats an enemy that has Bleed , gain 1 Attack Power Up next turn (Once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/hook-office-fixer-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:53:20.296819+00:00",
+    "sha256": "29d40329c8d8fc1451a602a209c5adf7f3dc0bec20926e840dfcc1dbc07a4d8f",
+    "html_file": "data/external/limbusdeck/html/hook-office-fixer-hong-lu.html"
+  },
+  "collection_issues": []
+}

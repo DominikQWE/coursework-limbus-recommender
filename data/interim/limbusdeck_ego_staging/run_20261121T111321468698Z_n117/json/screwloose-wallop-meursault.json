@@ -1,0 +1,80 @@
+{
+  "source_slug": "screwloose-wallop-meursault",
+  "index_metadata": {
+    "display_name": "Screwloose Wallop Meursault",
+    "sinner": "Meursault",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:04.310660+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Screwloose Wallop Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/screwloose-wallop-meursault",
+    "source_html_sha256": "821c336ef0d2f4d27e34dbd2afedab4d4874a721aa4ad67ac662762febae93f5",
+    "awakening": {
+      "name": "Screwloose Wallop",
+      "description_raw": "Skills Screwloose Wallop Envy Blunt Base Power 23 + Coin x + 4 = Max 27 [Attack End] Gain 3 Protection [Attack End] Gain 1 Surgery next turn 1 . [Heads Hit] Inflict 3 Paralyze",
+      "numeric": {
+        "base_power": 23,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Screwloose Wallop",
+      "description_raw": "Corrosion Skill Corrosion Screwloose Wallop Envy Blunt Base Power 21 + Coin x + 8 = Max 29 [Attack End] Gain 2 Surgery next turn 1 . [Heads Hit] Inflict 3 Paralyze Raise Stagger Threshold by 30% of damage dealt",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 29,
+        "max_power_calculated": 29,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Final Augment",
+      "description_raw": "If the E.G.O Skill <Screwloose Wallop> is used at less than 25% HP, gain 3 Attack Power Up , Defense Power Up , and Haste every turn, but then die in 3 turns.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "pride": 1,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

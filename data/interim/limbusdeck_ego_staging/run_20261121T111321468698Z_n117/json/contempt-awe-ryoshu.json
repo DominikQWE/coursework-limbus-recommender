@@ -1,0 +1,81 @@
+{
+  "source_slug": "contempt-awe-ryoshu",
+  "index_metadata": {
+    "display_name": "Contempt, Awe Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:36.150008+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Contempt, Awe Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/contempt-awe-ryoshu",
+    "source_html_sha256": "37c69ebe75c3b78cd088ec343eee389f6668e073c1dc59a7b1b6e44a4108cded",
+    "awakening": {
+      "name": "Contempt, Awe",
+      "description_raw": "Skills Contempt, Awe Lust Slash Base Power 10 + Coin x + 7 = Max 24 [Before Attack] Gain (highest Reson.) Atk Weight (max 6) [Before Attack] Gain (highest Reson. + 1) Gaze of Contempt this turn and next turn (max 7) [Attack End] If this Skill was part of a Lust Reson., gain 1 E.G.O resource in Affinities corresponding to each of this unit's Attack Skills [Attack End] For 2 turns, lose 10 SP at Turn End 2 . [Attack End] Evenly inflict 15 Bleed between all targets Bleed (Inflict)",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 7,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Contempt, Awe",
+      "description_raw": "Corrosion Skill Corrosion Contempt, Awe Lust Slash Base Power 44 + Coin x -20 = Max 24 [Indiscriminate] Targets Randomly [Before Attack] Gain 7 Gaze of Contempt [Attack End] If this Skill was a part of a Lust Reson., gain 1 E.G.O resource in Affinities corresponding to each of this unit's Attack Skills 1 . [On Hit] If target has Bleed , deal +( Bleed on target + Bleed Count on target)% damage (max 60%) [On Hit] Inflict (10 + (highest Reson. x 2.5)) Bleed (max 25, rounded down) [On Hit] Inflict +5 Bleed Count Bleed (Inflict)",
+      "numeric": {
+        "base_power": 44,
+        "coin_power": -20,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Mark of the Gaze",
+      "description_raw": "Whenever this unit uses a base Attack Skill against an enemy, gain 1 additional E.G.O resource for a random, least-owned Affinity that doesn't correspond to the Affinity of the Attack Skill used (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "lust": 4,
+      "pride": 4,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

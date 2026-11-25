@@ -1,0 +1,80 @@
+{
+  "source_slug": "magic-bullet-outis",
+  "index_metadata": {
+    "display_name": "Magic Bullet Outis",
+    "sinner": "Outis",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:56.927882+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Magic Bullet Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/magic-bullet-outis",
+    "source_html_sha256": "a274227647c008b14eb52dbefe3a87f6c8f6610c466b378182f1caeb4704e8e8",
+    "awakening": {
+      "name": "Magic Bullet",
+      "description_raw": "Skills Magic Bullet Pride Pierce Base Power 22 + Coin x + 14 = Max 36 Deal +3% damage for every 3 Burn on target (max 30%) [Before Attack] At 0 Magic Bullet , gain 1 Magic Bullet . - Magic Bullet value determines the bullet to fire. · The First Magic Bullet · The Second Magic Bullet · The Third Magic Bullet · The Fourth Magic Bullet · The Fifth Magic Bullet · The Sixth Magic Bullet · The Seventh Magic Bullet [Attack End] Gain Magic Bullet equal to the highest Reson. (min. 1, max 4) [Attack End] If the main target is defeated, inflict 4 Dark Flame against all enemies that have Burn 1 . [On Hit] Inflict Burn equal to Magic Bullet [On Hit] Inflict Dark Flame equal to Magic Bullet (once per turn for each unit)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 14,
+        "coin_count": 1,
+        "max_power_displayed": 36,
+        "max_power_calculated": 36,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Magic Bullet",
+      "description_raw": "Corrosion Skill Corrosion Magic Bullet Pride Pierce Base Power 40 + Coin x -20 = Max 20 [Indiscriminate] Targets randomly Deal +3% damage for every 3 Burn on target (max 30%) [Before Attack] At 0 Magic Bullet , gain 1 Magic Bullet . - Magic Bullet value determines the bullet to fire. · The First Magic Bullet · The Second Magic Bullet · The Third Magic Bullet · The Fourth Magic Bullet · The Fifth Magic Bullet · The Sixth Magic Bullet · The Seventh Magic Bullet [Attack End] Gain Magic Bullet equal to the highest Reson. (min. 1, max 4) [Attack End] If the main target is defeated, inflict 7 Dark Flame against all enemies that have Burn 1 . [On Hit] Inflict Burn equal to Magic Bullet [On Hit] Inflict +( Magic Bullet / 2) Burn Count (rounded down) [On Hit] Inflict Dark Flame equal to Magic Bullet (once per turn for each unit)",
+      "numeric": {
+        "base_power": 40,
+        "coin_power": -20,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Seven Bullets",
+      "description_raw": "- On Hit with Base Attack Skills: inflict ( Magic Bullet / 3) Burn (3 times per turn) - For Lobotomy E.G.O:: Magic Bullet Outis Identity, inflict ( Magic Bullet ) Burn instead (3 times per turn) - If the target has 30+ Burn , inflict 1 Dark Flame instead of the above effect (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

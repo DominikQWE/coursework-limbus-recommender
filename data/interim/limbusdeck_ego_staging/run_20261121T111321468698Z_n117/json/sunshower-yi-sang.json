@@ -1,0 +1,81 @@
+{
+  "source_slug": "sunshower-yi-sang",
+  "index_metadata": {
+    "display_name": "Sunshower Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:08.679917+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Sunshower Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/sunshower-yi-sang",
+    "source_html_sha256": "0ff9577699a6844f873ed0f4d660458b374f9658a7c5466b68fc47eb924bf3b4",
+    "awakening": {
+      "name": "Sunshower",
+      "description_raw": "Skills Sunshower Sloth Pierce Base Power 17 + Coin x + 15 = Max 32 [Before Attack] Give 1 Sloth Power Up , 2 Sloth DMG Up, and 3 Protection to all allies this turn and next turn 1 . Heads Hit Heal 15 SP",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 32,
+        "max_power_calculated": 32,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Sunshower",
+      "description_raw": "Corrosion Skill Corrosion Sunshower Sloth Pierce Base Power 35 + Coin x -15 = Max 20 [Indiscriminate] Targets randomly [Before Attack] Gain 2 Sloth Power Up and 2 Sloth DMG Up this turn and the next 2 turns 1 . On Hit Inflict 2 Sloth Fragility and 2 Pierce Fragility this turn and next turn",
+      "numeric": {
+        "base_power": 35,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Ray of Sun After Rain",
+      "description_raw": "At the start of the turn, all allies heal 3 SP",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 4,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 35,
+      "second_value": 70,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Endured",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

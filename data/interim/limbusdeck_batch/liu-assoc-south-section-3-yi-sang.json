@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-3-yi-sang",
+  "identity_name": "Liu Assoc. South Section 3 Yi Sang",
+  "meta_description": "Liu Assoc. South Section 3 Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Burn). See skills, passives, resistances, HP 243 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Flame Hew",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 3 Burn on target (max 2) Deal +10% damage for every 10 Burn on target (max 30%) 1 . [On Hit] Inflict 1 Burn [Heads Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn [Heads Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=liu-assoc-south-section-3-yi-sang~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Frontal Assault",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Burn on target (max 2) 1 . [On Hit] Inflict 2 Burn 2 . [On Hit] Inflict 2 Burn 3 . Deal +5% damage for every Burn on target (max 60%) [On Hit] If target has 6+ Burn , inflict +2 Burn Count on target",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=liu-assoc-south-section-3-yi-sang~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Flow of the Sword",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Burn on target (max 2) Deal +10% damage for every 6 Burn on target (max 30%) [Attack End] Heal 15 SP for 1 other ally that has the lowest SP - If this attack killed the target, or if target had 10+ Burn , heal 1 more ally 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn 3 . [On Hit] Inflict 2 Burn 4 . Deal +2% damage for every Burn on target (max 60%) [On Hit] Deal Wrath damage equal to Burn Potency on target (max 30). Reduce target's Burn Count by 2",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=liu-assoc-south-section-3-yi-sang~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Flame Counter",
+      "text": "Wrath Flame Counter Counter Base Power 5 Coin × 2 + 3 Max 11 Burn (Inflict) [Before Getting Hit] Gain Shield equal to Burn on target (max 15, once per turn) [On Use] If target has 10+ Burn , deal +10% more damage 1 . [Heads Hit] Inflict 1 Burn - If this unit has Shield, inflict 1 additional Burn 2 . [Heads Hit] Inflict 1 Burn - If this unit has Shield, inflict 1 additional Burn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Inner Ardor",
+      "text": "Combat Inner Ardor Wrath x 4 Owned , Own 4+ Wrath sin resources Turn End: Heal 1 ally with the lowest SP by (5 + highest Reson.) (max 10) (excludes: self and Panicked or E.G.O Corroded allies) - If the said ally has Base Skills that inflict Burn Potency or Count, heal 5 additional SP to them - At 4+ Wrath Reson., heal 1 additional ally"
+    },
+    {
+      "type": "support",
+      "name": "Liu Defensive Square",
+      "text": "Support Liu Defensive Square Wrath x 3 Res , 3-skill Wrath Resonance [ Ally ] SP Heal +5 For 2 allies that have the lowest SP: If they lost SP this turn, heal 5 SP at Turn End - If the said allies have Base Skills that inflict Burn Potency or Count, heal 5~10 SP instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-3-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:29:10.153273+00:00",
+    "sha256": "3674fe37c7761205e19628a2b80a2c2ea97aac1c3311f840cd1bba9d12ea7641",
+    "html_file": "data/external/limbusdeck/html/liu-assoc-south-section-3-yi-sang.html"
+  },
+  "collection_issues": []
+}

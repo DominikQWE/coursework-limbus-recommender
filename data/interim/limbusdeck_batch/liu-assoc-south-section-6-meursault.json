@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-6-meursault",
+  "identity_name": "Liu Assoc. South Section 6 Meursault",
+  "meta_description": "Liu Assoc. South Section 6 Meursault is a ★★ Meursault identity in Limbus Company (Burn). See skills, passives, resistances, HP 265 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Assault",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 2 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=liu-assoc-south-section-6-meursault~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Stalwart Stance",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 7,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Burn [On Hit] If target has 6+ Burn , inflict 3 Burn on 2 random enemies 2 . [On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=7,2,2&alv=66&aid=liu-assoc-south-section-6-meursault~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Perfected Death Fist",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 5+ Burn , Coin Power +1 1 . [Heads Hit] Inflict 3 Burn 3 . [On Hit] Inflict +3 Burn Count [On Hit] If target has 6+ Burn , inflict 3 Burn on 2 random enemies",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=66&aid=liu-assoc-south-section-6-meursault~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Lust Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Great Mountain",
+      "text": "Combat Great Mountain Lust x 4 Owned , Own 4+ Lust sin resources When attacked, inflict 1 Burn on a random enemy. (Up to 4 times)"
+    },
+    {
+      "type": "support",
+      "name": "Friction Point",
+      "text": "Support Friction Point Lust x 4 Owned , Own 4+ Lust sin resources [ Enemy ] Burn Potency +1 1 ally with the slowest Speed inflicts +1 Burn ."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-6-meursault",
+    "retrieved_at_utc": "2026-11-17T20:29:31.412974+00:00",
+    "sha256": "64cf72a7ed10ffa804f300e79c1e2178b8e43c5e1cf0ce8e6c15c4c0d875e092",
+    "html_file": "data/external/limbusdeck/html/liu-assoc-south-section-6-meursault.html"
+  },
+  "collection_issues": []
+}

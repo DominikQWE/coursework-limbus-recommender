@@ -1,0 +1,120 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-thumb-nursefather-rodion",
+  "identity_name": "The House of Spiders: The Thumb Nursefather Rodion",
+  "meta_description": "The House of Spiders: The Thumb Nursefather Rodion is a ★★★ Rodion identity in Limbus Company (Burn, Tremor). See skills, passives, resistances, HP 263 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Colpi di Taglio",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] At 6+ Poise , Final Power +1 [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [Clash Win] Lose (# of remaining Coins) Eye of Precognition (Rodion) Stack on self; deal +5% damage for every Stack lost (max 10%) 1 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict +1 Burn Count [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-house-of-spiders-the-thumb-nursefather-rodion~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "I'll Gladly Blast a Hole Through Ya",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "Turn Start: If this unit does not have Acceleration Round , activate as \"Sezionatura di Cervo\" [On Use] At 6+ Poise , Final Power +1 [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [Clash Win] Lose (# of remaining Coins) Eye of Precognition (Rodion) Stack on self; deal +5% damage for every Stack lost (max 15%) 1 . Spend 1 Acceleration Round [On Hit] Inflict 2 Burn [On Hit] Inflict 2 Tremor 2 . Spend 1 Acceleration Round [On Hit] Inflict 1 Tremor and +1 Tremor Count 3 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-house-of-spiders-the-thumb-nursefather-rodion~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Sezionatura di Elefante",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] At 6+ Poise , Final Power +1 [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [Before Attack] Lose up to 10 Eye of Precognition (Rodion) Stack on self (once per turn) 1 . Spend 1 Acceleration Round [On Hit] Inflict 2 Burn [On Hit] Inflict 2 Tremor 2 . Spend 1 Acceleration Round [On Hit] Inflict +2 Burn Count [On Hit] Inflict +2 Tremor Count 3 . Spend 1 Acceleration Round [On Hit] Trigger Amplitude Conversion into Tremor - Scorch 4 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 - Activate the above effect once more for every Acceleration Round spent by this Skill (max 2 times)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=the-house-of-spiders-the-thumb-nursefather-rodion~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Fuck Off!",
+      "text": "Pride Fuck Off! Counter Base Power 3 Coin × 2 + 4 Max 11 Burn (Inflict) Tremor (Inflict) [Clashable Counter] [On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 2) [On Use] Lose 4 Eye of Precognition (Rodion) on self [Turn End] If this unit has less than 5 Acceleration Round , reload Acceleration Round to 5 (once per turn) 1 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Tremor"
+    },
+    {
+      "name": "Precognition",
+      "text": "Gloom Precognition Evade Base Power 3 Coin × 1 + 7 Max 10 Poise (Boost) Upon successfully evading all Coins on a Skill, use \"Sezionatura di Coniglio\" as an Unopposed Attack against the attacker (once per turn) Coin Power +1 for every 2 Eye of Precognition (Rodion) Stacks on self (max 4) Base Power +1 for every 2 excess Eye of Precognition (Rodion) Stacks on self past 10 Stacks (max 4) [On Use] Gain +3 Poise Count (once per turn) [On Evade] Gain 2 Poise (2 times per turn) [On Evade] Heal 3 SP (2 times per turn) [Skill End] Lose 2 Eye of Precognition (Rodion) on self"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Eye of Precognition",
+      "text": "Combat The Eye of Precognition Upon entering the Encounter for the first time, gain 30 Eye of Precognition (Rodion) At 0 Eye of Precognition (Rodion) Stack, convert Eye of Precognition (Rodion) into Eye of Precognition - Overheat (Rodion) While this unit has Eye of Precognition (Rodion), activate the following effects: - In a Clash, gain 1 Accelerating Future (Rodion) with every Clash (5 times per Skill) - When attacked by an Unopposed Attack, Unbreakable Coin Attack, or losing a Clash against an Attack Skill, activate the \"Precognition\" Skill (once per turn) The following causes this unit to lose Eye of Precognition (Rodion) Stack: - Lose 1 Eye of Precognition (Rodion) with every Clash - When this unit activates the \"Precognition\" Skill via Passive effect due to being attacked by an Unopposed Attack or Unbreakable Coin Attack, lose 3 Eye of Precognition (Rodion) - When this unit activates the \"Precognition\" Skill via Passive due to losing a Clash, lose 5 Eye of Precognition (Rodion) At the end of the turn this unit's Eye of Precognition (Rodion) is converted into Eye of Precognition - Overheat (Rodion), activate the following effects: - Reload (once per Encounter) - At the start of the next turn, if this unit has no \"Disposal\" on its Dashboard, replace a Base Skill with \"Disposal\" (prioritizes the Skill on the leftmost Slot's top row) The following causes this unit to gain Shin (心) - Disgrace next turn: - If this unit's Eye of Precognition (Rodion) Stack drops to 0 - If this unit is Staggered - If The House of Spiders: The Thumb Apprentice Heathcliff is defeated (if the said Identity is already defeated when this unit Substitutes in, gain Shin (心) - Disgrace at Turn Start) Turn End: When Staggered for the first time in this Encounter, recover from Stagger (excluding forced Staggers)"
+    },
+    {
+      "type": "combat",
+      "name": "The Shame of Famiglia Bognatelli",
+      "text": "Combat The Shame of Famiglia Bognatelli [ Self ] Poise Potency +2 Gain 2 Poise and +2 Poise Count for every Acceleration Round spent When flipping a Coin that spends Acceleration Round , the attack does not get canceled even when this unit is out of Acceleration Round This Identity counts only as an \"Identity that inflicts Burn and Tremor \" Turn Start: If this unit has \"Disposal\" on its Dashboard, inflict Game Target (Rodion) on the enemy this unit attacked last in the previous turn (in Focused Encounters, the Parts count for this purpose) - If there are no targets that satisfy the condition above, inflict Game Target (Rodion) on the enemy that has the lowest HP"
+    },
+    {
+      "type": "combat",
+      "name": "Saikai [再会] - The Thumb",
+      "text": "Combat Saikai [再会] - The Thumb [ Self ] DMG +10% If this unit is defeated at Encounter Start, or if this unit is defeated during the Encounter, Blade of the House of Spiders Ryōshū gains the following effects: - Gain 1 Entanglement - Defense Skill Coin Power +1, Base Attack Skills deal +10% damage against targets that have Shield"
+    },
+    {
+      "type": "combat",
+      "name": "La Spada di Palermo",
+      "text": "Combat La Spada di Palermo Wrath x 3 Owned , Own 3+ Wrath sin resources Sloth x 2 Owned , Own 2+ Sloth sin resources [ Self ] DMG +25% [ Self ] DMG +1% [ Self ] DMG +3% If this unit has 1+ Acceleration Round , Skill 3 gains Coin Power +1 and deals +25% damage Base Skills deal +1% damage for every 2 Burn on the main target (max 15%) - If the main target has Shield, Base Skills deal +3% damage instead (max 45%)"
+    },
+    {
+      "type": "support",
+      "name": "Weaklings, Not Worth Shit",
+      "text": "Support Weaklings, Not Worth Shit Wrath x 3 Res , 3-skill Wrath Resonance [ Ally ] Haste 1 ally with the fastest Speed: When triggering Tremor Burst on the enemy, gain 2 Offense Level Up next turn (once per turn) - If the said ally is \"The Thumb\" Identity, gain 1 Haste as well (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-thumb-nursefather-rodion",
+    "retrieved_at_utc": "2026-11-17T20:35:40.086749+00:00",
+    "sha256": "0731936f7d4b32b13a1c2c06b7cb05cf988ed30e697f2d1238a0bf95fba2ae5f",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-thumb-nursefather-rodion.html"
+  },
+  "collection_issues": []
+}

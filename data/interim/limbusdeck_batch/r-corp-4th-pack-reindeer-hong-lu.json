@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-reindeer-hong-lu",
+  "identity_name": "R Corp. 4th Pack Reindeer Hong Lu",
+  "meta_description": "R Corp. 4th Pack Reindeer Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Charge, Sinking). See skills, passives, resistances, HP 220 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Energy Strike",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Deal +3% damage for every Charge (max 15%) At 2+ Charge , Coin Power +1 At 5+ Charge Count, Coin Power +1 [On Use] Gain +2 Charge Count 1 . [On Hit] Gain +( Charge + 1) Charge Count (max 4) 2 . [On Hit] Inflict 1 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=r-corp-4th-pack-reindeer-hong-lu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Mind Whip",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 2,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Deal +4% damage for every Charge (max 20%) [On Use] At 5~9 Charge Count: - Gain 10 Sinking and raise this unit's Charge Count to 10 - This Skill gains the following attributes: [Indiscriminate], Unfocused Volley , and Atk Weight +1 - [Before Use] At 5+ Charge , this Skill does not gain the [Indiscriminate] effect [On Use] Consume 10 Charge Count to gain Coin Power +2 [Before Attack] At 8+ remaining Charge Count, consume 8 Charge Count to deal +40% damage 1 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 5% of damage dealt 2 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 5% of damage dealt 3 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 5% of damage dealt 4 . [On Hit] Inflict +2 Sinking Count [On Hit] Raise Stagger Threshold by 10% of damage dealt",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,4&alv=68&aid=r-corp-4th-pack-reindeer-hong-lu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Concentration",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 10,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Base Power +1 and Coin Power +1 for every Charge (max 5 each) At 10+ Charge Count, Final Power +4 [On Use] Gain +7 Charge Count 1 . Deal +(this Skill's Power x 5)% damage (max 150%) At 3+ Charge , deal +20% damage for every Charge (max 100%) [On Hit] Gain +( Charge + 3) Charge Count (max 8) [On Hit] Inflict 4 Sinking and +4 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=8,10,1&alv=69&aid=r-corp-4th-pack-reindeer-hong-lu~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Energy Condensation",
+      "text": "Envy Energy Condensation Guard Base Power 10 Coin × 1 + 6 Max 16 Charge (Boost) [On Use] At 10+ Charge Count, Coin Power +4 [On Use] Gain +3 Charge Count (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Brainwave Charge-focusing Antlers",
+      "text": "Combat Brainwave Charge-focusing Antlers Envy x 3 Owned , Own 3+ Envy sin resources [ Self ] Charge Potency +1 Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter At 2+ Charge : - Inflict +1 more Sinking using Base Attack Skills for every 2 Charge (max 2, does not activate when inflicting only Sinking Count or when inflicting Sinking on self) - Deal +( Charge x 5)% damage using Base Attack Skills (max 25%)"
+    },
+    {
+      "type": "support",
+      "name": "Charged Pulverization Support",
+      "text": "Support Charged Pulverization Support Envy x 3 Owned , Own 3+ Envy sin resources [ Ally ] DMG +15% 1 ally that has the most Charge : When using a Base Attack Skill that gains Charge Count, deal +15% damage using the final Coin"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-reindeer-hong-lu",
+    "retrieved_at_utc": "2026-11-17T20:31:18.173088+00:00",
+    "sha256": "0f79c2a899a063518b152e2a48cea6cb41be52b61158640efec0d4211ead0936",
+    "html_file": "data/external/limbusdeck/html/r-corp-4th-pack-reindeer-hong-lu.html"
+  },
+  "collection_issues": []
+}

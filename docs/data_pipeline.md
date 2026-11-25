@@ -14,6 +14,12 @@
 | `data/interim/identity_import_sources.csv` | Метадані та діагностика імпорту (URL, статус HTTP, `parsed_fields_count`, `missing_fields_count`, **`unknown_fields_count`**, `import_status`, `limitations_summary`). |
 | `data/interim/identity_import_discovered_sources.csv` | Аудит bulk-discovery: `id_code_guess`, `display_name_guess`, `sinner_guess`, `source_priority`, `source_url`, `discovery_source_url`, `discovery_status`, `notes`. |
 | `scripts/import_identities_from_web.py` | POC-скрипт імпорту: **requests** + **BeautifulSoup**; **`--mode test`** (три ідентіті) або **`--mode bulk`** (Category:Identities + опційний Fandom merge + метрики limbusdeck listing). Пріоритет URL на сторінку ідентіті: wiki.gg → fandom → limbusdeck (лише fallback; верстка deck не MediaWiki). |
+| `data/interim/ego_seed_template.csv` | **MVP 0.7.1:** еталон **24 колонок** для шару E.G.O (risk, awakening/corrosion/passive, tag buckets, sin resources). |
+| `data/interim/ego_seed.csv` | Verified E.G.O seed (порожній заголовок; auto **не** зливається автоматично). |
+| `data/interim/ego_seed_auto.csv` | Auto-import E.G.O з wiki; усі рядки **`is_verified=False`**, **`importer_parser_version: 0.7.1_ego_poc`**. |
+| `data/interim/ego_import_sources.csv` | Діагностика імпорту E.G.O (HTTP, parsed/missing/unknown fields). |
+| `data/interim/ego_import_discovered_sources.csv` | Discovery з **Category:E.G.O** (wiki.gg). |
+| `scripts/import_ego_from_web.py` | **MVP 0.7.1:** **`--mode test`** (5 E.G.O), **`--mode discover`**, **`--mode bulk-lite`**; wiki.gg → fandom; **не** змінює `identities_seed.csv`. |
 | `scripts/compare_identity_seed_rows.py` | Порівняння manual vs auto за `id_code`; генерує лише звіти CSV, **не** змінює verified seed. |
 | `scripts/merge_reviewed_identities.py` | **MVP 0.6.7:** переносить **обрані** рядки з auto у manual за явним `--id` / `--ids`; **`--dry-run`** без запису; **`--update-existing`** потрібен для перезапису наявного `id_code`; перед записом **`identities_seed_before_merge_<utc>.csv`** у `data/interim/backups/`. |
 | `data/interim/merge_review_log.csv` | Дописуваний журнал merge/dry-run/skip: timestamp, action, id_code, backup_path, `marked_verified`, тощо. |
@@ -98,7 +104,17 @@ python scripts/demo_recommend_build.py --profile tremor --team-size 6
 python scripts/demo_recommend_build.py --all-demos
 ```
 
-**MVP 0.8.0 (coursework report package — лише документація та метрики):** **`collect_coursework_metrics.py`** збирає показники з наявних CSV у **`coursework_dataset_metrics.csv`**; готує outline/materials/figures/tables plans для звіту **40–60 сторінок**. **`identities_seed.csv`**, **`identities_seed_auto.csv`**, recommender, API, frontend, demo dataset **не** змінюються; **`is_verified`** не чіпається; merge/patch **не** виконується. Identity шар — **frozen**; E.G.O — **schema_created_but_not_populated**.
+**MVP 0.7.2 (E.G.O у recommender):** **`ego_recommender.py`** + **`include_ego`** у **`quality_aware_recommender`**; **`ego_recommendation_demo_results.csv`**; проксі sin generation з skill slots; **не** змінює seed CSV.
+
+**MVP 0.7.3 (combinatorial optimizer):** **`combinatorial_optimizer.py`** — beam/greedy пошук команд із пулу кандидатів, team-level bonuses (tag coverage, unique mechanics, sin proxy, optional E.G.O); **`demo_optimize_build.py`** → **`build_optimization_demo_results.csv`**, **`build_optimization_team_details.csv`**; **не** змінює seed CSV.
+
+**MVP 0.7.4 (proxy evaluation):** **`evaluation.py`** + **`evaluate_recommendations.py`** — offline метрики без ground truth (`overall_proxy_score`, coverage, risk, explainability); **`recommendation_evaluation_summary.csv`**, **`recommendation_evaluation_profile_details.csv`**; **не** змінює seed CSV.
+
+**MVP 0.7.5 (demo readiness):** **`run_full_demo.py`** — один прогон recommend + optimize + evaluate; **`final_demo_summary.csv`**, **`final_demo_profile_results.csv`**; документація **`demo_scenario.md`**, **`demo_commands.md`**, **`demo_explanation_for_supervisor.md`**; **не** змінює seed CSV.
+
+**MVP 0.7.1 (E.G.O import POC):** **`import_ego_from_web.py`** імпортує E.G.O з wiki.gg у **`ego_seed_auto.csv`**; розширена схема **`ego_seed_template.csv`** (24 колонки); discovery **`ego_import_discovered_sources.csv`**; теги через таксономію + **`collect_expected_tags_from_text`**. **`ego_seed.csv`** (verified) лишається порожнім; merge auto → verified **не** виконується. **`identities_seed.csv`** не змінюється.
+
+**MVP 0.8.0 (coursework report package — лише документація та метрики):** **`collect_coursework_metrics.py`** збирає показники з наявних CSV у **`coursework_dataset_metrics.csv`**; готує outline/materials/figures/tables plans для звіту **40–60 сторінок**. **`identities_seed.csv`**, **`identities_seed_auto.csv`**, recommender, API, frontend, demo dataset **не** змінюються; **`is_verified`** не чіпається; merge/patch **не** виконується. Identity шар — **frozen**; E.G.O — **auto POC** (`ego_seed_auto.csv` після test import).
 
 Запуск:
 

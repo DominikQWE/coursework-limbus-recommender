@@ -1,0 +1,72 @@
+{
+  "source_slug": "what-is-cast-rodion",
+  "index_metadata": {
+    "display_name": "What is Cast Rodion",
+    "sinner": "Rodion",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:14.823825+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "What is Cast Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/what-is-cast-rodion",
+    "source_html_sha256": "e5632da22b62797cbea596d5c490bb8b8c25e1d65cadc0fbbb967cc0830e1911",
+    "awakening": {
+      "name": "What is Cast",
+      "description_raw": "Skills What is Cast Pride Slash Base Power 15 + Coin x + 13 = Max 28 If target has 50%+ HP, deal +30% damage 1 . [On Hit] Inflict 4 Bleed [On Hit] Gain +2 SP Heal Efficiency next turn [On Hit] Gain -2 SP Loss Efficiency next turn Bleed (Inflict)",
+      "numeric": {
+        "base_power": 15,
+        "coin_power": 13,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Severance",
+      "description_raw": "+1 SP Heal Efficiency, -1 SP Loss Efficiency",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gloom": 1,
+      "pride": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Endured",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

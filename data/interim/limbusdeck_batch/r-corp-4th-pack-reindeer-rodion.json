@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-reindeer-rodion",
+  "identity_name": "R Corp. 4th Pack Reindeer Rodion",
+  "meta_description": "R Corp. 4th Pack Reindeer Rodion is a ★★★ Rodion identity in Limbus Company (Charge, Sinking). See skills, passives, resistances, HP 242 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Energy Strike - 'That's What You Get for Giving Us Holiday Shifts!'",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Deal +12.5% damage for every Charge on self (max 50%) At 2+ Charge , Coin Power +1 At 5+ Charge Count, Coin Power +1 [Clash Lose] Gain 4 Sinking and +4 Charge Count 1 . [On Hit] Inflict 1 Sinking [On Hit] Gain +3 Charge Count 2 . [On Hit] Inflict 1 Sinking [On Hit] Gain +2 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=r-corp-4th-pack-reindeer-rodion~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Concentration - 'Burst and Pop with Christmas Colors!'",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Deal +15% damage for every Charge on self (max 60%) Coin Power +1 for every 5 Charge Count (max 2) [Clash Lose] Gain 5 Sinking and +5 Charge Count 1 . [On Hit] Inflict 2 Sinking and +2 Sinking Count [On Hit] Gain +6 Charge Count 2 . [On Hit] At less than 8 Charge Count, gain 5 Sinking and +4 Charge Count [On Hit] At 8+ Charge Count, consume 4 Charge Count and inflict 1 Blunt Fragility next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=67&aid=r-corp-4th-pack-reindeer-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Mind Whip - 'Ahaha... Look, Everyone! We're the Fireworks this Christmas!'",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Deal +10% damage for every Charge (max 40%) [On Use] At 5~9 Charge Count: - Gain 5 Sinking and +5 Charge Count - This Skill gains the following attributes: [Indiscriminate], Unfocused Volley , and Atk Weight +1 - [Before Use] At 3+ Charge , this Skill does not gain the [Indiscriminate] effect [On Use] At 10+ Charge Count, consume all Charge Count to gain the following effects: - Coin Power +2 - Deal +12% damage for every 1 excess Charge Count consumed past 10 (max 60%) 1 . [On Hit] Inflict +3 Sinking Count [On Hit] Raise Stagger Threshold by 10% of damage dealt - At 3+ Charge , raise Stagger Threshold by 20% of damage dealt instead 2 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 10% of damage dealt 3 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 10% of damage dealt 4 . [On Hit] Inflict 1 Sinking [On Hit] Raise Stagger Threshold by 5% of damage dealt",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=r-corp-4th-pack-reindeer-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Energy Condensation - 'Haha! Everybody's Sparkling and Glittering!'",
+      "text": "Envy Energy Condensation - 'Haha! Everybody's Sparkling and Glittering!' Guard Base Power 10 Coin × 1 + 5 Max 15 Charge (Boost) [On Use] At 5+ Charge Count, Base Power +2 [On Use] Gain +3 Charge Count (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Jolly Antlers",
+      "text": "Combat Jolly Antlers Gloom x 2 Owned , Own 2+ Gloom sin resources Envy x 2 Owned , Own 2+ Envy sin resources [ Self ] Charge Potency +1 [ Self ] Sinking Potency +5 Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter When using a Base Attack Skill that inflicts Sinking Potency, if the main target does not have Sinking , this unit gains 5 Sinking and doubles the amount of Sinking Potency the Skill applies (once per turn; in Focused Encounters, the Part) At less than 35% HP, Base Attack Skills gain Final Power +1"
+    },
+    {
+      "type": "support",
+      "name": "Carol of Dying Comrades",
+      "text": "Support Carol of Dying Comrades Gloom x 4 Owned , Own 4+ Gloom sin resources [ Ally ] DMG +10% 1 ally with the lowest SP: Skills that consume Charge or Unique Charge and have effects that inflict Sinking against enemies deal +10% damage (except E.G.O Skills)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-reindeer-rodion",
+    "retrieved_at_utc": "2026-11-17T20:31:25.394219+00:00",
+    "sha256": "e4afec6c53f81fe71d1cc64d29d9354ae23172dc9d820cf611b07c9d124559ba",
+    "html_file": "data/external/limbusdeck/html/r-corp-4th-pack-reindeer-rodion.html"
+  },
+  "collection_issues": []
+}

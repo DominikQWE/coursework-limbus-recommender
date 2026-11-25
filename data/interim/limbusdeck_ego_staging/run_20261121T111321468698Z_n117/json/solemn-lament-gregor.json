@@ -1,0 +1,81 @@
+{
+  "source_slug": "solemn-lament-gregor",
+  "index_metadata": {
+    "display_name": "Solemn Lament Gregor",
+    "sinner": "Gregor",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:06.851094+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Solemn Lament Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/solemn-lament-gregor",
+    "source_html_sha256": "860dc81d822623fd8b183e506555e2c7558f023317aa78382a7e6348e60e432e",
+    "awakening": {
+      "name": "Solemn Lament",
+      "description_raw": "Skills Solemn Lament Gloom Blunt Base Power 8 + Coin x + 2 = Max 14 When this Skill flips Coins, each Coin flips against a random enemy among its targets. - The first Coin always targets the main target - All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected When inflicting Butterfly using this Skill's effects: (Chance to flip Heads)% chance to inflict The Departed. If this unit did not inflict The Departed, inflict The Living instead. (calculates every Butterfly Stack independently) [Attack End] Heal (# of Coin 3 hits x 3) SP 1 . [On Hit] Inflict 1 random Butterfly 2 . [On Hit] Inflict 1 random Butterfly 3 . [On Hit] Inflict 1~2 random Butterfly [On Hit] Lose 2~6 SP [On Hit] At 0+ SP, Reuse this Coin (5 times max per Skill)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 2,
+        "coin_count": 3,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Solemn Lament",
+      "description_raw": "Corrosion Skill Corrosion Solemn Lament Gloom Blunt Base Power 32 + Coin x -8 = Max 24 [Indiscriminate] Targets randomly If target has less than 0 SP, deal more damage the further their SP value is from 0 (+1% damage for every missing SP, max 45%) For targets that are Non-SP Units, deal +1% damage for every 2 Sinking on target (max 45%) [On Kill] Heal 5 SP 1 . [On Hit] Inflict 5 Butterfly (The Living) [On Hit] Inflict 5 Butterfly (The Departed) [On Hit] Inflict +3 Sinking Count [On Hit] If target has 50%- HP, inflict Gloom Damage equal to \"All\" Butterfly values on target - \"All\" = the sum of both The Living and The Departed on target Sinking (Inflict)",
+      "numeric": {
+        "base_power": 32,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Lament",
+      "description_raw": "Turn End: if this unit has a negative effect, gain 1 Attack Power Up next turn When attacking targets that are either in Panic or in E.G.O Corrosion: deal +15% damage",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "sloth": 2,
+      "gloom": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Endured",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

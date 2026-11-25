@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-one-who-shall-grip-sinclair",
+  "identity_name": "The One Who Shall Grip Sinclair",
+  "meta_description": "The One Who Shall Grip Sinclair is a ★★★ Sinclair identity in Limbus Company (Bleed, Burn). See skills, passives, resistances, HP 256 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Coerced Judgement",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 8,
+      "coin_count": 2,
+      "coin_power": -2,
+      "shown_max": 4,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] Lose 7 SP 2 . [Tails Hit] Gain 1 Fanatic next turn [On Hit] Inflict 3 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=8,-2,2&alv=69&aid=the-one-who-shall-grip-sinclair~s1",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Amoral Enactment",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 16,
+      "coin_count": 4,
+      "coin_power": -4,
+      "shown_max": 0,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[On Use] Lose 10 SP If this unit is Fanatic , deal +10% damage 2 . [Tails Hit] Inflict 2 Burn [On Hit] Inflict 1 Burn 3 . [Tails Hit] Inflict 2 Burn [On Hit] Inflict 1 Burn 4 . [Tails Hit] Inflict +1 Burn Count [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=16,-4,4&alv=70&aid=the-one-who-shall-grip-sinclair~s2",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Self-destructive Purge",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 30,
+      "coin_count": 3,
+      "coin_power": -12,
+      "shown_max": -6,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] Lose 15 SP - If this unit is Fanatic , deal +15% damage - If target is a , deal +10% damage 2 . [On Hit] Raise Stagger Threshold by 50% of damage dealt 3 . [On Hit] If target has 5+ Bleed , inflict 7 Burn [On Kill] Gain 1 Blunt Power Up next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=30,-12,3&alv=70&aid=the-one-who-shall-grip-sinclair~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Enough…",
+      "text": "Pride Enough… Guard Base Power 17 Coin × 1 -7 Max 10 [Combat Start] Heal 5~10 SP"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Mad Flame",
+      "text": "Combat Mad Flame Wrath x 2 Owned , Own 2+ Wrath sin resources [ Self ] DMG +10% Heal 50% less SP from winning a clash or defeating an enemy. If 5 or more surviving units, including this unit, are 'N Corp. Fanatics', they deal +10% damage."
+    },
+    {
+      "type": "support",
+      "name": "Cornering",
+      "text": "Support Cornering Wrath x 6 Owned , Own 6+ Wrath sin resources [ Ally ] DMG +10% 1 ally with the least SP deals +10% Blunt damage. If said ally is below 0 SP, further boost their Blunt damage the lower their SP is. (Max 10%)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-one-who-shall-grip-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:36:16.005789+00:00",
+    "sha256": "5cff344a3c1cc9009a7e57ce50878dfba0aae121744de6b01002487c6a867668",
+    "html_file": "data/external/limbusdeck/html/the-one-who-shall-grip-sinclair.html"
+  },
+  "collection_issues": []
+}

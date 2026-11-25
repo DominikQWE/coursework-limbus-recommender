@@ -1,0 +1,81 @@
+{
+  "source_slug": "ya-śunyatā-tad-rupam-heathcliff",
+  "index_metadata": {
+    "display_name": "Ya Śūnyatā Tad Rūpam Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:16.700902+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Ya Śūnyatā Tad Rūpam Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/ya-śunyatā-tad-rupam-heathcliff",
+    "source_html_sha256": "d14431088ba1eb543d285532bef8907a3906ba9d9ad9cc911ca80dad4a2bda74",
+    "awakening": {
+      "name": "Ya Śūnyatā Tad Rūpam",
+      "description_raw": "Skills Ya Śūnyatā Tad Rūpam Lust Blunt Base Power 18 + Coin x + 8 = Max 26 [Before Attack] At 15+ SP, gain +2 Atk Weight 1 . [On Hit] Inflict 2 Attack Power Down next turn [Attack End] Heal 25 SP for 4 other allies with the least SP",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Ya Śūnyatā Tad Rūpam",
+      "description_raw": "Corrosion Skill Corrosion Ya Śūnyatā Tad Rūpam Lust Blunt Base Power 33 + Coin x -15 = Max 18 [Indiscriminate] Targets Randomly [Before Attack] At -15 or lower SP, gain +2 Atk Weight 1 . [On Hit] Inflict 3 Defense Level Down to 1 random other ally [On Hit] Gain 2 Defense Level Up next turn. [On Hit] Gain 1 Damage Up next turn. [Tails Hit] Heal 4 SP on self [Tails Hit] Inflict 1 Fragile",
+      "numeric": {
+        "base_power": 33,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Dhyāna",
+      "description_raw": "Raise Max HP by 15% of this Identity's base Max HP when recovering from Staggered state. Then, heal by 15% of current Max HP. If at less than 30% of current Max HP, heal by 25% instead. (3 times per encounter. At Encounter End, revert to base Max HP. Current HP value will be adjusted to reflect the HP percentage at the time of Encounter End.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 2,
+      "gloom": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Ineffective",
+      "sloth": "Endured",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

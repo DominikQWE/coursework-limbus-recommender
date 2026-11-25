@@ -1,0 +1,80 @@
+{
+  "source_slug": "cavernous-wailing-sinclair",
+  "index_metadata": {
+    "display_name": "Cavernous Wailing Sinclair",
+    "sinner": "Sinclair",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:33.527464+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Cavernous Wailing Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/cavernous-wailing-sinclair",
+    "source_html_sha256": "18554a2ea2591b6e40169acb96e1f6c8cd735fc92d9b43a38a4b51805e372b7c",
+    "awakening": {
+      "name": "Cavernous Wailing",
+      "description_raw": "Skills Cavernous Wailing Gloom Blunt Base Power 16 + Coin x + 8 = Max 24 [Before Attack] Gain (highest Reson. - 2) Atk Weight (max 2) 1 . [Attack End] Apply 20% of this unit's max HP as Shield to self and (1 + (highest Reson. - 2)) allies with the least current HP, and apply 2 Blubberbubble as well (max # of other allies that gain Blubberbubble : 3) - If the affected unit already has Blubberbubble , change the Blubberbubble value to 2 - At 4+ highest Gloom A-Reson., this Skill's above effects change to 'apply 3 Blubberbubble ' and 'change the Blubberbubble value to 3' instead.",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Cavernous Wailing",
+      "description_raw": "Corrosion Skill Corrosion Cavernous Wailing Gloom Pierce Base Power 24 + Coin x -8 = Max 16 [Indiscriminate] Targets Randomly [Before Attack] Gain (highest Reson. - 2) Atk Weight (max 2) [Before Attack] Gain +10 Aggro to this Skill Slot next turn 1 . [On Hit] Inflict 2 Sinking and +3 Sinking Count [Attack End] Gain (20 + 5(highest Reson.))% of this unit's max HP as Shield to self and gain 2 Blubberbubble . (max 40%) - If this unit already has Blubberbubble , change the Blubberbubble value to 2 - At 4+ highest Gloom A-Reson., this Skill's above effects change to 'apply 3 Blubberbubble ' and 'change the Blubberbubble value to 3' instead. - At 4+ Gloom Reson., gain additional Shield equal to 10% of this unit's max HP Sinking (Inflict)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Tear Film",
+      "description_raw": "Turn Start: If this unit has Shield, gain 1 Protection If this unit is under Blubberbubble 's effect, gain 1 additional Protection",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "sloth": 2,
+      "gloom": 3
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Endured",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

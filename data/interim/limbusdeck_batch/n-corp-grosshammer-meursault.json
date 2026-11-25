@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/n-corp-grosshammer-meursault",
+  "identity_name": "N Corp. Großhammer Meursault",
+  "meta_description": "N Corp. Großhammer Meursault is a ★★★ Meursault identity in Limbus Company (Bleed). See skills, passives, resistances, HP 321 and speed 3–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Drive",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 1,
+      "shown_max": 7,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,1,2&alv=65&aid=n-corp-grosshammer-meursault~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "You Are Cleansed of Sin",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +6 Aggro to this Skill Slot next turn 1 . [On Hit] Inflict 3 Nails 2 . [On Hit] Inflict 3 Bind next turn [On Hit] If target has 5+ Nails, inflict 2 Bind and 2 Attack Power Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=6,3,2&alv=65&aid=n-corp-grosshammer-meursault~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Annihilate Heretics",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +6 Aggro to this Skill Slot next turn 1 . [On Hit] Inflict 2 Nails next turn 2 . [On Hit] Heal 50% of damage dealt HP Heal +3% for each of target's Nails",
+      "clash_calculator_href": "/en/clash-calculator?a=8,3,2&alv=65&aid=n-corp-grosshammer-meursault~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Foolishness…!",
+      "text": "Wrath Foolishness…! Counter Base Power 15 Coin × 1 -5 Max 10 [Combat Start] Gain 1 Protection At less than 50% HP, Final Power +2"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Obsessive Hammer",
+      "text": "Combat Obsessive Hammer Wrath x 4 Res , 4-skill Wrath Resonance When below 50% HP, remove 1 negative status effect and gain 1 Fanatic, 1 Attack Power Up , and 3 Protection at the start of the combat phase."
+    },
+    {
+      "type": "support",
+      "name": "Highest Honor",
+      "text": "Support Highest Honor Wrath x 3 Res , 3-skill Wrath Resonance Apply 1 Attack Power Up and 1 Protection to the ally with the least HP below 50%. If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/n-corp-grosshammer-meursault",
+    "retrieved_at_utc": "2026-11-17T20:30:53.214592+00:00",
+    "sha256": "d704fad03a36aad6727d6d6486d1bdee7b404a774c3eb95b1d0205a5f1079579",
+    "html_file": "data/external/limbusdeck/html/n-corp-grosshammer-meursault.html"
+  },
+  "collection_issues": []
+}

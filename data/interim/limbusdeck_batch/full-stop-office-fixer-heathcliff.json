@@ -1,0 +1,105 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/full-stop-office-fixer-heathcliff",
+  "identity_name": "Full-Stop Office Fixer Heathcliff",
+  "meta_description": "Full-Stop Office Fixer Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Poise). See skills, passives, resistances, HP 220 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Return Fire",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +2 Poise Count [On Use] Gain 2 Haste next turn (once per turn) 1 . Spend 1 Ammo [On Hit] Gain +1 Poise Count 2 . Spend 1 Ammo 3 . Spend 1 Ammo",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=66&aid=full-stop-office-fixer-heathcliff~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Headshot",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 10,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's, deal +10% damage for every 1 Speed difference (max 50%) [On Use] Gain 3 Poise and +2 Poise Count [On Use] Gain 2 Haste next turn (once per turn) 1 . Spend 1 Ammo +50% Damage on Critical Hit [On Hit] Inflict 1 Pierce Fragility (2 times per turn) [On Crit] Inflict 1 Pierce Fragility next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=10,12,1&alv=67&aid=full-stop-office-fixer-heathcliff~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Goin' for the Bullseye",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 12,
+      "coin_count": 1,
+      "coin_power": 14,
+      "shown_max": 26,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Before Use] If this unit has Ammo - Atelier Logic , activate 'AL-HV Pulverisation Round' instead If this unit's Speed is faster than the target's, deal +10% damage for every 1 Speed difference (max 50%) [On Use] Gain 5 Poise [On Use] Consume all Concentration-Sniper- on self, gain (value consumed x 2) Poise Potency, and deal +(value consumed x 12.5)% damage [Attack End] Gain +2 Poise Count 1 . Spend 1 Ammo +80% Damage on Critical Hit +(target's Pierce Res. x 50)% Damage on Critical Hit [On Crit] At more than 30 Poise Potency, consume up to 10 of Poise Potency over 30 to deal +( Poise Potency consumed x 10)% damage",
+      "clash_calculator_href": "/en/clash-calculator?a=12,14,1&alv=69&aid=full-stop-office-fixer-heathcliff~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Combat Poise",
+      "text": "Pride Combat Poise Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) Turn Start: At 0 Ammo , this Skill activates as 'Taking Cover' instead [On Use] If Full-Stop Office Rep. Hong Lu is on the field, request Melee Support from that unit (once per turn) [On Evade] Gain 3 Poise (3 times per turn) [Turn End] Gain 1 Concentration-Sniper- next turn (once per turn)"
+    },
+    {
+      "name": "Taking Cover",
+      "text": "Pride Taking Cover Guard Base Power 2 Coin × 1 + 8 Max 10 Clashable Guard [On Use] If Full-Stop Office Rep. Hong Lu is on the field, request Melee Support from that unit (once per turn) [Clash Win] Inflict 1 Pierce Resist Down (once per turn) [Turn End] Gain 1 Concentration-Sniper- next turn (once per turn) 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Snipe",
+      "text": "Combat Snipe Encounter Start: gain 3 Pierce Power Up When this unit enters the Encounter, gain 1 Ammo - Atelier Logic (once per Encounter) Turn End: If this unit does not have any remaining Ammo of any kind, activate Overwatch Assignment (once per Encounter) If this unit is Substituted in, or is rejoining battle after Overwatch Assignment , gain max Concentration-Sniper-, 3 Pierce Power Up , and Reload (except Ammo - Atelier Logic ; once per Encounter)"
+    },
+    {
+      "type": "combat",
+      "name": "Precision Aim",
+      "text": "Combat Precision Aim Pride x 2 Res , 2-skill Pride Resonance [ Ally ] Poise Potency +10 [ Ally ] Haste Turn End: Gain 1 Haste next turn for every 10 Poise on self (max 2) Combat Start: If this unit is not set to use any Attack Skills (including E.G.O Skills), apply 3 Poise to 1 ally that has the least Poise Potency Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, excluding Target Spotted ), gain 10 Poise and 1 Pierce Power Up next turn"
+    },
+    {
+      "type": "support",
+      "name": "Spotter",
+      "text": "Support Spotter Pride x 5 Owned , Own 5+ Pride sin resources [ Ally ] Poise Count +2 [ Ally ] Poise Count +4 1 ally that has the least Ammo gains +2 Poise Count when using a Skill that consumes Ammo . - If the said ally is a Full-Stop Office Identity, or if they have less than 5 Poise Count, gain +4 Poise Count instead (once per turn; does not apply to units without Ammo )"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/full-stop-office-fixer-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:52:11.064792+00:00",
+    "sha256": "244ad48451f8e80643ed67777baaf4cd9498637838e9b6c2849ee11cd58354a8",
+    "html_file": "data/external/limbusdeck/html/full-stop-office-fixer-heathcliff.html"
+  },
+  "collection_issues": []
+}

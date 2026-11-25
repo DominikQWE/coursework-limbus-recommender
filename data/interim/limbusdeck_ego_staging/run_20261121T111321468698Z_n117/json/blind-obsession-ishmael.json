@@ -1,0 +1,81 @@
+{
+  "source_slug": "blind-obsession-ishmael",
+  "index_metadata": {
+    "display_name": "Blind Obsession Ishmael",
+    "sinner": "Ishmael",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:28.620414+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Blind Obsession Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/blind-obsession-ishmael",
+    "source_html_sha256": "6c7416a91e480b86ed0480053a25cb6478ca26c2339518f6f7d15b68d9ba7a5e",
+    "awakening": {
+      "name": "Blind Obsession",
+      "description_raw": "Skills Blind Obsession Pride Pierce Base Power 20 + Coin x + 15 = Max 35 [Attack End] Heal 25 SP for 4 allies with the least SP 1 . [On Hit] Gain +6 Charge Count [On Hit] Give +2 Poise Count to 1 random ally [Attack End] Apply 2 Pierce Power Up and 2 Damage Up to 4 allies with the highest SP Charge (Boost)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 35,
+        "max_power_calculated": 35,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Blind Obsession",
+      "description_raw": "Corrosion Skill Corrosion Blind Obsession Pride Pierce Base Power 35 + Coin x -10 = Max 25 [Indiscriminate] Targets randomly 1 . [On Hit] Heal 3% of Max HP on self [On Hit] Gain 1 Poise and +1 Poise Count [On Hit] Inflict 3 Pride Fragility this turn and next turn [Attack End] Apply 2 Damage Up this turn and next turn to 4 allies with the least SP Poise (Boost)",
+      "numeric": {
+        "base_power": 35,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 25,
+        "max_power_calculated": 25,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Temeritous Voyage",
+      "description_raw": "At the end of the turn, inflict 5 Sinking to 1 other ally with the lowest HP; Apply 1 Haste and 3 Offense Level Up next turn",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "gloom": 3,
+      "pride": 3,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 35,
+      "second_value": 70,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Endured",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

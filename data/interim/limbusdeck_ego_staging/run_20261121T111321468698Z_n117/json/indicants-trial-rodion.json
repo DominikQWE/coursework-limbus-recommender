@@ -1,0 +1,79 @@
+{
+  "source_slug": "indicants-trial-rodion",
+  "index_metadata": {
+    "display_name": "Indicant's Trial Rodion",
+    "sinner": "Rodion",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:51.817769+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Indicant's Trial Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/indicants-trial-rodion",
+    "source_html_sha256": "de5816a3c3e3703cfcd50cebb44694e2b6ea12c369c0857f6e164510bbf14cb4",
+    "awakening": {
+      "name": "Indicant's Trial",
+      "description_raw": "Skills Indicant's Trial Wrath Pierce Base Power 8 + Coin x + 8 = Max 24 [Before Attack] Gain (highest Reson. / 2) Atk Weight (max 3; rounded down) [Attack End] Heal (1 + highest Reson.) allies with the least HP percentage for 20% of their max HP (max 3 allies) [Attack End] For 3 turns, lose 10 SP at Turn End 1 . [On Hit] Inflict 8 Burn [On Hit] If this hits the main target, inflict (1 + (Wrath Reson. / 3)) Searing Birdcage next turn on main target (max 3; rounded down) Burn (Inflict)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 8,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Indicant's Trial",
+      "description_raw": "Corrosion Skill Corrosion Indicant's Trial Wrath Pierce Base Power 8 + Coin x + 8 = Max 24 [Indiscriminate] Targets Randomly [Before Attack] Gain (highest Reson. / 2) Atk Weight (max 3; rounded down) 1 . Unbreakable Coin [On Hit without Cracking] Inflict 10 Burn [On Hit without Cracking] Inflict +1 Burn Count [On Hit without Cracking] If this hits the main target, inflict (1 + Wrath Reson.) Searing Birdcage on main target (max 5) 2 . Unbreakable Coin Deal +2% damage on the main target for every Burn Potency on the main target (max 100%) [On Kill] Apply 1 Wrath Power Up and 1 Wrath DMG Up to (1 + highest Reson.) allies with the least HP percentages (max 6 allies; once per Skill) Burn (Inflict) Burn (Inflict)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 8,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Blazing Amusement",
+      "description_raw": "When a target with 10+ Burn Count is defeated, inflict the Burn Count on target between all enemies and heal 8 SP on self (in Focused Encounters, between all Parts; 3 max per target, 2 times per turn) - At max SP, heal 5 SP for 1 ally with the least SP instead",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 7,
+      "pride": 3
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Endured",
+      "gloom": "Fatal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

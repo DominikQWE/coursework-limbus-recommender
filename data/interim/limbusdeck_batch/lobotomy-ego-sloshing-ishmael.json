@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-sloshing-ishmael",
+  "identity_name": "Lobotomy E.G.O::Sloshing Ishmael",
+  "meta_description": "Lobotomy E.G.O::Sloshing Ishmael is a ★★ Ishmael identity in Limbus Company (Rupture, Tremor). See skills, passives, resistances, HP 292 and speed 2–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "It's Heavy...!",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +4 Aggro to this Skill Slot next turn [Clash Lose] Inflict 2 Tremor and 2 Rupture 1 . [Heads Hit] Inflict 1 Tremor [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,1&alv=64&aid=lobotomy-ego-sloshing-ishmael~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "It's Churning...!",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +4 Aggro to this Skill Slot next turn [Clash Lose] Inflict 3 Tremor and 3 Rupture 1 . [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict 2 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?alv=64&aid=lobotomy-ego-sloshing-ishmael~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Corrosive Splash",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 16,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Rupture (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain +4 Aggro to this Skill Slot next turn [Clash Lose] Inflict 5 Tremor and 5 Rupture 1 . [On Hit] Trigger Tremor Burst After triggering Tremor Burst , reduce Tremor Count by 4. Inflict 5 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=6,16,1&alv=64&aid=lobotomy-ego-sloshing-ishmael~s3",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gloom Guard Guard Base Power 15 Coin × 1 + 5 Max 20 [On Use] Gain +4 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Filling Fluid",
+      "text": "Combat Filling Fluid Gloom x 3 Owned , Own 3+ Gloom sin resources If this unit fails to deal HP damage using attack skills in a turn, gain a Shield equal to 10% of Max HP next turn. (Max 30)"
+    },
+    {
+      "type": "support",
+      "name": "Corrosive Slime",
+      "text": "Support Corrosive Slime Gloom x 4 Owned , Own 4+ Gloom sin resources [ Enemy ] Rupture Potency +2 When 1 ally with the fastest Speed triggers Tremor Burst , they inflict 2 Rupture ."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-sloshing-ishmael",
+    "retrieved_at_utc": "2026-11-17T20:30:09.883318+00:00",
+    "sha256": "dce741b9b122d0718d2658b2f6539ef74fe1a87295d99b4e7d58e3e30ff152cd",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-sloshing-ishmael.html"
+  },
+  "collection_issues": []
+}

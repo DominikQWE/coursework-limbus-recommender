@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/edgar-family-chief-butler-ryoshu",
+  "identity_name": "Edgar Family Chief Butler Ryōshū",
+  "meta_description": "Edgar Family Chief Butler Ryoshu (Edgar Family Chief Butler Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Poise). See skills, passives, resistances, HP 226 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Receiving Arts 1: The Hunt",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's, gain Clash Power +1 for every 2 Speed difference (max 3) [On Use] Gain +2 Poise Count 1 . [On Hit] Gain +2 Poise Count 2 . [On Hit] Inflict 2 B.M.",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=edgar-family-chief-butler-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Receiving Arts 7: Capture",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the main target's, gain Clash Power +1 for every 2 Speed difference (max 3) [Combat Start] Consume 6 Poise Count on self to gain +2 Atk Weight for this Skill 1 . [On Hit] Gain 3 Poise [On Crit] Inflict 1 B.M. 2 . [On Hit] Inflict 2 B.M.",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=edgar-family-chief-butler-ryoshu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Receiving Arts 2: S.Y.N.C.",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 7,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If target has B.M. , Clash Power +1 If this unit's Speed is faster than the target's, gain Coin Power +1 for every 2 Speed difference (max 2) [On Use] Gain +7 Poise Count 1 . [On Hit] Gain 5 Poise [On Hit] Inflict 1 Bind next turn [On Hit] Raise Stagger Threshold by 30% of damage dealt [On Crit] Inflict 1 B.M. 2 . [On Hit] If target is Staggered, deal +40% Damage on Critical Hit [On Hit] Inflict 2 B.M. [On Kill] Reuse Skill once on a random target that has B.M. (Does not activate on Reuse. Does not activate when there are no remaining targets that have B.M.",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,2&alv=70&aid=edgar-family-chief-butler-ryoshu~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Mediocre",
+      "text": "Lust Mediocre Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [On Evade] Heal 3 SP (5 times per turn) [On Evade] Gain +1 Poise Count (5 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Clearing Household Chores",
+      "text": "Combat Clearing Household Chores Pride x 3 Owned , Own 3+ Pride sin resources [ Self ] DMG +10% [ Self ] Poise Count +1 [ Self ] Haste On Hit against targets that have B.M. , gain +1 Poise Count, and gain 1 Haste next turn (3 times per turn) On Crit against targets that have B.M. , eliminate B.M. on target; then, if this unit's Speed is faster than the target's, deal +10% Damage on Critical Hit for every 1 Speed difference (max 60%)"
+    },
+    {
+      "type": "support",
+      "name": "Cleaning Command",
+      "text": "Support Cleaning Command Pride x 4 Owned , Own 4+ Pride sin resources [ Self ] Poise Count +1 [ Self ] Haste When the ally that was deployed last wins a Clash, gain +1 Poise Count (3 times per turn), and gain 1 Haste next turn (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/edgar-family-chief-butler-ryoshu",
+    "retrieved_at_utc": "2026-11-17T19:50:31.760701+00:00",
+    "sha256": "c02ba6fc158a0170f34d7bb7a159b859988a59c690976d49781a836e2f364ad1",
+    "html_file": "data/external/limbusdeck/html/edgar-family-chief-butler-ryoshu.html"
+  },
+  "collection_issues": []
+}

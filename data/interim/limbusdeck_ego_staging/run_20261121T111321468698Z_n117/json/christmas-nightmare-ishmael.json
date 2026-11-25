@@ -1,0 +1,80 @@
+{
+  "source_slug": "christmas-nightmare-ishmael",
+  "index_metadata": {
+    "display_name": "Christmas Nightmare Ishmael",
+    "sinner": "Ishmael",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:35.177006+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Christmas Nightmare Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/christmas-nightmare-ishmael",
+    "source_html_sha256": "4586d3549c982387d26d09cebc66a98723011b44d36ae608b687f23d1c9025f1",
+    "awakening": {
+      "name": "Christmas Nightmare",
+      "description_raw": "Skills Christmas Nightmare Sloth Blunt Base Power 12 + Coin x + 5 = Max 22 If target has less than 0 SP, deal +1% damage for every SP value below 0 (max 45%) [Before Attack] Gain (highest Reson. + 5) Tremor Count (max 10) [Attack End] If there are any targets in Staggered, Low Morale, or Panic states, heal 10 SP 1 . [On Hit] Inflict +5 Tremor Count [On Hit] If target isn't in Staggered, Low Morale, or Panic states, inflict 5 Sinking [On Hit] If target isn't in Staggered, Low Morale, or Panic states, trigger Tremor Burst twice; then, reduce the target's Tremor Count by 2 2 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Christmas Nightmare",
+      "description_raw": "Corrosion Skill Corrosion Christmas Nightmare Sloth Blunt Base Power 18 + Coin x -5 = Max 3 [Indiscriminate] Targets randomly If the main target is in Staggered, Low Morale, or Panic states, Base Power +2 [Before Attack] Gain (highest Reson. + 5) Tremor Count (max 10) [Before Attack] Heal 10 HP [Attack End] Heal 5 SP for every enemy that is in Staggered, Low Morale, or Panic states 1 . [On Hit] Inflict +5 Tremor Count [On Hit] If target isn't in Staggered, Low Morale, or Panic states, inflict 5 Sinking and +2 Sinking Count 2 . [On Hit] If target isn't in Staggered, Low Morale, or Panic states, trigger Tremor Burst ; then, reduce the target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . [On Hit] If target isn't in Staggered, Low Morale, or Panic states, trigger Tremor Burst ; then, reduce the target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": -5,
+        "coin_count": 3,
+        "max_power_displayed": 3,
+        "max_power_calculated": 3,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "A Gaze in the Shadows",
+      "description_raw": "Allies gain +1 more Tremor Count from Skills or Coin effects (2 times per turn) - If the ally's target is in Staggered, Low Morale, or Panic states, gain +2 more instead - Effect does not stack with E.G.O Gifts of an identical effect.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 4,
+      "gluttony": 1,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

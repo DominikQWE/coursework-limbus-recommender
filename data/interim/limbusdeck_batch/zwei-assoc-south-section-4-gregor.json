@@ -1,0 +1,90 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-4-gregor",
+  "identity_name": "Zwei Assoc. South Section 4 Gregor",
+  "meta_description": "Zwei Assoc. South Section 4 Gregor is a ★★★ Gregor identity in Limbus Company. See skills, passives, resistances, HP 285 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Standoff",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=65&aid=zwei-assoc-south-section-4-gregor~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Flexible Suppression",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=65&aid=zwei-assoc-south-section-4-gregor~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Guardian",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=65&aid=zwei-assoc-south-section-4-gregor~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "The Best Defense",
+      "text": "Sloth The Best Defense Guard Base Power 15 Coin × 1 + 5 Max 20 [Combat Start] Gain Shield by (2 * Defense Level Up on self) [On Use] Gain +5 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Combat Shield",
+      "text": "Combat Combat Shield Sloth x 5 Owned , Own 5+ Sloth sin resources [ Self ] Defense +2 If targeted by 2 or more attacks at the start of the combat phase, gain 2 Defense Level Up . If at 50% or less HP at the start of the combat phase, gain 3 Defense Level Up ."
+    },
+    {
+      "type": "support",
+      "name": "Your Shield",
+      "text": "Support Your Shield Sloth x 5 Owned , Own 5+ Sloth sin resources [ Ally ] Defense +3 If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defense Level Up"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-4-gregor",
+    "retrieved_at_utc": "2026-11-17T20:39:35.774213+00:00",
+    "sha256": "c8ade9ac45ec379590160250ab6c1b8fe5742351c11c210079e72e5d182ef0c6",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-south-section-4-gregor.html"
+  },
+  "collection_issues": []
+}

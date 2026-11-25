@@ -2,6 +2,75 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## MVP 0.8.2 — coursework draft updated (recommender pipeline 0.7.3–0.7.5)
+
+- **`docs/coursework_full_draft.md`:** вступ (комбінаторна рекомендація, аналогії доменів), розділ 3 (E.G.O, optimizer, beam search), розділ 4 (proxy metrics, таблиця evaluation), розділ 5 (`run_full_demo.py`), висновки (повний цикл).
+- Таблиці: фінальні майлстоуни, evaluation by profile, demo output files.
+- Placeholders: Рис. 3.3 (combinatorial optimizer), Рис. 4.1 (proxy evaluation).
+- **`coursework_source_map.md`**, **`coursework_report_checklist.md`**, **`coursework_word_export_notes.md`** оновлено.
+
+## MVP 0.7.5 — demo readiness package
+
+- **`scripts/run_full_demo.py`:** повний прогон `demo_recommend_build` → `demo_optimize_build` → `evaluate_recommendations`; SHA256 перевірка seed; **`final_demo_summary.csv`**, **`final_demo_profile_results.csv`**.
+- **`docs/demo_scenario.md`**, **`docs/demo_commands.md`**, **`docs/demo_explanation_for_supervisor.md`** — сценарій захисту українською.
+- Без змін scoring logic і seed; лише demo packaging.
+
+## MVP 0.7.4 — recommendation evaluation metrics
+
+- **`src/recommender/evaluation.py`:** proxy metrics (core/secondary/unique/sin/ego coverage, diversity, identity quality, quality risk, passive uncertainty, explainability); `overall_proxy_score` 0–100; `evaluate_team_recommendation`, `evaluate_profile_results`.
+- **`scripts/evaluate_recommendations.py`:** CLI with `--regenerate`, `--profile`; reads optimization CSVs.
+- Outputs: **`recommendation_evaluation_summary.csv`**, **`recommendation_evaluation_profile_details.csv`**.
+- Not supervised accuracy — suitable for explainable recommender without labeled target teams; **no** seed patching.
+
+## MVP 0.7.3 — combinatorial build optimizer
+
+- **`src/recommender/combinatorial_optimizer.py`:** `optimize_build`, `score_team_combination`, beam/greedy search over candidate pool; team score components (identity sum, tag coverage, unique mechanics, sin proxy, optional E.G.O, diversity, quality/passive penalties); Ukrainian `explanation_uk`.
+- **`scripts/demo_optimize_build.py`:** CLI `--profile`, `--team-size`, `--candidate-pool-size`, `--include-ego`, `--top-teams`, `--strategy`, `--all-profiles`.
+- Outputs: **`build_optimization_demo_results.csv`**, **`build_optimization_team_details.csv`**.
+- Heuristic optimizer for nonlinear combination problems without ground-truth team scores; **no** seed patching.
+
+## MVP 0.7.2 — E.G.O integration in quality-aware recommender
+
+- **`src/recommender/ego_recommender.py`:** завантаження E.G.O (verified ∪ auto), `parse_sin_resource_cost`, `score_ego_for_profile`, `recommend_ego_for_identity`, `recommend_ego_for_team`, `estimate_team_sin_generation` (проксі за `skill_*_sin`).
+- **`quality_aware_recommender.py`:** параметр **`include_ego`** у `recommend_team`; поля `ego_recommendations`, `team_sin_generation`, `ego_resource_coverage`, `ego_synergy_summary`.
+- **`build_profiles.py`:** оновлені евристичні **`useful_sins`** за профілями.
+- **`demo_recommend_build.py`:** `--include-ego`, `--ego-top-n`, `--ego-only`; **`ego_recommendation_demo_results.csv`**.
+- Документація: **`docs/recommender_mvp_0_7.md`**, **`docs/ego_data_layer.md`**, **`docs/project_status.md`**, **`docs/data_pipeline.md`**.
+- **`identities_seed.csv`**, **`ego_seed.csv`**, **`ego_seed_auto.csv` не змінюються**; merge E.G.O **не** виконується.
+
+---
+
+## MVP 0.7.1 — E.G.O dataset import POC
+
+- **`scripts/import_ego_from_web.py`:** імпорт E.G.O з wiki.gg (fallback Fandom); режими **`--mode test`** (5 curated), **`--mode discover`** (Category:E.G.O → **`ego_import_discovered_sources.csv`**, без перезапису auto seed), **`--mode bulk-lite`** (до N кандидатів).
+- Схема **`ego_seed_template.csv`** розширена до **24 колонок** (awakening/corrosion/passive, tag buckets, `ego_slot`, …); **`ego_seed.csv`** — лише заголовок (verified шар порожній); **`ego_seed_auto.csv`** — auto-рядки з **`is_verified=False`**, **`importer_parser_version: 0.7.1_ego_poc`**.
+- Діагностика: **`ego_import_sources.csv`**, **`ego_import_discovered_sources.csv`** (~112 listing у discover).
+- Теги: **`audit_identity_effects.collect_expected_tags_from_text`** + таксономія; Love/Hate **не** зводиться до charge.
+- **`docs/ego_data_layer.md`** (українською); оновлено **`docs/data_pipeline.md`**, **`docs/project_status.md`**.
+- **`identities_seed.csv` / `identities_seed_auto.csv` не змінюються**; merge auto → **`ego_seed.csv` не виконується**; recommender / API / frontend **не** змінювались.
+
+---
+
+## MVP 0.8.2 — Word-ready coursework draft export
+
+- **`scripts/export_coursework_docx.py`:** читає **`docs/coursework_full_draft.md`**, генерує **`reports/coursework_limbus_recommender_draft.docx`** (A4, Times New Roman 14, інтервал 1,5, поля 25/15/20/20 мм, відступ 1,25 см, вирівнювання по ширині); титульна сторінка ЧНУ; розриви сторінок перед основними розділами; таблиці Markdown → Word; placeholder-и рисунків; код — Courier New 10 pt.
+- **`docs/coursework_docx_generation_report.md`:** статистика генерації, placeholder-и, застосоване форматування.
+- Залежність експорту: **`python-docx`** (`pip install python-docx`).
+- **`identities_seed.csv`**, recommender, API, frontend, interim CSV **не змінювались**.
+
+---
+
+## MVP 0.8.1 — coursework full draft preparation
+
+- **`docs/coursework_full_draft.md`:** повна українська чернетка пояснювальної записки (розділи 1–6, висновки, джерела, додатки) за методологією ML lifecycle; таблиці з фактичними метриками; placeholder-и рисунків 1.1–6.1; акцент на **гібридному quality-aware recommender** (не нейромережа).
+- **`docs/coursework_source_map.md`:** карта джерел по розділах (файли, CSV, рисунки/таблиці, статус редагування).
+- **`docs/coursework_report_checklist.md`:** чекліст структури, форматування, повноти, демо та передачі керівнику.
+- **`docs/coursework_terminology.md`:** глосарій доменних термінів українською.
+- Оновлено **`docs/project_status.md`**, **`CHANGELOG.md`**.
+- **`identities_seed.csv` не змінюється**; **`identities_seed_auto.csv` не змінюється**; recommender / API / frontend / demo dataset **не** змінювались; згенеровані CSV **не** перезаписувались.
+
+---
+
 ## MVP 0.7.0 — quality-aware recommendation engine
 
 - **`src/recommender/build_profiles.py`:** профілі збірок (bleed, rupture, tremor, sinking, burn, poise, charge) з core/secondary/passive/unique tags; Love/Hate **не** зводиться до charge.

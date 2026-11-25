@@ -1,18 +1,32 @@
 from __future__ import annotations
 
+import importlib.util
 from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import HTMLResponse
 
+from api.team_builder import router as team_builder_router
 from src.data_loader import load_identities
 from src.feature_engineering import STATUS_TYPES
-from src.recommender import recommend_top_teams
+
+
+def _load_legacy_recommender_module():
+    project_root = Path(__file__).resolve().parent.parent
+    module_path = project_root / "src" / "recommender.py"
+    spec = importlib.util.spec_from_file_location("legacy_recommender_module", module_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load legacy recommender module: {module_path}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 app = FastAPI(title="Limbus Recommender MVP")
+app.include_router(team_builder_router)
 SCORE_FIELDS = {"final_score", "syn", "aff", "clh", "sta", "spd"}
+LEGACY_RECOMMENDER = _load_legacy_recommender_module()
 
 
 def _to_python_scalar(value):
@@ -382,7 +396,7 @@ def recommend(
         )
 
     df = load_identities(str(dataset_path))
-    recs_df = recommend_top_teams(
+    recs_df = LEGACY_RECOMMENDER.recommend_top_teams(
         df,
         n_teams=1000,
         top_k=top_k,
@@ -399,3 +413,150 @@ def recommend(
         "dataset_rows": int(len(df)),
         "recommendations": recommendations,
     }
+
+
+
+@app.get("/optimize")
+def optimize_team(
+    profile_id: str = Query("bleed"),
+    team_size: int = Query(7, ge=1, le=7),
+    top_teams: int = Query(1, ge=1, le=5),
+    include_ego: bool = Query(False),
+    fixed_identity_ids: list[str] | None = Query(None),
+) -> dict:
+    """Build optimized teams with optional fixed identities."""
+
+    from src.recommender.combinatorial_optimizer import (
+        optimize_build,
+    )
+
+    fixed_ids = fixed_identity_ids or []
+
+    try:
+        teams = optimize_build(
+            profile_id=profile_id,
+            team_size=team_size,
+            top_teams=top_teams,
+            include_ego=include_ego,
+            fixed_identity_ids=fixed_ids,
+        )
+    except (ValueError, KeyError) as error:
+        raise HTTPException(
+            status_code=400,
+            detail=str(error),
+        ) from error
+
+    recommendations = []
+
+    for team in teams:
+        members = [
+            {
+                "sinner": member.sinner,
+                "identity": member.display_name,
+            }
+            for member in team.member_details
+        ]
+
+        recommendations.append(
+            {
+                "rank": team.team_rank,
+                "score": team.team_score,
+                "members": members,
+                "explanation": team.explanation_uk,
+                "score_components": team.score_components,
+            }
+        )
+
+    return {
+        "profile_id": profile_id,
+        "team_size": team_size,
+        "fixed_identity_ids": fixed_ids,
+        "teams_found": len(recommendations),
+        "recommendations": recommendations,
+    }
+
+@app.get("/identities")
+def list_identities(
+    sinner: Optional[str] = Query(None),
+    search: Optional[str] = Query(None),
+    include_event_only: bool = Query(False),
+) -> dict:
+    """Return available identities for the team builder."""
+
+    from src.recommender.quality_aware_recommender import (
+        QualityAwareRecommender,
+    )
+
+   
+    from src.recommender.playability_filter import (
+        load_playability_audit,
+        get_event_only_ids,
+        validate_playability_coverage,
+    )
+
+    engine = QualityAwareRecommender()
+    df = engine.identities.copy()
+
+    audit = load_playability_audit()
+    validate_playability_coverage(df, audit)
+
+    event_only_ids = get_event_only_ids(audit)
+
+    if not include_event_only:
+        df = df[
+            ~df["id_code"].astype(str).isin(event_only_ids)
+        ].copy()
+
+    if sinner:
+        df = df[
+            df["sinner"].str.casefold() == sinner.casefold()
+        ]
+
+    if search:
+        df = df[
+            df["display_name"].str.contains(
+                search,
+                case=False,
+                regex=False,
+                na=False,
+            )
+        ]
+
+    df = df.sort_values(
+        by=["sinner", "display_name"]
+    )
+
+    identities = []
+
+    for _, row in df.iterrows():
+        verified_value = row.get("is_verified", False)
+
+        identities.append(
+            {
+                "id_code": str(row["id_code"]),
+                "display_name": str(row["display_name"]),
+                "sinner": str(row["sinner"]),
+                "archetype": str(row.get("archetype", "")),
+                "is_verified": str(verified_value).strip().lower()
+                in ("true", "1", "yes"),
+            }
+        )
+
+    return {
+        "total": len(identities),
+        "identities": identities,
+    }
+
+@app.get("/builder", response_class=HTMLResponse)
+def team_builder_page() -> HTMLResponse:
+    project_root = Path(__file__).resolve().parent.parent
+    html_path = project_root / "web" / "builder.html"
+
+    if not html_path.is_file():
+        raise HTTPException(
+            status_code=404,
+            detail="Builder HTML file not found",
+        )
+
+    html = html_path.read_text(encoding="utf-8")
+    return HTMLResponse(content=html)

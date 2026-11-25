@@ -1,0 +1,115 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-manager-of-la-manchaland-don-quixote",
+  "identity_name": "The Manager of La Manchaland Don Quixote",
+  "meta_description": "The Manager of La Manchaland Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Bleed). See skills, passives, resistances, HP 204 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Enough is Enough",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 30% of the HP damage dealt (max 10) [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 5 Bloodfeast this unit consumed - If this unit failed to consume Bloodfeast , gain 5 Bleed [On Use] Coin Power +1 for every 6 Bleed on target (max 2) 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=68&aid=the-manager-of-la-manchaland-don-quixote~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Let All Blossom Free",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 30% of the HP damage dealt (max 10) [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 10 Bloodfeast this unit consumed - If this unit failed to consume Bloodfeast , gain 5 Bleed [On Use] Coin Power +1 for every 6 Bleed on target (max 2) [Before Attack] Atk Weight +1 for every 10 Hardblood (Ally) on self (max 2) 1 . [On Hit] Inflict 2 Bleed 2 . Deal +2.5% damage for every Bleed on target (max 25%) Deal +15% damage for every 100 Bloodfeast Consumed by self (max 75%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=the-manager-of-la-manchaland-don-quixote~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I Shall Impale",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 50% of the HP damage dealt (max 10) [On Use] Clash Power +1 for every 10 Hardblood (Ally) (max 2) [On Use] Coin Power +1 for every 5 Bleed on target (max 2) [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 10 Bloodfeast consumed - If this unit failed to consume Bloodfeast , gain 10 Bleed Deal +5% damage for every Bleed on target (max 50%) Deal +20% damage for every 100 Bloodfeast Consumed by self (max 100%) [Attack End] If target is defeated, increase Bloodfeast by 60; gain 10 Hardblood (Ally) (once per turn) 3 . [On Hit] Inflict 3 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=the-manager-of-la-manchaland-don-quixote~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Laughters Shall Subside",
+      "text": "Lust Laughters Shall Subside Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) [Clashable Counter] [Combat Start] Consume up to 50 Bloodfeast and gain 1 Hardblood for every 10 Bloodfeast - If this unit failed to consume Bloodfeast , gain 10 Bleed [Combat Start] To 1 ally with the least HP: apply 1 Shimmering【Bloodfiend】 for every 50 Bloodfeast Consumed (shared) (max 15, once per turn) 2 . [On Hit] Inflict +2 Bleed Count"
+    },
+    {
+      "name": "Variant Sancho Hardblood Arts 15 - Buildup to Finale",
+      "text": "Lust Variant Sancho Hardblood Arts 15 - Buildup to Finale Counter Base Power 6 Coin × 2 + 5 Max 16 Bleed (Inflict) [Clashable Counter] [Combat Start] To (3 + (highest Reson. / 2)) allies with the least HP: apply (1 + ( Hardblood (Ally) / 10)) Shimmering -Bloodfiend- (Ally) for every 40 Bloodfeast Consumed (shared) , then consume half of Hardblood (Ally) on self. (once per ally; rounded down) 2 . Unbreakable Coin [On Hit] Inflict +3 Bleed Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bloodfeast",
+      "text": "Combat Bloodfeast If this unit is on field, or is one of the units that can appear on this Stage, increase Bloodfeast value by the amount of Bleed damage collectively received by every unit. When this unit enters the field, the sleeping blood drenching the battlefield will fill the surface. When consuming Bloodfeast , if there are <La Manchaland> Kindreds of the same generation as this unit, this unit takes precedence. When using 'Variant Sancho Hardblood Arts 6 - Whip', HP cannot drop below 1 due to Bleed damage."
+    },
+    {
+      "type": "combat",
+      "name": "Variant Sancho Hardblood Arts",
+      "text": "Combat Variant Sancho Hardblood Arts Turn Start: At 15+ Hardblood (Ally), if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot. - The Priest of La Manchaland Gregor: Empower Skill 1 - The Barber of La Manchaland Outis: Empower Skill 2 - This Unit: Empower Skill 3 - The Princess of La Manchaland Rodion: Empower Defense Skill When other units among allies take Bleed damage or consume Bloodfeast , gain 2 Hardblood (Ally) on self (3 times per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Bearer of the Blood Kin",
+      "text": "Combat Bearer of the Blood Kin In an Encounter, if another allied <La Manchaland> unit is defeated: - Gain 1 more Hardblood (Ally) when gaining Hardblood (Ally) from this unit's Base Attack Skills - When 3+ other allied <La Manchaland> units are defeated: gain 3 additional Hardblood (Ally); at Turn Start: gain 1 Responsibility"
+    },
+    {
+      "type": "combat",
+      "name": "Armadura de Sangre",
+      "text": "Combat Armadura de Sangre Lust x 4 Owned , Own 4+ Lust sin resources Attack End: If the enemy is defeated, increase Bloodfeast by 10% of the target's max HP (100 per turn; for Focused Encounters, if the Part is broken) Gain 1 Damage Up next turn for every 15% missing HP at Turn End (max 3) If an ally is about to be defeated from Bleed damage, prevent them from being defeated from Bleed damage for the turn (once per Encounter for each Identity)"
+    },
+    {
+      "type": "support",
+      "name": "‘Feed your repressed hunger, my Family’",
+      "text": "Support ‘Feed your repressed hunger, my Family’ Lust x 3 Res , 3-skill Lust Resonance Combat Start: 1 ally with the least HP gains 1 Damage Up for every 20% missing HP (max 3) - If the said ally is a <Bloodfiend>, gain 1 Damage Up for every 15% missing HP instead. (max 3)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-manager-of-la-manchaland-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:35:53.685140+00:00",
+    "sha256": "88bc5bc428ccfdc2152884fe0629c832eb360a4261804914bf8fb297bd723abd",
+    "html_file": "data/external/limbusdeck/html/the-manager-of-la-manchaland-don-quixote.html"
+  },
+  "collection_issues": []
+}

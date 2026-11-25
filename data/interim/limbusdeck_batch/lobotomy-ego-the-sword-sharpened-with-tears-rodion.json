@@ -1,0 +1,115 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-the-sword-sharpened-with-tears-rodion",
+  "identity_name": "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
+  "meta_description": "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion is a ★★★ Rodion identity in Limbus Company (Sinking, Charge). See skills, passives, resistances, HP 294 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "The Knight's Sanctuary",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Sinking , Coin Power +1 At 3+ Protecting Sword , Clash Power +1 1 . [On Hit] Inflict 1 Sinking 2 . [On Hit] Inflict 1 Sinking [On Hit] Gain 2 Deep Tears - Gain 1 additional Deep Tears for every 2 Protecting Sword (max 2)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=66&aid=lobotomy-ego-the-sword-sharpened-with-tears-rodion~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "With the Power of Justice",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Sinking , Coin Power +1 Clash Power +1 for every 2 Protecting Sword (max 2) [On Use] At 15+ Deep Tears , consume 5 Deep Tears to deal +15% damage 2 . [On Hit] Inflict 3 Sinking 3 . [On Hit] Inflict +2 Sinking Count [On Hit] Gain 3 Deep Tears - Gain additional Deep Tears equal to Protecting Sword (max 5)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=lobotomy-ego-the-sword-sharpened-with-tears-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Arcana Pierce",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Sinking , Coin Power +1 Clash Power +1 for every Protecting Sword (max 5) [On Use] At 10+ Deep Tears , consume up to 20 Deep Tears - Deal +(Stack consumed x 1.5)% damage - Base Power +1 for every 5 Stack consumed [Attack End] If target is defeated, regain half of Deep Tears consumed by this Skill 2 . [On Hit] Inflict +3 Sinking Count 3 . If this unit has Tear-sharpened , or consumed it with this Coin, deal +20% damage [On Hit] Inflict Sinking equal to Protecting Sword (max 5)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=lobotomy-ego-the-sword-sharpened-with-tears-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "The Knight's Faith",
+      "text": "Gloom The Knight's Faith Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] Coin Power +1 for every 2 Protecting Sword (max 2) [Combat Start] Gain Shield equal to (SP / 3)% of this unit's max HP (once per turn) [On Use] Gain 5 Deep Tears (2 times per turn) [Turn End] At less than 3 Tear-sharpened , lose 15 SP to gain 1 Tear-sharpened (once per turn) - If this unit has Tear-sharpened , lose ( Tear-sharpened Stack x 15) more SP 1 . Unbreakable Coin"
+    },
+    {
+      "name": "Weathered Pride",
+      "text": "Gloom Weathered Pride Counter Base Power 12 Coin × 2 -4 Max 4 Sinking (Inflict) [Clashable Counter] [Combat Start] Final Power +1 for every 2 Piercing Sword (max 2) [On Use] Gain 5 Deep Tears (2 times per turn) [Turn End] At less than 3 Tear-sharpened , lose 15 SP and gain 1 Tear-sharpened (once per turn) - If this unit has Tear-sharpened , lose ( Tear-sharpened Stack x 15) more SP 1 . Unbreakable Coin [On Hit] Inflict 1 Sinking 2 . Unbreakable Coin [On Hit] Inflict 2 Sinking"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Sword Sharpened with Tears - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED!",
+      "text": "Combat The Sword Sharpened with Tears - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED! Turn Start: at 0 or higher SP, gain Blessing - Uses Plus Coin Skills as Base Skills Turn Start: at less than 0 SP, gain Despair - Uses Minus Coin Skills as Base Skills When gaining Charge Count, gain Deep Tears instead - Deep Tears is unaffected by Charge Potency"
+    },
+    {
+      "type": "combat",
+      "name": "Whispers of the Betrayed Knight",
+      "text": "Combat Whispers of the Betrayed Knight This unit's SP does not drop below -40 from the following effects: - SP loss effects on this unit's Base Skills - SP loss effects from allied units' Support Passives - SP loss effects from Tear-sharpened - SP loss effects from ally death in this unit's 'Base factors decreasing Sanity' In an Encounter, when this unit takes damage that brings its SP to -45, maintain this unit's SP at -44 for that turn (once per Encounter) (※ This applies only to SP damages; it does not apply to SP changes or SP consuming abilities like using E.G.O Skills)"
+    },
+    {
+      "type": "combat",
+      "name": "Break, Tear, and Pierce",
+      "text": "Combat Break, Tear, and Pierce [ Self ] DMG +50% [ Enemy ] Sinking Potency +1 [ Self ] SP Heal +30 If this unit has Piercing Sword : before hitting an enemy with a Base Attack Skill, consume 1 Piercing Sword to inflict 1 Sinking - If this unit has 2+ Piercing Sword before this turn's final Base Attack Skill's final Coin hits, consume all of it instead to inflict it as Sinking If this unit has 3 Tear-sharpened : before hitting an enemy with the final Coin of a Base Attack Skill, consume all Tear-sharpened to inflict 3 Sinking and +3 Sinking Count, and deal +50% damage with that Coin - If this effect activated, reset to 0 SP if this unit has less than 0 SP at Turn End. (when in Panic or 'E.G.O Corrosion', recover) Then, heal 30 SP"
+    },
+    {
+      "type": "combat",
+      "name": "Magical Girl of Justice / Knight of Despair",
+      "text": "Combat Magical Girl of Justice / Knight of Despair Gloom x 3 Owned , Own 3+ Gloom sin resources Pride x 3 Owned , Own 3+ Pride sin resources [ Self ] Clash Power +1 [ Self ] Defense +1 When in Blessing state… Take -(SP / 2)% HP damage from attacks (max 20%) - Combat Start: at 3+ Protecting Sword , gain 1 Protection - Combat Start: at 5 Protecting Sword , gain 2 Protection and 1 Clash Power Up instead When in Despair state… - Deal +(-SP/2)% damage with Base Skills (max 20%) - Combat Start: at 3+ Piercing Sword , gain 1 Damage Up - Combat Start: at 5 Piercing Sword , gain 2 Damage Up and 1 Power Up instead"
+    },
+    {
+      "type": "support",
+      "name": "For All Those Who Despair...",
+      "text": "Support For All Those Who Despair... Gloom x 5 Owned , Own 5+ Gloom sin resources Combat Start: applies to the ally with the earliest Deployment order At -15 or less SP, +1 Final Power to Minus Coin Skills At -30 or less SP, +15% damage and +1 Final Power to Minus Coin Skills instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-the-sword-sharpened-with-tears-rodion",
+    "retrieved_at_utc": "2026-11-17T20:30:19.891153+00:00",
+    "sha256": "baa11e8670695c2f5a378033cdbd56d9a3d20b51be3bcb65ffc4d5cc0660847a",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-the-sword-sharpened-with-tears-rodion.html"
+  },
+  "collection_issues": []
+}

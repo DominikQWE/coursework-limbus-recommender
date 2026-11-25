@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-hornet-alteration-meursault",
+  "identity_name": "Lobotomy E.G.O::Hornet【Alteration】 Meursault",
+  "meta_description": "Lobotomy E.G.O::Hornet【Alteration】 Meursault is a ★★★ Meursault identity in Limbus Company (Bleed, Burn). See skills, passives, resistances, HP 236 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Warning Shot",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal +10% damage for every 5 Spore on target (max 30%) [Before Use] At max Spore Round -Base-, inflict 1 Pierce Fragility On Hit (once per turn) [On Use] Coin Power +1 for every 6 ( Burn + Bleed ) on target (max 2) 1 . Spend 1 Spore Round -Base- [On Hit] Inflict 2 Burn 2 . Spend 1 Spore Round -Base- [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=68&aid=lobotomy-ego-hornet-alteration-meursault~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "E.G.O Alteration - Buckshot",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal -50% damage against sub-targets Deal +15% damage for every 5 Spore on target (max 45%) [On Use] If the main target has 6+ ( Burn + Bleed ), Coin Power +1 [On Use] If this unit has Loyalty Pheromone , Clash Power +1 [On Use] Convert Coins equal to Loyalty Pheromone into Unbreakable Coins, beginning with the final Coin [Attack End] At 1 or fewer Spore Round -Base-, Reload -Germination- 1 . Spend 1 Spore Round -Buckshot- [On Hit] Inflict +1 Burn Count 2 . Spend 1 Spore Round -Buckshot- [On Hit] Inflict +2 Bleed Count 3 . Spend 1 Spore Round -Buckshot- [On Hit] Inflict +1 Burn Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=69&aid=lobotomy-ego-hornet-alteration-meursault~s2",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Field Test - Dust Spark",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal +50% damage for every excess Atk Weight beyond the # of actual targets (for Focused Encounters, the part) Deal +10% damage for every 5 Spore on target (max 30%) [Before Use] At 2 or fewer Spore Round -Base-, consume 6 SP to gain 3 Spore Round -Base- [On Use] Coin Power +1 for every 6 ( Burn + Bleed ) on the main target (max 3) [On Use] If this unit has Loyalty Pheromone , Clash Power +1 [On Use] Convert Coins equal to Loyalty Pheromone into Unbreakable Coins, beginning with the 3rd Coin [On Use] At 3 Loyalty Pheromone , gain Atk Weight +1 [Attack End] Reload -Germination- 1 . This Coin hits only a single Target (prioritizes the main target) Spend 1 Spore Round -Base- [On Hit] Inflict 3 Burn 2 . This Coin hits only a single Target (prioritizes the main target) Spend 1 Spore Round -Base- [On Hit] Inflict 2 Bleed 3 . This Coin hits only a single Target (prioritizes the main target) Spend 1 Spore Round -Base- [On Hit] Inflict 2 Bleed 4 . Unbreakable Coin Spend 1 Spore Round -Buckshot- Deal -50% damage against sub-targets This Coin deals +5% damage for every Loyalty Pheromone on self (max 15%) [On Hit without Cracking] If target's Spore is at max Stack, activate the following: - Deal ( Burn Potency x Spore Stack / 10) Wrath damage (rounded down) &nbsp;- Dealing Wrath damage with this effect counts as activating Burn - Target loses 1 Burn Count - Spore on target expires [On Hit] Inflict +1 Burn Count and +2 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=70&aid=lobotomy-ego-hornet-alteration-meursault~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Spore Germination",
+      "text": "Wrath Spore Germination Evade Base Power 4 Coin × 1 + 10 Max 14 [Combat Start] Reload -Germination- (once per turn) [On Evade Use] Coin Power +1 for every 6 ( Burn + Bleed ) on the attacker (max 3) [On Evade] Heal 10 HP (once per turn) - If this unit has Loyalty Pheromone , heal an additional 5 HP for every Stack"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "E.G.O Alteration / Spore Round",
+      "text": "Combat E.G.O Alteration / Spore Round Always Active: Begin Encounters with 10 Spore Round -Base- and 6 Spore Round -Buckshot- On Hit using Coins that spend Spore Round: - If Spore Round -Base- was spent, inflict 2 Spore - If Spore Round -Buckshot- was spent, inflict 3 Spore - This counts as \"inflicting negative effects with the Skill\" Before Coin Use of a Coin that spends Spore Round -Buckshot-, if this unit does not have Spore Round -Buckshot-, consume 2 SP and 2 Spore Round -Base- to gain 1 Spore Round -Buckshot- If this unit runs out of Spore Round mid-Skill, cancel all subsequent Coins and Reload -Germination- When targets that have Spore are killed, gain 1 Loyalty Pheromone"
+    },
+    {
+      "type": "combat",
+      "name": "Spore Diffusion",
+      "text": "Combat Spore Diffusion Wrath x 3 Owned , Own 3+ Wrath sin resources On Kill against targets that have Spore , gain the following effects: - Inflict double the Spore for the next turn - On Kill using a Base Attack Skill, gain ( Spore Round the Skill spends / 2) Spore Round (rounded up; once per Skill)"
+    },
+    {
+      "type": "support",
+      "name": "Worker Bee",
+      "text": "Support Worker Bee Wrath x 4 Res , 4-skill Wrath Resonance [ Ally ] SP Heal +10 Apply the following effects for this turn (2 times per Encounter) - Attack End of Ally Pierce Base Attack Skill: The said ally heals HP equal to 10% of HP damage dealt using the attack - If all Base Attack Skills equipped on allied Skill Slots are Pierce Skills, all allies heal 10 SP at Turn End"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-hornet-alteration-meursault",
+    "retrieved_at_utc": "2026-11-17T20:29:41.410766+00:00",
+    "sha256": "d159fae261a4155ac7d28bae46eab16cbd380a8bd440c5fc7989137b293a3f19",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-hornet-alteration-meursault.html"
+  },
+  "collection_issues": []
+}

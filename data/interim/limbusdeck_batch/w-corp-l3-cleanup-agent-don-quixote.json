@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/w-corp-l3-cleanup-agent-don-quixote",
+  "identity_name": "W Corp. L3 Cleanup Agent Don Quixote",
+  "meta_description": "W Corp. L3 Cleanup Agent Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Charge, Rupture). See skills, passives, resistances, HP 236 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Rip",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "At 5+ Charge Count, Coin Power +2 1 . [On Hit] Inflict 1 Rupture [Heads Hit] Gain +4 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,1&alv=68&aid=w-corp-l3-cleanup-agent-don-quixote~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Leap",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "At 7+ Charge Count, Coin Power +1 1 . [On Hit] Gain +4 Charge Count 2 . [On Hit] Gain +4 Charge Count 3 . [Heads Hit] Inflict 2 Fragile",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=w-corp-l3-cleanup-agent-don-quixote~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rip Space",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 1,
+      "coin_count": 5,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Spend 10 Charge Count to gain +4 Coin Power At less than 10 Charge Count, lose 20% HP 5 . [Heads Hit] Inflict 5 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=1,2,5&alv=68&aid=w-corp-l3-cleanup-agent-don-quixote~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Gloom Evade Evade Base Power 4 Coin × 1 + 10 Max 14"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Quick Recharge",
+      "text": "Combat Quick Recharge Gloom x 3 Res , 3-skill Gloom Resonance At the start of the combat phase, gain Charge Count by (Gloom Reson./3)."
+    },
+    {
+      "type": "support",
+      "name": "Broken Spirit",
+      "text": "Support Broken Spirit Gloom x 3 Res , 3-skill Gloom Resonance 1 ally with the fastest Speed gains +1 final Power for their first skill."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/w-corp-l3-cleanup-agent-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:37:22.079143+00:00",
+    "sha256": "6c1c37a324f56af0735b3c4e02644c8661d47cfabdc5229a7e7f2b2096515147",
+    "html_file": "data/external/limbusdeck/html/w-corp-l3-cleanup-agent-don-quixote.html"
+  },
+  "collection_issues": []
+}

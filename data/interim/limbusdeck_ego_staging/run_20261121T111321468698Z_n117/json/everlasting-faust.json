@@ -1,0 +1,81 @@
+{
+  "source_slug": "everlasting-faust",
+  "index_metadata": {
+    "display_name": "Everlasting Faust",
+    "sinner": "Faust",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:41.401143+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Everlasting Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/everlasting-faust",
+    "source_html_sha256": "2d287a21b4ee01d7766d0be578a6b43093045b697f0a44d0bf608a083dfc0353",
+    "awakening": {
+      "name": "Everlasting",
+      "description_raw": "Skills Everlasting Sloth Blunt Base Power 4 + Coin x + 5 = Max 24 If target's Speed is slower than this unit's, deal +(5 x (Speed difference))% damage (max 50%) [Before Attack] At 3+ highest Reson., inflict Tremor Potency by (2 x (highest Reson.)) (max 10) - If the highest Reson. was a Sloth A-Reson., inflict Tremor Count by Tremor Potency inflicted (max 10) [Attack End] For 3 turns, lose 10 SP at Turn End 1 . [On Hit] Inflict 10 Tremor and +10 Tremor Count [On Hit] Trigger Amplitude Entanglement into Tremor - Everlasting [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 2 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 4 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Reduce target's Max Speed by half next turn Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 5,
+        "coin_count": 4,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Everlasting",
+      "description_raw": "Corrosion Skill Corrosion Everlasting Sloth Blunt Base Power 36 + Coin x -12 = Max 24 [Indiscriminate] Targets randomly If the main target's Speed is slower than this unit's, deal +(2.5 x (Speed difference))% damage (max 20%) [Before Attack] At 3+ highest Reson., inflict Tremor Potency by highest Reson. (max 5) - [Before Attack] If the highest Reson. was a Sloth A-Reson., inflict Tremor Count by Tremor Potency inflicted (max 5) 1 . [On Hit] Inflict 5 Tremor and +5 Tremor Count [On Hit] Trigger Amplitude Entanglement into Tremor - Everlasting [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Reduce target's Max Speed by half next turn Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 36,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Running Time",
+      "description_raw": "When this unit uses a Skill to trigger Tremor Burst on an enemy, gain 1 Haste next turn. (4 times per turn, including E.G.O Skills)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "sloth": 4,
+      "gloom": 2,
+      "pride": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

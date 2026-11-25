@@ -1,0 +1,78 @@
+{
+  "source_slug": "hex-nail-faust",
+  "index_metadata": {
+    "display_name": "Hex Nail Faust",
+    "sinner": "Faust",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:46.162041+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hex Nail Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/hex-nail-faust",
+    "source_html_sha256": "7b9257d03cbe98407b22d070504625264436cf38f3f1f250ee70ccbc799d17ca",
+    "awakening": {
+      "name": "Hex Nail",
+      "description_raw": "Skills Hex Nail Envy Pierce Base Power 16 + Coin x + 10 = Max 26 1 . [On Hit] Inflict 3 Pierce Fragility [On Hit] Inflict 1 Envy Fragility [Heads Hit] Inflict 3 Curse [Heads Hit] Inflict 3 Nails [On Hit] If target has Curse , deal +50% damage",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Hex Nail",
+      "description_raw": "Corrosion Skill Corrosion Hex Nail Envy Pierce Base Power 20 + Coin x + 4 = Max 24 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 1 Pierce Fragility [On Hit] Inflict 3 Envy Fragility [On Hit] Inflict 3 Curse [On Hit] Inflict 3 Nails [On Hit] If target has Curse , deal +50% damage",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "It Hurts!",
+      "description_raw": "Deal +10% damage for every negative status effect on this unit. (Up to 50%)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "envy": 6
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

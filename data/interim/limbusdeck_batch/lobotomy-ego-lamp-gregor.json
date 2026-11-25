@@ -1,0 +1,109 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-lamp-gregor",
+  "identity_name": "Lobotomy E.G.O::Lamp Gregor",
+  "meta_description": "Lobotomy E.G.O::Lamp Gregor is a ★★★ Gregor identity in Limbus Company (Burn, Sinking). See skills, passives, resistances, HP 290 and speed 1–4, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Intense Stare: Zero-Range",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If any of the following conditions are met, Coin Power +1 - If target's Speed is faster than this unit's by 3 or more - If this unit's Speed is 1 or slower - If target has Dazzle [On Use] If target has 6+ ( Sinking + Burn ), Coin Power +1 [On Use] Gain 1 Bind next turn 1 . [On Hit] Inflict 2 Burn 2 . [On Hit] Inflict 3 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=lobotomy-ego-lamp-gregor~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Destroy the Visible with the Invisible",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If any of the following conditions are met, Clash Power +2 - If target's Speed is faster than this unit's by 3 or more - If this unit's Speed is 1 or slower - If target has Dazzle [On Use] If target has 6+ ( Sinking + Burn ), Coin Power +1 1 . [On Hit] Inflict +3 Sinking Count [On Hit] Deal (30% of this Coin's final damage) Blunt damage 2 . [On Hit] Inflict 2 Sinking [On Hit] Deal (30% of this Coin's final damage) Blunt damage 3 . [On Hit] Inflict 2 Burn 4 . [On Hit] Inflict +2 Burn Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=67&aid=lobotomy-ego-lamp-gregor~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Salvation for those Enchanted by the Lamp",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If any of the following conditions are met, Coin Power +1 and deal +40% damage - If target's Speed is faster than this unit's by 3 or more - If this unit's Speed is 1 or slower - If target has Dazzle [On Use] If target has 6+ ( Sinking + Burn ), Coin Power +1 [On Use] If target has Dazzle , convert all Coins on this Skill to Unbreakable Coins and gain Clash Power +3 [Attack End] If target is defeated, or if it has 3 Dazzle , gain 1 Plus Coin Boost next turn (once per turn) 1 . [On Hit] Inflict +1 Burn Count [On Hit] Inflict +3 Sinking Count 2 . [On Hit] Inflict 3 Burn [On Hit] Inflict 3 Sinking 3 . If the target(Core) has 25% or less HP, or if target has Dazzle , deal +60% damage [On Hit] If target has Dazzle , deal Gloom damage equal to 80% of this Coin's final damage",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=lobotomy-ego-lamp-gregor~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "The Wick of Burned Feathers",
+      "text": "Gloom The Wick of Burned Feathers Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] Gain Lamp up to 8 Stack; for every Stack gained, take HP damage equal to 1% of max HP (this effect does not reduce this unit's HP below 1) [Turn End] Apply 1 Haste next turn to ( Bind on self / 2) other allies with the slowest Speed (once per turn; rounded down) 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Dazzling Lamp",
+      "text": "Combat Dazzling Lamp [ Self ] Clash Power +1 Turn Start: Gain 1 Lamp External effects cannot change this unit's Min. and Max. Speeds When chaining Skills, this unit can redirect the Attack Skill's targeting to itself regardless of Speed (Focused Encounters only) When gaining Haste , gain 1 Clash Power Up instead (once per turn) - Once the above effect activates, cannot gain Haste for the rest of the turn"
+    },
+    {
+      "type": "combat",
+      "name": "E.G.O Gear Proficiency Manual",
+      "text": "Combat E.G.O Gear Proficiency Manual [ Self ] Defense +1 Turn Start: Gain 1 Defense Level Up for every ally wearing E.G.O Gears (max 3) When an ally dies, gain 2 Pierce DMG Up next turn (once per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Eyes Bright Like Lamps",
+      "text": "Combat Eyes Bright Like Lamps Gloom x 2 Res , 2-skill Gloom Resonance [ Self ] SP Heal +5 Combat Start: Gain 1 Lamp for every 2 Gloom Reson. (max 3) Combat Start: If an enemy has Dazzle , heal 5 SP Turn End: Apply Guardians of the Forest next turn to the ally with the earliest Deployment order among those that do not fit the following conditions: - Is this unit - Is an ally that has Guardians of the Forest - Is an ally that cannot heal SP due to conditions such as Panic or Corrosion"
+    },
+    {
+      "type": "support",
+      "name": "Were There More Lives to be Saved?",
+      "text": "Support Were There More Lives to be Saved? Wrath x 3 Res , 3-skill Wrath Resonance Turn End: Apply the following to the ally with the earliest Deployment order among those that have negative effects: - Gain +4 Aggro to the leftmost Slot next turn - Gain 1 Blunt DMG Up next turn"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-lamp-gregor",
+    "retrieved_at_utc": "2026-11-17T20:29:48.775465+00:00",
+    "sha256": "1fc93810980b320968a56ccbf061d32d46a4d36b2b677d0a2085ecc807f6352f",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-lamp-gregor.html"
+  },
+  "collection_issues": []
+}

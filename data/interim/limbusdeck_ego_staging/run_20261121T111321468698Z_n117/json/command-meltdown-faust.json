@@ -1,0 +1,80 @@
+{
+  "source_slug": "command-meltdown-faust",
+  "index_metadata": {
+    "display_name": "Command : Meltdown Faust",
+    "sinner": "Faust",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:35.658172+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Command : Meltdown Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/command-meltdown-faust",
+    "source_html_sha256": "79376299938db4ca241bcdf78e01334e260dc249366f952493bd4bd6e8f6e965",
+    "awakening": {
+      "name": "Command : Meltdown",
+      "description_raw": "Skills Command : Meltdown Gluttony Pierce Base Power 17 + Coin x + 13 = Max 30 If the main target has Burn or Rupture , Final Power +3 [Before Attack] Deal +1% damage for every 1 ( Rupture Potency + Rupture Count) on the main target (max 25%) - If this unit has Hardened Shell-Barrier , multiply this effect and its maximum cap by 2 [Attack End] Gain 10 Hardened Shell-Barrier [Attack End] Heal self and 1 ally with the least HP percentage by 30% of this unit's max HP - If this unit is at max HP, heal 2 other allies instead [Attack End] Heal 15 SP for 2 allies, including this unit, with the lowest SP 1 . [On Hit] Inflict 3 Rupture [On Hit] Inflict 3 Burn Rupture (Inflict) Burn (Inflict)",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": 13,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Command : Meltdown",
+      "description_raw": "Corrosion Skill Corrosion Command : Meltdown Gluttony Slash Base Power 3 + Coin x + 4 = Max 19 [Indiscriminate] Targets randomly Base Power +1 for every 6 ( Rupture Potency + Rupture Count) on the main target (max 2) [Before Attack] Gain +1 Atk Weight for every 3 highest Reson. (max 2) [Attack End] Gain 10 Hardened Shell-Barrier [Attack End] If this Skill's damage did not Stagger or kill any target, take HP damage equal to 20% of this unit's max HP, and gain Shield equal to (HP damage taken due to this effect x 2) - This damage does not kill this unit. Max out the Hardened Shell-Barrier Stack at Turn End and gain 2 Damage Up next turn (once per turn) 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture 3 . Unbreakable Coin [On Hit] Inflict +2 Rupture Count 4 . Unbreakable Coin [Coin Start] If this Skill's damage did not Stagger or kill any target, deal +30% damage [On Hit] Inflict 3 Burn Rupture (Inflict) Rupture (Inflict) Burn (Inflict)",
+      "numeric": {
+        "base_power": 3,
+        "coin_power": 4,
+        "coin_count": 4,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Doctor",
+      "description_raw": "Turn Start: heal self and 1 ally with the lowest HP percentage by ( Hardened Shell-Barrier )% of this unit's max HP - If this unit is at max HP, heal 2 other allies with the lowest HP percentages instead - If the heal-receiving units are at 25% or lower HP, or are Staggered, multiply this effect's healing by 1.5 Turn End: if the last E.G.O Skill Faust used during this Encounter was Command : Meltdown, lose only 1 Stack of Hardened Shell-Barrier at Turn End instead - This effect activates in the same turn the E.G.O Skill is used",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gluttony": 5,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Fatal",
+      "sloth": "Fatal",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

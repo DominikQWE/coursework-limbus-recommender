@@ -1,0 +1,79 @@
+{
+  "source_slug": "wishing-cairn-yi-sang",
+  "index_metadata": {
+    "display_name": "Wishing Cairn Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:16.234992+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Wishing Cairn Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/wishing-cairn-yi-sang",
+    "source_html_sha256": "67e2cb718b2778a7a12330b0b8abde3c6bab3d054781847ab05e60ff5774f74c",
+    "awakening": {
+      "name": "Wishing Cairn",
+      "description_raw": "Skills Wishing Cairn Sloth Pierce Base Power 22 + Coin x + 4 = Max 26 Targets the rearmost unit (In regular encounters) 1 . [On Hit] Inflict 2 Sloth Fragility [Heads Hit] Inflict 3 Paralyze",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Wishing Cairn",
+      "description_raw": "Corrosion Skill Corrosion Wishing Cairn Sloth Blunt Base Power 29 + Coin x -10 = Max 19 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 1 Sloth Fragility [On Hit] Inflict 2 Paralyze [Heads Hit] Inflict 3 Bind next turn",
+      "numeric": {
+        "base_power": 29,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Dol Hareubang",
+      "description_raw": "At the start of the turn, gain 3 Blunt Protection and Sloth Protection .",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 4,
+      "gloom": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Ineffective",
+      "gluttony": "Fatal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-index-proxy-effloresced-ego-procuration-don-quixote",
+  "identity_name": "The Index Proxy - Effloresced E.G.O::Procuration Don Quixote",
+  "meta_description": "The Index Proxy - Effloresced E.G.O::Procuration Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Poise, Sinking). See skills, passives, resistances, HP 231 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Skull Crushing",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Final Power +1 and deal +15% damage Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Gain +2 Poise Count 1 . [On Hit] Inflict 2 Sinking 2 . [On Hit] Gain 1 Poise [On Crit] Gain +1 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-index-proxy-effloresced-ego-procuration-don-quixote~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "B-be Thee Silent",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Final Power +1 Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Gain 3 Poise 1 . [On Hit] Inflict 1 Sinking 2 . [On Hit] Inflict 2 Sinking 3 . [On Hit] Gain +1 Poise Count [On Crit] Inflict +1 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-index-proxy-effloresced-ego-procuration-don-quixote~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "T-the Prescript Must be Fulfilled Anon...",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Coin Power +1 and deal +40% damage on Critical Hit Final Power +1 for every 4 ( Poise on self + Sinking on target) (max 4) [Combat Start] At 2+ Unlock stage, convert all Coins of this Skill to Unbreakable Coins and deal +20% damage for every Unlock stage (max 60%) [On Use] Gain +3 Poise Count - Gain Poise equal to current Unlock stage 1 . [On Hit] Gain 2 Poise 2 . Deal +40% damage for every Unlock stage (max 120%) [On Hit] Inflict 2 Sinking and +1 Sinking Count [On Crit] Inflict 1 Sinking and +1 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=6,6,2&alv=69&aid=the-index-proxy-effloresced-ego-procuration-don-quixote~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Prescript-granted, Prescript-woven Fabric",
+      "text": "Gloom Prescript-granted, Prescript-woven Fabric Counter Base Power 3 Coin × 3 + 3 Max 12 Sinking (Inflict) Poise (Boost) Final Power +1 and deal +15% damage for every Unlock stage (max 3; max 45%) [Combat Start] Gain Shield equal to 15% of max HP (once per turn) - Reduce Shield gained by 1.5% for every 5 Karmic Consequence ; at 50+ Karmic Consequence , does not gain Shield [On Use] Gain +2 Poise Count [Turn End] If this unit does not have Unlock , gain Unlock - I (once per turn) - Change Grace of the Prescript Stack to 3 - Gain 5 Karmic Consequence at next Turn Start for every Grace of the Prescript gained 1 . [On Hit] Gain 1 Poise 2 . [On Hit] Inflict 1 Sinking 3 . [On Hit] Inflict 1 Sinking"
+    },
+    {
+      "name": "Compulsory Unlock",
+      "text": "Gloom Compulsory Unlock Counter Base Power 4 Coin × 3 + 3 Max 13 Sinking (Inflict) Poise (Boost) [Clashable Counter] Final Power +1 for every Unlock stage (max 3) [On Use] Gain 3 Poise [Turn End] At lower than stage 3 Unlock , activate the following (once per turn): - If this unit has Unlock , increase it by 1 stage - At less than 6/9 Grace of the Prescript , change its Stack to 6/9 - Gain 5 Karmic Consequence at next Turn Start for every Grace of the Prescript gained 2 . [On Hit] Inflict 1 Sinking 3 . [On Hit] Inflict 1 Sinking"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Prescript Delivered on a Device",
+      "text": "Combat Prescript Delivered on a Device Turn Start: - Gain Prescript : -Device- I / Prescript : -Device- II / Prescript : -Device- III / Prescript : -Device- IV based on Unlock stage on self - Inflict The Prescript's Target to a random enemy (in Focused Encounter, a Part) - Apply Mark of the Prescript to Base Attack Skills on this unit's Dashboard (1 per Slot, max 2 Skills) · At Unlock - II +, the effect above prioritizes Skill 3 - All of the effects above and Prescript (Device) execution checks do not trigger when this unit is Staggered, Immobilized, in Panic, or in E.G.O Corrosion If this unit has Unlock - III at Turn Start, gain Shin (心) - Procuration"
+    },
+    {
+      "type": "combat",
+      "name": "Will of the Prescript",
+      "text": "Combat Will of the Prescript [ Self ] SP Heal +4 Turn End: If Prescript (Device) was executed this turn, heal 4 SP and gain 1 Grace of the Prescript - When executing Prescript (Device) if the main target has The Prescript's Target , heal 8 SP and gain 3 Grace of the Prescript instead Turn End: If Prescript (Device) was not executed this turn, gain 5 Karmic Consequence - At Unlock - III , does not gain Karmic Consequence - If this unit attempted to execute Prescript (Device) at Combat Start, but could not target the enemy during the combat phase, does not gain Karmic Consequence at Turn End"
+    },
+    {
+      "type": "combat",
+      "name": "Unlock / Effloresced E.G.O::Procuration",
+      "text": "Combat Unlock / Effloresced E.G.O::Procuration Turn End: At 3/6/9 Grace of the Prescript , gain Unlock - I / Unlock - II / Unlock - III . If this unit gained Unlock - I , consume 15 SP to enter Effloresced E.G.O::Procuration state: - Before consuming SP to enter this state, heal SP to 25 and gain Karmic Consequence equal to (SP healed / 5) (rounded up) - At Turn Start after the above checks, if this unit has Unlock and is at 25+ SP, consume 15 SP to enter this state - If this unit gets Staggered when entering Effloresced E.G.O::Procuration state, recover from Stagger (if this unit's Stagger cannot be naturally recovered from, does not enter Effloresced E.G.O::Procuration state) - Gain Faith Beyond Question while in the Effloresced E.G.O::Procuration state Turn Start: At 0 or less SP, this unit exits Effloresced E.G.O::Procuration state"
+    },
+    {
+      "type": "combat",
+      "name": "The Great Magicked Beeper Knoweth My Desire!",
+      "text": "Combat The Great Magicked Beeper Knoweth My Desire! Lust x 1 Owned , Own 1+ Lust sin resources Gloom x 1 Owned , Own 1+ Gloom sin resources Pride x 1 Owned , Own 1+ Pride sin resources [ Self ] DMG +2% [ Self ] DMG +20% [ Self ] SP Heal +3 Deal +2% damage using Skills marked with Mark of the Prescript for every Grace of the Prescript on self (max 16%) - At 9 Grace of the Prescript , deal +20% damage using Base Skills instead On hit using Base Skill attacks against targets that have The Prescript's Target , heal 3 SP (once per Skill; 2 times per turn) - Heal additional SP based on Unlock stage"
+    },
+    {
+      "type": "support",
+      "name": "This, too, is the Grace of the Great Magicked Beeper!",
+      "text": "Support This, too, is the Grace of the Great Magicked Beeper! Gloom x 3 Res , 3-skill Gloom Resonance [ Self ] SP Heal +15 Combat Start: Heal 15 SP for the ally that has the lowest SP - This effect prioritizes Plus Coin Identities - If the affected unit is in The Index faction, they gain 1 Damage Up as well - This effect does not apply to units under effects that prevent SP recovery such as E.G.O Corrosion, Panic, etc."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-index-proxy-effloresced-ego-procuration-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:35:46.835793+00:00",
+    "sha256": "56b52a8a099863d73344672e7823c0a2cc4be1123a35c92458c1122302905bf7",
+    "html_file": "data/external/limbusdeck/html/the-index-proxy-effloresced-ego-procuration-don-quixote.html"
+  },
+  "collection_issues": []
+}

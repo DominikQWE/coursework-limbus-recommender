@@ -1,0 +1,120 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-thumb-apprentice-heathcliff",
+  "identity_name": "The House of Spiders: The Thumb Apprentice Heathcliff",
+  "meta_description": "The House of Spiders: The Thumb Apprentice Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Burn, Tremor). See skills, passives, resistances, HP 275 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "La Spada di Palermo",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) 1 . [On Hit] Inflict 2 Burn 2 . [On Hit] Inflict 1 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-house-of-spiders-the-thumb-apprentice-heathcliff~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Colpi Sottani",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Burn (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [Clash Win] If target has The Duel Escalates (Heathcliff), inflict +1 Tremor Count 1 . [On Hit] Inflict 2 Burn and +2 Burn Count 2 . [On Hit] Inflict 2 Tremor and +2 Tremor Count 3 . [On Hit] If this unit has Maturing Textbook , or if target has The Duel Escalates (Heathcliff), trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-house-of-spiders-the-thumb-apprentice-heathcliff~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Il Cacciatore",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Before Use] If target has 5 The Duel Escalates (Heathcliff), activate \"Sezionature di Cervo\" instead (once per turn) [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [On Use] Gain the following effects based on The Duel Escalates (Heathcliff) Stack on target: - Deal +6% damage for every Stack (max 30%) - 1+ The Duel Escalates (Heathcliff): Inflict +1 more Tremor Potency - 2+ The Duel Escalates (Heathcliff): Inflict +1 more Tremor Count - 3+ The Duel Escalates (Heathcliff): Inflict +1 more Burn Potency - 4+ The Duel Escalates (Heathcliff): Inflict +1 more Burn Count [On Use] If this unit has Maturing Textbook , or if target has 3+ The Duel Escalates (Heathcliff), convert all Coins on this Skill to Unbreakable Coins 1 . [On Hit] Inflict 3 Burn and +2 Burn Count 2 . [On Hit] Inflict 3 Tremor and +2 Tremor Count 3 . Deal +25% damage for every Maturing Textbook Stack on self (max 75%) [On Hit] Trigger Amplitude Conversion into Tremor - Scorch [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If this unit has Maturing Textbook , or if target has 3+ The Duel Escalates (Heathcliff), trigger Tremor Burst 2 times; then, reduce target's Tremor Count by 2",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=the-house-of-spiders-the-thumb-apprentice-heathcliff~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Measuring Blade Reach",
+      "text": "Wrath Measuring Blade Reach Counter Base Power 5 Coin × 2 + 4 Max 13 Burn (Inflict) Tremor (Inflict) [Clashable Counter] Deal +20% damage for every The Duel Escalates (Heathcliff) on target (max 100%) [On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 2) 1 . [On Hit] Inflict 1 Burn (2 times per turn) 2 . [On Hit] Inflict 1 Tremor (2 times per turn)"
+    },
+    {
+      "name": "I Will Protect.",
+      "text": "Gloom I Will Protect. Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard Assist Defense exclusive Skill [On Use] - Gain 2 Protection (once per turn) - Heal 5 SP for the unit protected by the Assist Defense 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Duello Disperato",
+      "text": "Combat Duello Disperato At Base Skill End against an enemy: - If the target is defeated while having The Duel Escalates (Heathcliff) (on any of its Parts), gain 1 Maturing Textbook - If the main target isn't defeated, inflict 1 The Duel Escalates (Heathcliff) on the main target; if there was a Clash against the said main target using the said Base Skill, inflict 2 The Duel Escalates (Heathcliff) on the main target instead At Clash Start against a target that has The Duel Escalates (Heathcliff), heal SP equal to The Duel Escalates (Heathcliff) Stack on target (max 5 per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Desperate Struggle",
+      "text": "Combat Desperate Struggle If The House of Spiders: The Thumb Nursefather Rodion is on the field, activate the following: (Does not activate in turns where this unit is Panicked or Staggered) - When The Thumb Nursefather Rodion (that has Eye of Precognition (Rodion)) hits an enemy with a Base Skill, at its Attack End, follow up with \"La Spada di Palermo\" as an Unopposed Attack against the target (once per turn) - Combat Start: When The Thumb Nursefather Rodion (that has Eye of Precognition - Overheat (Rodion)) is targeted by an enemy's Unopposed Skill, The Thumb Apprentice Heathcliff gains 1 Assist Defense (This Assist Defense activates only for The House of Spiders: The Thumb Nursefather Rodion)"
+    },
+    {
+      "type": "combat",
+      "name": "Saikai [再会] - The Thumb",
+      "text": "Combat Saikai [再会] - The Thumb [ Enemy ] Tremor Potency +2 If this unit is defeated at Encounter Start, or if this unit is defeated during the Encounter, Blade of the House of Spiders Ryōshū gains the following effects: - Gain 1 Entanglement - On Clash Win using a Base Skill, inflict 2 Tremor and trigger Tremor Burst ; then, reduce target's Tremor Count by 1 (2 times per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Palermitan Style",
+      "text": "Combat Palermitan Style Lust x 2 Owned , Own 2+ Lust sin resources Sloth x 2 Owned , Own 2+ Sloth sin resources [ Self ] DMG +3% [ Self ] DMG +15% [ Self ] Defense +3 Gain the following effects based on ( Maturing Textbook on self + The Duel Escalates (Heathcliff) on the main target) - Base Skills deal +3% damage for every combined Stack (max 15%) - 1+ Stack: Clash Power +1 - 2+ Stack: Base Skills gain Base Power +1 - 3+ Stack: On Hit using a Base Skill, inflict 1 Severed Tendon (Heathcliff) next turn - 4+ Stack: Base Skills gain Final Power +1 - 5+ Stack: Base Skills deal +15% damage Take -3% damage for every ( Maturing Textbook on self + The Duel Escalates (Heathcliff) on the enemy attacking this unit) (max -15%)"
+    },
+    {
+      "type": "support",
+      "name": "In One-on-one Duels...",
+      "text": "Support In One-on-one Duels... Wrath x 3 Res , 3-skill Wrath Resonance [ Enemy ] Burn Count +1 [ Enemy ] Burn Count +1 [ Enemy ] Burn Count +1 1 ally with the fastest Speed: On Clash Win using Base Attack Skills, inflict +1 Burn Count on target (once per turn) - Prioritizes \"The Thumb\" Identities - If the ally is \"The Thumb\" Identity, inflict +1 Burn Count and Tremor Count instead - Combat Start: If there is only 1 enemy on the field, (for Abnormalities, a Core), this effect inflicts +1 more Burn Count and Tremor Count"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-thumb-apprentice-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:35:36.652935+00:00",
+    "sha256": "b42f290ee2bfdbd0e4db284af2d17db99f8d982acb7d8bad775174b9299ec783",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-thumb-apprentice-heathcliff.html"
+  },
+  "collection_issues": []
+}

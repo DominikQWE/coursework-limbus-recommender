@@ -1,0 +1,79 @@
+{
+  "source_slug": "rime-shank-rodion",
+  "index_metadata": {
+    "display_name": "Rime Shank Rodion",
+    "sinner": "Rodion",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:02.433893+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Rime Shank Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/rime-shank-rodion",
+    "source_html_sha256": "c1a22aca9857751130b38b91080027739204765234cc2cef3ef0e67a9968afc8",
+    "awakening": {
+      "name": "Rime Shank",
+      "description_raw": "Skills Rime Shank Gloom Blunt Base Power 15 + Coin x + 15 = Max 30 If target’s HP is above 50%, deal +30% damage 1 . [On Hit] Trigger Tremor Burst [On Hit] Inflict 5 Sinking [On Hit] Inflict +5 Sinking Count Sinking (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 15,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Rime Shank",
+      "description_raw": "Corrosion Skill Corrosion Rime Shank Gloom Blunt Base Power 21 + Coin x + 6 = Max 27 [Indiscriminate] Targets the unit with the most HP If target’s HP is above 50%, +30% Damage 1 . [On Hit] Trigger Tremor Burst [On Hit] Inflict 10 Sinking [On Hit] Inflict +8 Sinking Count Sinking (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 6,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Coldness",
+      "description_raw": "On hit, if the target has 5+ Sinking , inflict 1 Bind and Attack Power Down next turn (3 times per unit)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gloom": 5,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

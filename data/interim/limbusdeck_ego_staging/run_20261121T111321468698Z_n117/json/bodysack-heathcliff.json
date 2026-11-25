@@ -1,0 +1,72 @@
+{
+  "source_slug": "bodysack-heathcliff",
+  "index_metadata": {
+    "display_name": "Bodysack Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:29.578390+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Bodysack Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/bodysack-heathcliff",
+    "source_html_sha256": "a8d766f1aa6314d94316c308f5a72da66b8d0ad73a8d21995cf417de3dec331f",
+    "awakening": {
+      "name": "Bodysack",
+      "description_raw": "Skills Bodysack Envy Blunt Base Power 15 + Coin x + 9 = Max 24 1 . [On Hit] Gain 1 Attack Power Up next turn [On Hit] Gain 3 Haste next turn [On Kill] Gain 2 Attack Power Up next turn",
+      "numeric": {
+        "base_power": 15,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Vying Spirit",
+      "description_raw": "When another ally defeats an enemy, gain 1 Attack Power Up and 1 Haste at the start of the next turn. (Max 3)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

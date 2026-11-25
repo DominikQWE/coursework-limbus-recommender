@@ -1,0 +1,80 @@
+{
+  "source_slug": "the-sword-sharpened-with-tears-hong-lu",
+  "index_metadata": {
+    "display_name": "The Sword Sharpened with Tears Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "HE",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:11.459804+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "The Sword Sharpened with Tears Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/the-sword-sharpened-with-tears-hong-lu",
+    "source_html_sha256": "f76f1e43acf09ca0096e0184921b842c2b86fa0b7cc14dd705f5a61c3335497e",
+    "awakening": {
+      "name": "The Sword Sharpened with Tears",
+      "description_raw": "Skills The Sword Sharpened with Tears Pride Pierce Base Power 10 + Coin x + 7 = Max 24 [Target Fixed] Duality Deal +50% damage for every Sword Sharpened with Tears on self Deal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) [Before Attack] Deal +1% damage for every 20 Weathered Pride on self [Before Attack] If target is an enemy, Atk Weight +2 [Before Attack] Gain +3 Poise Count [Before Attack] Gain +6 Charge Count [Before Attack] At 999 Weathered Pride , consume all Weathered Pride Stacks to gain 1 Crit DMG Up next turn [Attack End] Gain 1 Sword Sharpened with Tears [Attack End] Gain 100 Weathered Pride [Attack End] If target is an ally: - If target is Poise Identity or Charge Identity Identity, apply 2 Damage Up - Apply 5 Poise Potency - Apply +3 Poise Count on target - Apply +6 Charge Count on target - Apply Shield equal to 20% of this unit's max HP - Apply The Knight's Loyal Protection - Heal 15 SP on target and self - Remove 1 random removable negative effect applied on target 1 . Unbreakable Coin 2 . Unbreakable Coin Deal +30% Damage on Critical Hit",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 7,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "The Sword Sharpened with Tears",
+      "description_raw": "Corrosion Skill Corrosion The Sword Sharpened with Tears Pride Pierce Base Power 17 + Coin x -3 = Max 8 [Indiscriminate] Targets randomly At 999 Weathered Pride , Final Power +3 Final Power +3 for every Sword Sharpened with Tears on self Deal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) Deal +10% damage for every defeated ally [Before Attack] Deal +1% damage for every 10 Weathered Pride on self [Before Attack] Gain +3 Poise Count [Before Attack] Gain +6 Charge Count [Before Attack] Base Power -3 for every Cracked Coin (max -9) [Attack End] Heal SP equal to ( Sword Sharpened with Tears on self x 5); then, Sword Sharpened with Tears expires [Attack End] Weathered Pride on self expires 1 . Unbreakable Coin [On Hit] Gain 1 Pierce Power Up next turn (once per turn) 2 . Unbreakable Coin [On Hit] Gain 1 Pierce DMG Up next turn (once per turn) 3 . Unbreakable Coin Deal +30% Damage on Critical Hit [On Hit] Inflict 1 Pierce Fragility next turn [On Hit] Gain 1 Pride DMG Up next turn (once per turn)",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": -3,
+        "coin_count": 3,
+        "max_power_displayed": 8,
+        "max_power_calculated": 8,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "From the Depths of Despair",
+      "description_raw": "This unit's Attack Type Resist. that are higher than 1.5 are adjusted to 1.5 (except while Staggered)\nIf this unit is Staggered, take -30% damage (including forced Staggers)\n\nAt 999 Weathered Pride , does not consume E.G.O resource when using the \"The Sword Sharpened with Tears \" E.G.O Skill (both Awakening and Corrosion)\n\nGain Weathered Pride equal to damage taken by allies (including this unit; including Shield damage)\nOn Ally Death, gain 1 Sword Sharpened with Tears (once per turn)\nWhen an ally that has The Knight's Loyal Protection is defeated, gain 1 Sword Sharpened with Tears (once per turn)\n\nOffense Level +1 and Defense Level -1 for every 2 defeated allies (max 5)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Endured",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

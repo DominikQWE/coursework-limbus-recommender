@@ -1,0 +1,81 @@
+{
+  "source_slug": "holiday-outis",
+  "index_metadata": {
+    "display_name": "Holiday Outis",
+    "sinner": "Outis",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:48.101938+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Holiday Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/holiday-outis",
+    "source_html_sha256": "1174ea5937acf847b005cb566dd2ebb14c6b56200c106d4037484ce5b9af9c2c",
+    "awakening": {
+      "name": "Holiday",
+      "description_raw": "Skills Holiday Wrath Blunt Base Power 20 + Coin x + 11 = Max 31 1 . [On Hit] Trigger Tremor Burst [Attack End] Apply 1 ' Damage Up ' for the Affinity with the highest Resonance count to 4 allies with the least SP [Attack End] Heal 20 SP for 4 allies with the least SP Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 11,
+        "coin_count": 1,
+        "max_power_displayed": 31,
+        "max_power_calculated": 31,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Holiday",
+      "description_raw": "Corrosion Skill Corrosion Holiday Wrath Blunt Base Power 34 + Coin x -15 = Max 19 [Indiscriminate] Targets Randomly [Attack End] This unit loses 10% HP 1 . [On Hit] Target loses 10 SP [On Hit] Trigger Tremor Burst [On Hit] Inflict 2 Fragility for the Affinity with the highest Resonance count [Tails Attack End] Gain 1 ' Damage Up ' to the Affinity with the highest Resonance count Tremor (Consume)",
+      "numeric": {
+        "base_power": 34,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Fair Presents",
+      "description_raw": "When applying positive effects to other allies with Skill effects or Coin effects, randomly select one of the following effects: Burn , Bleed , Tremor , Rupture , or Sinking . Then, inflict 1 Potency of the selected effect to 1 random enemy. (Activates 5 times per Turn. Can be applied up to 5 times per enemy. For abnormalities, applied to a random Part.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "sloth": 1,
+      "pride": 3,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Endured",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "hex-nail-sinclair",
+  "index_metadata": {
+    "display_name": "Hex Nail Sinclair",
+    "sinner": "Sinclair",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:47.140469+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hex Nail Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/hex-nail-sinclair",
+    "source_html_sha256": "cf58407d4c0b84cf938c2161f3742f2862b94a69195d9445113f499ec6d704ca",
+    "awakening": {
+      "name": "Hex Nail",
+      "description_raw": "Skills Hex Nail Envy Pierce Base Power 9 + Coin x + 6 = Max 21 [Before Attack] For every 3 Envy Reson. including this Skill, Atk Weight +1 (max 2) [Attack End] If target has Curse , immediately activate it twice and reduce it by 2 1 . [Heads Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 2 Curse - Inflict 1 additional Curse for every 2 negative effect on target that aren't Curse or Nails (max 2) [On Hit] Inflict 3 Nails [On Hit] At 4+ Curse , inflict 1 Clash Power Down (once per turn) [Heads Hit] Inflict 2 Bind next turn (once per turn) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 9,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Hex Nail",
+      "description_raw": "Corrosion Skill Corrosion Hex Nail Envy Pierce Base Power 25 + Coin x -6 = Max 13 [Indiscriminate] Targets randomly [Attack End] If target has Curse , immediately activate it twice and reduce it by 2 1 . [Tails Hit] Inflict 3 Bleed 2 . [On Hit] Inflict 4 Curse [On Hit] Inflict 3 Nails [On Hit] At 4+ Envy Reson. including this Skill, inflict 1 Clash Power Down (once per turn) [Tails Hit] Inflict 2 Bind next turn (once per turn) [Tails Hit] Inflict 2 Defense Level Down next turn (once per turn) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 25,
+        "coin_power": -6,
+        "coin_count": 2,
+        "max_power_displayed": 13,
+        "max_power_calculated": 13,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Grimy Hide",
+      "description_raw": "Combat Start: if this unit has a negative effect, gain 1 Clash Power Up and 1 Defense Power Up - Gain 1 Protection for every 3 negative effect on self (max 2)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

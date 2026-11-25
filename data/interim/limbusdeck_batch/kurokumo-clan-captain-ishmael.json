@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-captain-ishmael",
+  "identity_name": "Kurokumo Clan Captain Ishmael",
+  "meta_description": "Kurokumo Clan Captain Ishmael is a ★★★ Ishmael identity in Limbus Company (Bleed). See skills, passives, resistances, HP 241 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Clean Up",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) Deal +10% damage for every type of negative effect on target (max 30%) 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 1 Offense Level Down",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=kurokumo-clan-captain-ishmael~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Sharpened Blade",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) Deal +10% damage for every type of negative effect on target (max 50%) [Combat Start] On 2 other allied Kurokumo Clan Identities with the fastest Speed: apply 2 Damage Up (once per turn) - If there are 6+ Kurokumo Clan units, including this unit, apply 4 Damage Up to 5 allies instead 1 . [On Hit] Inflict 2 Bleed [Heads Hit] Inflict 1 Slash Fragility (once per turn) - If there are 6+ Kurokumo Clan units, including this unit, inflict 2 Fragile instead 2 . [On Hit] Inflict +2 Bleed Count [On Hit] Gain 1 Slash Power Up next turn (2 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=kurokumo-clan-captain-ishmael~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Ink Over",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) [On Kill] Gain 2 Slash Power Up next turn (once per turn) 1 . [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Inflict 3 Bleed 3 . Deal +10% damage for every type of negative effect on target (max 100%) [On Hit] Activate Bleed on target 3 times; then, reduce their Bleed Count by 3",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=kurokumo-clan-captain-ishmael~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Scattering Slash",
+      "text": "Lust Scattering Slash Evade Base Power 4 Coin × 1 + 10 Max 14 [Combat Start] Gain 1 Protection (once per turn) [Combat Start] On (2 + highest Reson.) allied Kurokumo Clan Identities, including this unit, with the fastest Speed: apply 2 Defense Power Up (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Battle Ready",
+      "text": "Combat Battle Ready When a Kurokumo Clan ally is defeated, gain 1 Slash Power Up for this Encounter When 3+ Kurokumo Clan allies are defeated, gain Battle Ready for this Encounter"
+    },
+    {
+      "type": "combat",
+      "name": "Gathering Dark Clouds",
+      "text": "Combat Gathering Dark Clouds Lust x 3 Res , 3-skill Lust Resonance Combat Start: if there are 2+ allied Kurokumo Clan Identities in this Encounter, including this unit, gain 1 Dark Cloud Blade Combat Start: apply 1 Dark Cloud to Kurokumo Clan Identities adjacent to this unit on the Dashboard - At 4+ Lust Reson., apply 1 Dark Cloud to all other Kurokumo Clan allies"
+    },
+    {
+      "type": "support",
+      "name": "Cloud Workshop Blade",
+      "text": "Support Cloud Workshop Blade Lust x 3 Res , 3-skill Lust Resonance [ Enemy ] Bleed Potency +1 1 ally with the fastest Speed inflicts +1 more Bleed Potency or Count with Skill and Coin effects against enemies"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-captain-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:53:34.148336+00:00",
+    "sha256": "ecca7121a685dbf1eabfd5d14c583d95bfaf6d57f3503f2ca12d92e32c7d1988",
+    "html_file": "data/external/limbusdeck/html/kurokumo-clan-captain-ishmael.html"
+  },
+  "collection_issues": []
+}

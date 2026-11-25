@@ -1,0 +1,80 @@
+{
+  "source_slug": "telepole-don-quixote",
+  "index_metadata": {
+    "display_name": "Telepole Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:10.056676+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Telepole Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/telepole-don-quixote",
+    "source_html_sha256": "1630db4df07bc1954645002f8589b146a714d6db994d506d387a88d29cb4f20f",
+    "awakening": {
+      "name": "Telepole",
+      "description_raw": "Skills Telepole Envy Pierce Base Power 18 + Coin x + 8 = Max 26 1 . [On Hit] Gain +10 Charge Count [Attack End] Give Charge Count to all allies by Envy Reson. Charge (Boost)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Telepole",
+      "description_raw": "Corrosion Skill Corrosion Telepole Envy Pierce Base Power 19 + Coin x + 10 = Max 29 1 . [On Hit] Gain +10 Charge Count and 10 Rupture [Attack End] Give 5 Fragile , 10 Rupture and +12 Charge Count to all allies Charge (Boost)",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 29,
+        "max_power_calculated": 29,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Haphazard Discharge",
+      "description_raw": "At the start of the combat phase, a random ally with Charge gains +(Envy A-Reson. / 2) Charge Count.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "gloom": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

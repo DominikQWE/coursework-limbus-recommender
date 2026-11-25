@@ -1,0 +1,80 @@
+{
+  "source_slug": "lasso-hong-lu",
+  "index_metadata": {
+    "display_name": "Lasso Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:55.001031+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lasso Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/lasso-hong-lu",
+    "source_html_sha256": "14cba9de6c082111487bb1e41acfbf96e24548641b66a92d2666a211bf0c3706",
+    "awakening": {
+      "name": "Lasso",
+      "description_raw": "Skills Lasso Gluttony Blunt Base Power 4 + Coin x + 2 = Max 12 If the sum of this unit and the target's Speed is 6 or greater, Coin Power +1 Coin Power +1 for every 7 Rupture on target (max 2) [Before Attack] Gain 2 Haste next turn 2 . [On Hit] Inflict 2 Lasso 3 . [On Hit] Inflict 2 HP Healing Down next turn [On Hit] Inflict +1 Rupture Count for every 2 Gluttony Reson. (max 3) 4 . [On Hit] Randomly inflict Bleed equal to this unit's Speed between the targets (max 7) [On Hit] Randomly inflict Rupture equal to this unit's Speed between the targets (max 7) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 2,
+        "coin_count": 4,
+        "max_power_displayed": 12,
+        "max_power_calculated": 12,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lasso",
+      "description_raw": "Corrosion Skill Corrosion Lasso Gluttony Blunt Base Power 5 + Coin x + 3 = Max 14 [Indiscriminate] Targets randomly If the sum of this unit and the target's Speed is 6 or greater, Coin Power +1 Coin Power +1 for every 7 Rupture on target (max 2) [Before Attack] Gain 2 Haste next turn [Before Attack] At 4+ Gluttony or Lust Reson., gain +1 Atk Weight 1 . [On Hit] Inflict 3 Lasso 2 . [On Hit] Inflict 3 HP Healing Down next turn [On Hit] Inflict +2 Bleed Count [On Hit] Inflict +2 Rupture Count 3 . [On Hit] Deal +1% damage for every Bleed on target (max 30%) [On Hit] Deal +1% damage for every Rupture on target (max 30%) Bleed (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 5,
+        "coin_power": 3,
+        "coin_count": 3,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Time to Hunt",
+      "description_raw": "If an enemy or an ally is killed due to Rupture or Bleed damage, inflict 2 Lasso against a random enemy, and gain 1 Haste next turn (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 4,
+      "pride": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Ineffective",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

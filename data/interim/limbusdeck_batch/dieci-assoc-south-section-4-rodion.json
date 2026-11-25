@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/dieci-assoc-south-section-4-rodion",
+  "identity_name": "Dieci Assoc. South Section 4 Rodion",
+  "meta_description": "Dieci Assoc. South Section 4 Rodion is a ★★★ Rodion identity in Limbus Company (Sinking). See skills, passives, resistances, HP 290 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Illuminate Thy Vacuity",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,3&alv=64&aid=dieci-assoc-south-section-4-rodion~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Weight of Knowledge",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Gain ( Insight x 10% of Max HP) Shield if this Skill is Discarded [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots [On Use] This Slot gains 5 Aggro next turn [On Use] If target has 5+ Sinking , gain Clash Power +2 4 . [On Hit] Inflict 5 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=66&aid=dieci-assoc-south-section-4-rodion~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Excruciating Study",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Gain ( Insight x 20% of Max HP) Shield if this Skill is Discarded [On Use] Discard 2 Skills of the lowest ranks in all of this unit's Skill Slots [On Use] This Slot gains 5 Aggro next turn [On Use] If target has 7+ Sinking , gain Coin Power +1 1 . [On Hit] Inflict +4 Sinking Count 4 . [On Hit] Inflict +2 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=67&aid=dieci-assoc-south-section-4-rodion~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Fixated Study",
+      "text": "Gloom Fixated Study Guard Base Power 15 Coin × 1 + 5 Max 20 [On Use] Discard 1 Skill of the highest rank in all of this unit's Skill Slots [On Use] This Slot gains 5 Aggro next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Incandescent Enlightenment",
+      "text": "Combat Incandescent Enlightenment Gloom x 3 Owned , Own 3+ Gloom sin resources Gain Blunt DMG Up next turn based on the damage that this unit took this turn. (Shield damage included in the calculation. Maxes out when taking damage equal to 25% of Max HP at turn start. Max Blunt DMG Up gained by this effect: 5) If this unit has 3 Insight at the end of the turn, remove 1 negative effect applied to self"
+    },
+    {
+      "type": "support",
+      "name": "Missionary of Knowledge",
+      "text": "Support Missionary of Knowledge Gloom x 5 Owned , Own 5+ Gloom sin resources 1 ally with the highest Max HP gains Blunt DMG Up next turn based on the damage that they took this turn. (Shield damage included in the calculation. Maxes out when taking damage equal to 15% of Max HP at turn start. Max Blunt DMG Up gained by this effect: 3)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/dieci-assoc-south-section-4-rodion",
+    "retrieved_at_utc": "2026-11-17T19:50:08.232690+00:00",
+    "sha256": "9181d5110aec05926bd2a3d0b8a83eed95b2ac32b3ed8763a69eea0d0ba4c54c",
+    "html_file": "data/external/limbusdeck/html/dieci-assoc-south-section-4-rodion.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-collection-staff-don-quixote",
+  "identity_name": "T Corp. Class 3 Collection Staff Don Quixote",
+  "meta_description": "T Corp. Class 3 Collection Staff Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Tremor). See skills, passives, resistances, HP 307 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Let Us Prepare To Collect",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +2 Tremor Count [On Use] Gain Clash Power +1 for every 6 Tremor on target (max 2) [On Use] Gain +3 Aggro to this Skill Slot next turn 1 . [On Hit] Gain +4 Aggro to this Skill Slot next turn 2 . [On Hit] Inflict 2 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=t-corp-class-3-collection-staff-don-quixote~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "T Corp. Accelerated Amputator",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain +3 Tremor Count [On Use] Clash Power +1 for every 6 Tremor on target (max 2) 1 . [On Hit] Consume up to 3 Tremor on target, and gain double the amount consumed as Tremor Count on self Inflict ( Tremor Consumed - 1) Bind next turn 2 . [On Hit] Inflict 3 Tremor 3 . [On Hit] If this Skill's Coin effects consumed Tremor on target, trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=65&aid=t-corp-class-3-collection-staff-don-quixote~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I Command Thee, Halt!",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Clash Power +1 for every 6 Tremor on target (max 2) [On Use] If target has Bind , gain Clash Power +1 [On Use] Consume 10 Tremor Count on self to gain Coin Power +2 2 . [On Hit] Inflict 2 Tremor 3 . [On Hit] Inflict 3 Tremor 4 . [On Hit] If target has 10+ Tremor , consume 10 Tremor on the target and inflict 2 Time Moratorium - If this unit is in a Borrowed Time state, this effect does not consume the target's Tremor [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If target's Speed is slower than this unit's, trigger Amplitude Conversion into Tremor - Chain",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=65&aid=t-corp-class-3-collection-staff-don-quixote~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "I Shall Summon the Time",
+      "text": "Sloth I Shall Summon the Time Guard Base Power 15 Coin × 1 + 5 Max 20 Tremor (Inflict) [Combat Start] If this unit is not in a Borrowed Time state, gain 4 Borrowed Time at Turn End (once per turn) [On Use] For this turn: when hit by an enemy, inflict 3 Tremor on target next turn (6 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Golden Time - Extracting",
+      "text": "Combat Golden Time - Extracting Sloth x 5 Owned , Own 5+ Sloth sin resources - Turn End: If this unit's HP is between 10% ~ 20%, instantly heal 80% of this unit's max HP, and recover from Stagger. (once per Encounter) - When this unit loses Borrowed Time , gain +8 Aggro to one of this unit's Skill Slots next turn"
+    },
+    {
+      "type": "support",
+      "name": "T Corp. Physics Distortion Field",
+      "text": "Support T Corp. Physics Distortion Field Sloth x 3 Owned , Own 3+ Sloth sin resources [ Ally ] Defense +10 When 1 ally with the slowest Speed takes damage from enemies that have Tremor , take -10% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-collection-staff-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:35:05.663676+00:00",
+    "sha256": "8e576f6843a6cb01a9ed8700149398850e5f4eba8cf330dc1c18ae410319f904",
+    "html_file": "data/external/limbusdeck/html/t-corp-class-3-collection-staff-don-quixote.html"
+  },
+  "collection_issues": []
+}

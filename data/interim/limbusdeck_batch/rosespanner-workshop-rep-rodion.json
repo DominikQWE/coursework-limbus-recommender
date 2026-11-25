@@ -1,0 +1,100 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/rosespanner-workshop-rep-rodion",
+  "identity_name": "Rosespanner Workshop Rep Rodion",
+  "meta_description": "Rosespanner Workshop Rep Rodion is a ★★★ Rodion identity in Limbus Company (Charge, Tremor). See skills, passives, resistances, HP 236 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Rev Up",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +2 Charge Count 1 . [Heads Hit] Inflict 1 Tremor [On Hit] Gain +4 Charge Count 2 . [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=68&aid=rosespanner-workshop-rep-rodion~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Vibration Compression",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "If target has 10+ Tremor Count, Coin Power +1 1 . [On Hit] Inflict +1 Tremor Count 2 . [On Hit] Inflict 2 Tremor At 3+ Charge Count, reuse this Coin if it lands Heads (Up to 2 times) Inflict 2 more Tremor each time the Coin is reused If the Coin is reused twice, inflict Tremor , then trigger Tremor Burst After Tremor Burst , reduce Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=6,3,2&alv=68&aid=rosespanner-workshop-rep-rodion~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Let’s Rack Up Some Scores",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain +6 Charge Count 1 . [On Hit] Inflict +2 Tremor Count 2 . [Heads Hit] Inflict 2 Tremor [On Hit] Trigger Tremor Burst . After Tremor Burst , reduce Tremor Count by 1 3 . [On Hit] Trigger Tremor Burst . After Tremor Burst , reduce Tremor Count by 1 [On Hit] If target is Staggered, deal 25% of damage dealt as bonus damage",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=rosespanner-workshop-rep-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Preheat",
+      "text": "Sloth Preheat Guard Base Power 10 Coin × 1 + 6 Max 16 Charge (Boost) [Combat Start] Gain +2 Charge Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Here’s to Getting Off Early~",
+      "text": "Combat Here’s to Getting Off Early~ Pride x 4 Owned , Own 4+ Pride sin resources [ Self ] Haste On Tremor Burst , spend 3 Charge Count to increase the Stagger Threshold raise by 40% After triggering Tremor Burst , gain 1 Haste and 1 Blunt DMG Up next turn."
+    },
+    {
+      "type": "support",
+      "name": "Resonant Spanner",
+      "text": "Support Resonant Spanner Pride x 4 Owned , Own 4+ Pride sin resources When 1 ally with the slowest Speed triggers Tremor Burst , increase the Stagger Threshold raise by +20%."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/rosespanner-workshop-rep-rodion",
+    "retrieved_at_utc": "2026-11-17T20:31:45.295256+00:00",
+    "sha256": "fd1a0835e448e9af8e05fddbf2c9ceccd19a893091534dd404fb5205743dd49c",
+    "html_file": "data/external/limbusdeck/html/rosespanner-workshop-rep-rodion.html"
+  },
+  "collection_issues": []
+}

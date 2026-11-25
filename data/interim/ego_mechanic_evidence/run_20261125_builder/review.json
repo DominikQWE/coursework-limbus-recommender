@@ -1,0 +1,72 @@
+{
+  "sanguine-desire-rodion": {
+    "source_html_sha256": "e23d66e406901e4cac2d2ee2b9e2823cb45dfa12feaa3f86ccd2808c5f5794f9",
+    "clauses": [
+      {
+        "component": "awakening",
+        "effect_type": "prevent_count_loss",
+        "mechanic": "Bleed",
+        "excerpt": "The main target for this Skill does not lose Bleed Count for this turn.",
+        "status": "confirmed",
+        "threadspin": 4,
+        "source_url": "https://limbuscompany.wiki.gg/wiki/Sanguine_Desire_Rodion"
+      },
+      {
+        "component": "passive",
+        "effect_type": "amplify_application",
+        "mechanic": "Bleed",
+        "excerpt": "This unit's leftmost Skill on the Dashboard inflicts double the Bleed Potency (once per turn)",
+        "status": "confirmed",
+        "threadspin": 4,
+        "source_url": "https://limbuscompany.wiki.gg/wiki/Sanguine_Desire_Rodion"
+      }
+    ],
+    "sin_cost": {
+      "value": {"wrath": 1, "lust": 3, "pride": 3, "envy": 3},
+      "source_url": "https://www.limbuscompany.tools/egos/sanguine-desire-rodion"
+    },
+    "sp_cost": {
+      "awakening": 15,
+      "corrosion": 30,
+      "source_url": "https://www.limbuscompany.tools/egos/sanguine-desire-rodion"
+    }
+  },
+  "4th-match-flame-rodion": {
+    "source_html_sha256": "ab7fc5a75a5bed4ddd327095b204e1d5b738d37ffce8838a20e0802b5982e581",
+    "clauses": [
+      {
+        "component": "awakening",
+        "effect_type": "apply",
+        "mechanic": "Burn",
+        "excerpt": "Inflict 6 Burn",
+        "status": "partially_corroborated",
+        "threadspin": 4,
+        "note": "Threadspin IV corroborates Burn application. The snapshot's Unbreakable Coin and without-Cracking trigger are from a different tier.",
+        "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion"
+      }
+    ],
+    "sin_cost": {
+      "value": {"wrath": 3, "pride": 2, "envy": 1},
+      "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion"
+    },
+    "sp_cost": {
+      "awakening": 20,
+      "corrosion": 20,
+      "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion"
+    }
+  },
+  "representation-emitter-faust": {
+    "source_html_sha256": "8bcc4d0c697f3901988e93c57761fecbdee00cca482fda46df9f5c7636798825",
+    "clauses": [
+      {
+        "component": "awakening",
+        "effect_type": "heal",
+        "mechanic": "SP",
+        "excerpt": "Heal 12 SP for 4 allies with the least SP",
+        "status": "confirmed",
+        "threadspin": 4,
+        "source_url": "https://limbuscompany.wiki.gg/wiki/Representation_Emitter_Faust"
+      }
+    ]
+  }
+}

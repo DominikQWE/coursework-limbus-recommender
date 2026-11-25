@@ -1,0 +1,21 @@
+{
+  "input_file": "data\\interim\\identity_effect_clauses_staging\\run_20261121T130926Z_7c38f73b\\identity_effect_clauses.jsonl",
+  "total_clauses_read": 4553,
+  "poise_mentions": 446,
+  "without_candidate_role": 30,
+  "candidate_role_counts": {
+    "threshold_condition_candidate": 141,
+    "conditional_damage_or_power_candidate": 122,
+    "count_gain_candidate": 147,
+    "poise_gain_candidate": 179,
+    "ally_transfer_candidate": 2,
+    "ally_poise_application": 4,
+    "ally_poise_count_application": 2,
+    "ally_poise_gain_amplification": 2,
+    "self_poise_gain_from_ally_event": 1
+  },
+  "mechanics_verified": false,
+  "target_standard_verified": false,
+  "warning": "Labels overlap and are not gameplay truth; review source HTML for ambiguity.",
+  "source_files_modified": false
+}

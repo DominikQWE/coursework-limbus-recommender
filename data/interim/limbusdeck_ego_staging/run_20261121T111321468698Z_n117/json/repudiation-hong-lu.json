@@ -1,0 +1,80 @@
+{
+  "source_slug": "repudiation-hong-lu",
+  "index_metadata": {
+    "display_name": "Repudiation Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "ZAYIN",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:01.955084+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Repudiation Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/repudiation-hong-lu",
+    "source_html_sha256": "ec1b58754f2c1baf009d120b1f637ac64db95cb84f18a193dbbdec987f1c2296",
+    "awakening": {
+      "name": "Repudiation",
+      "description_raw": "Skills Repudiation Envy Blunt Base Power 10 + Coin x + 6 = Max 22 [On Use] Gain Clash Power equal to Charge Potency on self (max 3) [Before Attack] Gain +5 Charge Count [Before Attack] Consume up to 10 Charge Count on self; then, apply 5 Charge Barrier on self and (1 + ( Charge Count consumed / 2)) random other allies (max 7 units; rounded down) 1 . [On Hit] Gain +2 Charge Count 2 . [On Hit] Inflict 2 Photoelectricity Charge (Boost)",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Repudiation",
+      "description_raw": "Corrosion Skill Corrosion Repudiation Envy Blunt Base Power 22 + Coin x -6 = Max 10 [Indiscriminate] Targets randomly Deal +25% damage against targets that have Shield [Before Attack] Base Power -6 for every Cracked Coin (max -12) [Before Attack] Gain Final Power equal to Charge Potency on self (max 3) [Before Attack] Gain +5 Charge Count [Before Attack] Consume up to 10 Charge Count on self; then, apply 7 Charge Barrier on self and (1 + ( Charge Count consumed / 2)) random other allies (max 7 units; rounded down) 1 . Unbreakable Coin [On Hit] Gain +2 Charge Count 2 . Unbreakable Coin [Coin Start] Consume up to 10 Charge Count; then, this Coin gains Final Power equal to Count consumed [On Hit] Inflict 2 Photoelectricity Charge (Boost)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": -6,
+        "coin_count": 2,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "The City Where No One Can Hurt Another",
+      "description_raw": "Max Charge Count +5 Skill 3 (except E.G.O Skills) that consume Charge Count or Unique Charge deals +10% damage Turn End: if this unit was not hit this turn, heal 4 SP - If this unit has 2+ Minus Coin Base Attack Skills, lose 4 SP instead (this effect cannot reduce this unit's SP below -40)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "pride": 1,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-outis",
+  "identity_name": "LCB Sinner Outis",
+  "meta_description": "LCB Sinner Outis is a ★ Outis identity in Limbus Company (Rupture). See skills, passives, resistances, HP 195 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Pulled Blade",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "2 . [On Hit] Inflict 2 Rupture 3 . [Heads Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,3&alv=68&aid=lcb-sinner-outis~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Backslash",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?alv=68&aid=lcb-sinner-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Piercing Thrust",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 7,
+      "coin_count": 1,
+      "coin_power": 14,
+      "shown_max": 21,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target’s HP is above 50%, deal +20% damage 1 . [On Hit] Inflict +1 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=7,14,1&alv=68&aid=lcb-sinner-outis~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Sloth Evade Evade Base Power 2 Coin × 1 + 10 Max 12"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Executor",
+      "text": "Combat Executor Sloth x 4 Owned , Own 4+ Sloth sin resources [ Self ] DMG +10% If target’s SP is below 0, deal +10% damage."
+    },
+    {
+      "type": "support",
+      "name": "Military Mindset",
+      "text": "Support Military Mindset Sloth x 5 Owned , Own 5+ Sloth sin resources [ Ally ] DMG +30% 1 ally with the most HP deals +30% damage to enemies below 0 SP."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-outis",
+    "retrieved_at_utc": "2026-11-17T19:54:21.129196+00:00",
+    "sha256": "012047b75113a7ba792296748c367062827892eabd5a8c55b6ddfbeb176a33be",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-outis.html"
+  },
+  "collection_issues": []
+}

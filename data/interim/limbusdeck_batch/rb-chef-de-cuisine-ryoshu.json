@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/rb-chef-de-cuisine-ryoshu",
+  "identity_name": "R.B. Chef de Cuisine Ryōshū",
+  "meta_description": "R.B. Chef de Cuisine Ryoshu (R.B. Chef de Cuisine Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Bleed). See skills, passives, resistances, HP 226 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "P.C.",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict +1 Bleed Count 2 . [On Hit] Gain 2 Appetite",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=68&aid=rb-chef-de-cuisine-ryoshu~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "I.H.",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain 1 Appetite 1 . [On Hit] Inflict 1 Bind next turn 2 . [Heads Hit] Inflict 3 Bleed 3 . [On Hit] If target has Bleed or Paralyze , inflict 4 HP Healing Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,5,3&alv=68&aid=rb-chef-de-cuisine-ryoshu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I Can Cook Anything",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=68&aid=rb-chef-de-cuisine-ryoshu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "F.I. in Sight",
+      "text": "Lust F.I. in Sight Evade Base Power 4 Coin × 1 + 10 Max 14 [On Evade] Gain 1 Haste next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Rustle Up",
+      "text": "Combat Rustle Up Lust x 5 Owned , Own 5+ Lust sin resources After defeating an enemy, heal the ally with the least HP for 15 HP. (Once per turn.) If this unit has an Appetite, spend it to boost the healing based on its Count."
+    },
+    {
+      "type": "support",
+      "name": "Artistic Flavor",
+      "text": "Support Artistic Flavor Lust x 5 Owned , Own 5+ Lust sin resources When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per turn.)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/rb-chef-de-cuisine-ryoshu",
+    "retrieved_at_utc": "2026-11-17T20:31:32.002901+00:00",
+    "sha256": "147c16f20794c3f8672988541a4cbed721e82a44f9bf2a0497b9464a8a306ef4",
+    "html_file": "data/external/limbusdeck/html/rb-chef-de-cuisine-ryoshu.html"
+  },
+  "collection_issues": []
+}

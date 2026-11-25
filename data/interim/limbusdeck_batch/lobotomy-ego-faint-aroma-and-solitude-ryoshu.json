@@ -1,0 +1,105 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-faint-aroma-and-solitude-ryoshu",
+  "identity_name": "Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū",
+  "meta_description": "Lobotomy E.G.O::Faint Aroma & Solitude Ryoshu (Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Sinking, Tremor). See skills, passives, resistances, HP 216 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Bang. Bang.",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Tremor + Sinking ) on target (max 2) 1 . Spend 1 Bullet - Solitude [On Hit] Inflict +2 Sinking Count 2 . Spend 1 Bullet - Solitude [On Hit] Inflict 3 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=67&aid=lobotomy-ego-faint-aroma-and-solitude-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Blossoming Fragrance in the Void",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Tremor + Sinking ) on target (max 2) [On Use] Deal +1% damage for every Faint Aroma on target 1 . Spend 1 Bullet - Solitude [On Hit] Inflict +3 Sinking Count 2 . [On Hit] Inflict 3 Faint Aroma [On Hit] Inflict +2 Tremor Count 3 . [On Hit] Inflict 3 Faint Aroma [On Hit] Inflict +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=lobotomy-ego-faint-aroma-and-solitude-ryoshu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Full Bloom",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Tremor + Sinking ) on target (max 2) [On Use] Deal +1% damage for every Faint Aroma on target 1 . [On Hit] Inflict 1 Faint Aroma [On Hit] Inflict +3 Sinking Count 2 . [On Hit] Inflict 1 Faint Aroma [On Hit] Inflict 4 Sinking 3 . [On Hit] Inflict 2 Faint Aroma [On Hit] Inflict 2 Tremor [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Deal Gloom damage equal to Sinking on target",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=lobotomy-ego-faint-aroma-and-solitude-ryoshu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "A.A.T.",
+      "text": "Gloom A.A.T. Evade Base Power 4 Coin × 1 + 10 Max 14 [Turn End] Gain 10 Petals (once per turn) [Turn End] Gain 2 Fragile and 2 Attack Power Up next turn (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "A Void that Cannot be Filled",
+      "text": "Combat A Void that Cannot be Filled Always Active: Begin Encounters with 6 Bullet - Solitude At 1+ Bullet - Solitude , if the enemy has less than -40 SP or is Staggered at this unit or an ally's Attack End, use 'Bang. Bang.' as an Unopposed Attack (once per turn) Attack End: At 0 Bullet - Solitude , use 'Stories that Never Cease' as an Unopposed Attack against the target and consume 10 SP to Reload"
+    },
+    {
+      "type": "combat",
+      "name": "Unwithering Flower",
+      "text": "Combat Unwithering Flower Sloth x 1 Owned , Own 1+ Sloth sin resources Gloom x 2 Owned , Own 2+ Gloom sin resources Gain 1 Petals if the enemy takes Sinking damage Gain Petals equal to Faint Aroma inflicted every time enemies gain Faint Aroma Gain 2 Petals every time Tremor Burst is triggered regardless of the unit Attack Skill End: At 30+ Petals , use 'Magnificent End' against the target that has the highest Faint Aroma Stack Deal +( Faint Aroma on the target)% damage against Staggered targets If this unit lost 10%+ HP this turn, heal 3% HP and 10 SP (once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Spring's Genesis",
+      "text": "Support Spring's Genesis Sloth x 3 Res , 3-skill Sloth Resonance [ Enemy ] Tremor Potency +2 When the ally with the fastest Speed hits an enemy using a Skill that inflicts Sinking Potency, Count, or 'Unique Sinking ', inflict 2 Tremor and trigger Tremor Burst ; then, reduce target's Tremor Count by 1 (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-faint-aroma-and-solitude-ryoshu",
+    "retrieved_at_utc": "2026-11-17T20:29:38.060435+00:00",
+    "sha256": "2867cfdd52b3e0e5f008e7eaa67b4090c1d90012632301ffc9c6082717260b3c",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-faint-aroma-and-solitude-ryoshu.html"
+  },
+  "collection_issues": []
+}

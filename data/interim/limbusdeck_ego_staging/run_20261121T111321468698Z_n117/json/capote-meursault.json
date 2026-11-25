@@ -1,0 +1,80 @@
+{
+  "source_slug": "capote-meursault",
+  "index_metadata": {
+    "display_name": "Capote Meursault",
+    "sinner": "Meursault",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:32.566233+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Capote Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/capote-meursault",
+    "source_html_sha256": "5eb514d92351dd04be2b897349e3026079cfd943c20d7379b3d98448a40638ae",
+    "awakening": {
+      "name": "Capote",
+      "description_raw": "Skills Capote Wrath Blunt Base Power 20 + Coin x + 25 = Max 45 [Attack End] Gain 2 Haste , 1 Wrath Power Up , and 1 Blunt Power Up next turn 1 . [On Hit] Inflict 10 Burn [On Hit] Inflict Tremor by Burn on target [On Hit] Inflict 3 Burn on 5 random enemies [On Hit] Trigger Tremor Burst , then reduce Tremor Count by 2; if the Tremor Burst Staggered the target, inflict +3 Burn Count on 5 random enemies Burn (Inflict) Burn (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 25,
+        "coin_count": 1,
+        "max_power_displayed": 45,
+        "max_power_calculated": 45,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Capote",
+      "description_raw": "Corrosion Skill Corrosion Capote Wrath Blunt Base Power 37 + Coin x -15 = Max 22 [Indiscriminate] Targets randomly [Attack End] Gain 2 Haste , 1 Wrath Power Up , and 1 Blunt Power Up next turn 1 . [On Hit] Inflict 12 Burn [On Hit] Inflict Tremor by Burn on target [On Hit] Inflict 3 Burn on 5 random units [On Hit] Trigger Tremor Burst , then reduce Tremor Count by 2; if the Tremor Burst Staggered the target, inflict +4 Burn Count on 5 random units Burn (Inflict) Burn (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 37,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Untempered Agitation",
+      "description_raw": "At the start of the combat phase, if targeted by 2 or more skills, this unit’s skills have +1 Base Power; when hit, inflict 1 Burn on the attacker. (5 times per turn.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 1,
+      "sloth": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Endured",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

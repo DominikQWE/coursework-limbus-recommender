@@ -1,0 +1,115 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/wedge-office-fixer-sinclair",
+  "identity_name": "Wedge Office Fixer Sinclair",
+  "meta_description": "Wedge Office Fixer Sinclair is a ★★★ Sinclair identity in Limbus Company (Tremor, Poise). See skills, passives, resistances, HP 236 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Collision",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Poise Potency on self + Tremor Potency on target) (max 3) [On Use] Gain 2 Poise Joint Combo : Upon Reson. with Wedge Office Fixer Don Quixote's Skills, gain the following effects (once per turn): - [On Use] Clash Power +2 - [On Use] Gain 1 Field Analysis - [On Use] Reuse the final Coin once 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Inflict 2 Tremor [Reuse - On Hit] Inflict 1 Wedge - Don Quixote",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=wedge-office-fixer-sinclair~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Riding the Tide of the Offensive",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 6+ ( Poise Potency on self + Tremor Potency on target), Coin Power +1 [On Use] Gain 3 Poise 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Inflict +2 Tremor Count 3 . Deal +5% damage for every Field Analysis on self (max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=wedge-office-fixer-sinclair~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Speared Sweep",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] At 6+ ( Poise Potency on self + Tremor Potency on target), Coin Power +1 [On Use] Gain 2 Poise Joint Combo : Upon Reson. with Wedge Office Fixer Don Quixote's Skills, gain the following effects (once per turn): - [On Use] Clash Power +3 - [On Use] Gain 1 Field Analysis - [On Use] Deal +30% damage 2 . [On Hit] Gain 4 Poise 3 . [On Hit] Inflict +3 Tremor Count 4 . Deal +10% damage for every Field Analysis on self (max 40%) If target is in either Amplitude Conversion or Amplitude Entanglement states, deal +30% damage [On Hit] If target isn't in an Amplitude Conversion state, trigger Amplitude Conversion into Tremor - Decay [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=wedge-office-fixer-sinclair~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Catch Breath",
+      "text": "Pride Catch Breath Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [Combat Start] If target has 4+ Wedge - Don Quixote , activate \"I'll Run You Through Quick & True\" instead (once per turn; can activate for Unopposed Attacks) [On Use] At 6+ Poise Potency, Coin Power +1 [On Evade] Gain 2 Poise (3 times per turn) [On Evade] Gain 1 Haste next turn (once per turn) [Combat End] If this unit could not gain Field Analysis from Skill effects this turn, gain 1 Field Analysis (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Don Quixote... Please focus on the task at hand.",
+      "text": "Combat Don Quixote... Please focus on the task at hand. In the Team Loadout menu: - Equipping Wedge Office Fixer Sinclair automatically equips Don Quixote's Identity as Wedge Office Fixer Don Quixote - When Wedge Office Fixer Don Quixote is unequipped, automatically equip the most recently equipped Identity that isn't Wedge Office Fixer Sinclair (If Wedge Office Fixer Sinclair Identity was already equipped when entering the Team Loadout menu, removing this Identity will automatically equip the LCB Sinner Sinclair Identity instead) From Turn Start ~ before Combat Start: If this unit's Speed is slower than allied Wedge Office Fixer Don Quixote Identity's Speed, become faster until their Speed values are equal (this effect does not activate if either of the two Identities is at -45 SP, or is under an effect that fixes their Speed)"
+    },
+    {
+      "type": "combat",
+      "name": "Wedge Drive",
+      "text": "Combat Wedge Drive Turn Start: Gain 1 Field Analysis If any of the following conditions are met, inflict 1 Wedge - Sinclair on the main target (once per turn) - On final Coin Hit using an Attack Skill against the main target - Upon using this unit's Evade Skill to successfully evade all of the attacker's Coins"
+    },
+    {
+      "type": "combat",
+      "name": "Back-to-back in Dawnbreak's Light",
+      "text": "Combat Back-to-back in Dawnbreak's Light [ Enemy ] Burn Potency +2 [ Enemy ] Tremor Potency +2 When the allied Dawn Office Fixer Faust Identity uses the \"Dismemberment at High Noon\" Skill, the Skill's Coin 2 gains the following effects (once per turn): - Joint Combo : Wedge Office Fixer Sinclair · [On Hit] Inflict 2 Burn and +2 Burn Count · [On Hit] Inflict 2 Tremor · [On Hit] Inflict 1 Wedge - Sinclair · [On Hit] Allied Wedge Office Rep Outis Identity gains 1 Dawn's Camaraderie"
+    },
+    {
+      "type": "combat",
+      "name": "Hunters of the City",
+      "text": "Combat Hunters of the City Sloth x 2 Owned , Own 2+ Sloth sin resources Pride x 2 Owned , Own 2+ Pride sin resources [ Self ] Haste Combat End: At 10+ Poise Potency, gain 1 Haste next turn At more than 20 Poise Potency, Base Skills deal +(excess Potency)% damage on Critical Hit (max 25%)"
+    },
+    {
+      "type": "support",
+      "name": "Keeping Pace",
+      "text": "Support Keeping Pace Pride x 4 Owned , Own 4+ Pride sin resources Turn End: Apply 1 Haste next turn on the allied Identity with the slowest Speed (prioritize \"Fixer\" Identities) - If the said Identity is a \"Fixer\", apply 1 Offense Level Up and 1 Haste next turn instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/wedge-office-fixer-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:39:15.640893+00:00",
+    "sha256": "c5d51e64877b58173232f1be38112bfce64cab2f71bb70ec7f5fb1227344a85c",
+    "html_file": "data/external/limbusdeck/html/wedge-office-fixer-sinclair.html"
+  },
+  "collection_issues": []
+}

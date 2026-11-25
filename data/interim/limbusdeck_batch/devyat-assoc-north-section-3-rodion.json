@@ -1,0 +1,103 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/devyat-assoc-north-section-3-rodion",
+  "identity_name": "Devyat' Assoc. North Section 3 Rodion",
+  "meta_description": "Devyat' Assoc. North Section 3 Rodion is a ★★★ Rodion identity in Limbus Company (Rupture). See skills, passives, resistances, HP 268 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Courier Trunk - Decay Knife",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 10 Courier Trunk - Rodion or for every 6 Rupture on target (max 2) [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not consume target's Rupture Count On Hit, but does not inflict Rupture with this Skill's On Hit effects 1 . [On Hit] Gain 1 Courier Trunk - Rodion - If this unit has less than 15 Courier Trunk - Rodion , gain 1 additional Courier Trunk - Rodion 2 . [On Hit] Inflict 3 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=devyat-assoc-north-section-3-rodion~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Courier Trunk - Gadget Reveal",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=devyat-assoc-north-section-3-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I Trust Ya, Polu!",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Deal +4% damage for every Courier Trunk - Rodion (max 80%) Coin Power +1 for every 10 Courier Trunk - Rodion on self or for every 6 Rupture on target (max 2) [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture Count with its On Hit effects; instead, Reuse its last Coin 2 . [On Hit] Inflict +3 Rupture Count (once per turn) - Inflict +1 more Rupture Count for every 10 Courier Trunk - Rodion (max 2) 3 . [On Hit] At 15+ Courier Trunk - Rodion , deal +25% damage [Attack End] If target is Staggered or defeated, gain 2 Haste next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=devyat-assoc-north-section-3-rodion~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Courier Support & Control Sequence",
+      "text": "Gluttony Courier Support & Control Sequence Counter Base Power 9 Coin × 1 + 7 Max 16 [Combat Start] At 15+ Courier Trunk - Rodion , activate 'Just… a Strategic Time Off!' instead (once per turn) [Combat Start] If this Skill is to be activated, gain ( Courier Trunk - Rodion )% of this unit's max HP as Shield (max 25%, once per turn) [On Use] Gain 2 Courier Trunk - Rodion (once per turn) - At less than 15 Courier Trunk - Rodion , gain 1 additional Courier Trunk - Rodion"
+    },
+    {
+      "name": "Just... a Strategic Time Off!",
+      "text": "Gluttony Just... a Strategic Time Off! Counter Base Power 9 Coin × 1 + 7 Max 16 [Combat Start] If this Skill is to be activated, gain ( Courier Trunk - Rodion )% of this unit's max HP as Shield (max 25%, once per turn) [Turn End] Activate Strategic R&R Mode"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Lemme go and I swear I'll make it in time!",
+      "text": "Combat Lemme go and I swear I'll make it in time! <For Chain Battles> When, after Retreating with ' Strategic R&R Mode ', if this unit rejoins the battle, halve the Courier Trunk - Rodion value (once per Encounter, rounded up)"
+    },
+    {
+      "type": "combat",
+      "name": "Speedy Delivery",
+      "text": "Combat Speedy Delivery Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Ally ] Clash Power +1 Turn Start: At 6+ Speed, or if this unit has Haste , gain ( Courier Trunk - Rodion )% of this unit's max HP as Shield (max 20%) Upon Retreat, apply 1 Clash Power Up to 2 allies next turn (prioritizes Substituted units first, then in Deployment order) - Lasts for 1 additional turn for every 15 Courier Trunk - Rodion on self (2 more turns max)"
+    },
+    {
+      "type": "support",
+      "name": "Outstanding Courier",
+      "text": "Support Outstanding Courier Gluttony x 6 Owned , Own 6+ Gluttony sin resources To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply Rupture Potency or Count"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/devyat-assoc-north-section-3-rodion",
+    "retrieved_at_utc": "2026-11-17T19:30:12.390286+00:00",
+    "sha256": "0d376dcd98775176c21f29b77d7be7f2b43986cef01f8f1741525422d9aa6d98",
+    "html_file": "data/external/limbusdeck/html/devyat-assoc-north-section-3-rodion.html"
+  },
+  "collection_issues": []
+}

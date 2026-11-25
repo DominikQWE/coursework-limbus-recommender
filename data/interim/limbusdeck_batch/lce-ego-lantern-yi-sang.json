@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-lantern-yi-sang",
+  "identity_name": "LCE E.G.O::Lantern Yi Sang",
+  "meta_description": "LCE E.G.O::Lantern Yi Sang is a ★★ Yi Sang identity in Limbus Company (Rupture). See skills, passives, resistances, HP 236 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Though it must be prefaced that E.G.O gears are standardized equipment,",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[Combat Start] On Clash Lose, gain Final Power equal to the number of Skills targeting this unit (max 3) [On Use] Gain +3 Aggro next turn [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture with its effects [Clash Lose] Rupture Potency inflicted by this Skill +2 1 . Unbreakable Coin [On Hit] Inflict 1 Rupture 2 . Unbreakable Coin [On Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=65&aid=lce-ego-lantern-yi-sang~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "when juxtaposed with E.G.O gear from L Corp., depending on the degree of attunement to the Abnormality,",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[Combat Start] On Clash Lose, gain (# of Skills targeting this unit x 2) Final Power (max 6) [On Use] Gain +4 Aggro next turn [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Count with its effects [Clash Lose] Rupture Count inflicted by this Skill +2 1 . Unbreakable Coin [On Hit] Inflict +2 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=8,6,1&alv=66&aid=lce-ego-lantern-yi-sang~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "the idiosyncrasies of the source may be utilized with greater flexibility",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 16,
+      "coin_count": 3,
+      "coin_power": -5,
+      "shown_max": 1,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Deal +0.8% damage for every 1% missing HP on self [Combat Start] Base Power +1 for every Skill that targets this unit (max 3) [On Use] Gain 3 Fairy Lure (once per turn) [On Use] Gain +8 Aggro next turn [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Potency or Count with its effects; instead, gain Base Power +1 [Attack End] Heal 30 SP 1 . [On Hit] Inflict +3 Rupture Count [On Hit] Inflict 2 Bind next turn 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=16,-5,3&alv=70&aid=lce-ego-lantern-yi-sang~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Yet, the degree to which that attunement and synchronization are achieved may resultantly allow the user to be devoured",
+      "text": "Gluttony Yet, the degree to which that attunement and synchronization are achieved may resultantly allow the user to be devoured Counter Base Power 10 Coin × 1 + 5 Max 15 Rupture (Inflict) [Combat Start] Gain 3 Fairy Lure (once per turn) [On Use] Gain +8 Aggro next turn [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Count with its effects; instead, gain Base Power +3 1 . [On Hit] Inflict +2 Rupture Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "This is reflected in their appearance, more closely resembling the source Abnormality than E.G.O of the former L Corp. do",
+      "text": "Combat This is reflected in their appearance, more closely resembling the source Abnormality than E.G.O of the former L Corp. do Gluttony x 3 Owned , Own 3+ Gluttony sin resources [ Enemy ] Rupture Potency +5 On death, inflict 5 Rupture and +3 Rupture Count against the target that attacked this unit last; then, gain 2 E.G.O resources for 4 least-owned Affinities - If no one attacked this unit, or if an ally killed this unit, inflict 5 Rupture and +3 Rupture Count against the enemy that has the least Rupture Count - If this unit is in a Fairy Lure state, inflict double the Rupture Potency with this effect"
+    },
+    {
+      "type": "support",
+      "name": "E.G.O disintegration is not unlike decomposition of compost",
+      "text": "Support E.G.O disintegration is not unlike decomposition of compost Gluttony x 5 Owned , Own 5+ Gluttony sin resources When 1 ally that has the lowest current HP is killed, gain 2 E.G.O resources for 2 least-owned Affinities"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lce-ego-lantern-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:29:06.295557+00:00",
+    "sha256": "ca0e44ca786332f55cbcf79cf9f2e27f6f25d003cd6ff46ecd2a742913cd23f9",
+    "html_file": "data/external/limbusdeck/html/lce-ego-lantern-yi-sang.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,109 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-index-proselyte-paper-slip-faust",
+  "identity_name": "The Index Proselyte:【Paper Slip】 Faust",
+  "meta_description": "The Index Proselyte:【Paper Slip】 Faust is a ★★★ Faust identity in Limbus Company (Poise, Sinking). See skills, passives, resistances, HP 232 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Unerringly, as the Prescript Demands",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Clash Power +1 and deal +20% damage Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 1 Poise 2 . [On Hit] Inflict 1 Sinking [On Crit] Inflict 1 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-index-proselyte-paper-slip-faust~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Undertake the Prescript, Again Undertake",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Final Power +1 Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Gain 3 Poise and +2 Poise Count 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Inflict 1 Sinking 3 . [On Hit] Inflict 1 Sinking [On Crit] Inflict +2 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=the-index-proselyte-paper-slip-faust~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "As the Prescript Demands, You Will Be Eliminated.",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this Skill is marked with Mark of the Prescript , Final Power +1 and deal +30% damage on Critical Hit Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [Combat Start] At 6+ Grace of the Prescript , convert all Coins of this Skill to Unbreakable Coins and deal +30% damage [On Use] Gain +3 Poise Count - Gain Poise equal to ( Grace of the Prescript / 3) (rounded down) 1 . [On Hit] Gain 1 Poise 2 . [On Hit] Inflict 1 Sinking 3 . Deal +5% damage for every Grace of the Prescript (max 40%) - At 9 Grace of the Prescript , deal +60% damage instead [On Hit] Inflict 1 Sinking [On Crit] Inflict +3 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=the-index-proselyte-paper-slip-faust~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Prescript-granted, Prescript-woven Fabric",
+      "text": "Gloom Prescript-granted, Prescript-woven Fabric Counter Base Power 3 Coin × 3 + 3 Max 12 Sinking (Inflict) Poise (Boost) Final Power +1 and deal +10% damage for every 3 Grace of the Prescript (max 3 and 30%, respectively) [Combat Start] Gain Shield equal to 15% of max HP (once per turn) - Reduce Shield gained by 1.5% for every 5 Karmic Consequence ; at 50+ Karmic Consequence , does not gain Shield [On Use] Gain 2 Poise 2 . [On Hit] Inflict 1 Sinking 3 . [On Hit] Inflict 1 Sinking"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Prescript Delivered on Paper Slips",
+      "text": "Combat Prescript Delivered on Paper Slips Turn Start: - Gain Prescript : -Paper Slip- I / Prescript : -Paper Slip- II / Prescript : -Paper Slip- III / Prescript : -Paper Slip- IV based on Grace of the Prescript on self - Inflict The Prescript's Target to a random enemy (in Focused Encounters, the Part) - Apply Mark of the Prescript to Base Attack Skills on this unit's Dashboard (1 per Slot, max 2 Skills) · At 6+ Grace of the Prescript , the effect above prioritizes Skill 3 - All of the effects above and Prescript executions checks do not trigger when this unit is Staggered, Immobilized, in Panic, or in E.G.O Corrosion"
+    },
+    {
+      "type": "combat",
+      "name": "Will of the Prescript",
+      "text": "Combat Will of the Prescript [ Self ] SP Heal +4 Turn End: If Prescript was executed this turn, heal 4 SP and gain 1 Grace of the Prescript (once per turn) - When executing Prescript , if the main target has The Prescript's Target , heal 8 SP and gain 3 Grace of the Prescript instead Turn End: If Prescript was not executed this turn, gain 5 Karmic Consequence - At 9 Grace of the Prescript , does not gain Karmic Consequence - If this unit attempt to execute Prescript at Combat Start, but could not target the enemy during the combat phase, does not gain Karmic Consequence"
+    },
+    {
+      "type": "combat",
+      "name": "Proselyte's Blade",
+      "text": "Combat Proselyte's Blade Sloth x 1 Owned , Own 1+ Sloth sin resources Pride x 1 Owned , Own 1+ Pride sin resources Gloom x 1 Owned , Own 1+ Gloom sin resources [ Self ] DMG +2% [ Self ] DMG +20% [ Enemy ] Sinking Potency +1 [ Self ] Poise Potency +1 Deal +2% damage with Skills marked with Mark of the Prescript for every Grace of the Prescript on self (max 16%) - At 9 Grace of the Prescript , deal +20% damage with Base Skills instead On Hit with a Base Skill against target that has The Prescript's Target , gain 1 Poise and inflict 1 Sinking (once per turn) - Increases the number of times this effect can trigger per turn by 1 for every 3 Grace of the Prescript (max 2) - At 9 Grace of the Prescript , Base Skills inflict +1 more Sinking Potency and this unit gains +1 more Poise Potency"
+    },
+    {
+      "type": "support",
+      "name": "As the Prescript Orders...",
+      "text": "Support As the Prescript Orders... Sloth x 1 Owned , Own 1+ Sloth sin resources Pride x 1 Owned , Own 1+ Pride sin resources Gloom x 1 Owned , Own 1+ Gloom sin resources [ Ally ] DMG +5% Effects apply to the Identity with the earliest Deployment order - Prioritizes The Index-faction Identities Combat Start: If this unit's leftmost Skill on the Dashboard and other allies target the same enemy Slot, said Skill deals +5% damage for every ally targeting the same Slot excluding this unit (max 15%, applies when this unit and allies both use Base Attack Skills to main-target enemy Slot)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-index-proselyte-paper-slip-faust",
+    "retrieved_at_utc": "2026-11-17T20:35:43.416652+00:00",
+    "sha256": "6cca825bbddb78907f9bcfa93d87dec0d90dadc9dc1a872adb467bb3dd3e7def",
+    "html_file": "data/external/limbusdeck/html/the-index-proselyte-paper-slip-faust.html"
+  },
+  "collection_issues": []
+}

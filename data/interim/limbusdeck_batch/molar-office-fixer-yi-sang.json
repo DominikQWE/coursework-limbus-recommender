@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/molar-office-fixer-yi-sang",
+  "identity_name": "Molar Office Fixer Yi Sang",
+  "meta_description": "Molar Office Fixer Yi Sang is a ★★ Yi Sang identity in Limbus Company (Tremor). See skills, passives, resistances, HP 236 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Stay Calm",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "If this Skill is Discarded, gain +4 Tremor Count [On Use] Gain +2 Tremor Count At 5+ Tremor Count, gain Coin Power +1 2 . [On Hit] Inflict +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=63&aid=molar-office-fixer-yi-sang~s1",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Gamble",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "If this Skill is Discarded, gain +4 Tremor Count [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots 1 . [On Hit] Inflict +3 Tremor Count [On Hit] At 5+ Tremor Count, trigger Tremor Burst ; then, reduce target's Tremor Count by 2",
+      "clash_calculator_href": "/en/clash-calculator?a=4,12,1&alv=67&aid=molar-office-fixer-yi-sang~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Grinding the Molars",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots [On Use] Consume 10 Tremor Count on self to gain Coin Power +2 1 . [On Hit] Inflict 4 Tremor If the Skill consumed Tremor Count, trigger Tremor Burst 3 . [On Hit] Inflict 2 Defense Level Down If the Skill consumed Tremor Count, trigger Tremor Burst",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=70&aid=molar-office-fixer-yi-sang~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Sloth Guard Guard Base Power 10 Coin × 1 + 5 Max 15 [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "In Times Like These...",
+      "text": "Combat In Times Like These... Sloth x 3 Owned , Own 3+ Sloth sin resources [ Enemy ] Defense +1 Upon triggering Tremor Burst on an enemy, inflict 1 Defense Level Down for every 4 Stagger Threshold raised (max 5 Defense Level Down per enemy per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Cleaning Up the Mess",
+      "text": "Support Cleaning Up the Mess Sloth x 3 Owned , Own 3+ Sloth sin resources [ Enemy ] Defense +1 1 ally that has the lowest max HP: For every 4 Stagger Threshold raised by triggering Tremor Burst on an enemy, inflict 1 Defense Level Down next turn (max 3 Defense Level Down per enemy per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/molar-office-fixer-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:30:36.497481+00:00",
+    "sha256": "1c12d24d0181486f433745e2e15f907b2d76ce2c35c62f3dd63145cc20c5a592",
+    "html_file": "data/external/limbusdeck/html/molar-office-fixer-yi-sang.html"
+  },
+  "collection_issues": []
+}

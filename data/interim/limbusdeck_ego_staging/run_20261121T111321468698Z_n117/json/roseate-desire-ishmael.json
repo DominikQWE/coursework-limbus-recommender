@@ -1,0 +1,79 @@
+{
+  "source_slug": "roseate-desire-ishmael",
+  "index_metadata": {
+    "display_name": "Roseate Desire Ishmael",
+    "sinner": "Ishmael",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:03.393571+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Roseate Desire Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/roseate-desire-ishmael",
+    "source_html_sha256": "2c926c8d5ae309fddfac2d221d61998b746f4a76b7d3eba1623b3f521ee591af",
+    "awakening": {
+      "name": "Roseate Desire",
+      "description_raw": "Skills Roseate Desire Lust Pierce Base Power 29 + Coin x -13 = Max 16 Targets the rearmost unit (In regular encounters) 1 . [On Hit] Inflict 10 Offense Level Down [On Hit] Inflict 3 Paralyze [On Hit] Inflict 3 Bind next turn",
+      "numeric": {
+        "base_power": 29,
+        "coin_power": -13,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Roseate Desire",
+      "description_raw": "Corrosion Skill Corrosion Roseate Desire Lust Pierce Base Power 19 + Coin x + 9 = Max 28 [Indiscriminate] Targets the unit with the fastest Speed 1 . [On Hit] Inflict 10 Offense Level Down [On Hit] Inflict 5 Paralyze [On Hit] Inflict 5 Bind next turn",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Pink Ribbons",
+      "description_raw": "On clash win, inflict 1 Pink Ribbons",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "lust": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Ineffective",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

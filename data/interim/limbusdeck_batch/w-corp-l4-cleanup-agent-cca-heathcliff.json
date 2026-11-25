@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/w-corp-l4-cleanup-agent-cca-heathcliff",
+  "identity_name": "W Corp. L4 Cleanup Agent - CCA Heathcliff",
+  "meta_description": "W Corp. L4 Cleanup Agent - CCA Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Charge, Rupture). See skills, passives, resistances, HP 321 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Congestion Cleanup",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] At 3+ Charge , Coin Power +1 [On Use] Clash Power +1 for every 6 Charge Count on self (max 2) 1 . [On Hit] Gain +4 Charge Count [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=w-corp-l4-cleanup-agent-cca-heathcliff~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Boost: Elbow Blade",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Combat Start] Gain Charge Barrier equal to (2 + Charge Potency on self) (max 6, 1 per turn) [On Use] Consume 6 Charge Count to gain +1 Coin Power [On Use] At 3+ Charge , Coin Power +1 1 . [On Hit] Gain +6 Charge Count [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 3 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=66&aid=w-corp-l4-cleanup-agent-cca-heathcliff~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rip Space - CCA Overdrive",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Combat Start] If this unit has 3+ Charge Potency or less than 50% HP, convert all Coins in this Skill into Unbreakable Coin - If this unit loses a Clash while this effect is active, Final Power +3 [On Use] At 10+ Charge Count, consume 10 Charge Count to gain +4 Coin Power [On Use] Gain Clash Power equal to Charge Potency on self (max 5) 1 . [Heads Hit] Gain +1 Charge Count 2 . [Heads Hit] Gain +1 Charge Count 3 . [Heads Hit] Gain +2 Charge Count 4 . [Coin Start] Consume up to 10 Charge Count to gain Coin Power for this Coin equal to ( Charge Count consumed for this Coin) [On Hit] Inflict 2 Rupture [On Hit] Deal Slash damage equal to ( Charge Potency x 10)% of this Coin's final damage (max 50%)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,4&alv=70&aid=w-corp-l4-cleanup-agent-cca-heathcliff~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "CCA Overcharge",
+      "text": "Envy CCA Overcharge Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] At less than 15 Charge Count, gain the following effects: - Gain Overcharge next turn (max 1 per turn) - Turn End: Remove this unit's first Stagger Threshold (once per Encounter) - Turn End: Add 1 Rip Space - CCA Overdrive to the list of Skills for the next upcoming turn (once per turn) 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Defence-Oriented Charge",
+      "text": "Combat Defence-Oriented Charge [ Self ] Charge Potency +1 - Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter - Turn Start: Gain Defense Level Up equal to Charge Potency on self (max 6)"
+    },
+    {
+      "type": "combat",
+      "name": "Congestion Cleaning Armour",
+      "text": "Combat Congestion Cleaning Armour Envy x 5 Owned , Own 5+ Envy sin resources [ Self ] DMG +3% - Combat Start: If this unit has less than 50% HP, gain Shield equal to ( Charge Potency x 5) (max 25) - Immediately before getting hit, gain Shield equal to ( Charge Potency on self) (max 5, 3 times per turn) - If this unit gains Charge Count past the Max Charge Count Cap by using a Skill, the Skill deals +3% damage for every Charge Count that exceeds the Max Charge Count Cap (max 15%)"
+    },
+    {
+      "type": "support",
+      "name": "One day I'll wear me Armour for Cancelled Trains",
+      "text": "Support One day I'll wear me Armour for Cancelled Trains Envy x 3 Res , 3-skill Envy Resonance [ Self ] Charge Potency +1 - Combat Start: If the unit with the earliest Deployment Order gains Charge Count past the Max Charge Count Cap by using a Skill, the unit gains 1 Charge Barrier next turn for every Charge Count that exceeds the Max Charge Count Cap (max 3, including E.G.O Skills)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/w-corp-l4-cleanup-agent-cca-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:39:08.861138+00:00",
+    "sha256": "a45f306f4546b688cbd777ad2ba32d21454785a20a4be8a6841f2e5a8ae0e822",
+    "html_file": "data/external/limbusdeck/html/w-corp-l4-cleanup-agent-cca-heathcliff.html"
+  },
+  "collection_issues": []
+}

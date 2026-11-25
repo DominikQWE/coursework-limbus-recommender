@@ -1,0 +1,49 @@
+{
+  "cards_sha256": "0282e8c887aabdd964afda51d66aee06d16158e785ac2594a24466aab2040bba",
+  "cross_family_near_pairs": 0,
+  "cross_family_pairs_at_wider_4_active_or_9_any": 0,
+  "cross_family_pairs_checked": 405,
+  "cross_family_pairs_with_shared_ego": 36,
+  "evidence_scope": {
+    "ego_placements": 90,
+    "ego_placements_with_candidate_cost": 90,
+    "ego_placements_with_verified_iv_fields": 6,
+    "fully_target_verified_identity_placements": 0,
+    "teams_with_identity_field_reviews": 10
+  },
+  "exact_duplicates": 0,
+  "families": 10,
+  "family_sizes": {
+    "f-009aa27e78427e01336b": 3,
+    "f-03b13d9cba357759cf63": 3,
+    "f-08bf898110f06b0b57a4": 3,
+    "f-09648c512783832d34ed": 3,
+    "f-1597d3ecdf513854fc70": 3,
+    "f-291ccf57f39a4ea60817": 3,
+    "f-2ba7af79bf09cf3b7ce7": 3,
+    "f-32ebd9420bd33754f7c4": 3,
+    "f-5288cc2d10bf1c7c608a": 3,
+    "f-73cb0397f82a90b80761": 3
+  },
+  "manifest_sha256": "e1f176ab4bd557e0683309c2be30e9632671d25cd3aeeb12c90d8ebe6ac3acdf",
+  "max_shared_active_cross_family": 3,
+  "max_shared_identities_cross_family": 3,
+  "near_pairs": 30,
+  "packet_id": "limbus-team-review-667-v1",
+  "poise_parser": {
+    "candidate_links": 8,
+    "candidate_tag_team_count": 23,
+    "families_with_links": [
+      "f-1597d3ecdf513854fc70"
+    ],
+    "links_per_card_distribution": {
+      "0": 27,
+      "2": 2,
+      "4": 1
+    },
+    "teams_with_links": 3
+  },
+  "rubric_version": "668-v1",
+  "same_groups_without_sampling_lineage": true,
+  "teams": 30
+}

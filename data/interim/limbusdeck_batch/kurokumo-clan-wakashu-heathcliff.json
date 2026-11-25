@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-wakashu-heathcliff",
+  "identity_name": "Kurokumo Clan Wakashu Heathcliff",
+  "meta_description": "Kurokumo Clan Wakashu Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Bleed). See skills, passives, resistances, HP 277 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Lenticular Rend",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) [On Use] Gain 2 Defense Power Up next turn (once per turn) 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Offense Level Down",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=kurokumo-clan-wakashu-heathcliff~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Stormcloud",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) [On Use] Gain 1 Defense Power Up next turn (once per turn) 1 . [On Hit] Inflict 2 Bleed [Heads Hit] Inflict 1 Slash Fragility 2 . [On Hit] Inflict +2 Bleed Count [On Hit] Inflict 1 Attack Power Down (2 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=kurokumo-clan-wakashu-heathcliff~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Thundercleave",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Bleed on target (max 2) [Combat Start] Gain 1 Cumulus Wall next turn [On Use] Gain 1 Defense Power Up next turn (once per turn) [Clash Win] Gain 1 Dark Cloud Blade next turn (once per turn) 1 . [On Hit] Inflict 2 Bleed [On Hit] The final Coin deals +10% damage 2 . [On Hit] Inflict 1 Slash Fragility [On Hit] The final Coin deals +10% damage 3 . Deal +10% damage for every type of negative effect on target (max 100%) [On Hit] Inflict 6 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=kurokumo-clan-wakashu-heathcliff~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Rules of the Backstreets",
+      "text": "Lust Rules of the Backstreets Counter Base Power 4 Coin × 1 + 5 Max 9 Bleed (Inflict) [Clashable Counter] If Kurokumo Clan Captain Ishmael is on the field, activate the following: - Convert all Coins in this Skill into Unbreakable Coins - Final Power +4 to this Skill upon Clash Lose Deal +10% damage for every type of negative effect on target (max 100%) [On Use] If this unit has Cumulus Wall , unconditionally activate all Reuse effects on this Skill's Coins 1 . [On Hit] Inflict 2 Bleed [On Hit] If this unit has Dark Cloud Blade , Reuse Coin once (once per Skill) [On Hit] If this unit has Battle Ready , Reuse Coin once (once per Skill)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Battle Ready",
+      "text": "Combat Battle Ready When a Kurokumo Clan ally dies, gain 1 Slash Power Up for this Encounter When 3+ Kurokumo Clan allies are defeated, gain Battle Ready for this Encounter"
+    },
+    {
+      "type": "combat",
+      "name": "Dark Cloud Blade",
+      "text": "Combat Dark Cloud Blade Lust x 3 Res , 3-skill Lust Resonance [ Self ] DMG +10% When there are 2+ allied Kurokumo Clan Identities on the field, including this unit, gain 1 Dark Cloud Blade (max 1) Against enemies that, in this turn, used Defense Skills or were at max HP before attacking: deal +10% damage If an enemy attacked another ally with a Skill and dealt damage this turn: use an Unopposed Attack against the attacker with Skill 1 (once per turn) If the enemy killed an other ally, or if the said ally's HP is at less than 25% after the enemy's attack, use an Unopposed Attack against the attacker with <Rules of the Backstreets> instead (once per ally; 2 times per turn; the Skill activated with this effect counts as an Attack Skill)"
+    },
+    {
+      "type": "support",
+      "name": "Impale",
+      "text": "Support Impale Lust x 5 Owned , Own 5+ Lust sin resources [ Ally ] DMG +10% 1 ally with the fastest Speed: against enemies that used Defense Skills or were at max HP before attacking this turn: deal +10% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-wakashu-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:53:37.672617+00:00",
+    "sha256": "2a6f0dcfc50e4f9dbb343503712234147b179a9c04f9be7df16a2ef2005cab57",
+    "html_file": "data/external/limbusdeck/html/kurokumo-clan-wakashu-heathcliff.html"
+  },
+  "collection_issues": []
+}

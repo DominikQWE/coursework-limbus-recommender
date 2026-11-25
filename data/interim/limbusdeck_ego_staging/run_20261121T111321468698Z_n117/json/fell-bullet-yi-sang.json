@@ -1,0 +1,79 @@
+{
+  "source_slug": "fell-bullet-yi-sang",
+  "index_metadata": {
+    "display_name": "Fell Bullet Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:42.357951+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Fell Bullet Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/fell-bullet-yi-sang",
+    "source_html_sha256": "1deb3c9d29a5deb68544e363930d0aeeb6204ba0ce53d9225a180198e45f6a2f",
+    "awakening": {
+      "name": "Fell Bullet",
+      "description_raw": "Skills Fell Bullet Pride Pierce Base Power 18 + Coin x + 6 = Max 30 Prioritizes targets with the least HP (prioritizes allies) [Before Attack] Gain (highest Reson. + 1) Torn Memory (max 7) - If the said Reson. was a Pride Reson., gain (highest Reson. x 2) Torn Memory instead (max 7) [Before Attack] Gain 1 Poise for every Torn Memory (max 7) [Attack End] Lose every Torn Memory 1 . This Coin deals damage only against the main target. If the main target is an ally, deal +15% damage for every Torn Memory (max 105%) [On Ally Kill] Apply 3 Poise to self and 2 random allies [On Ally Kill] +1 E.G.O resource for the killed ally's Skill 1 and 2 Affinities [On Ally Kill Fail] Gain 3 Poise 2 . This Coin deals damage only against the sub-targets - If the first Coin failed to kill the ally, 1 random sub-target takes damage +9% Damage on Critical Hit for every Torn Memory (max 63%) [On Crit] Inflict 3 Bleed Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Fell Bullet",
+      "description_raw": "Corrosion Skill Corrosion Fell Bullet Pride Pierce Base Power 30 + Coin x -8 = Max 14 [Indiscriminate] Prioritizes targets with the least HP (prioritizes allies) [Before Attack] Gain (highest Reson. + 1) Torn Memory (max 7) - If the said Reson. was a Pride Reson., gain (highest Reson. x 2) Torn Memory instead (max 7) [Before Attack] Deal +4% damage for every Torn Memory (max 28%) [Before Attack] Gain 1 Poise for every Torn Memory (max 7) [Attack End] Lose every Torn Memory 1 . This Coin deals damage only against the main target. If the main target is an ally, deal +15% damage for every Torn Memory (max 105%) If the main target is an ally, deal +2% damage for every Poise on self (max 50%) +30% damage on Critical Hit [On Ally Kill] Apply 3 Poise to self and 4 random allies [On Ally Kill] The next Coin deals +7% damage for every Torn Memory (max 49%) [On Ally Kill] +1 E.G.O resource for the killed ally's Skill 1, 2, and 3 Affinities [On Ally Kill Fail] Gain 3 Poise 2 . This Coin deals damage only against the sub-targets - If the first Coin failed to kill the ally, 1 random sub-target takes damage +4% Damage on Critical Hit for every Torn Memory (max 28%) [On Crit] Inflict 5 Bleed Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -8,
+        "coin_count": 2,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Next",
+      "description_raw": "Attack End: If the target is killed, gain +2 Poise Count (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "pride": 6
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Endured",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

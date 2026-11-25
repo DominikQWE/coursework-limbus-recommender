@@ -1,0 +1,80 @@
+{
+  "source_slug": "lifetime-stew-sinclair",
+  "index_metadata": {
+    "display_name": "Lifetime Stew Sinclair",
+    "sinner": "Sinclair",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:56.396749+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lifetime Stew Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/lifetime-stew-sinclair",
+    "source_html_sha256": "8a19c377bd36131ceaf58eb57c425a97517abb6858a4aeff71b8fadfcd91eacb",
+    "awakening": {
+      "name": "Lifetime Stew",
+      "description_raw": "Skills Lifetime Stew Lust Blunt Base Power 18 + Coin x -8 = Max 10 [Indiscriminate] Targets the unit with the least HP Required Gluttony E.G.O resource to use this Skill is reduced to 0 If target is an ally, this Skill deals 0 damage and does not trigger Defense Skills (including Clashable Defense Skills) [Clash Lose] Base Power -8 [Attack End] If this Skill hit an ally, this unit heals SP equal to the number of allies targeted by this Skill [Attack End] Heal this unit for (5 x number of allies targeted by this Skill)% Max HP (min 5%, max 20%) [Attack End] Gain 1 E.G.O Resource Amp and 2 Haste next turn 1 . Unbreakable Coin [On Hit] If target is an ally, - Heal target for (5 x number of allies targeted by this Skill)% of user's Max HP (max 20%) - Apply 1 E.G.O Resource Amp and 2 Haste next turn [Tails Hit] Inflict 7 Burn Burn (Inflict)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lifetime Stew",
+      "description_raw": "Corrosion Skill Corrosion Lifetime Stew Lust Blunt Base Power 24 + Coin x -12 = Max 12 [Indiscriminate] Targets the unit with the least HP Required Gluttony E.G.O resource to use this Skill is reduced to 0 [Clash Lose] Base Power -12 [Before Attack] Deal +15% damage for every 4 ( Burn Potency on all targets) (max 60%) [Before Attack] Consume up to 3 of the most-owned E.G.O resource, and deal +10% damage for every 1 of the said E.G.O resource consumed (max 30%) 1 . Unbreakable Coin [On Hit] Inflict 2 Burn [On Hit] Inflict +2 Burn Count [On Hit without Cracking] If E.G.O resource was spent due to this Skill's effect, deal Lust damage equal to 50% of this Coin's final damage Burn (Inflict)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 12,
+        "max_power_calculated": 12,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Stew Spewage",
+      "description_raw": "On Tails Hit, inflict 1 Burn if target is an enemy\n\nWhen using Base Attack Skills that inflict Burn Potency or Count against enemies,\n\n- For Plus Coin Skills:\n· At lower than 40 SP, heal 4 SP\n· At 40 or higher SP, deal +10% damage\n\n- For Minus Coin Skills:\n· At higher than -25 SP, lose 4 SP (this effect cannot reduce this unit's SP below -40)\n· At -25 or lower SP, deal +10% damage",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "lust": 2,
+      "gluttony": 1
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

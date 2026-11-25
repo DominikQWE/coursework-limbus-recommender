@@ -1,0 +1,80 @@
+{
+  "source_slug": "tears-of-the-tarnished-blood-[汚血泣淚]-sinclair",
+  "index_metadata": {
+    "display_name": "Tears of the Tarnished Blood [汚血泣淚] Sinclair",
+    "sinner": "Sinclair",
+    "grade": "WAW",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:09.572795+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Tears of the Tarnished Blood [汚血泣淚] Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/tears-of-the-tarnished-blood-[汚血泣淚]-sinclair",
+    "source_html_sha256": "aa127f3373ffcf912308633559a9bb907284ca9e7adf869b5b384a4aacf739a4",
+    "awakening": {
+      "name": "Tears of the Tarnished Blood",
+      "description_raw": "Skills Tears of the Tarnished Blood Gluttony Pierce Base Power 8 + Coin x + 6 = Max 20 Coin Power +1 for every 6 Flower-burying Pin -埋花針- on self (max 3) [Combat Start] Gain Denial -不許- [Before Attack] Gain Flower-burying Pin -埋花針- equal to Gluttony Reson. (max 5) [Before Attack] Take (Flower-burying Pin -埋花針- on self x 2) HP damage - Does not get Staggered if this lowers this unit's HP below a Stagger Threshold; instead, remove the Stagger Threshold higher than this unit's current HP [Attack End] For 3 turns, lose 10 SP at Turn End 1 . [On Hit] Inflict +1 Rupture Count 2 . Deal +1% damage for every 2% missing HP on self (max 40%) [On Hit] Inflict 3 Rupture [On Hit] If this unit has 30% or less HP, or is at 20 Flower-burying Pin -埋花針- Stack, Reuse this Coin (once per Skill) [Reuse - On Hit] Consume all HP on self to deal +20% damage with this Coin (once per Turn) Rupture (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Tears of the Tarnished Blood",
+      "description_raw": "Corrosion Skill Corrosion Tears of the Tarnished Blood Gluttony Pierce Base Power 20 + Coin x -8 = Max 4 [Indiscriminate] Targets randomly Base Power +1 for every 10 Flower-burying Pin -埋花針- on self (max 2) [Combat Start] Gain Denial -不許- [Before Attack] Gain (Gluttony Reson. + 4) Flower-burying Pin -埋花針- (max 10) [Before Attack] Take (Flower-burying Pin -埋花針- x 2) HP damage - Does not get Staggered if this lowers this unit's HP below a Stagger Threshold; instead, remove the Stagger Threshold higher than this unit's current HP 1 . [On Hit] Inflict +1 Rupture Count [On Hit] Inflict 3 Rupture 2 . Deal +1% damage for every 2% missing HP on self (max 40%) [On Hit] If this unit has 30% or less HP, or is at 20 Flower-burying Pin -埋花針- Stack, Reuse this Coin (once per Skill) [Reuse - On Hit] Consume all HP on self to deal +20% damage with this Coin (once per Turn) Rupture (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": -8,
+        "coin_count": 2,
+        "max_power_displayed": 4,
+        "max_power_calculated": 4,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Crying Tears",
+      "description_raw": "- Turn End: If this unit had a negative effect or lost its HP or SP, heal 5 SP. - If this unit or an ally is defeated, inflict 1 Fragile to all enemies next turn (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "gluttony": 6,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Ineffective",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lccb-assistant-manager-rodion",
+  "identity_name": "LCCB Assistant Manager Rodion",
+  "meta_description": "LCCB Assistant Manager Rodion is a ★★ Rodion identity in Limbus Company. See skills, passives, resistances, HP 204 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Bludgeon",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,1&alv=70&aid=lccb-assistant-manager-rodion~s1",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Thrust",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 1,
+      "shown_max": 8,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,1,2&alv=70&aid=lccb-assistant-manager-rodion~s2",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Suppress",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 7,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=7,2,2&alv=70&aid=lccb-assistant-manager-rodion~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Envy Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Breach Defense",
+      "text": "Combat Breach Defense Envy x 3 Res , 3-skill Envy Resonance [ Self ] DMG +10% Deal +10% damage to enemies that used defense skills this turn."
+    },
+    {
+      "type": "support",
+      "name": "Breaching",
+      "text": "Support Breaching Envy x 5 Owned , Own 5+ Envy sin resources [ Ally ] DMG +20% 1 ally with the most HP deals +20% damage to enemies that used defense skills this turn."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lccb-assistant-manager-rodion",
+    "retrieved_at_utc": "2026-11-17T19:54:42.195034+00:00",
+    "sha256": "871fb55b17c4d49016ab933f2f311b86d18f98c87f4af2f8cfb21823bae405f7",
+    "html_file": "data/external/limbusdeck/html/lccb-assistant-manager-rodion.html"
+  },
+  "collection_issues": []
+}

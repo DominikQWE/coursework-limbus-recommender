@@ -1,0 +1,121 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-middle-nursefather-outis",
+  "identity_name": "The House of Spiders: The Middle Nursefather Outis",
+  "meta_description": "The House of Spiders: The Middle Nursefather Outis is a ★★★ Outis identity in Limbus Company (Burn, Bleed). See skills, passives, resistances, HP 302 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Stomping",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 ( Burn + Bleed ) on target (max 2) [Before Use] If this unit has Lævateinn (Outis), activate as \"I'll Gut You Like a Fish\" [On Use] If this unit has The Middle - Vengeance Tattoo -Great Sister-, convert Coin 2 into Unbreakable Coin [On Use] Heal 5 SP 1 . [On Hit] Inflict +2 Bleed Count [On Hit] Raise Stagger Threshold by 5 2 . [On Hit] Inflict 1 Bleed [On Hit] If this unit has The Middle - Vengeance Tattoo -Great Sister-, inflict 1 Bind next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-house-of-spiders-the-middle-nursefather-outis~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Don't Let Somethin' Like This Break You!",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 ( Burn + Bleed ) on target (max 2) [Before Use] If this unit has Lævateinn (Outis), activate as \"Gut Stab\" [On Use] This Skill gains Offense Level equal to (highest Reson. / 2) (max 3, rounded down) [On Use] Convert this Skill's Coins equal to The Middle - Vengeance Tattoo -Great Sister- on this unit into Unbreakable Coins, beginning with Coin 3 [On Use] If this unit's sword is at First Seal Removed (Outis) or Second Seal Removed (Outis) stage, inflict Burn by the base amount of Bleed the Skill inflicts On Coin Hit [On Use] Gain +5 Aggro to this Skill Slot next turn 1 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Bind next turn (once per turn) 2 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Paralyze next turn (once per turn) 3 . [On Hit] Inflict 1 Bleed [On Hit] If this unit has The Middle - Vengeance Tattoo -Great Sister-, deal Blunt damage equal to ( Burn on target + Bleed on target)% of this Coin's final damage (max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-house-of-spiders-the-middle-nursefather-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Stamp of Vengeance",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Final Power +1 for every 4 ( Burn + Bleed ) on target (max 3) At 6+ Envy A-Reson., Coin Power +1 [Before Use] If this unit has Lævateinn (Outis), activate as \"Complete and Total Extermination\" [On Use] This Skill gains Offense Level equal to (highest Reson.) (max 6) [On Use] Final Power +1 for every The Middle - Vengeance Tattoo -Great Sister- on self (max 3) [On Use] Convert this Skill's Coins into Unbreakable Coins equal to The Middle - Vengeance Tattoo -Great Sister- on this unit, beginning with Coin 3 [On Use] If this unit's sword is at First Seal Removed (Outis) or Second Seal Removed (Outis) stage, inflict Burn by the base amount of Bleed the Skill inflicts On Coin Hit [Attack End] Consume all The Middle - Grudge (Outis) on self [Attack End] If this Skill was activated as a Counter Skill, gain 1 Blunt DMG Up next turn (once per turn) 1 . [On Hit] Inflict 3 Bleed 2 . [On Hit] Inflict +1 Bleed Count 3 . [On Hit] Inflict 2 Bleed 4 . Unbreakable Coin [On Hit] Inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=the-house-of-spiders-the-middle-nursefather-outis~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Rule Violation",
+      "text": "Envy Rule Violation Counter Base Power 4 Coin × 2 + 6 Max 16 Bleed (Inflict) [Combat Start] At 6+ sum of Envy A-Reson., use \"Stamp of Vengeance\" or \"Complete and Total Extermination\" as Counter (activates from the leftmost Skill Slot; activates 2 times per turn) [Combat Start] Gain 30% of missing HP as Shield (once per turn) 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Lower user's Stagger Threshold by 10"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Smell of Blood and Fire",
+      "text": "Combat Smell of Blood and Fire This unit is considered as an \"Identity that inflicts Burn and Bleed \" If this unit's sword has First Seal Removed (Outis) or Second Seal Removed (Outis), Skills that inflict Bleed are considered as Skills that inflict both Burn and Bleed"
+    },
+    {
+      "type": "combat",
+      "name": "Sealed Sword [Lævateinn]",
+      "text": "Combat Sealed Sword [Lævateinn] Upon entering the Encounter for the first time, gain Sealed Sword (Outis) When each Seal is removed from the sword, gain Rising Fever corresponding to the unsealing stage - Sealed Sword (Outis): Gain 1 Rising Fever - First Seal Removed (Outis): Gain 2 Rising Fever - Second Seal Removed (Outis): Gain 2 Rising Fever When the following conditions are met, lose 1 Rising Fever (once per turn) - Upon using the \"Stamp of Vengeance\" Skill, lose 1 Stack (including \"Stamp of Vengeance\" activation via Counter) - At 6+ sum of Envy A-Reson., lose 1 Stack at Turn End At 0 Rising Fever Stack, use \"Time to Unpack!\" as an Unopposed Attack at Skill End - Turn End: At 0 Rising Fever Stack, and if this unit failed to use \"Time to Unpack!\" in that turn, use \"Time to Unpack!\" at the next turn's Combat Start - While this unit's sword has Sealed Sword (Outis), at less than 80% HP, use \"Time to Unpack!\" regardless of Rising Fever Stack At 50%- HP, gain 3 Ridiculous Grit (Outis) (once per Encounter) When Staggered for the first time in this Encounter, recover from Stagger at Turn End and gain 15 The Middle - Grudge (Outis) (excluding forced Staggers) Turn Start: At 15 The Middle - Grudge (Outis), replace a Base Skill on this unit's Dashboard with \"Stamp of Vengeance\" or \"Complete and Total Extermination\" (3 times per Encounter) - Applies only on the Skill on the leftmost Slot's bottom row on the Dashboard - This effect does not activate if either \"Stamp of Vengeance\" or \"Complete and Total Extermination\" is already in the affected Slot"
+    },
+    {
+      "type": "combat",
+      "name": "Parenting",
+      "text": "Combat Parenting If The House of Spiders: The Middle Apprentice Ishmael is on the field alongside this unit, activate the following effects: - On Clash Win, gain 1 Check This Out, Kiddo! (Outis) (once per turn; if it was the first Skill this unit used in that turn, gain 1 additional Check This Out, Kiddo! (Outis)) - On Hit using a Skill, gain 1 Check This Out, Kiddo! (Outis) (once per turn; does not gain Check This Out, Kiddo! (Outis) from using Cracked Coins) 【Effects apply only to The House of Spiders: The Middle Apprentice Ishmael】 - When Ishmael wins a Clash, Ishmael gains 1 I Got Praised! (Ishmael) (once per turn; if it was the first Skill Ishmael used in that turn, Ishmael gains 1 additional I Got Praised! (Ishmael)) - On Hit using Ishmael's Skill, Ishmael gains 1 I Got Praised! (Ishmael) (once per turn; does not gain I Got Praised! (Ishmael) from using Cracked Coins; if the Skill that hit was a Skill 3 activated as a Counter, gain 1 additional I Got Praised! (Ishmael))"
+    },
+    {
+      "type": "combat",
+      "name": "Saikai [再会] - The Middle",
+      "text": "Combat Saikai [再会] - The Middle [ Self ] Defense +20 If the Encounter begins while this unit is already defeated, or if this unit is defeated during the Encounter, Blade of the House of Spiders Ryōshū gains the following effects: - Gain 1 Entanglement - Take -20% damage - When hit, gain 1 Offense Level Up (2 times per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Thanks... Kiddo.",
+      "text": "Combat Thanks... Kiddo. When this unit has Lævateinn (Outis): When an ally that has less than 20% HP loses a Clash against an enemy, use \"Good Girl. Your Sacrifice for the Family Won't Be Forgotten.\" Skill that targets the said enemy as the main target and the said ally as the sub-target (once per Encounter) - The House of Spiders: The Middle Apprentice Ishmael has a 30% HP conditional instead of 20% If this Skill killed an ally in The Middle, gain 1 Envy DMG Up next turn - If this Skill killed The House of Spiders: The Middle Apprentice Ishmael, gain Avenging My Family next turn instead"
+    },
+    {
+      "type": "combat",
+      "name": "Book of Vengeance - The House of Spiders Special Clause",
+      "text": "Combat Book of Vengeance - The House of Spiders Special Clause Envy x 3 Owned , Own 3+ Envy sin resources Turn End: - Apply Vengeance Mark on the unit that dealt the most Skill damage to an ally - Apply Book of Vengeance -The House of Spiders- on the unit that dealt the most Skill damage to this unit Combat Start: Gain 1 The Middle - Grudge (Outis) for every Envy Reson. (max 7) If the following conditions are met during the Combat Phase, gain 2 The Middle - Grudge (Outis) - When this unit is hit by another unit's Skill (2 times per turn) - When The House of Spiders: The Middle Apprentice Ishmael is hit by another unit's Skill (once per turn) If the following conditions are met during the Combat Phase, gain 1 The Middle - Grudge (Outis) (this unit and The House of Spiders: The Middle Apprentice Ishmael getting hit do not count toward either conditional below) - When a The Middle ally is hit by another unit's Skill (once per turn per Identity) - When a The House of Spiders ally is hit by another unit's Skill (once per turn per Identity) When this unit gains The Middle - Grudge (Outis), if the target has Vengeance Mark , gain an additional Stack of The Middle - Grudge (Outis) Gain 1 The Middle - Vengeance Tattoo -Great Sister- every time this unit consumes 5 The Middle - Grudge (Outis) 【Effects apply only to The House of Spiders: The Middle Apprentice Ishmael】 When The House of Spiders: The Middle Nursefather Outis is hit by another unit's Skill, Ishmael gains 2 The Middle - Grudge (Ishmael) (once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Someone Mess With the Family?",
+      "text": "Support Someone Mess With the Family? Envy x 4 Res , 4-skill Envy Resonance Combat Start: Apply 1 Damage Up and 1 Protection on allies that equipped Counter Skills (2 times per Encounter; excluding Clashable Counters) - If the affected ally is in The Middle, apply 2 Envy DMG Up and 2 Protection instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-middle-nursefather-outis",
+    "retrieved_at_utc": "2026-11-17T20:35:22.509186+00:00",
+    "sha256": "4247a2daa6e96f44f623dee98e1e88154bde5c3459ad900e9b1a933959f394b6",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-middle-nursefather-outis.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,95 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-sinclair",
+  "identity_name": "Blade Lineage Salsu Sinclair",
+  "meta_description": "Blade Lineage Salsu Sinclair is a ★★★ Sinclair identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 278 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Slice then Stab",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If at 3+ Poise Count, Coin Power +1 2 . [On Hit] Gain +2 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,2,2&alv=67&aid=blade-lineage-salsu-sinclair~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Slash Series",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Clash Lose] Gain 2 Attack Power Up next turn [Clash Win] Do not spend Poise Count with critical attacks landed with this skill 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Gain 1 Poise 3 . [On Hit] Gain 1 Poise",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,3&alv=67&aid=blade-lineage-salsu-sinclair~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "To Claim Their Bones",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 18,
+      "shown_max": 26,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "At 10+ Poise Count, +150% Critical Damage 1 . [On Hit] Inflict 5 Paralyze [On Hit] Inflict 3 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=8,18,1&alv=67&aid=blade-lineage-salsu-sinclair~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Newsprung Counter",
+      "text": "Wrath Newsprung Counter Counter Base Power 9 Coin × 1 + 6 Max 15 Poise (Boost) [On Use] Gain 1 Damage Up next turn [On Use] Gain +3 Poise Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Slayer",
+      "text": "Combat Slayer Pride x 2 Res , 2-skill Pride Resonance [ Self ] DMG +20% [ Self ] Poise Count +1 The last Coin on the last skill in the chain deals +20% damage. Whenever an ally other than this unit gains Poise Count, this unit gains +1 Poise Count at a 50% chance."
+    },
+    {
+      "type": "support",
+      "name": "Bloodied Hands",
+      "text": "Support Bloodied Hands Pride x 3 Res , 3-skill Pride Resonance 1 ally with the slowest Speed gains +1 final Power for their last skill."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-sinclair",
+    "retrieved_at_utc": "2026-11-17T19:19:55.708278+00:00",
+    "sha256": "40ba0b42f70982187deb12734fd5e09817b1efb00d0fb7d68a3e883f69dc8ccd",
+    "html_file": "data/external/limbusdeck/html/blade-lineage-salsu-sinclair.html"
+  }
+}

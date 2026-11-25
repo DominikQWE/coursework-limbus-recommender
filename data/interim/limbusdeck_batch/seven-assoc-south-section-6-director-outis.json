@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-6-director-outis",
+  "identity_name": "Seven Assoc. South Section 6 Director Outis",
+  "meta_description": "Seven Assoc. South Section 6 Director Outis is a ★★★ Outis identity in Limbus Company (Rupture). See skills, passives, resistances, HP 278 and speed 5–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Predictive Analysis",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 4,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "In a clash, opponent has -2 Clash Power 1 . [On Hit] Inflict 1 Paralyze next turn [On Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=6,4,1&alv=65&aid=seven-assoc-south-section-6-director-outis~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Field Command",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "In a clash, opponent has -2 Clash Power 1 . [On Hit] Inflict +1 Rupture Count [On Hit] Inflict 2 Defense Level Down next turn 2 . [On Hit] Inflict +2 Rupture Count [On Hit] Inflict 2 Defense Level Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,5,2&alv=65&aid=seven-assoc-south-section-6-director-outis~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Exploit the Gap",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,3&alv=65&aid=seven-assoc-south-section-6-director-outis~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "I'll Take the Lead",
+      "text": "Gluttony I'll Take the Lead Guard Base Power 13 Coin × 1 + 7 Max 20 [On Use] Gain 1 Haste and 1 Defense Power Up next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Grasping Vulnerabilities",
+      "text": "Combat Grasping Vulnerabilities Gluttony x 3 Res , 3-skill Gluttony Resonance [ Self ] DMG +10% When attacking a target with a damage type the target is “Weak” or “Fatal” to, deal +10% damage."
+    },
+    {
+      "type": "support",
+      "name": "Relay Intelligence",
+      "text": "Support Relay Intelligence Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Ally ] DMG +10% 1 ally with the fastest Speed deals +10% damage when attacking a target with a damage type the target is “Weak” or “Fatal” to."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-6-director-outis",
+    "retrieved_at_utc": "2026-11-17T20:34:38.626435+00:00",
+    "sha256": "61500efc021e9656bcdd57182e3e3b34e6e449f751865e8c0f52339028e20499",
+    "html_file": "data/external/limbusdeck/html/seven-assoc-south-section-6-director-outis.html"
+  },
+  "collection_issues": []
+}

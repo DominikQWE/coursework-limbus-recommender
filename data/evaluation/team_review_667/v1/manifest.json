@@ -1,0 +1,1610 @@
+{
+  "closeness": {
+    "active_ids_shared_at_least": 5,
+    "all_identity_ids_shared_at_least": 10,
+    "keep_sampling_family_together": true
+  },
+  "counts": {
+    "cross_family_near_pairs": 0,
+    "exact_duplicate_teams": 0,
+    "families": 10,
+    "near_pairs": 30,
+    "teams": 30
+  },
+  "diversity": {
+    "candidate_attack_tag_team_counts": {
+      "bleed": 27,
+      "burn": 18,
+      "charge": 21,
+      "poise": 23,
+      "rupture": 29,
+      "sinking": 27,
+      "tremor": 24
+    },
+    "distinct_active_ids": 64,
+    "distinct_ego_ids": 26,
+    "distinct_ego_loadouts": 10,
+    "distinct_support_ids": 52,
+    "distinct_support_rosters": 19
+  },
+  "families": {
+    "family_by_team": {
+      "t-009aa27e78427e01336b": "f-009aa27e78427e01336b",
+      "t-03b13d9cba357759cf63": "f-03b13d9cba357759cf63",
+      "t-08bf898110f06b0b57a4": "f-08bf898110f06b0b57a4",
+      "t-09648c512783832d34ed": "f-09648c512783832d34ed",
+      "t-12109f5ffd5a8a4dd480": "f-09648c512783832d34ed",
+      "t-1597d3ecdf513854fc70": "f-1597d3ecdf513854fc70",
+      "t-291ccf57f39a4ea60817": "f-291ccf57f39a4ea60817",
+      "t-2ba7af79bf09cf3b7ce7": "f-2ba7af79bf09cf3b7ce7",
+      "t-32ebd9420bd33754f7c4": "f-32ebd9420bd33754f7c4",
+      "t-37f5f3003054cde3cb33": "f-2ba7af79bf09cf3b7ce7",
+      "t-3fd80227ba272dcb796c": "f-009aa27e78427e01336b",
+      "t-488be436e3a7d773ebf1": "f-1597d3ecdf513854fc70",
+      "t-5288cc2d10bf1c7c608a": "f-5288cc2d10bf1c7c608a",
+      "t-67ac67e3d1853ddfaa42": "f-09648c512783832d34ed",
+      "t-6b5664cb6dab337e0fb2": "f-5288cc2d10bf1c7c608a",
+      "t-70c248bd93797916f409": "f-1597d3ecdf513854fc70",
+      "t-73cb0397f82a90b80761": "f-73cb0397f82a90b80761",
+      "t-75543147fd5885a055ac": "f-291ccf57f39a4ea60817",
+      "t-9c56773f393389a2f61f": "f-32ebd9420bd33754f7c4",
+      "t-ae7f2121834315330081": "f-73cb0397f82a90b80761",
+      "t-b0ffbc132cb903818c51": "f-009aa27e78427e01336b",
+      "t-b25d2f4398803f87155b": "f-73cb0397f82a90b80761",
+      "t-bd03212205ae71f6a75b": "f-291ccf57f39a4ea60817",
+      "t-d7ef103e34a64573a074": "f-08bf898110f06b0b57a4",
+      "t-d87ff2bc022453795f5f": "f-08bf898110f06b0b57a4",
+      "t-df7382eb7887087cc82e": "f-03b13d9cba357759cf63",
+      "t-e04e4af84d61c9f55029": "f-5288cc2d10bf1c7c608a",
+      "t-ec89ce92c43b3d39ed9d": "f-2ba7af79bf09cf3b7ce7",
+      "t-f64968e65d9f02b2862d": "f-32ebd9420bd33754f7c4",
+      "t-fcab443aaaa640189e3c": "f-03b13d9cba357759cf63"
+    },
+    "family_sizes": {
+      "f-009aa27e78427e01336b": 3,
+      "f-03b13d9cba357759cf63": 3,
+      "f-08bf898110f06b0b57a4": 3,
+      "f-09648c512783832d34ed": 3,
+      "f-1597d3ecdf513854fc70": 3,
+      "f-291ccf57f39a4ea60817": 3,
+      "f-2ba7af79bf09cf3b7ce7": 3,
+      "f-32ebd9420bd33754f7c4": 3,
+      "f-5288cc2d10bf1c7c608a": 3,
+      "f-73cb0397f82a90b80761": 3
+    },
+    "near_pairs": [
+      [
+        "t-009aa27e78427e01336b",
+        "t-3fd80227ba272dcb796c"
+      ],
+      [
+        "t-009aa27e78427e01336b",
+        "t-b0ffbc132cb903818c51"
+      ],
+      [
+        "t-03b13d9cba357759cf63",
+        "t-df7382eb7887087cc82e"
+      ],
+      [
+        "t-03b13d9cba357759cf63",
+        "t-fcab443aaaa640189e3c"
+      ],
+      [
+        "t-08bf898110f06b0b57a4",
+        "t-d7ef103e34a64573a074"
+      ],
+      [
+        "t-08bf898110f06b0b57a4",
+        "t-d87ff2bc022453795f5f"
+      ],
+      [
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480"
+      ],
+      [
+        "t-09648c512783832d34ed",
+        "t-67ac67e3d1853ddfaa42"
+      ],
+      [
+        "t-12109f5ffd5a8a4dd480",
+        "t-67ac67e3d1853ddfaa42"
+      ],
+      [
+        "t-1597d3ecdf513854fc70",
+        "t-488be436e3a7d773ebf1"
+      ],
+      [
+        "t-1597d3ecdf513854fc70",
+        "t-70c248bd93797916f409"
+      ],
+      [
+        "t-291ccf57f39a4ea60817",
+        "t-75543147fd5885a055ac"
+      ],
+      [
+        "t-291ccf57f39a4ea60817",
+        "t-bd03212205ae71f6a75b"
+      ],
+      [
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-37f5f3003054cde3cb33"
+      ],
+      [
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-ec89ce92c43b3d39ed9d"
+      ],
+      [
+        "t-32ebd9420bd33754f7c4",
+        "t-9c56773f393389a2f61f"
+      ],
+      [
+        "t-32ebd9420bd33754f7c4",
+        "t-f64968e65d9f02b2862d"
+      ],
+      [
+        "t-37f5f3003054cde3cb33",
+        "t-ec89ce92c43b3d39ed9d"
+      ],
+      [
+        "t-3fd80227ba272dcb796c",
+        "t-b0ffbc132cb903818c51"
+      ],
+      [
+        "t-488be436e3a7d773ebf1",
+        "t-70c248bd93797916f409"
+      ],
+      [
+        "t-5288cc2d10bf1c7c608a",
+        "t-6b5664cb6dab337e0fb2"
+      ],
+      [
+        "t-5288cc2d10bf1c7c608a",
+        "t-e04e4af84d61c9f55029"
+      ],
+      [
+        "t-6b5664cb6dab337e0fb2",
+        "t-e04e4af84d61c9f55029"
+      ],
+      [
+        "t-73cb0397f82a90b80761",
+        "t-ae7f2121834315330081"
+      ],
+      [
+        "t-73cb0397f82a90b80761",
+        "t-b25d2f4398803f87155b"
+      ],
+      [
+        "t-75543147fd5885a055ac",
+        "t-bd03212205ae71f6a75b"
+      ],
+      [
+        "t-9c56773f393389a2f61f",
+        "t-f64968e65d9f02b2862d"
+      ],
+      [
+        "t-ae7f2121834315330081",
+        "t-b25d2f4398803f87155b"
+      ],
+      [
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f"
+      ],
+      [
+        "t-df7382eb7887087cc82e",
+        "t-fcab443aaaa640189e3c"
+      ]
+    ],
+    "same_active_pairs": [
+      [
+        "t-08bf898110f06b0b57a4",
+        "t-d7ef103e34a64573a074"
+      ],
+      [
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480"
+      ],
+      [
+        "t-291ccf57f39a4ea60817",
+        "t-bd03212205ae71f6a75b"
+      ],
+      [
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-ec89ce92c43b3d39ed9d"
+      ],
+      [
+        "t-32ebd9420bd33754f7c4",
+        "t-9c56773f393389a2f61f"
+      ],
+      [
+        "t-3fd80227ba272dcb796c",
+        "t-b0ffbc132cb903818c51"
+      ],
+      [
+        "t-6b5664cb6dab337e0fb2",
+        "t-e04e4af84d61c9f55029"
+      ],
+      [
+        "t-73cb0397f82a90b80761",
+        "t-ae7f2121834315330081"
+      ],
+      [
+        "t-df7382eb7887087cc82e",
+        "t-fcab443aaaa640189e3c"
+      ]
+    ],
+    "same_all_identity_pairs": []
+  },
+  "packet_id": "limbus-team-review-667-v1",
+  "reviewer_cards_sha256": "0282e8c887aabdd964afda51d66aee06d16158e785ac2594a24466aab2040bba",
+  "sampling": {
+    "active_sinner_partitions": [
+      [
+        "don quixote",
+        "faust",
+        "gregor",
+        "hong lu",
+        "ishmael",
+        "meursault",
+        "ryoshu"
+      ],
+      [
+        "don quixote",
+        "faust",
+        "heathcliff",
+        "hong lu",
+        "ishmael",
+        "rodion",
+        "yi sang"
+      ],
+      [
+        "don quixote",
+        "faust",
+        "heathcliff",
+        "ishmael",
+        "rodion",
+        "ryoshu",
+        "sinclair"
+      ],
+      [
+        "don quixote",
+        "faust",
+        "heathcliff",
+        "ishmael",
+        "ryoshu",
+        "sinclair",
+        "yi sang"
+      ],
+      [
+        "don quixote",
+        "faust",
+        "ishmael",
+        "outis",
+        "rodion",
+        "ryoshu",
+        "sinclair"
+      ],
+      [
+        "faust",
+        "gregor",
+        "heathcliff",
+        "hong lu",
+        "meursault",
+        "ryoshu",
+        "sinclair"
+      ],
+      [
+        "faust",
+        "gregor",
+        "hong lu",
+        "ishmael",
+        "meursault",
+        "rodion",
+        "ryoshu"
+      ],
+      [
+        "faust",
+        "gregor",
+        "hong lu",
+        "ishmael",
+        "meursault",
+        "rodion",
+        "yi sang"
+      ],
+      [
+        "faust",
+        "gregor",
+        "meursault",
+        "outis",
+        "rodion",
+        "sinclair",
+        "yi sang"
+      ],
+      [
+        "gregor",
+        "heathcliff",
+        "meursault",
+        "rodion",
+        "ryoshu",
+        "sinclair",
+        "yi sang"
+      ]
+    ],
+    "channel_counts": {
+      "controlled_active_replacement": 9,
+      "controlled_support_replacement": 9,
+      "pilot_665_control": 3,
+      "seeded_random_anchor": 9
+    },
+    "ego_per_team": 3,
+    "family_attempts": 9,
+    "rejected_draws": {}
+  },
+  "seed": 42,
+  "sources": [
+    {
+      "path": "data/interim/team_mechanical_analysis/pilot_665.json",
+      "sha256": "09393aecf627a7adae99279d2c677c75b9b2e1acc8ba07d33bb2711517a72eca"
+    },
+    {
+      "path": "data/interim/identities_seed.csv",
+      "sha256": "ec82281bfe56b6bb6c0e16819ad7c5bbd86147f29c203be6eef264b8f6de6cfb"
+    },
+    {
+      "path": "data/interim/limbusdeck_identity_mapping_registry.csv",
+      "sha256": "36a9c32fe50815207252e162b71f72bb05fec0b426c4c8a907ff0fef7a4acb87"
+    },
+    {
+      "path": "data/interim/identity_playability_audit_v2.csv",
+      "sha256": "8ef6927c17384ac1089e02c73b7d604fe8111eacb199a61d7cc33f3dbfb6fcad"
+    },
+    {
+      "path": "data/interim/identity_target_evidence/pilot_660.json",
+      "sha256": "1bfc12738a0840473454c618a7e46055157502ad3ad9fe81b1fde87b70ca7944"
+    },
+    {
+      "path": "data/interim/support_requirements_merged.csv",
+      "sha256": "6fb8f73f8ce69d2b77f81e9b037be453a58a3072c79e6e045f555a3e8891acf9"
+    },
+    {
+      "path": "data/interim/limbusdeck_ego_catalog_current.csv",
+      "sha256": "8692b94c44bbad824b7dbdc4b47ef9e9f9457e431cbed3f75821c6851818f364"
+    },
+    {
+      "path": "data/interim/ego_threadspin_evidence/pilot_658.json",
+      "sha256": "14e7ca7b811cb4c9ac6e591a8a866b5c9a1669645ccec859afb620a0f9261eae"
+    }
+  ],
+  "teams": [
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "dawn_office_fixer_sinclair",
+          "heishou_pack_mao_branch_adept_faust",
+          "lcb_sinner_ry_sh",
+          "molar_boatworks_fixer_ishmael",
+          "the_pequod_harpooneer_heathcliff",
+          "the_princess_of_la_manchaland_rodion",
+          "w_corp_l3_cleanup_agent_don_quixote"
+        ],
+        "ego_assignments": [
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "rodion",
+            "WAW",
+            "sanguine-desire-rodion"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "harmony-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "g_corp_head_manager_outis",
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_yi_sang",
+          "r_b_sous_chef_gregor",
+          "r_corp_4th_pack_rhino_meursault"
+        ]
+      },
+      "family_id": "f-009aa27e78427e01336b",
+      "sampling_group": "draw-8",
+      "team_id": "t-009aa27e78427e01336b"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "family_hierarch_candidate_ishmael",
+          "heishou_pack_wei_branch_don_quixote",
+          "lcb_sinner_sinclair",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "the_ring_pointillist_student_yi_sang",
+          "w_corp_l2_cleanup_agent_faust",
+          "w_corp_l3_cleanup_agent_ry_sh"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "heathcliff",
+            "ZAYIN",
+            "holiday-heathcliff"
+          ],
+          [
+            "yi sang",
+            "HE",
+            "dimension-shredder-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "firefist_office_survivor_gregor",
+          "kurokumo_clan_wakashu_hong_lu",
+          "lcb_sinner_meursault",
+          "molar_office_fixer_outis",
+          "rosespanner_workshop_rep_rodion"
+        ]
+      },
+      "family_id": "f-03b13d9cba357759cf63",
+      "sampling_group": "draw-3",
+      "team_id": "t-03b13d9cba357759cf63"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_salsu_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "heishou_pack_mao_branch_adept_faust",
+          "heishou_pack_wei_branch_don_quixote",
+          "lccb_assistant_manager_ishmael",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "r_corp_4th_pack_reindeer_rodion"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "HE",
+            "fluid-sac-don-quixote"
+          ],
+          [
+            "faust",
+            "TETH",
+            "92-faust"
+          ],
+          [
+            "ryoshu",
+            "HE",
+            "red-eyes-(open)-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "cinq_assoc_west_section_3_meursault",
+          "dieci_assoc_south_section_4_hong_lu",
+          "multicrack_office_fixer_heathcliff",
+          "night_awls_capitano_gregor",
+          "the_house_of_spiders_the_index_nursefather_yi_sang"
+        ]
+      },
+      "family_id": "f-08bf898110f06b0b57a4",
+      "sampling_group": "draw-9",
+      "team_id": "t-08bf898110f06b0b57a4"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_hong_lu",
+          "drifting_blade_of_hongyuan_ry_sh",
+          "family_hierarch_candidate_ishmael",
+          "heishou_pack_wei_branch_don_quixote",
+          "lcb_sinner_gregor",
+          "lobotomy_e_g_o_hornet_alteration_meursault",
+          "w_corp_l2_cleanup_agent_faust"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "hong lu",
+            "HE",
+            "dimension-shredder-hong-lu"
+          ],
+          [
+            "ryoshu",
+            "TETH",
+            "red-eyes-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_yi_sang",
+          "lccb_assistant_manager_rodion",
+          "multicrack_office_fixer_heathcliff",
+          "the_house_of_spiders_the_pinky_apprentice_sinclair",
+          "wuthering_heights_chief_butler_outis"
+        ]
+      },
+      "family_id": "f-09648c512783832d34ed",
+      "sampling_group": "draw-2",
+      "team_id": "t-09648c512783832d34ed"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_hong_lu",
+          "drifting_blade_of_hongyuan_ry_sh",
+          "family_hierarch_candidate_ishmael",
+          "heishou_pack_wei_branch_don_quixote",
+          "lcb_sinner_gregor",
+          "lobotomy_e_g_o_hornet_alteration_meursault",
+          "w_corp_l2_cleanup_agent_faust"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "hong lu",
+            "HE",
+            "dimension-shredder-hong-lu"
+          ],
+          [
+            "ryoshu",
+            "TETH",
+            "red-eyes-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_yi_sang",
+          "multicrack_office_fixer_heathcliff",
+          "the_house_of_spiders_the_pinky_apprentice_sinclair",
+          "wuthering_heights_chief_butler_outis",
+          "zwei_assoc_south_section_5_rodion"
+        ]
+      },
+      "family_id": "f-09648c512783832d34ed",
+      "sampling_group": "draw-2",
+      "team_id": "t-12109f5ffd5a8a4dd480"
+    },
+    {
+      "channel": "pilot_665_control",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_mentor_meursault",
+          "blade_lineage_salsu_faust",
+          "lcb_sinner_gregor",
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_rodion",
+          "lcb_sinner_ry_sh",
+          "the_pequod_captain_ishmael"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "ZAYIN",
+            "representation-emitter-faust"
+          ],
+          [
+            "gregor",
+            "ZAYIN",
+            "suddenly-one-day-gregor"
+          ],
+          [
+            "rodion",
+            "HE",
+            "4th-match-flame-rodion"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_don_quixote",
+          "blade_lineage_salsu_yi_sang",
+          "lcb_sinner_heathcliff",
+          "lcb_sinner_outis",
+          "lcb_sinner_sinclair"
+        ]
+      },
+      "family_id": "f-1597d3ecdf513854fc70",
+      "sampling_group": "pilot_665",
+      "team_id": "t-1597d3ecdf513854fc70"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_ry_sh",
+          "liu_assoc_south_section_5_hong_lu",
+          "lobotomy_e_g_o_lamp_gregor",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "seven_assoc_south_section_4_faust",
+          "the_middle_little_brother_sinclair",
+          "the_thumb_east_capo_iiii_meursault"
+        ],
+        "ego_assignments": [
+          [
+            "heathcliff",
+            "HE",
+            "asymmetrical-inertia-heathcliff"
+          ],
+          [
+            "ryoshu",
+            "WAW",
+            "great-trichiliocosm-[三千大世界]-ryoshu"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "lantern-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "family_hierarch_candidate_ishmael",
+          "molar_office_fixer_yi_sang",
+          "the_barber_of_la_manchaland_outis",
+          "the_manager_of_la_manchaland_don_quixote",
+          "zwei_assoc_south_section_5_rodion"
+        ]
+      },
+      "family_id": "f-291ccf57f39a4ea60817",
+      "sampling_group": "draw-6",
+      "team_id": "t-291ccf57f39a4ea60817"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "effloresced_e_g_o_spicebush_yi_sang",
+          "kurokumo_clan_wakashu_rodion",
+          "lobotomy_corp_remnant_faust",
+          "molar_boatworks_fixer_ishmael",
+          "rosespanner_workshop_fixer_meursault",
+          "the_house_of_spiders_the_ring_nursefather_hong_lu",
+          "twinhook_pirates_first_mate_gregor"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "meursault",
+            "TETH",
+            "screwloose-wallop-meursault"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "lca_udjat_vanguard_team_3_leader_outis",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_harpooneer_heathcliff",
+          "the_thumb_east_soldato_ii_sinclair"
+        ]
+      },
+      "family_id": "f-2ba7af79bf09cf3b7ce7",
+      "sampling_group": "draw-7",
+      "team_id": "t-2ba7af79bf09cf3b7ce7"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "devyat_assoc_north_section_3_sinclair",
+          "kurokumo_clan_captain_gregor",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "seven_assoc_south_section_6_yi_sang",
+          "t_corp_class_2_collection_staff_rodion",
+          "the_middle_little_brother_meursault",
+          "wild_hunt_heathcliff"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "TETH",
+            "move-in-reg-gregor"
+          ],
+          [
+            "heathcliff",
+            "TETH",
+            "fell-bullet-heathcliff"
+          ],
+          [
+            "meursault",
+            "ZAYIN",
+            "chains-of-others-meursault"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_outis",
+          "full_stop_office_rep_hong_lu",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_captain_ishmael",
+          "wuthering_heights_butler_faust"
+        ]
+      },
+      "family_id": "f-32ebd9420bd33754f7c4",
+      "sampling_group": "draw-4",
+      "team_id": "t-32ebd9420bd33754f7c4"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "effloresced_e_g_o_spicebush_yi_sang",
+          "kurokumo_clan_wakashu_rodion",
+          "molar_boatworks_fixer_ishmael",
+          "multicrack_office_rep_faust",
+          "rosespanner_workshop_fixer_meursault",
+          "the_house_of_spiders_the_ring_nursefather_hong_lu",
+          "twinhook_pirates_first_mate_gregor"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "meursault",
+            "TETH",
+            "screwloose-wallop-meursault"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "g_corp_head_manager_outis",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_harpooneer_heathcliff",
+          "the_thumb_east_soldato_ii_sinclair"
+        ]
+      },
+      "family_id": "f-2ba7af79bf09cf3b7ce7",
+      "sampling_group": "draw-7",
+      "team_id": "t-37f5f3003054cde3cb33"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "dawn_office_fixer_sinclair",
+          "edgar_family_chief_butler_ry_sh",
+          "heishou_pack_mao_branch_adept_faust",
+          "molar_boatworks_fixer_ishmael",
+          "the_pequod_harpooneer_heathcliff",
+          "the_princess_of_la_manchaland_rodion",
+          "w_corp_l3_cleanup_agent_don_quixote"
+        ],
+        "ego_assignments": [
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "rodion",
+            "WAW",
+            "sanguine-desire-rodion"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "harmony-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_yi_sang",
+          "r_b_sous_chef_gregor",
+          "r_corp_4th_pack_rhino_meursault",
+          "the_ring_pointillist_student_outis"
+        ]
+      },
+      "family_id": "f-009aa27e78427e01336b",
+      "sampling_group": "draw-8",
+      "team_id": "t-3fd80227ba272dcb796c"
+    },
+    {
+      "channel": "pilot_665_control",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_salsu_faust",
+          "dieci_assoc_south_section_4_director_meursault",
+          "lcb_sinner_gregor",
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_rodion",
+          "lcb_sinner_ry_sh",
+          "the_pequod_captain_ishmael"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "ZAYIN",
+            "representation-emitter-faust"
+          ],
+          [
+            "gregor",
+            "ZAYIN",
+            "suddenly-one-day-gregor"
+          ],
+          [
+            "rodion",
+            "HE",
+            "4th-match-flame-rodion"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_don_quixote",
+          "blade_lineage_salsu_yi_sang",
+          "lcb_sinner_heathcliff",
+          "lcb_sinner_outis",
+          "lcb_sinner_sinclair"
+        ]
+      },
+      "family_id": "f-1597d3ecdf513854fc70",
+      "sampling_group": "pilot_665",
+      "team_id": "t-488be436e3a7d773ebf1"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "dieci_assoc_south_section_4_yi_sang",
+          "lcb_sinner_rodion",
+          "lce_e_g_o_ardor_blossom_star_faust",
+          "r_corp_4th_pack_rhino_meursault",
+          "rosespanner_workshop_fixer_gregor",
+          "seven_assoc_south_section_6_director_outis",
+          "the_one_who_shall_grip_sinclair"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "HE",
+            "solemn-lament-gregor"
+          ],
+          [
+            "rodion",
+            "TETH",
+            "effervescent-corrosion-rodion"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_ry_sh",
+          "liu_assoc_south_section_4_ishmael",
+          "lobotomy_e_g_o_lantern_don_quixote",
+          "r_corp_4th_pack_reindeer_hong_lu",
+          "wild_hunt_heathcliff"
+        ]
+      },
+      "family_id": "f-5288cc2d10bf1c7c608a",
+      "sampling_group": "draw-5",
+      "team_id": "t-5288cc2d10bf1c7c608a"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_hong_lu",
+          "drifting_blade_of_hongyuan_ry_sh",
+          "family_hierarch_candidate_ishmael",
+          "lcb_sinner_gregor",
+          "lobotomy_e_g_o_hornet_alteration_meursault",
+          "t_corp_class_3_collection_staff_don_quixote",
+          "w_corp_l2_cleanup_agent_faust"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "hong lu",
+            "HE",
+            "dimension-shredder-hong-lu"
+          ],
+          [
+            "ryoshu",
+            "TETH",
+            "red-eyes-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_yi_sang",
+          "lccb_assistant_manager_rodion",
+          "multicrack_office_fixer_heathcliff",
+          "the_house_of_spiders_the_pinky_apprentice_sinclair",
+          "wuthering_heights_chief_butler_outis"
+        ]
+      },
+      "family_id": "f-09648c512783832d34ed",
+      "sampling_group": "draw-2",
+      "team_id": "t-67ac67e3d1853ddfaa42"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "lcb_sinner_rodion",
+          "lce_e_g_o_ardor_blossom_star_faust",
+          "n_corp_e_g_o_fell_bullet_yi_sang",
+          "r_corp_4th_pack_rhino_meursault",
+          "rosespanner_workshop_fixer_gregor",
+          "seven_assoc_south_section_6_director_outis",
+          "the_one_who_shall_grip_sinclair"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "HE",
+            "solemn-lament-gregor"
+          ],
+          [
+            "rodion",
+            "TETH",
+            "effervescent-corrosion-rodion"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_ry_sh",
+          "liu_assoc_south_section_4_ishmael",
+          "lobotomy_e_g_o_lantern_don_quixote",
+          "r_corp_4th_pack_reindeer_hong_lu",
+          "shi_assoc_south_section_5_heathcliff"
+        ]
+      },
+      "family_id": "f-5288cc2d10bf1c7c608a",
+      "sampling_group": "draw-5",
+      "team_id": "t-6b5664cb6dab337e0fb2"
+    },
+    {
+      "channel": "pilot_665_control",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_salsu_faust",
+          "lcb_sinner_gregor",
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_rodion",
+          "lcb_sinner_ry_sh",
+          "the_pequod_captain_ishmael",
+          "the_ring_fauvist_student_meursault"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "ZAYIN",
+            "representation-emitter-faust"
+          ],
+          [
+            "gregor",
+            "ZAYIN",
+            "suddenly-one-day-gregor"
+          ],
+          [
+            "rodion",
+            "HE",
+            "4th-match-flame-rodion"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_don_quixote",
+          "blade_lineage_salsu_yi_sang",
+          "lcb_sinner_heathcliff",
+          "lcb_sinner_outis",
+          "lcb_sinner_sinclair"
+        ]
+      },
+      "family_id": "f-1597d3ecdf513854fc70",
+      "sampling_group": "pilot_665",
+      "team_id": "t-70c248bd93797916f409"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "cinq_assoc_east_section_3_don_quixote",
+          "family_hierarch_candidate_ishmael",
+          "liu_assoc_south_section_3_yi_sang",
+          "liu_assoc_south_section_5_hong_lu",
+          "r_corp_4th_pack_reindeer_rodion",
+          "the_index_proselyte_paper_slip_faust",
+          "the_middle_big_brother_heathcliff"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "wishing-cairn-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_mentor_meursault",
+          "cinq_assoc_south_section_4_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "edgar_family_heir_gregor",
+          "n_corp_e_g_o_contempt_awe_ry_sh"
+        ]
+      },
+      "family_id": "f-73cb0397f82a90b80761",
+      "sampling_group": "draw-1",
+      "team_id": "t-73cb0397f82a90b80761"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_ry_sh",
+          "liu_assoc_south_section_5_hong_lu",
+          "liu_assoc_south_section_6_gregor",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "seven_assoc_south_section_4_faust",
+          "the_middle_little_brother_sinclair",
+          "the_thumb_east_capo_iiii_meursault"
+        ],
+        "ego_assignments": [
+          [
+            "heathcliff",
+            "HE",
+            "asymmetrical-inertia-heathcliff"
+          ],
+          [
+            "ryoshu",
+            "WAW",
+            "great-trichiliocosm-[三千大世界]-ryoshu"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "lantern-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "family_hierarch_candidate_ishmael",
+          "molar_office_fixer_yi_sang",
+          "the_barber_of_la_manchaland_outis",
+          "the_manager_of_la_manchaland_don_quixote",
+          "zwei_assoc_south_section_5_rodion"
+        ]
+      },
+      "family_id": "f-291ccf57f39a4ea60817",
+      "sampling_group": "draw-6",
+      "team_id": "t-75543147fd5885a055ac"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "devyat_assoc_north_section_3_sinclair",
+          "kurokumo_clan_captain_gregor",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "seven_assoc_south_section_6_yi_sang",
+          "t_corp_class_2_collection_staff_rodion",
+          "the_middle_little_brother_meursault",
+          "wild_hunt_heathcliff"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "TETH",
+            "move-in-reg-gregor"
+          ],
+          [
+            "heathcliff",
+            "TETH",
+            "fell-bullet-heathcliff"
+          ],
+          [
+            "meursault",
+            "ZAYIN",
+            "chains-of-others-meursault"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_outis",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_captain_ishmael",
+          "tingtang_gang_gangleader_hong_lu",
+          "wuthering_heights_butler_faust"
+        ]
+      },
+      "family_id": "f-32ebd9420bd33754f7c4",
+      "sampling_group": "draw-4",
+      "team_id": "t-9c56773f393389a2f61f"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "cinq_assoc_east_section_3_don_quixote",
+          "family_hierarch_candidate_ishmael",
+          "liu_assoc_south_section_3_yi_sang",
+          "liu_assoc_south_section_5_hong_lu",
+          "r_corp_4th_pack_reindeer_rodion",
+          "the_index_proselyte_paper_slip_faust",
+          "the_middle_big_brother_heathcliff"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "wishing-cairn-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_mentor_meursault",
+          "cinq_assoc_south_section_4_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "edgar_family_heir_gregor",
+          "heishou_pack_mao_branch_ry_sh"
+        ]
+      },
+      "family_id": "f-73cb0397f82a90b80761",
+      "sampling_group": "draw-1",
+      "team_id": "t-ae7f2121834315330081"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "dawn_office_fixer_sinclair",
+          "edgar_family_chief_butler_ry_sh",
+          "heishou_pack_mao_branch_adept_faust",
+          "molar_boatworks_fixer_ishmael",
+          "the_pequod_harpooneer_heathcliff",
+          "the_princess_of_la_manchaland_rodion",
+          "w_corp_l3_cleanup_agent_don_quixote"
+        ],
+        "ego_assignments": [
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "rodion",
+            "WAW",
+            "sanguine-desire-rodion"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "harmony-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "g_corp_head_manager_outis",
+          "lcb_sinner_hong_lu",
+          "lcb_sinner_yi_sang",
+          "r_b_sous_chef_gregor",
+          "r_corp_4th_pack_rhino_meursault"
+        ]
+      },
+      "family_id": "f-009aa27e78427e01336b",
+      "sampling_group": "draw-8",
+      "team_id": "t-b0ffbc132cb903818c51"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "cinq_assoc_east_section_3_don_quixote",
+          "family_hierarch_candidate_ishmael",
+          "full_stop_office_rep_hong_lu",
+          "liu_assoc_south_section_3_yi_sang",
+          "r_corp_4th_pack_reindeer_rodion",
+          "the_index_proselyte_paper_slip_faust",
+          "the_middle_big_brother_heathcliff"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "TETH",
+            "wishing-cairn-don-quixote"
+          ],
+          [
+            "ishmael",
+            "TETH",
+            "capote-ishmael"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "wishing-cairn-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_mentor_meursault",
+          "cinq_assoc_south_section_4_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "edgar_family_heir_gregor",
+          "heishou_pack_mao_branch_ry_sh"
+        ]
+      },
+      "family_id": "f-73cb0397f82a90b80761",
+      "sampling_group": "draw-1",
+      "team_id": "t-b25d2f4398803f87155b"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "district_20_yurodivy_ry_sh",
+          "liu_assoc_south_section_5_hong_lu",
+          "lobotomy_e_g_o_lamp_gregor",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "seven_assoc_south_section_4_faust",
+          "the_middle_little_brother_sinclair",
+          "the_thumb_east_capo_iiii_meursault"
+        ],
+        "ego_assignments": [
+          [
+            "heathcliff",
+            "HE",
+            "asymmetrical-inertia-heathcliff"
+          ],
+          [
+            "ryoshu",
+            "WAW",
+            "great-trichiliocosm-[三千大世界]-ryoshu"
+          ],
+          [
+            "sinclair",
+            "HE",
+            "lantern-sinclair"
+          ]
+        ],
+        "support_ids": [
+          "family_hierarch_candidate_ishmael",
+          "molar_office_fixer_yi_sang",
+          "the_barber_of_la_manchaland_outis",
+          "the_middle_little_sister_don_quixote",
+          "zwei_assoc_south_section_5_rodion"
+        ]
+      },
+      "family_id": "f-291ccf57f39a4ea60817",
+      "sampling_group": "draw-6",
+      "team_id": "t-bd03212205ae71f6a75b"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_salsu_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "heishou_pack_mao_branch_adept_faust",
+          "heishou_pack_wei_branch_don_quixote",
+          "lccb_assistant_manager_ishmael",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "r_corp_4th_pack_reindeer_rodion"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "HE",
+            "fluid-sac-don-quixote"
+          ],
+          [
+            "faust",
+            "TETH",
+            "92-faust"
+          ],
+          [
+            "ryoshu",
+            "HE",
+            "red-eyes-(open)-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "cinq_assoc_west_section_3_meursault",
+          "dieci_assoc_south_section_4_hong_lu",
+          "lcb_sinner_heathcliff",
+          "night_awls_capitano_gregor",
+          "the_house_of_spiders_the_index_nursefather_yi_sang"
+        ]
+      },
+      "family_id": "f-08bf898110f06b0b57a4",
+      "sampling_group": "draw-9",
+      "team_id": "t-d7ef103e34a64573a074"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "blade_lineage_salsu_outis",
+          "devyat_assoc_north_section_3_sinclair",
+          "heishou_pack_mao_branch_adept_faust",
+          "lccb_assistant_manager_ishmael",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "r_corp_4th_pack_reindeer_rodion",
+          "t_corp_class_3_collection_staff_don_quixote"
+        ],
+        "ego_assignments": [
+          [
+            "don quixote",
+            "HE",
+            "fluid-sac-don-quixote"
+          ],
+          [
+            "faust",
+            "TETH",
+            "92-faust"
+          ],
+          [
+            "ryoshu",
+            "HE",
+            "red-eyes-(open)-ryoshu"
+          ]
+        ],
+        "support_ids": [
+          "cinq_assoc_west_section_3_meursault",
+          "dieci_assoc_south_section_4_hong_lu",
+          "lcb_sinner_heathcliff",
+          "night_awls_capitano_gregor",
+          "the_house_of_spiders_the_index_nursefather_yi_sang"
+        ]
+      },
+      "family_id": "f-08bf898110f06b0b57a4",
+      "sampling_group": "draw-9",
+      "team_id": "t-d87ff2bc022453795f5f"
+    },
+    {
+      "channel": "controlled_support_replacement",
+      "composition": {
+        "active_ids": [
+          "devyat_assoc_north_section_3_sinclair",
+          "family_hierarch_candidate_ishmael",
+          "heishou_pack_wei_branch_don_quixote",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "the_ring_pointillist_student_yi_sang",
+          "w_corp_l2_cleanup_agent_faust",
+          "w_corp_l3_cleanup_agent_ry_sh"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "heathcliff",
+            "ZAYIN",
+            "holiday-heathcliff"
+          ],
+          [
+            "yi sang",
+            "HE",
+            "dimension-shredder-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "kurokumo_clan_wakashu_hong_lu",
+          "lcb_sinner_meursault",
+          "molar_office_fixer_outis",
+          "r_b_sous_chef_gregor",
+          "rosespanner_workshop_rep_rodion"
+        ]
+      },
+      "family_id": "f-03b13d9cba357759cf63",
+      "sampling_group": "draw-3",
+      "team_id": "t-df7382eb7887087cc82e"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "lcb_sinner_rodion",
+          "lce_e_g_o_ardor_blossom_star_faust",
+          "n_corp_e_g_o_fell_bullet_yi_sang",
+          "r_corp_4th_pack_rhino_meursault",
+          "rosespanner_workshop_fixer_gregor",
+          "seven_assoc_south_section_6_director_outis",
+          "the_one_who_shall_grip_sinclair"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "HE",
+            "solemn-lament-gregor"
+          ],
+          [
+            "rodion",
+            "TETH",
+            "effervescent-corrosion-rodion"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "lcb_sinner_ry_sh",
+          "liu_assoc_south_section_4_ishmael",
+          "lobotomy_e_g_o_lantern_don_quixote",
+          "r_corp_4th_pack_reindeer_hong_lu",
+          "wild_hunt_heathcliff"
+        ]
+      },
+      "family_id": "f-5288cc2d10bf1c7c608a",
+      "sampling_group": "draw-5",
+      "team_id": "t-e04e4af84d61c9f55029"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "effloresced_e_g_o_spicebush_yi_sang",
+          "kurokumo_clan_wakashu_rodion",
+          "lobotomy_corp_remnant_faust",
+          "molar_boatworks_fixer_ishmael",
+          "rosespanner_workshop_fixer_meursault",
+          "the_house_of_spiders_the_ring_nursefather_hong_lu",
+          "twinhook_pirates_first_mate_gregor"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "meursault",
+            "TETH",
+            "screwloose-wallop-meursault"
+          ],
+          [
+            "yi sang",
+            "TETH",
+            "4th-match-flame-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "g_corp_head_manager_outis",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_harpooneer_heathcliff",
+          "the_thumb_east_soldato_ii_sinclair"
+        ]
+      },
+      "family_id": "f-2ba7af79bf09cf3b7ce7",
+      "sampling_group": "draw-7",
+      "team_id": "t-ec89ce92c43b3d39ed9d"
+    },
+    {
+      "channel": "controlled_active_replacement",
+      "composition": {
+        "active_ids": [
+          "devyat_assoc_north_section_3_sinclair",
+          "kurokumo_clan_captain_gregor",
+          "lobotomy_e_g_o_faint_aroma_solitude_ry_sh",
+          "seven_assoc_south_section_4_heathcliff",
+          "seven_assoc_south_section_6_yi_sang",
+          "t_corp_class_2_collection_staff_rodion",
+          "the_middle_little_brother_meursault"
+        ],
+        "ego_assignments": [
+          [
+            "gregor",
+            "TETH",
+            "move-in-reg-gregor"
+          ],
+          [
+            "heathcliff",
+            "TETH",
+            "fell-bullet-heathcliff"
+          ],
+          [
+            "meursault",
+            "ZAYIN",
+            "chains-of-others-meursault"
+          ]
+        ],
+        "support_ids": [
+          "blade_lineage_salsu_outis",
+          "lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote",
+          "the_pequod_captain_ishmael",
+          "tingtang_gang_gangleader_hong_lu",
+          "wuthering_heights_butler_faust"
+        ]
+      },
+      "family_id": "f-32ebd9420bd33754f7c4",
+      "sampling_group": "draw-4",
+      "team_id": "t-f64968e65d9f02b2862d"
+    },
+    {
+      "channel": "seeded_random_anchor",
+      "composition": {
+        "active_ids": [
+          "devyat_assoc_north_section_3_sinclair",
+          "family_hierarch_candidate_ishmael",
+          "heishou_pack_wei_branch_don_quixote",
+          "lobotomy_e_g_o_sunshower_heathcliff",
+          "the_ring_pointillist_student_yi_sang",
+          "w_corp_l2_cleanup_agent_faust",
+          "w_corp_l3_cleanup_agent_ry_sh"
+        ],
+        "ego_assignments": [
+          [
+            "faust",
+            "TETH",
+            "hex-nail-faust"
+          ],
+          [
+            "heathcliff",
+            "ZAYIN",
+            "holiday-heathcliff"
+          ],
+          [
+            "yi sang",
+            "HE",
+            "dimension-shredder-yi-sang"
+          ]
+        ],
+        "support_ids": [
+          "firefist_office_survivor_gregor",
+          "kurokumo_clan_wakashu_hong_lu",
+          "lcb_sinner_meursault",
+          "molar_office_fixer_outis",
+          "rosespanner_workshop_rep_rodion"
+        ]
+      },
+      "family_id": "f-03b13d9cba357759cf63",
+      "sampling_group": "draw-3",
+      "team_id": "t-fcab443aaaa640189e3c"
+    }
+  ],
+  "usage": "evaluation_only"
+}

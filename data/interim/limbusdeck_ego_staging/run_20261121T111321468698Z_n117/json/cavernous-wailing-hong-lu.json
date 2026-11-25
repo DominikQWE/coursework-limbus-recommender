@@ -1,0 +1,80 @@
+{
+  "source_slug": "cavernous-wailing-hong-lu",
+  "index_metadata": {
+    "display_name": "Cavernous Wailing Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:33.066083+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Cavernous Wailing Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/cavernous-wailing-hong-lu",
+    "source_html_sha256": "d07c4b194d6dee208b2711c49a78dc177abde36690e931f1971d7b55c9cf5cd8",
+    "awakening": {
+      "name": "Cavernous Wailing",
+      "description_raw": "Skills Cavernous Wailing Sloth Blunt Base Power 18 + Coin x + 8 = Max 26 If target has Tremor , deal +(5 + ( Tremor on target + Tremor Count on target)/2)% damage (max 30%) - At 4+ highest Reson., deal +(7.5 + ( Tremor on target + Tremor Count on target)/1.5)% damage instead (max 40%) 1 . [On Hit] Inflict 3 Tremor and +3 Tremor Count [On Hit] Trigger Amplitude Conversion into Tremor - Reverb [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Cavernous Wailing",
+      "description_raw": "Corrosion Skill Corrosion Cavernous Wailing Sloth Blunt Base Power 26 + Coin x -8 = Max 18 [Indiscriminate] Targets randomly If target has Tremor , deal +(5 + ( Tremor on target + Tremor Count on target)/2)% damage (max 40%) - At 4+ highest Reson., deal +(7.5 + ( Tremor on target + Tremor Count on target)/1.5)% damage instead (max 50%) 1 . [On Hit] Inflict 6 Tremor and +6 Tremor Count [On Hit] Trigger Amplitude Conversion into Tremor - Reverb [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Gloominess",
+      "description_raw": "When this unit uses a Skill to trigger Tremor Burst on an enemy, inflict 1 Offense Level Down and 2 Defense Level Down on the enemy next turn. (3 times per turn, including E.G.O Skills)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 3,
+      "gloom": 3,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

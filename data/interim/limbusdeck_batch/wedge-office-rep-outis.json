@@ -1,0 +1,125 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/wedge-office-rep-outis",
+  "identity_name": "Wedge Office Rep Outis",
+  "meta_description": "Wedge Office Rep Outis is a ★★★ Outis identity in Limbus Company (Tremor, Poise). See skills, passives, resistances, HP 287 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "High-speed Stabbing",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 6+ ( Poise Potency on self + Tremor Potency on target), Coin Power +1 [On Use] At 3 Wedge Office , Final Power +1 [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Inflict 2 Tremor 3 . [On Crit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=67&aid=wedge-office-rep-outis~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Sparking Spear",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Combat Start] Apply 1 Pierce DMG Up to all allied \" Wedge Office \" Identities, including this unit (once per turn) [On Use] If the other Skill in the same Skill Slot is \"High-speed Stabbing\", Discard that Skill [On Use] Coin Power +1 for every 6 ( Poise Potency on self + Tremor Potency on target) (max 2) [On Use] Final Power +1 for every Wedge Office on self (max 3) [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 3 Poise 2 . [On Hit] Inflict 2 Tremor and +1 Tremor Count [On Crit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=wedge-office-rep-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Transpierce",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 10,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Poise (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Deal +( Tremor Potency x Tremor Count on target)% damage (max 100%) [On Use] Deal +( Poise Potency x Poise Count on self)% damage on Critical Hit (max 100%) [On Use] Final Power +1 for every 4 ( Poise Potency on self + Tremor Potency on target) (max 5) [On Use] At 3 Wedge Office , Clash Power +6 [On Use] Gain 2 Poise [On Use] Gain +3 Poise Count Joint Combo : Dawn Office Rep Gregor - [On Use] Gain 1 Dawn's Camaraderie (once per Skill) 1 . Unbreakable Coin If target is in either Amplitude Conversion or Amplitude Entanglement states, this Coin deals +50% damage [On Hit] If target isn't in an Amplitude Conversion state, trigger Amplitude Conversion into Tremor - Decay [On Hit] Inflict 2 Tremor [On Hit] Inflict +2 Tremor Count [On Hit] Inflict 2 Pierce Fragility (once per turn) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Deal Pierce damage equal to 100% of this Coin's final damage Joint Combo : Dawn Office Rep Gregor - Deal +30% damage - [On Hit] Inflict +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=10,12,1&alv=69&aid=wedge-office-rep-outis~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Catch Breath",
+      "text": "Pride Catch Breath Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [Combat Start] Gain 1 Assist Defense (2 times per turn) [On Use] Coin Power +1 for every 3 Poise Potency on self (max 2) [On Evade] - Gain 2 Poise (3 times per turn) - Gain 2 Haste next turn (once per turn)"
+    },
+    {
+      "name": "Step Aside.",
+      "text": "Envy Step Aside. Counter Base Power 5 Coin × 2 + 4 Max 13 Tremor (Inflict) Poise (Boost) [Clashable Counter] Assist Defense exclusive Skill [On Use] Clash Power +1 for every 20% missing HP on self (max 4) [On Use] - This unit and the ally this unit used Assist Defense on heal 5 SP - Gain Shield equal to 15% HP (once per turn) 1 . Unbreakable Coin [On Hit] Inflict 1 Tremor [On Hit] Gain 2 Poise 2 . Unbreakable Coin [On Hit] Inflict 1 Tremor [On Hit] Gain 2 Poise"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Unrelenting",
+      "text": "Combat Unrelenting [ Self ] Defense +20 In this Encounter, when this unit takes damage that brings their HP down to 0, apply the following effects (once per Encounter): - Nullify that damage; then, this unit's HP cannot drop below 1 for the turn - Turn End: Heal 50% HP - Take -20% damage for this Encounter"
+    },
+    {
+      "type": "combat",
+      "name": "Wedge Office",
+      "text": "Combat Wedge Office Turn Start: If there are 2+ allied \" Wedge Office \" Identities (including this unit) on the field, apply Wedge Office Stack on all allied \" Wedge Office \" Identities equal to the number of the said Identities on the field"
+    },
+    {
+      "type": "combat",
+      "name": "Assistance of the Wedge",
+      "text": "Combat Assistance of the Wedge On Skill Use by an Identity (including this unit), gain 1 Momentum (once per turn per Identity) On Clash Win by an allied \" Wedge Office \" or \" Dawn Office \" Identity, gain 2 Momentum (once per turn per Identity) At this unit's Attack End, if this unit has 25+ Momentum , use \"Assume Wedge Formation\" (once per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Dawn - Wedge",
+      "text": "Combat Dawn - Wedge [ Self ] DMG +30% Apply the following when allied Dawn Office Rep Gregor Identity uses the \"Crack of Dawn\" Skill: Joint Combo : Wedge Office Rep Outis · [On Use] Deal +30% damage · [On Use] Allied Wedge Office Rep Outis gains 1 Dawn's Camaraderie Turn Start: Convert one of this unit's Base Skills based on Dawn's Camaraderie Stack on self - At 4 Dawn's Camaraderie , convert the said Skill into \"… All units, engage for collision.\" - At 5 Dawn's Camaraderie , convert the said Skill into \"The Wedge in the Wake of Dawnbreak\" (prioritizes the Skill on the leftmost Slot's bottom row on this unit's Dashboard. If this unit already has one of the Skills above, the said Skill will not be duplicated; instead, the said Skill will be replaced by the Skill corresponding to the Dawn's Camaraderie Stack condition)"
+    },
+    {
+      "type": "combat",
+      "name": "Wedge-style Spearmanship",
+      "text": "Combat Wedge-style Spearmanship Pride x 3 Res , 3-skill Pride Resonance Increase the Stagger Threshhold raise by +10% for Tremor Burst triggered by this unit's Skills Combat Start: Gain 1 Pierce Power Up and 1 Pierce DMG Up"
+    },
+    {
+      "type": "support",
+      "name": "Acceleration Lance",
+      "text": "Support Acceleration Lance Pride x 4 Res , 4-skill Pride Resonance [ Ally ] DMG +5% All allies' Pierce Skills deal +5% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/wedge-office-rep-outis",
+    "retrieved_at_utc": "2026-11-17T20:39:19.080542+00:00",
+    "sha256": "6d768f054359c41b4feeac3bbc509b314da486bdc62c210a6075a77a9f2baccd",
+    "html_file": "data/external/limbusdeck/html/wedge-office-rep-outis.html"
+  },
+  "collection_issues": []
+}

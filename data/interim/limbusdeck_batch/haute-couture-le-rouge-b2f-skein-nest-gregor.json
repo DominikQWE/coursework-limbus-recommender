@@ -1,0 +1,20 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-b2f-skein-nest-gregor",
+  "identity_name": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+  "skills": [],
+  "defense_skills": [],
+  "passives": [],
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "retrieved_at_utc": "2026-11-24T14:38:29.681351+00:00",
+    "sha256": "9016c99e201b4460ba13d904bcc055be299261821822970dcf5a5c7f2516194c",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-rouge-b2f-skein-nest-gregor.html"
+  },
+  "target_standard_verified_by_page": false,
+  "collection_issues": [
+    "parser_error: ValueError: Expected exactly S1, S2, S3; found []",
+    "incomplete_attack_skills"
+  ],
+  "status": "needs_review"
+}

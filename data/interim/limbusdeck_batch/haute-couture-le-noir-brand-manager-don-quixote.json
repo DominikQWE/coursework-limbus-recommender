@@ -1,0 +1,113 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+  "identity_name": "Haute Couture::Le Noir Brand Manager Don Quixote",
+  "meta_description": "Haute Couture::Le Noir Brand Manager Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Charge, Tremor). See skills, passives, resistances, HP 286 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Cometh the Nail",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Tremor Potency + Promised Nail (Don Quixote) on target (max 3) [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +40% damage [On Use] Apply +4 Charge Count on self and 1 other \"Le Noir\" allied Identity that has the lowest Charge Count (once per turn) 1 . [On Hit] Inflict +2 Tremor Count 2 . [On Hit] Gain +6 Preservation Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=haute-couture-le-noir-brand-manager-don-quixote~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Summoneth the Nail",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Tremor Potency + Promised Nail (Don Quixote)) on target (max 3) [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +30% damage [Before Attack] The final Coin gains Final Power +1 for every highest Reson. (max 4) 1 . [On Hit] Inflict 1 Promised Nail (Don Quixote) [On Hit] Inflict 4 Tremor 2 . [On Hit] Gain +8 Preservation Count [On Hit] Inflict +3 Tremor Count [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=6,5,2&alv=67&aid=haute-couture-le-noir-brand-manager-don-quixote~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "I Sever Thine Advent!",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Combat Start] Gain 3 Sanctum of Conservation (Don Quixote) (once per turn) [Combat Start] Apply 2 Offense Level Up and 2 Defense Level Up on self and 1 other \"Le Noir\" allied Identity with the fastest Speed (once per turn) [On Use] Coin Power +1 for every 6 ( Tremor Potency + Promised Nail (Don Quixote)) on target (max 2) [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +40% damage [Before Attack] The final Coin gains Final Power +1 for every highest Reson. (max 4) 1 . [On Hit] Inflict 1 Promised Nail (Don Quixote) [On Hit] Inflict 4 Tremor 2 . [On Hit] Inflict +3 Tremor Count 3 . [On Hit] Gain +4 Preservation Count [On Hit] Trigger Amplitude Conversion into Tremor - Conservation [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If target has 3+ Promised Nail (Don Quixote), trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=haute-couture-le-noir-brand-manager-don-quixote~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Witness Ye in Silence",
+      "text": "Sloth Witness Ye in Silence Counter Base Power 5 Coin × 2 + 4 Max 13 Charge (Boost) [Combat Start] Gain 3 Sanctum of Conservation (Don Quixote) (once per turn) [Combat Start] Heal 6 SP on self and 1 other \"Le Noir\" allied Identity that has the lowest SP (once per turn) [Combat Start] Apply the following effects depending on Blessing of the Obsidian God (Don Quixote) on self - At 100 Blessing of the Obsidian God (Don Quixote), activate \"With Each Smite, I Sever Thine Advent!\" instead (once per turn; can activate for Unopposed Attacks) - At fewer than 100 Blessing of the Obsidian God (Don Quixote), gain Shield equal to ( Blessing of the Obsidian God (Don Quixote) / 10)% of this unit's max HP (once per turn) [Combat Start] Gain +4 Preservation Count (once per turn) [On Use] Coin Power +1 for every 6 ( Tremor Potency + Promised Nail (Don Quixote)) on target (max 2) [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +20% damage 1 . [On Hit] Inflict 1 Promised Nail (Don Quixote) [On Hit] Inflict +2 Tremor Count 2 . [On Hit] Gain +4 Preservation Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Malleus Promissionis",
+      "text": "Combat Malleus Promissionis Upon entering the Encounter for the first time, gain +10 Preservation Count and apply +2 Charge Count on other \"Le Noir\" allied Identities When inflicting Promised Nail (Don Quixote) using Skill effects: - At 12+ Preservation Count, inflict +1 more Promised Nail (Don Quixote) and consume 4 Preservation Count - At fewer than 12 Preservation Count, consume 2 Preservation Count - At insufficient Preservation Count, does not inflict Promised Nail (Don Quixote) - Skills that inflict Promised Nail (Don Quixote) due to this effect count as Skills that consume Charge Count Gain 1 Preservation Potency every time this unit consumes 10 cumulative Preservation Count in this Encounter"
+    },
+    {
+      "type": "combat",
+      "name": "Mission of Conservation",
+      "text": "Combat Mission of Conservation Upon entering the Encounter for the first time, gain 25 Blessing of the Obsidian God (Don Quixote) When consuming Preservation Count, or when gaining Preservation Count past its max cap, gain ( Preservation Count consumed or surplus Preservation Count x 5) Blessing of the Obsidian God (Don Quixote) (max 30 per turn) When an allied Identity that has Shield is hit, this unit gains 2 Blessing of the Obsidian God (Don Quixote) (max 10 per turn) - If the said allied Identity is a Charge Identity , gain 5 Blessing of the Obsidian God (Don Quixote) instead"
+    },
+    {
+      "type": "combat",
+      "name": "The Lord's Will and Values Be With Us...",
+      "text": "Combat The Lord's Will and Values Be With Us... [ Self ] Charge Count +2 Before another \"Le Noir\" allied Identity uses Attack Skills or Counter Skills on an enemy, this unit uses \"Judgment!\" Skill as an Unopposed Attack against the main target (once per turn) On the final Coin Start of a Base Skill, said Coin gains Final Power +( Preservation Potency on self + ( Promised Nail (Don Quixote) on target / 2)) (max 5) If this unit has Sanctum of Conservation (Don Quixote), Base Skill 1/2/3 gains Clash Power +1/+2/+3 When Tremor Burst triggers on a target that has Promised Nail (Don Quixote), this unit and 1 other allied Charge Identity that has the lowest Charge Count gain +2 Charge Count (2 times per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Obsidian Covenant",
+      "text": "Combat Obsidian Covenant Pride x 1 Owned , Own 1+ Pride sin resources Envy x 1 Owned , Own 1+ Envy sin resources Sloth x 1 Owned , Own 1+ Sloth sin resources [ Self ] Haste Combat End: If this unit has Sanctum of Conservation (Don Quixote), gain 2 Haste next turn This unit's Base Attack Skills deal +( Preservation Potency on self x 6)% damage against the main target (max 30%)"
+    },
+    {
+      "type": "support",
+      "name": "Formation Conservation",
+      "text": "Support Formation Conservation Envy x 2 Owned , Own 2+ Envy sin resources Sloth x 2 Owned , Own 2+ Sloth sin resources [ Self ] Defense +2 All allied Charge Identity take -2% damage this turn for every allied Charge Identity on the field at Combat Start (max -10%)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+    "retrieved_at_utc": "2026-11-17T19:52:35.574647+00:00",
+    "sha256": "efa9a6e69e8a8babd0ba4e8f86426c76652c87b88578d9601d25cf7487dd7efd",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-noir-brand-manager-don-quixote.html"
+  },
+  "collection_issues": []
+}

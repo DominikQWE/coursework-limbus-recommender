@@ -1,0 +1,99 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/twinhook-pirates-first-mate-gregor",
+  "identity_name": "Twinhook Pirates First Mate Gregor",
+  "meta_description": "Twinhook Pirates First Mate Gregor is a ★★★ Gregor identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Negotiation Start",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain 3 Poise If target has 7+ Bleed , Coin Power +1 1 . [On Hit] Gain +1 Poise Count [On Crit] Inflict 2 Bleed 2 . [On Crit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=67&aid=twinhook-pirates-first-mate-gregor~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Unilateral Business",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "Coin Power +1 for every 7 Bleed on target (Max 2) [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 4 Poise [On Crit] Inflict 2 Bleed 2 . [On Hit] Inflict 3 Bleed [On Crit] Inflict 2 Bleed +50% Damage on Critical Hit",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=twinhook-pirates-first-mate-gregor~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Foregone Conclusion",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain 1 Poise for every 3 Bleed on target (Max 10) Gain Coin Power +1 for every 7 Poise on self (Max +3) 1 . [On Crit] Inflict +2 Bleed Count 2 . Spend 1 Ammo +100% Damage on Critical Hit [On Kill] Gain 1 Plus Coin Boost next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=70&aid=twinhook-pirates-first-mate-gregor~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Take a Breather",
+      "text": "Gloom Take a Breather Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [On Evade] Gain 1 Poise (Max 5 per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bullets are Pricey",
+      "text": "Combat Bullets are Pricey Pride x 2 Owned , Own 2+ Pride sin resources - Always Active : Begin encounters with 7 Ammo - On Heads Hit against targets that have Bleed , gain Unjust Enrichment. (Max 4) If a Coin that uses Ammo Hits, consume all Unjust Enrichment and deal additional (25 x Unjust Enrichment consumed)% of damage dealt as bonus damage. - If this unit Critical Hits when out of Ammo , consume all Unjust Enrichment and deal additional (5 x Unjust Enrichment consumed)% of damage dealt as bonus damage."
+    },
+    {
+      "type": "support",
+      "name": "New Breathing Hole",
+      "text": "Support New Breathing Hole Pride x 4 Owned , Own 4+ Pride sin resources If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next turn. (Once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/twinhook-pirates-first-mate-gregor",
+    "retrieved_at_utc": "2026-11-17T20:37:08.454423+00:00",
+    "sha256": "93f96289a5904611c7a48660942917b4ddf5c9f45c4906624b72f2b59b9d26e5",
+    "html_file": "data/external/limbusdeck/html/twinhook-pirates-first-mate-gregor.html"
+  },
+  "collection_issues": []
+}

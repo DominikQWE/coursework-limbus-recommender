@@ -1,0 +1,79 @@
+{
+  "source_slug": "impending-day-sinclair",
+  "index_metadata": {
+    "display_name": "Impending Day Sinclair",
+    "sinner": "Sinclair",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:50.855259+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Impending Day Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/impending-day-sinclair",
+    "source_html_sha256": "11045c48a02a0ae344e33f7badf8ec0212e887eea6e8de4a27713273f0cd9dd8",
+    "awakening": {
+      "name": "Impending Day",
+      "description_raw": "Skills Impending Day Wrath Blunt Base Power 28 + Coin x -8 = Max 20 If target’s HP is below 25%, +40% Damage 1 . [On Kill] Gain 1 Attack Power Up next turn [On Kill] Heal all allies for 15% of their Max HP",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Impending Day",
+      "description_raw": "Corrosion Skill Corrosion Impending Day Wrath Blunt Base Power 28 + Coin x -8 = Max 20 [Indiscriminate] Targets randomly If target’s HP is below 25%, +50% Damage 1 . [Failed Kill] Gain 10 Bleed next turn [Failed Kill] Gain 3 Attack Power Up next turn",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Live Offering",
+      "description_raw": "After defeating an enemy with an attack or counter skill, gain 5 E.G.O resources of that skill’s Affinity.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "lust": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

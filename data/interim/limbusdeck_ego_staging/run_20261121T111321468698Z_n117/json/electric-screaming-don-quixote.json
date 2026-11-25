@@ -1,0 +1,79 @@
+{
+  "source_slug": "electric-screaming-don-quixote",
+  "index_metadata": {
+    "display_name": "Electric Screaming Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:40.441165+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Electric Screaming Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/electric-screaming-don-quixote",
+    "source_html_sha256": "c7bd8648321c3aa3cc4b0669e9495ffdd2f216e7fbf80204a39987ad2308a669",
+    "awakening": {
+      "name": "Electric Screaming",
+      "description_raw": "Skills Electric Screaming Envy Pierce Base Power 19 + Coin x + 8 = Max 27 [Before Attack] Gain (Envy Reson. - 2) Atk Weight (max 3) [Before Attack] Deal +((Envy Reson. - 3) x 10)% damage (max 30%) [Before Attack] If this unit has 20+ Charge Count, Spend 20 Charge Count to deal +40% damage 1 . [On Kill] Gain +2 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Electric Screaming",
+      "description_raw": "Corrosion Skill Corrosion Electric Screaming Envy Pierce Base Power 28 + Coin x -12 = Max 16 [Indiscriminate] Targets Randomly [Before Attack] Gain (Envy Reson. - 2) Atk Weight (max 3) [Before Attack] Deal +((Envy Reson. - 3) x 12)% damage (max 36%) [Before Attack] At less than 20 Charge Count, spend 1% of this unit's max HP per missing Charge Count to raise Charge Count to 20 [Before Attack] Spend up to 20 Charge Count to deal +5% damage for every spent Charge Count (max 100%) 1 . [On Kill] Gain +3 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Tempestuous Screaming",
+      "description_raw": "If the target is defeated at this unit's Slash or Envy Affinity Skill End, gain 1 Attack Power Up next turn (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "pride": 2,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

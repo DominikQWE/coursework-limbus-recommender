@@ -1,0 +1,20 @@
+metric,value,source_file,notes
+identity_rows,175,identities_seed.csv,заморожений manual seed
+verified_identity_rows,5,identities_seed.csv,is_verified=True
+unverified_identity_rows,170,identities_seed.csv,is_verified=False
+ego_poc_rows,5,ego_seed_auto.csv,POC E.G.O (не змінюється демо)
+build_profiles_count,7,src/recommender/build_profiles.py,"bleed, rupture, tremor, sinking, burn, poise, charge"
+optimized_profiles_count,7,build_optimization_demo_results.csv,профілі з оптимізованими командами
+optimized_team_rows,14,build_optimization_demo_results.csv,усі команди (top-N на профіль)
+optimized_team_member_rows,84,build_optimization_team_details.csv,деталі учасників команд
+evaluation_profiles_count,7,recommendation_evaluation_summary.csv,профілі з proxy evaluation
+best_profile_by_proxy_score,tremor,recommendation_evaluation_summary.csv,найвищий proxy score=87.58
+best_proxy_score,87.58,recommendation_evaluation_summary.csv,"0–100, не supervised accuracy"
+weakest_profile_by_proxy_score,sinking,recommendation_evaluation_summary.csv,найнижчий proxy score=69.76
+weakest_proxy_score,69.76,recommendation_evaluation_summary.csv,
+average_proxy_score,79.78,recommendation_evaluation_summary.csv,середнє best_overall_proxy_score по профілях
+identities_seed_sha256_before,0e8edac25bb774ab83b27d256fb53a94cafb3895738b203c300929488f4ebc74,identities_seed.csv,перевірка цілісності до демо
+identities_seed_sha256_after,0e8edac25bb774ab83b27d256fb53a94cafb3895738b203c300929488f4ebc74,identities_seed.csv,перевірка цілісності після демо
+ego_seed_auto_sha256_before,8760d2e918fe85d6993e4beec7fbb9c478b6055dc4e306a7b77bd28ecd295713,ego_seed_auto.csv,
+ego_seed_auto_sha256_after,8760d2e918fe85d6993e4beec7fbb9c478b6055dc4e306a7b77bd28ecd295713,ego_seed_auto.csv,
+demo_status,passed,run_full_demo.py,passed якщо всі кроки без помилок і seed не змінено

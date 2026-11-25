@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-lantern-don-quixote",
+  "identity_name": "Lobotomy E.G.O::Lantern Don Quixote",
+  "meta_description": "Lobotomy E.G.O::Lantern Don Quixote is a ★★ Don Quixote identity in Limbus Company (Rupture). See skills, passives, resistances, HP 265 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "I Shall Nibble Thee!",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn 1 . [On Hit] Inflict +2 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,7,1&alv=64&aid=lobotomy-ego-lantern-don-quixote~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Flashing Lure",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +4 Aggro to this Skill Slot next turn [On Use] If target has 6+ Rupture , Coin Power +1 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 2 Rupture [On Hit] If target has 2 or less Rupture Count, inflict +3 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=64&aid=lobotomy-ego-lantern-don-quixote~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Whirlwind Om-Nom-Nom!",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +5 Aggro to this Skill Slot next turn [On Use] If target has 6+ Rupture , Coin Power +1 1 . [On Hit] Inflict +3 Rupture Count 3 . [On Hit] Heal 15 HP. Heal by +50% more HP when reusing Coin. [On Hit] Heal additional HP based on Rupture on target (2 HP healed per 1 Rupture . Max 40) At 50%- HP, reuse Coin once",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=66&aid=lobotomy-ego-lantern-don-quixote~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Chattering Teeth",
+      "text": "Gluttony Chattering Teeth Guard Base Power 12 Coin × 1 + 6 Max 18 [On Use] If target has 6+ Rupture , Final Power +3 [Skill End] Heal HP equal to remaining Shield HP (Once per turn. Max Heal amount: 10% of Max HP)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Om Nom Nom",
+      "text": "Combat Om Nom Nom Gluttony x 4 Owned , Own 4+ Gluttony sin resources If this unit's Skill Slot has Aggro , Clash Power +1 Heal 6 HP every time this unit hits enemies that targeted this unit with an Attack Skill in the Chaining Phase (For Abnormalities, each Part is calculated separately)"
+    },
+    {
+      "type": "support",
+      "name": "Illumilantern",
+      "text": "Support Illumilantern Gluttony x 5 Owned , Own 5+ Gluttony sin resources The ally with the highest Aggro Skill Slot heals 4 HP every time they hit an enemy that targets this unit (Does not apply to units without Aggro )"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-lantern-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:29:52.050818+00:00",
+    "sha256": "215c517f4232838cb3e79ea433e0b31be884ee79c5499400859f1e1136218b49",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-lantern-don-quixote.html"
+  },
+  "collection_issues": []
+}

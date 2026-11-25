@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-rodion",
+  "identity_name": "LCB Sinner Rodion",
+  "meta_description": "LCB Sinner Rodion is a ★ Rodion identity in Limbus Company (Bleed). See skills, passives, resistances, HP 253 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Strike Down",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=65&aid=lcb-sinner-rodion~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Axe Combo",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 2 Bleed [Heads Hit] Inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=65&aid=lcb-sinner-rodion~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Slay",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Skill Power +1 when below 0 SP 1 . [Heads Hit] Inflict 1 Bleed 2 . [Heads Hit] Inflict 1 Bleed 3 . [Heads Hit] Inflict 1 Bleed 4 . [On Hit] If target has 6+ Bleed , deal +20% damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=65&aid=lcb-sinner-rodion~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Wrath Counter Counter Base Power 7 Coin × 1 + 4 Max 11"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Split Evil",
+      "text": "Combat Split Evil Wrath x 5 Owned , Own 5+ Wrath sin resources [ Enemy ] Bleed Potency +1 On hit, inflict 1 Bleed at a 50% chance."
+    },
+    {
+      "type": "support",
+      "name": "Gambler",
+      "text": "Support Gambler Wrath x 5 Owned , Own 5+ Wrath sin resources [ Ally ] DMG +20% 1 ally with the most HP deals +20% damage with Heads Coins."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-rodion",
+    "retrieved_at_utc": "2026-11-17T19:54:24.465424+00:00",
+    "sha256": "a08e6f938396f5570016f9ab2a24e2e4d20183b3a9bdb08111bba5c7da4d9899",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-rodion.html"
+  },
+  "collection_issues": []
+}

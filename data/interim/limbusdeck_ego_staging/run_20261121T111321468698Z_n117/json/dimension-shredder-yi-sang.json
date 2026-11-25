@@ -1,0 +1,79 @@
+{
+  "source_slug": "dimension-shredder-yi-sang",
+  "index_metadata": {
+    "display_name": "Dimension Shredder Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:38.599210+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Dimension Shredder Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/dimension-shredder-yi-sang",
+    "source_html_sha256": "5964295cbc31912d8cd759071fcb80eaf114c5b4def0c16d500b231d500cadc5",
+    "awakening": {
+      "name": "Dimension Shredder",
+      "description_raw": "Skills Dimension Shredder Pride Pierce Base Power 20 + Coin x + 18 = Max 38 Targets the rearmost unit (In regular encounters) [Before Attack] Spend Charge Count to deal more damage (Max 75%) 1 . [On Hit] If Charge Count was spent, inflict 5 Dimensional Rift [On Hit] Deal bonus Pride damage by (Target’s Rupture x 10)% of the damage dealt, and reduce Rupture Count by 5 (Max 100%)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 18,
+        "coin_count": 1,
+        "max_power_displayed": 38,
+        "max_power_calculated": 38,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Dimension Shredder",
+      "description_raw": "Corrosion Skill Corrosion Dimension Shredder Pride Pierce Base Power 42 + Coin x -24 = Max 18 [Indiscriminate] Targets a random unit [Before Attack] Spend Charge Count to deal more damage (Max 75%) 1 . [On Hit] If Charge Count was spent, inflict 5 Dimensional Rift [On Hit] Inflict 6 Rupture [On Hit] Deal bonus Pride damage by (Target’s Rupture x 10)% of the damage dealt, and reduce Rupture Count by 5 (Max 100%) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 42,
+        "coin_power": -24,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Rambling Man",
+      "description_raw": "At the start of the turn, if this unit took no damage last turn, gain +4 Charge Count. After successfully hitting an enemy with lower Speed, inflict +1 Rupture Count. (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 3,
+      "gluttony": 3
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-dimension-shredder-yi-sang",
+  "identity_name": "LCE E.G.O::Dimension Shredder Yi Sang",
+  "meta_description": "LCE E.G.O::Dimension Shredder Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Rupture, Charge). See skills, passives, resistances, HP 257 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Dimensional Slice",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 6 ( Charge Count on self + Rupture and Dimensional Rift on target) (max 3) [On Use] Consume 2 Charge Count to gain Coin Power +1 1 . [On Hit] Gain +6 Charge Count (once per Skill) [On Hit] Inflict 2 Rupture [On Hit] Consume 1 Dimensional Castaway to Reuse this Coin (once per Skill)",
+      "clash_calculator_href": "/en/clash-calculator?a=6,7,1&alv=68&aid=lce-ego-dimension-shredder-yi-sang~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Consecutive Dimensional Slice",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 6 ( Rupture + Dimensional Rift ) on target (max 3) [On Use] Consume 5 Charge Count to gain Final Power +2 [On Use] At 3+ Charge Potency, Coin Power +1 1 . [On Hit] Gain +6 Charge Count [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 2 Rupture [On Hit] Inflict 1 Dimensional Rift [On Hit] Deal Slash damage equal to ( Charge Potency on self x 4)% of this Coin's final damage (max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=lce-ego-dimension-shredder-yi-sang~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rip Space",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Before Use] At 15+ Charge Count, activate \"Four-dimensional Refraction Time Series Severance\" instead [On Use] At 7~14 Charge Count: - Consume all Charge Count and gain Coin Power +1 for every 7 Charge Count consumed (max 2) [On Use] Final Power +1 for every 6 ( Rupture + Dimensional Rift ) on target (max 4) [On Use] Gain 1 Dimensional Castaway and 1 Quadricolor Dimensions 1 . [On Hit] Gain +1 Charge Count [On Hit] Inflict 1 Rupture 2 . [On Hit] Gain +1 Charge Count [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Rupture [On Hit] Inflict 2 Dimensional Rift [On Hit] Deal Slash damage equal to ( Charge Potency on self x 4)% of this Coin's final damage (max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=lce-ego-dimension-shredder-yi-sang~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Sidestep",
+      "text": "Envy Sidestep Evade Base Power 4 Coin × 1 + 10 Max 14 [Combat Start] Gain Charge Barrier equal to Charge Potency on self (once per turn; max 5) [Combat Start] Gain 1 Dimensional Castaway and 1 Quadricolor Dimensions (once per turn) - At 3+ Charge Potency, gain 1 additional Stack of the above effects [Combat Start] At fewer than 7 Charge Count, consume (7 - Charge Count on self)% HP to gain up to 7 Charge Count (this unit's HP cannot drop to 0 due to this effect; rounded down) [Combat Start] At more than 15 Charge Count, consume up to 10 surplus Charge Count and apply the following effects: - Heal ( Charge Count consumed)% HP - Gain ( Charge Count consumed / 3) Haste next turn (rounded down)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Open Alley",
+      "text": "Combat Open Alley Gain 1 Charge Potency every time this unit consumes 10 cumulative Charge Count in this Encounter When another ally's Skill hits an enemy: At Attack End, consume 1 Dimensional Castaway to activate \"Dimensional Slice\" against the said target; then, gain 1 Quadricolor Dimensions"
+    },
+    {
+      "type": "combat",
+      "name": "VelocityAndCoordinatesAndVelocity",
+      "text": "Combat VelocityAndCoordinatesAndVelocity Envy x 4 Owned , Own 4+ Envy sin resources If this unit's Speed is faster than the target's, deal +(Speed difference x Charge Potency on self)% damage (max 20%) Turn End: Gain ( Charge Potency on self / 2) Haste next turn (max 2; rounded down)"
+    },
+    {
+      "type": "support",
+      "name": "LetManOutrunEvenTheRayOfLight",
+      "text": "Support LetManOutrunEvenTheRayOfLight Envy x 3 Owned , Own 3+ Envy sin resources [ Ally ] Haste When 1 ally with the fastest Speed uses a Skill that gains or consumes Charge Count, gain 1 Haste next turn (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lce-ego-dimension-shredder-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:29:02.385309+00:00",
+    "sha256": "f43ff4bf9908afa5e6743cf2df5457e8f3c8e8521ba577276232d1e3ff127334",
+    "html_file": "data/external/limbusdeck/html/lce-ego-dimension-shredder-yi-sang.html"
+  },
+  "collection_issues": []
+}

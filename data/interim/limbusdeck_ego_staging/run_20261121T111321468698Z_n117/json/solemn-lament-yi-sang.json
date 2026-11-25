@@ -1,0 +1,80 @@
+{
+  "source_slug": "solemn-lament-yi-sang",
+  "index_metadata": {
+    "display_name": "Solemn Lament Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "HE",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:07.294085+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Solemn Lament Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/solemn-lament-yi-sang",
+    "source_html_sha256": "a66b80758cd5c7ddfbb67e6f1853cbddb21498f97a87e909f20b579b5349c4ab",
+    "awakening": {
+      "name": "Solemn Lament",
+      "description_raw": "Skills Solemn Lament Gloom Pierce Base Power 6 + Coin x + 3 = Max 21 Unfocused Volley When inflicting Butterfly using this Skill's effects: (Chance to flip Heads)% chance to inflict The Departed. If this unit did not inflict The Departed, inflict The Living instead. (calculates every Butterfly Stack independently) Clash Power +1 for every 4 ( Sinking + both Butterfly ) on the main target (max 4) If Lobotomy E.G.O::Solemn Lament Yi Sang used this Skill: - [Before Attack] Gain a random assortment of (Gloom Reson. + 1) The Living & The Departed (max 7) - [Attack End] Reload (Solemn Lament) 1 . Unbreakable Coin [On Hit] Inflict 1 random Butterfly [On Hit] Inflict +1 Sinking Count 2 . Unbreakable Coin [On Hit] Inflict 2 random Butterfly [On Hit] Inflict +1 Sinking Count 3 . Unbreakable Coin [On Hit] Inflict 2 random Butterfly [On Hit] Inflict +1 Sinking Count 4 . Unbreakable Coin [On Hit] Inflict 3 random Butterfly [On Hit] Inflict +1 Sinking Count [On Hit] Inflict 1 Gloom Fragility and 1 Gloom Resist Down , this turn and next turn 5 . Unbreakable Coin Spend all The Living & The Departed on self [On Hit] Inflict 3 Sinking [On Hit] Inflict 3 Tremor [On Hit] Inflict 2 Butterfly (The Living) [On Hit] Inflict 2 Butterfly (The Departed) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Deal Gloom damage equal to the sum of both Butterfly on target [On Hit] Deal Gloom damage equal to ( The Living & The Departed spent by this Coin x 2)% of this Coin's final damage Sinking (Inflict) Sinking (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 6,
+        "coin_power": 3,
+        "coin_count": 5,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Solemn Lament",
+      "description_raw": "Corrosion Skill Corrosion Solemn Lament Gloom Pierce Base Power 16 + Coin x -3 = Max 7 [Indiscriminate] Targets randomly Clash Power +1 for every 4 ( Sinking + both Butterfly ) on the main target (max 4) [Before Attack] Gain +(highest Reson. / 2) Atk Weight (max 2, rounded down) [Before Attack] Base Power -2 for every Cracked Coin (max -6) 1 . Unbreakable Coin [On Hit] Inflict 3 Butterfly (The Living) 2 . Unbreakable Coin [On Hit] Inflict 3 Butterfly (The Departed) [On Hit] Inflict 1 Gloom Fragility and 1 Gloom Resist Down , this turn and next turn 3 . Unbreakable Coin [On Hit] Inflict 5 Sinking [On Hit] Inflict 5 Tremor [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Deal Gloom damage equal to the sum of both Butterfly on target [On Hit] Deal Gloom damage equal to Sinking on target Sinking (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": -3,
+        "coin_count": 3,
+        "max_power_displayed": 7,
+        "max_power_calculated": 7,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "TheWilt-wingedButterflyFeedsUpon ThePauperDewInMistedBreath",
+      "description_raw": "If target has Butterfly , Clash Power +1 On Hit against targets that have 15+ ( Sinking + both Butterfly ), inflict 1 Butterfly (The Living) and 1 Butterfly (The Departed) (once per turn; for Focused Encounters, the Part) [Always Active - Lobotomy E.G.O::Solemn Lament Yi Sang Exclusive Effect] On Hit, Base Skills inflict 2 Tremor on target (once per Skill) This Identity counts as an \"Identity that inflicts Tremor and Sinking \" - This Identity's Base Skills count as \"Skills that inflict Tremor and Sinking \" [Effect On Use - Lobotomy E.G.O::Solemn Lament Yi Sang Exclusive Effect] Maximum cap +10 for the sum of The Living & The Departed Potency and Count After Reload (Solemn Lament)ing, heal 10 SP and Discard 1 Base Attack Skill of the lowest rank in all of this unit's Skill Slots (except \"Goodbye Now, A Sorrow in You\") (2 times per turn) - Turn End: If this unit had a Defense Skill equipped this turn, heal 10 SP - Turn End: When Staggered, recover from Stagger, then Reload (Solemn Lament) (once per Encounter; excluding forced Staggers)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gloom": 4,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Endured",
+      "gluttony": "Fatal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

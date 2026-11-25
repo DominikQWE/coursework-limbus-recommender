@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-5-rodion",
+  "identity_name": "Zwei Assoc. South Section 5 Rodion",
+  "meta_description": "Zwei Assoc. South Section 5 Rodion is a ★★ Rodion identity in Limbus Company (Poise). See skills, passives, resistances, HP 286 and speed 2–4, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Careful Obstruction",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 8,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +2 Aggro to this Skill Slot next turn [Clash Lose] Gain +2 Poise Count 1 . [On Hit] Gain +1 Poise Count 2 . [On Hit] Gain +1 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,2&alv=63&aid=zwei-assoc-south-section-5-rodion~s1",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Focused Defense",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 15+ Shield, gain +2 Poise Count [On Use] Gain +4 Aggro to this Skill Slot next turn [On Use] Gain +2 Poise Count 1 . [On Hit] Gain +2 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=6,4,2&alv=63&aid=zwei-assoc-south-section-5-rodion~s2",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Subdue Threat",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,2,3&alv=63&aid=zwei-assoc-south-section-5-rodion~s3",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Wrath Guard Guard Base Power 15 Coin × 1 + 5 Max 20 [On Use] Gain +5 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Defensive Breathing",
+      "text": "Combat Defensive Breathing Wrath x 3 Owned , Own 3+ Wrath sin resources At the start of the combat phase, gain 2 Shield per 1 Poise Count. (Max 20)"
+    },
+    {
+      "type": "support",
+      "name": "Designated Protection",
+      "text": "Support Designated Protection Wrath x 3 Res , 3-skill Wrath Resonance At the start of the combat phase, 1 ally with the lowest HP percentage gains 1 Shield per 1 Poise Count next turn. (Max 10)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-5-rodion",
+    "retrieved_at_utc": "2026-11-17T20:39:39.015650+00:00",
+    "sha256": "96b640edd0e33232350e723a771e6be5ec7f31aea388af97c86853e9f7525516",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-south-section-5-rodion.html"
+  },
+  "collection_issues": []
+}

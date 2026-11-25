@@ -1,0 +1,13 @@
+﻿id_code,display_name,sinner,rarity_stars,keyword_tags,data_status,playability_status,import_action
+lcb_sinner_yi_sang,LCB Sinner Yi Sang,Yi Sang,1,sinking,incomplete,needs_verification,review_before_merge
+lcb_sinner_faust,LCB Sinner Faust,Faust,1,,incomplete,needs_verification,review_before_merge
+lcb_sinner_don_quixote,LCB Sinner Don Quixote,Don Quixote,1,bleed,incomplete,needs_verification,review_before_merge
+lcb_sinner_ryoshu,LCB Sinner Ryōshū,Ryoshu,1,poise,incomplete,needs_verification,review_before_merge
+lcb_sinner_meursault,LCB Sinner Meursault,Meursault,1,tremor,incomplete,needs_verification,review_before_merge
+lcb_sinner_hong_lu,LCB Sinner Hong Lu,Hong Lu,1,rupture,incomplete,needs_verification,review_before_merge
+lcb_sinner_heathcliff,LCB Sinner Heathcliff,Heathcliff,1,tremor,incomplete,needs_verification,review_before_merge
+lcb_sinner_ishmael,LCB Sinner Ishmael,Ishmael,1,tremor,incomplete,needs_verification,review_before_merge
+lcb_sinner_rodion,LCB Sinner Rodion,Rodion,1,bleed,incomplete,needs_verification,review_before_merge
+lcb_sinner_sinclair,LCB Sinner Sinclair,Sinclair,1,rupture,incomplete,needs_verification,review_before_merge
+lcb_sinner_outis,LCB Sinner Outis,Outis,1,rupture,incomplete,needs_verification,review_before_merge
+lcb_sinner_gregor,LCB Sinner Gregor,Gregor,1,rupture,incomplete,needs_verification,review_before_merge

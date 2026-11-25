@@ -1,0 +1,115 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/dawn-office-fixer-faust",
+  "identity_name": "Dawn Office Fixer Faust",
+  "meta_description": "Dawn Office Fixer Faust is a ★★★ Faust identity in Limbus Company (Burn, Tremor). See skills, passives, resistances, HP 253 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Flash of Sunup",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 3) [On Use] Gain 4 Fire Butterfly Coffin [On Use] Clash Power +1 for every 10 Fire Butterfly Coffin (max 3) [On Use] At 20+ Fire Butterfly Coffin , Reuse the final Coin once 1 . [On Hit] Inflict 2 Burn and +1 Burn Count 2 . [On Hit] Inflict 1 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=dawn-office-fixer-faust~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Butterfly Slash",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 3) [On Use] Gain 6 Fire Butterfly Coffin [On Use] For every 10 Fire Butterfly Coffin , gain the following effects: - Clash Power +1 (max 3) - Reuse the final Coin once (2 times per Skill) 1 . [On Hit] For every 10 Fire Butterfly Coffin , gain the following effects: - Inflict +1 Burn Count (max 2) - Inflict +1 Tremor Count (max 2) 2 . [On Hit] Inflict 1 Tremor [Reuse - On Hit] Inflict 1 Burn [Reuse - On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 (once per Skill)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=dawn-office-fixer-faust~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Eject",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Before Use] At 30 Fire Butterfly Coffin , activate as \"Eject - High Noon \" instead (once per turn) [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [On Use] Gain 8 Fire Butterfly Coffin [On Use] For every 10 Fire Butterfly Coffin , gain the following effects: - Clash Power +1 (max 3) - Inflict +1 Burn Count (max 3) - Inflict +1 Tremor Count (max 3) - Reuse the final Coin once (2 times per Skill) 1 . [On Hit] Inflict 3 Tremor 2 . [On Hit] Trigger Amplitude Conversion into Tremor - Scorch 3 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 (3 times per Skill) [Reuse - On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=dawn-office-fixer-faust~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Stigmatize",
+      "text": "Wrath Stigmatize Counter Base Power 5 Coin × 2 + 4 Max 13 Burn (Inflict) Tremor (Inflict) [Clashable Counter] [Combat Start] Gain 6 Fire Butterfly Coffin (once per Encounter) [Before Use] At 30 Fire Butterfly Coffin , activate as \"Dismemberment at High Noon \" instead (once per turn) - If this unit has Overheated Coffin , the effect above does not activate [On Use] Coin Power +1 for every 5 Burn on self (max 2) [On Use] Lose 5 Burn (once per turn) [Clash Win] Lose 3 Burn (once per turn) 1 . [On Hit] Inflict 1 Burn (2 times per turn) 2 . [On Hit] Inflict 1 Tremor (2 times per turn)"
+    },
+    {
+      "name": "Dismemberment at High Noon",
+      "text": "Wrath Dismemberment at High Noon Counter Base Power 5 Coin × 3 + 4 Max 17 Burn (Inflict) Tremor (Inflict) Tremor (Consume) Unfocused Volley Deal +(missing HP percentage on self)% damage (max 50%) Deal +( Burn Potency on target)% damage (max 20%, counted per target) Activate the following effects on target with every hit of this Skill: - Inflict 1 Burn or 1 Tremor - If target has no Tremor - Scorch , trigger Amplitude Conversion into Tremor - Scorch (once per target) [On Use] - Clash Power +3 - Coin Power +1 and Clash Power +2 for every 6 ( Burn + Tremor ) on the main target (max 2 and 4 respectively) - Inflict +3 Burn Count on all targets - Inflict +3 Tremor Count on all targets [Attack End] - Consume up to 30 Burn on self and heal (20 + Burn consumed)% HP (max 50%) - Consume all Fire Butterfly Coffin on self - Gain 3 Battle Instinct 1 . Unbreakable Coin 2 . Unbreakable Coin 3 . Unbreakable Coin Reuse this Coin (max 2 times) If this unit has Battle Instinct , deal +( Burn Potency on target)% damage (max 20%) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 (3 times per Skill)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Heatproof Coat",
+      "text": "Combat Heatproof Coat [ Self ] Defense +50 [ Self ] Defense +75 Upon entering the Encounter for the first time, gain 0 Fire Butterfly Coffin Cannot be Staggered or fall below 1 HP due to Burn damage Take -50% damage from Burn effects (rounded down) - At less than 50% HP, take -75% damage from Burn effects instead (rounded down)"
+    },
+    {
+      "type": "combat",
+      "name": "Seonbae",
+      "text": "Combat Seonbae If Dawn Office Fixer Sinclair is on the field, activate the following effects: - Dawn Office Fixer Sinclair gains High Noon - Turn Start: If Dawn Office Fixer Faust is defeated, convert High Noon on Dawn Office Fixer Sinclair into Loneliness at High Noon"
+    },
+    {
+      "type": "combat",
+      "name": "Feuerfalter [Stigma Workshop]",
+      "text": "Combat Feuerfalter [Stigma Workshop] Wrath x 3 Owned , Own 3+ Wrath sin resources Combat Start: When this unit has Battle Instinct , gain (Stack x 3) Fire Butterfly Coffin When other Dawn Office Identities meet the following conditions, Dawn Office Fixer Faust uses the \"Seconded Offensive\" Skill against the targeted enemy (once per turn per Identity) - At Base Skill Attack End: If the enemy that was hit is Staggered, use \"Seconded Offensive\" against said enemy (does not activate if the said enemy was already Staggered Before Attack of the said Skill) - At Attack End of the following Skills, use \"Seconded Offensive\" on the enemy they hit (prioritizes Staggered targets): &nbsp;· Dawn Office Rep Gregor's \"Dawnsplitter\" and \"Crack of Dawn\" &nbsp;· Dawn Office Fixer Sinclair's \"Stigmatize\" and \"Blazing Strike\" If Dawn Office Fixer Sinclair is on the field: On Hit using Reused Coins of Dawn Office Fixer Faust's Base Skills, deal additional Wrath damage equal to Burn on the targeted enemy (max 10; max 20 per turn) - Counts as activating Burn"
+    },
+    {
+      "type": "support",
+      "name": "The Lone Fixer",
+      "text": "Support The Lone Fixer Wrath x 3 Owned , Own 3+ Wrath sin resources Lust x 3 Owned , Own 3+ Lust sin resources [ Self ] Defense +3 Combat Start: If there is only 1 surviving Identity, including Backup units, the said Identity gains 3 Offense Level Up and 3 Defense Level Up"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/dawn-office-fixer-faust",
+    "retrieved_at_utc": "2026-11-17T19:29:58.076908+00:00",
+    "sha256": "0be3d85a25b715606cac5fe8e04b696e8403e762588d2300c00ae5e66797f92f",
+    "html_file": "data/external/limbusdeck/html/dawn-office-fixer-faust.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,93 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-don-quixote",
+  "identity_name": "LCB Sinner Don Quixote",
+  "meta_description": "LCB Sinner Don Quixote is a ★ Don Quixote identity in Limbus Company (Bleed). See skills, passives, resistances, HP 214 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Joust",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=67&aid=lcb-sinner-don-quixote~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Galloping Tilt",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Clash Win] Gain 2 Attack Power Up next turn 1 . [Heads Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,12,1&alv=67&aid=lcb-sinner-don-quixote~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "For Justice!",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "At 10+ Speed, Coin Power +2 1 . [Heads Hit] Inflict 1 Bleed 2 . [Heads Hit] Inflict 1 Bleed 3 . [On Hit] Inflict +2 Bleed count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,3&alv=67&aid=lcb-sinner-don-quixote~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Lust Evade Evade Base Power 2 Coin × 1 + 10 Max 12"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Righteous Retribution",
+      "text": "Combat Righteous Retribution Lust x 3 Res , 3-skill Lust Resonance [ Self ] DMG +10% Skills deal +10% damage in a won clash."
+    },
+    {
+      "type": "support",
+      "name": "Support",
+      "text": "Support Support Lust x 5 Owned , Own 5+ Lust sin resources [ Ally ] DMG +10% 1 ally with the most SP deals +10% Pierce damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-don-quixote",
+    "retrieved_at_utc": "2026-11-17T19:13:41.388027+00:00",
+    "sha256": "4cb311ffbbeb60863f7165a85e26dc048a4b5f112d2279469b6a8ce8c199d46b",
+    "html_file": "data/external/limbusdeck/html/lcb_don.html"
+  }
+}

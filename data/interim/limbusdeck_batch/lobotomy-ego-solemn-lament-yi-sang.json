@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-solemn-lament-yi-sang",
+  "identity_name": "Lobotomy E.G.O::Solemn Lament Yi Sang",
+  "meta_description": "Lobotomy E.G.O::Solemn Lament Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Sinking). See skills, passives, resistances, HP 214 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Celebration for the Departed",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "At 10+ The Living & The Departed , Clash Power +1 If the sum of the target's Sinking and both Butterfly is 6 or higher, Coin Power +1 [Clash Win] Inflict +2 Sinking Count 1 . Spend 1 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent 2 . Spend 1 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=67&aid=lobotomy-ego-solemn-lament-yi-sang~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Solemn Lament for the Living",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "At 10+ The Living & The Departed , Clash Power +1 Coin Power +1 for every 6 value of the sum of the target's Sinking and both Butterfly (max 2) [Clash Win] Inflict +1 Sinking Count [Attack End] Gain (highest Reson.) of The Living & The Departed (max 6) - If the said Reson. was an A-Reson., gain (highest Reson. x 2) of The Living & The Departed (max 12) - If the said Reson. was at 4+ A-Reson., Reload (Solemn Lament) instead 1 . Spend 5 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent 2 . Spend 1 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=67&aid=lobotomy-ego-solemn-lament-yi-sang~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Goodbye Now, a Sorrow in You",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Base Power +1 for every 5 value of The Living & The Departed (max 4) Coin Power +1 for every 6 value of the sum of the target's Sinking and both Butterfly (max 2) [Clash Win] Inflict +3 Sinking Count [Attack End] Reload (Solemn Lament) 1 . Spend 1 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent 2 . Spend 6 The Living & The Departed [On Hit] Inflict Butterfly equal to The Living & The Departed spent 3 . Spend all of The Living & The Departed on self [On Hit] Inflict Butterfly equal to The Living & The Departed spent [On Hit] Deal +4% damage for every value of The Living & The Departed spent by this Skill 4 . [On Hit] Inflict Gloom Damage equal to \"All\" Butterfly on target - \"All\" = the sum of both The Living and The Departed on target",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=70&aid=lobotomy-ego-solemn-lament-yi-sang~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "FromTheCoffinAButterflyTakesFlight",
+      "text": "Gloom FromTheCoffinAButterflyTakesFlight Guard Base Power 10 Coin × 1 + 4 Max 14 [Combat Start] Reload (Solemn Lament) (once per turn) [Combat Start] Gain Shield equal to (the sum of both Butterfly on the selected target)% HP (max 20% per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "ISeeTheDyingButterfly.",
+      "text": "Combat ISeeTheDyingButterfly. Begin encounters with 10 of each of The Living & The Departed When spending The Living & The Departed , select randomly between The Living(Potency) and The Departed(Count) for each The Living & The Departed value When inflicting Butterfly , inflict the same amount of The Living and The Departed as they were consumed. Example below: - If this unit spent X Living, inflict X Living - If this unit spent Y Departed, inflict Y Departed If this unit runs out of The Living & The Departed midway through Skill use, cancel all subsequent Coins and Reload (Solemn Lament) When Reload (Solemn Lament)ing, or when gaining The Living & The Departed , gain either The Living or The Departed based on this unit's current SP - At 0 or higher SP: 30% chance to gain The Living; 70% chance to gain The Departed. - At less than 0 SP: 70% chance to gain The Living; 30% chance to gain The Departed. - The probabilities are calculated separately for each ammo spent"
+    },
+    {
+      "type": "combat",
+      "name": "Fire.IShallFire.",
+      "text": "Combat Fire.IShallFire. Gloom x 3 Res , 3-skill Gloom Resonance [ Self ] Haste Attack End: If this unit killed the target with its Skill, Reload (Solemn Lament) When this unit gains The Living & The Departed , gain 2 Haste next turn (once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Hand of Salvation",
+      "text": "Support Hand of Salvation Gloom x 6 Owned , Own 6+ Gloom sin resources When an ally hits with a Skill, consume 2 Sinking on the target to inflict them with 1 Butterfly (3 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-solemn-lament-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:30:13.184867+00:00",
+    "sha256": "9e9266a25d78f6f7899b84a6ece140f398849fa1c4cd323bf38b9baeaa4781c4",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-solemn-lament-yi-sang.html"
+  },
+  "collection_issues": []
+}

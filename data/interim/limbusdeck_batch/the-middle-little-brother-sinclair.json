@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-middle-little-brother-sinclair",
+  "identity_name": "The Middle Little Brother Sinclair",
+  "meta_description": "The Middle Little Brother Sinclair is a ★★★ Sinclair identity in Limbus Company (Bleed). See skills, passives, resistances, HP 290 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Is it You?!",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Bleed , Coin Power +1 [On Use] Gain +5 Aggro to this Skill Slot next turn [On Use] Heal 5 SP on self - At max SP, gain Clash Power +1 instead 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-middle-little-brother-sinclair~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Payback with Interest",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Bleed , Coin Power +1 [On Use] Gain +5 Aggro to this Skill Slot next turn [Combat Start] This Skill gains (highest Reson. / 2) Offense Level (max 3, rounded down) - If the said Reson. includes an A-Reson., double the Offense Level gained from the above effect 2 . [On Hit] Inflict 2 Bleed 3 . At 3+ Reson. that includes this Skill, deal +20% damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-middle-little-brother-sinclair~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Write 'em all down",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal +1% damage for every 1 Book of Vengeance -Sinclair- (max 30%) Coin Power +1 for every 6 Bleed on target (max 2) [Combat Start] This Skill gains (highest Reson. / 2) Offense Level (max 3, rounded down) - If the said Reson. includes an A-Reson., double the Offense Level gained from the above effect 2 . [On Hit] Inflict 4 Bleed 3 . Deal +5% damage for every Reson. that includes this Skill (max 30%) Deal +15% damage for every 10 Book of Vengeance -Sinclair- (max 45%)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=the-middle-little-brother-sinclair~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Warmup in the East",
+      "text": "Envy Warmup in the East Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) [Combat Start] Skill behavior changes based on the sum of Envy A-Reson.: - At 4+ sum of A-Reson., use 'Payback with Interest' as Counter - At 6+ sum of A-Reson., use 'Write 'em all down' as Counter (Activates from the leftmost Skill Slot. Activates 2 times per turn) [Combat Start] Gain 30% of missing HP as Shield (once per turn) 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Middle Never Forgets",
+      "text": "Combat The Middle Never Forgets Envy x 3 Owned , Own 3+ Envy sin resources When hit by an enemy, inflict 5 Vendetta Mark against the attacker(or Part) (once per turn) When another ally is hit by an enemy, inflict 2 Vendetta Mark against the attacker(or Part) (once per turn per Identity) - If the said ally is from the Middle, inflict 3 additional Vendetta Mark Attack End with Base Attack Skills or Counter Skills, consume all Vendetta Mark on the target - Every time the target consumes Vendetta Mark , gain Book of Vengeance -Sinclair- equal to the amount consumed"
+    },
+    {
+      "type": "support",
+      "name": "We've Got Your Back",
+      "text": "Support We've Got Your Back Envy x 5 Owned , Own 5+ Envy sin resources [ Ally ] Defense +2 Combat Start: 1 ally with the least current HP percentage gains 2 Defense Level Up - If the said ally is from the Middle, also gain 2 Offense Level Up"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-middle-little-brother-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:36:03.597827+00:00",
+    "sha256": "5e6cba1fd50ef412ab52817220c8096c78faa33457b385c9247e382a152e5bff",
+    "html_file": "data/external/limbusdeck/html/the-middle-little-brother-sinclair.html"
+  },
+  "collection_issues": []
+}

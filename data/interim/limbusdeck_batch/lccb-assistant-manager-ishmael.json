@@ -1,0 +1,95 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lccb-assistant-manager-ishmael",
+  "identity_name": "LCCB Assistant Manager Ishmael",
+  "meta_description": "LCCB Assistant Manager Ishmael is a ★★ Ishmael identity in Limbus Company (Rupture, Tremor). See skills, passives, resistances, HP 265 and speed 2–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Shove",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,1&alv=64&aid=lccb-assistant-manager-ishmael~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Quake Rounds",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 1 Attack Power Down 2 . Spend 1 Ammo [On Hit] Inflict 8 Tremor ; Inflict +2 Tremor Count 3 . Spend 1 Ammo [On Hit] Inflict 8 Tremor ; Inflict +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=64&aid=lccb-assistant-manager-ishmael~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Suppress",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "If target has 5+ Tremor Count, Coin Power +1 1 . [On Hit] Trigger Tremor Burst 2 . Spend 1 Ammo [On Hit] Inflict 4 Rupture ; Inflict +2 Rupture Count 3 . Spend 1 Ammo [On Hit] Inflict 4 Rupture ; Inflict +2 Rupture Count 4 . Spend 1 Ammo [On Hit] Inflict 5 Fragile",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=64&aid=lccb-assistant-manager-ishmael~s3",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gluttony Guard Guard Base Power 10 Coin × 1 + 8 Max 18 [On Use] Gain +4 Aggro to this Skill Slot next turn At 0 Ammo , gain 2 more Aggro"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Eye for Weakness",
+      "text": "Combat Eye for Weakness Gluttony x 3 Res , 3-skill Gluttony Resonance [ Enemy ] Tremor Potency +1 Attacks inflict 1 Tremor in a won clash."
+    },
+    {
+      "type": "support",
+      "name": "By the Manual",
+      "text": "Support By the Manual Gluttony x 2 Res , 2-skill Gluttony Resonance 1 ally with the slowest Speed gains +2 guard skill final Power."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lccb-assistant-manager-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:54:38.817677+00:00",
+    "sha256": "dda357ba690e037f6c92073b2b019e97d50782afe54e3a13dc49e9f2fca3ddf0",
+    "html_file": "data/external/limbusdeck/html/lccb-assistant-manager-ishmael.html"
+  },
+  "collection_issues": []
+}

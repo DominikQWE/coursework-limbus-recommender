@@ -1,0 +1,79 @@
+{
+  "source_slug": "ill-go-fer-scissors-how-bout-you-outis",
+  "index_metadata": {
+    "display_name": "I'll Go fer Scissors. How 'Bout You? Outis",
+    "sinner": "Outis",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:50.428106+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "I'll Go fer Scissors. How 'Bout You? Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/ill-go-fer-scissors-how-bout-you-outis",
+    "source_html_sha256": "d7800bc07d94ffda61ee1d2d30d37f9569aecaf05a43d8244ee091e533603794",
+    "awakening": {
+      "name": "I'll Go fer Scissors. How 'Bout You?",
+      "description_raw": "Skills I'll Go fer Scissors. How 'Bout You? Envy Slash Base Power 12 + Coin x + 12 = Max 24 On Unopposed Attack: Does not activate this skill's [On Hit without Cracking] effects [Clash Win] Consume Envy E.G.O resource by Envy Reson., and for every Envy E.G.O resource consumed, gain 1 E.G.O resource each for the least-owned Affinities (max consumable Envy resource: 6) [Clash Lose] Final Power -4 and gain Shield equal to (Envy Reson. x 5) (max 30) 1 . Unbreakable Coin [On Hit without Cracking] Heal 2 allies with the lowest HP percentage by 10% of their max HP (once per Skill) - Ignores allies without Envy Affinity Base Attack Skills when choosing targets for healing (excluding this unit) [On Hit] Inflict 2 Needle [On Hit] Inflict 1 Curse [On Hit] Inflict 1 Nails",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 12,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "I'll Go fer Scissors. How 'Bout You?",
+      "description_raw": "Corrosion Skill Corrosion I'll Go fer Scissors. How 'Bout You? Envy Slash Base Power 4 + Coin x + 4 = Max 16 [Indiscriminate] Targets randomly Final Power +1 for every 2 Envy Reson. (max 3) [Clash Win] Atk Weight +1 for every 2 Envy Reson. (max 2) [Clash Lose] Gain Shield equal to (Envy Reson. x 5) (max 30) [Clash Lose] This Skill inflicts +1 more Needle , Curse , and Nails 1 . Unbreakable Coin [On Hit] Inflict 3 Needle 2 . Unbreakable Coin [On Hit] Inflict 2 Curse 3 . Unbreakable Coin [On Hit] Inflict 1 Nails",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 4,
+        "coin_count": 3,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Loser's Penalty: Voodoo",
+      "description_raw": "On Clash Win, deal 4 Envy damage to target - At less than 33% HP, or if target has less than 33% HP, inflict 1 Power Down next turn (once per turn) - This Passive's effect does not inflict Power Down in the same turn the E.G.O Gift Voodoo Doll activated",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

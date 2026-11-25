@@ -1,0 +1,72 @@
+{
+  "source_slug": "forest-for-the-flames-ryoshu",
+  "index_metadata": {
+    "display_name": "Forest for the Flames Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:43.888876+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Forest for the Flames Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/forest-for-the-flames-ryoshu",
+    "source_html_sha256": "67b4532a387ee12de3ba1309e03d8a6e3661d241104943afc4aae4cd1984b850",
+    "awakening": {
+      "name": "Forest for the Flames",
+      "description_raw": "Skills Forest for the Flames Lust Slash Base Power 18 + Coin x + 10 = Max 28 1 . [On Hit] Inflict 6 Burn [On Hit] Inflict 1 Fragile next turn [Heads Hit] Inflict 1 Fragile next turn Burn (Inflict)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Art",
+      "description_raw": "Deal and take +5% damage for each enemy this unit defeated last turn.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

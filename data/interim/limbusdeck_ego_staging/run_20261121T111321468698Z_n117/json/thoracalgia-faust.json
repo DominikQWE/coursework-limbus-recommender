@@ -1,0 +1,80 @@
+{
+  "source_slug": "thoracalgia-faust",
+  "index_metadata": {
+    "display_name": "Thoracalgia Faust",
+    "sinner": "Faust",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:11.954205+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Thoracalgia Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/thoracalgia-faust",
+    "source_html_sha256": "e69f03ad8aa4061d858f8fd60a47d710406f86619a2cc3a43f6d470817b7e2c4",
+    "awakening": {
+      "name": "Thoracalgia",
+      "description_raw": "Skills Thoracalgia Pride Pierce Base Power 8 + Coin x + 5 = Max 18 [Before Attack] Apply (highest Reson.) Poise Potency to all allies (max 6) - At 3+ Pride Reson., apply +1 Poise Count to the affected units, and apply 1 Shallow Exhale as well next turn 1 . [On Hit] Gain +1 Poise Count 2 . Deal +( Poise Potency + Count)% damage on Critical Hit (max 40%) Poise (Boost)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Thoracalgia",
+      "description_raw": "Corrosion Skill Corrosion Thoracalgia Pride Pierce Base Power 24 + Coin x -8 = Max 8 [Indiscriminate] Targets randomly [Before Attack] At less than 20 Poise Potency, gain up to 20 Poise Potency and consume ( Poise Potency gained x 2)% HP on self - Cannot be Staggered or defeated due to this effect [Before Attack] Apply (highest Reson.) Poise Potency to all allies (max 6) - At 3+ Pride Reson., apply +1 Poise Count to the affected units, and apply 1 Shallow Exhale and 1 Pride DMG Up as well next turn 1 . [On Hit] Gain +1 Poise Count 2 . Deal +( Poise Potency + Count)% damage on Critical Hit (max 40%) Poise (Boost)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -8,
+        "coin_count": 2,
+        "max_power_displayed": 8,
+        "max_power_calculated": 8,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Breath",
+      "description_raw": "Turn Start after using this E.G.O Skill: gain 1 Nebulizer α (once per turn) - The value Stacks throughout the Encounter Combat Start: gain 1 Nebulizer α every time this unit applies 10 Poise Count to allies with Nebulizer α effects Turn End: starting from allies with the lowest HP percentages, heal ( Nebulizer α Stack)% HP for (highest Reson.) allies (max 6) - If the unit receiving healing has 20+ Poise Potency, activate healing 1 more time",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 5
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

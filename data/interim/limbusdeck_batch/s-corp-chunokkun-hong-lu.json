@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/s-corp-chunokkun-hong-lu",
+  "identity_name": "S Corp. Ch'unokkun Hong Lu",
+  "meta_description": "S Corp. Ch'unokkun Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 273 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Constricting Ohra Bonds",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Poise on self + Bleed on target) (max 2) [On Use] If target has Trussed -Hong Lu-, Final Power +1 [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 4 Poise [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Inflict 2 Bleed 3 . [On Hit] Inflict 1 Bind next turn [On Hit] If target has Trussed -Hong Lu-, inflict 1 Trussed -Hong Lu-",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=67&aid=s-corp-chunokkun-hong-lu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Avulsion Slash",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Poise on self + Bleed on target) (max 2) [On Use] If target has Trussed -Hong Lu-, Final Power +1 [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 3 Poise [On Hit] Inflict 2 Bleed 2 . [On Hit] If target has 2+ Trussed -Hong Lu-, consume 1 Trussed -Hong Lu- on target to Reuse this Coin (once per Skill) [On Crit] Inflict 1 Avulsion Wound [Reuse - On Hit] Gain 2 Haste next turn [Reuse - On Hit] Activate Bleed on target. Target loses 1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=s-corp-chunokkun-hong-lu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Hunter's Scouring",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Poise on self + Bleed on target) (max 2) [On Use] If target has Avulsion Wound , deal +20% damage [On Use] If target has Trussed -Hong Lu-, convert all Coins in this Skill to Unbreakable Coins, gain Final Power +1, and the final Coin applies the following On Hit: - Inflict +2 Bleed Count - Inflict 1 Attack Power Down next turn [On Use] Gain 5 Poise [On Use] Gain +3 Poise Count 1 . [On Hit] Inflict 1 Bind next turn [On Hit] If target does not have Trussed -Hong Lu-, inflict Trussed -Hong Lu- 2 . [On Hit] Inflict +2 Bleed Count 3 . [On Hit] Inflict 2 Bleed 4 . Deal +50% damage on Critical Hit [On Hit] Inflict 3 Bleed [On Hit] Inflict 1 Avulsion Wound [On Crit] Inflict 1 Avulsion Wound [On Crit] Inflict 1 Pride Fragility next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=s-corp-chunokkun-hong-lu~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Throwing the Ohra Bond",
+      "text": "Pride Throwing the Ohra Bond Counter Base Power 5 Coin × 1 + 8 Max 13 Bleed (Inflict) Poise (Boost) [Clashable Counter] [On Use] At 6+ ( Poise on self + Bleed on target), Clash Power +2 [On Use] Gain 5 Poise [Clash Win] Gain +3 Poise Count 1 . Unbreakable Coin [On Hit] Inflict Trussed -Hong Lu- [On Hit without Cracking] Inflict 1 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Ch'unokkun",
+      "text": "Combat Ch'unokkun If a target has Trussed -Hong Lu-, gain Prisoner Transport Arrangements (Hong Lu) When chaining Skills, if there is an enemy this unit has inflicted Trussed -Hong Lu- on, then this unit can redirect that enemy's Attack Skill's targeting to itself regardless of Speed (Focused Encounters only)"
+    },
+    {
+      "type": "combat",
+      "name": "Scouring Hunterband [推刷巾]",
+      "text": "Combat Scouring Hunterband [推刷巾] Pride x 3 Res , 3-skill Pride Resonance [ Self ] DMG +5% If this unit's Speed is faster than the target's, deal +(Speed difference x 2)% damage (max 10%) - If target is Trussed -Hong Lu-, double the above damage increase effect (max 20%) Combat Start: Deal +5% damage for every ally that has a Slash Pride Skill equipped this turn (max 30%)"
+    },
+    {
+      "type": "support",
+      "name": "Spiteful Pursuit",
+      "text": "Support Spiteful Pursuit Pride x 5 Owned , Own 5+ Pride sin resources [ Ally ] DMG +10% When 1 ally with the earliest Deployment order attacks an enemy that has Bind , deal +10% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/s-corp-chunokkun-hong-lu",
+    "retrieved_at_utc": "2026-11-17T20:31:48.602271+00:00",
+    "sha256": "1e335f426ab13d4b2389a9f3efe0fa078fb96de7668e1258702f50a1f9a81096",
+    "html_file": "data/external/limbusdeck/html/s-corp-chunokkun-hong-lu.html"
+  },
+  "collection_issues": []
+}

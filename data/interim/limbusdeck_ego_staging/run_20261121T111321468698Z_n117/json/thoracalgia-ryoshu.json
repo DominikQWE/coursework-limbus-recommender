@@ -1,0 +1,80 @@
+{
+  "source_slug": "thoracalgia-ryoshu",
+  "index_metadata": {
+    "display_name": "Thoracalgia Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:12.447670+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Thoracalgia Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/thoracalgia-ryoshu",
+    "source_html_sha256": "c99ff628e416f7dac2e5d4c5b3e567b4fe99b9abcf79963d3d1eebab2209a3bb",
+    "awakening": {
+      "name": "Thoracalgia",
+      "description_raw": "Skills Thoracalgia Pride Slash Base Power 8 + Coin x + 5 = Max 18 [Before Attack] Gain (highest Reson.) Poise (max 6) - At 15+ Poise , gain Final Power +(highest Reson.) instead (max 6) [Before Attack] Gain (highest Reson. / 2) Poise Count (max 3) - At 5+ Poise Count, gain Coin Power +(highest Reson. / 2) instead (max 3) [On Target Kill] Gain 2 Deep Inhale next turn (6 times per turn) 2 . Deal +( Poise Potency + Count)% damage on Critical Hit (max 40%) [On Hit] Gain 4 Deep Inhale (once per turn)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Thoracalgia",
+      "description_raw": "Corrosion Skill Corrosion Thoracalgia Pride Slash Base Power 24 + Coin x -8 = Max 8 [Indiscriminate] Prioritizes targets with the least HP (prioritizes allies) If an ally is one of this Skill's targets, deal +30% damage [Before Attack] At less than 15 Poise , consume 10% HP to gain 5 Poise and +5 Poise Count - Cannot be Staggered or defeated due to this effect - Gain 2 Poise for every ally targeted by this Skill (max 4) [Attack End] If target is defeated, gain 3 Deep Inhale next turn. (once per turn) If the said target was an ally, activate the following as well: - Allies that are made to participate or are Substituted into this Encounter due to the defeated allies gain 4 Poise and +4 Poise Count - Recover SP used by this Skill, and regain 1 of each E.G.O resources consumed 2 . Deal +( Poise Potency + Count)% damage on Critical Hit (max 40%) [On Hit] Gain 7 Deep Inhale (once per turn) Poise (Boost)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -8,
+        "coin_count": 2,
+        "max_power_displayed": 8,
+        "max_power_calculated": 8,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Breath",
+      "description_raw": "Next Turn Start after using this E.G.O Skill: gain 1 Nebulizer β (once per turn) - If this Skill defeated enemies, gain additional Nebulizer β equal to the number of targets defeated - If this Skill defeated allies, gain (targets defeated x 2) additional Nebulizer β - This value Stacks over this Encounter's duration",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 5
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

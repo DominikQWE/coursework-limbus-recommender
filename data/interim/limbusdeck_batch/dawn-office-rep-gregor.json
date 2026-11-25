@@ -1,0 +1,115 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/dawn-office-rep-gregor",
+  "identity_name": "Dawn Office Rep Gregor",
+  "meta_description": "Dawn Office Rep Gregor is a ★★★ Gregor identity in Limbus Company (Tremor, Burn). See skills, passives, resistances, HP 287 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Flash of Sunup",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 3) [On Use] At 20+ Light of Daybreak , this Skill gains an extra Coin 2 as an Unbreakable Coin 1 . [On Hit] Inflict 1 Burn [On Hit] Inflict +2 Tremor Count 2 . [On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=dawn-office-rep-gregor~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Sunset Blade",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 4) [On Use] At 20+ Light of Daybreak , gain the following effects: - This Skill gains an extra Coin 3 as an Unbreakable Coin - On Hit using the extra Coin, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 1 . [On Hit] Inflict 2 Burn 2 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Tremor 3 . [On Hit] Inflict +1 Burn Count [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=dawn-office-rep-gregor~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Dawnsplitter",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "Deal +( Burn on self + Burn on target)% damage (max 30%) [Combat Start] Apply 2 Protection on 2 other random allies (prioritize allies that do not have Protection ; among them, prioritize Dawn Office allies) [Before Use] At 30 Light of Daybreak , activate \"Crack of Dawn\" instead (once per turn) [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [On Use] At 20+ Light of Daybreak , activate the following effects: - Final Power +1 - Convert all Coins in this Skill into Unbreakable Coins - On final Coin Hit, activate Burn on target; then, reduce target's Burn Count by 1 [Attack End] Apply 1 Dawnherald next turn on all allies - At 20+ Light of Daybreak , apply 1 additional Dawnherald 1 . [On Hit] Inflict 3 Burn 2 . [On Hit] Inflict 3 Tremor 3 . [On Hit] Inflict +2 Burn Count [On Hit] Inflict +2 Tremor Count 4 . [On Hit] Trigger Amplitude Conversion into Tremor - Scorch [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=dawn-office-rep-gregor~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guardian",
+      "text": "Wrath Guardian Counter Base Power 3 Coin × 2 + 4 Max 11 Burn (Inflict) Tremor (Inflict) [Clashable Counter] [Combat Start] Gain 1 Assist Defense (once per turn) [Before Use] At 30 Light of Daybreak , activate \"Crack of Dawn\" instead (once per turn) [On Use] Gain 5 Light of Daybreak (once per turn) [On Use] Final Power +1 for every 4 ( Burn + Tremor ) on target (max 2) [Clash Win] Lose 2 Burn Count (once per turn) [Skill End] Lose 5 Burn Potency (once per turn) 1 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict +1 Burn Count"
+    },
+    {
+      "name": "Heat Haze",
+      "text": "Wrath Heat Haze Counter Base Power 4 Coin × 2 + 4 Max 12 Burn (Inflict) Tremor (Inflict) [Clashable Counter] Assist Defense exclusive Skill [On Use] Gain 5 Light of Daybreak (once per turn) [On Use] Gain 2 Protection (once per turn) [On Use] Coin Power +1 for every 6 ( Burn + Tremor ) on target (max 2) [On Use] At 20+ Light of Daybreak , or if this unit used \"Crack of Dawn\" Skill this turn, convert all Coins in this Skill into Unbreakable Coins 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Tremor"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Fixer at the Crack of Dawn",
+      "text": "Combat The Fixer at the Crack of Dawn [ Self ] Defense +50 [ Self ] Defense +75 Upon entering the Encounter for the first time, gain 0 Light of Daybreak Cannot be Staggered or fall below 1 HP due to Burn damage Take -50% damage from Burn effects (rounded down) - At less than 50% HP, take -75% damage from Burn effects instead (rounded down)"
+    },
+    {
+      "type": "combat",
+      "name": "Dawn Office",
+      "text": "Combat Dawn Office Upon entering the Encounter for the first time, if there are 2+ allied Dawn Office Identities (including this unit) on the field, apply Dawn Office Stack on all Dawn Office Identities equal to the number of Dawn Office Identities on the field If Dawn Office Fixer Sinclair is on the field, activate the following effects: - Dawn Office Fixer Sinclair gains From Dawnbreak to Sunset - Turn Start: If Dawn Office Rep Gregor is defeated, convert From Dawnbreak to Sunset on Dawn Office Fixer Sinclair into Blazing Sunset - Turn Start: If Dawn Office Fixer Sinclair has less than 50% HP, apply Escape Apparatus on that unit (once per Encounter)"
+    },
+    {
+      "type": "combat",
+      "name": "Morgenfeuer [Stigma Workshop]",
+      "text": "Combat Morgenfeuer [Stigma Workshop] Wrath x 2 Owned , Own 2+ Wrath sin resources Sloth x 2 Owned , Own 2+ Sloth sin resources When this unit has Dawnherald , gain 2 Light of Daybreak On Hit using Base Attack Skills When other Dawn Office Identities meet the following conditions, Dawn Office Rep Gregor uses the \"Flash of Sunup\" Skill against the targeted enemy (once per turn per Identity) - At Base Skill Attack End: If the enemy that was hit is Staggered, use \"Flash of Sunup\" against said enemy (Does not activate if the said enemy was already Staggered Before Attack of said Skill) - At Attack End of the following Skills, use \"Flash of Sunup\" on the enemy they hit (prioritize Staggered targets): &nbsp;· Dawn Office Fixer Faust's \"Eject\", \"Eject - High Noon\", and \"Dismemberment at High Noon\" &nbsp;· Dawn Office Fixer Sinclair's \"Stigmatize\" and \"Blazing Strike\" If Dawn Office Fixer Sinclair is on the field: On Hit using Coins added to Dawn Office Rep Gregor's Base Skills, deal additional Wrath damage equal to Burn on the targeted enemy (max 10; max 20 per turn) - Counts as activating Burn"
+    },
+    {
+      "type": "support",
+      "name": "Stigma Workshop Prosthesis",
+      "text": "Support Stigma Workshop Prosthesis Wrath x 3 Res , 3-skill Wrath Resonance The ally who has the highest current HP inflicts 2 Tremor On Hit against enemies that have Burn (once per turn) - If said enemy has 10+ Burn , trigger Tremor Burst On final Coin Hit; then, reduce target's Tremor Count by 1 (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/dawn-office-rep-gregor",
+    "retrieved_at_utc": "2026-11-17T19:30:05.153966+00:00",
+    "sha256": "fb45afc424cca0c9eca5afd502a7c02521beb6c7b9a78e051c52395b7f07eeb7",
+    "html_file": "data/external/limbusdeck/html/dawn-office-rep-gregor.html"
+  },
+  "collection_issues": []
+}

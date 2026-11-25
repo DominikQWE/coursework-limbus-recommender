@@ -1,0 +1,81 @@
+{
+  "source_slug": "asymmetrical-inertia-heathcliff",
+  "index_metadata": {
+    "display_name": "Asymmetrical Inertia Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:27.268094+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Asymmetrical Inertia Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/asymmetrical-inertia-heathcliff",
+    "source_html_sha256": "4fe6eb9d1f447bd05755d35f3e76a2e722a4a19888f853201707dd106bc5b93c",
+    "awakening": {
+      "name": "Asymmetrical Inertia",
+      "description_raw": "Skills Asymmetrical Inertia Sloth Blunt Base Power 8 + Coin x + 8 = Max 24 [Before Attack] Gain (4 + highest Reson.) Tremor Count (max 8, 20 per turn) - If the said Reson. was a Sloth Reson., trigger Amplitude Conversion on Tremor on self into Tremor - Clockwinding 1 . [On Hit] Inflict +1 Tremor Count [Heads Hit] Inflict 5 Tremor [Tails Hit] Inflict +3 Tremor Count 2 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 - When triggering Tremor Burst , inflict 1 Sloth Fragility this turn - If the highest Reson. was a 3+ Sloth Reson., inflict 1 Sloth Fragility next turn as well Tremor (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 8,
+        "coin_power": 8,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Asymmetrical Inertia",
+      "description_raw": "Corrosion Skill Corrosion Asymmetrical Inertia Sloth Blunt Base Power 28 + Coin x -8 = Max 12 [Indiscriminate] Targets randomly [Before Attack] Gain (4 + highest Reson.) Tremor Count (max 10, 20 per turn) - If the said Reson. was a Sloth Reson., trigger Amplitude Conversion on Tremor on self into Tremor - Clockwinding 1 . [On Hit] Inflict +2 Tremor Count [Heads Hit] Inflict 6 Tremor [Tails Hit] Inflict +4 Tremor Count 2 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 - When triggering Tremor Burst , inflict 2 Sloth Fragility this turn - If the highest Reson. was a 3+ Sloth Reson., inflict 2 Sloth Fragility next turn as well Tremor (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -8,
+        "coin_count": 2,
+        "max_power_displayed": 12,
+        "max_power_calculated": 12,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Broken Bell",
+      "description_raw": "Inflict Fragile this turn on enemies who were hit by Tremor Burst from Skill, Coin, or Passive effects. - Does not stack with E.G.O Gifts that inflict Fragile upon triggering Tremor Burst . (If the said E.G.O Gifts have been enhanced, subtract this effect's value from the final value before inflicting it.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gloom": 1,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Fatal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

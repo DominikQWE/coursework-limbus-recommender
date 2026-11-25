@@ -1,0 +1,90 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-magic-bullet-outis",
+  "identity_name": "Lobotomy E.G.O::Magic Bullet Outis",
+  "meta_description": "Lobotomy E.G.O::Magic Bullet Outis is a ★★★ Outis identity in Limbus Company (Burn). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Ignition",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=68&aid=lobotomy-ego-magic-bullet-outis~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Detonate Magic Bullet",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=lobotomy-ego-magic-bullet-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Magic Bullet Fire",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 15,
+      "coin_count": 1,
+      "coin_power": 4,
+      "shown_max": 19,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=15,4,1&alv=70&aid=lobotomy-ego-magic-bullet-outis~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "The Price of a Bullet",
+      "text": "Pride The Price of a Bullet Guard Base Power 10 Coin × 1 + 4 Max 14 [On Use] Gain 1 Magic Bullet (Once per turn) [On Use] Gain Final Power equal to ( Magic Bullet x2) [Skill End] Lose SP equal to Magic Bullet"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Marksman's Smoking Pipe",
+      "text": "Combat The Marksman's Smoking Pipe Pride x 3 Owned , Own 3+ Pride sin resources If the main target's Defense Level is currently lowered by 4 or more, gain ( Burn on main target) Poise Before Attack (Max 20 per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Request Work",
+      "text": "Support Request Work Pride x 3 Res , 3-skill Pride Resonance [ Ally ] DMG +10% 1 ally with the most SP deals +10% damage with E.G.O Skills If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-magic-bullet-outis",
+    "retrieved_at_utc": "2026-11-17T20:29:55.523634+00:00",
+    "sha256": "a24d2240ad0a405d6776a4d01ef2e6ed0c0f0e731b50d55dab3cc2f501905532",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-magic-bullet-outis.html"
+  },
+  "collection_issues": []
+}

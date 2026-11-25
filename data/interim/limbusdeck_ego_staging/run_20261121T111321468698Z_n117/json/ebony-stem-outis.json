@@ -1,0 +1,81 @@
+{
+  "source_slug": "ebony-stem-outis",
+  "index_metadata": {
+    "display_name": "Ebony Stem Outis",
+    "sinner": "Outis",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:39.075268+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Ebony Stem Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/ebony-stem-outis",
+    "source_html_sha256": "8fb76775af112f6788c6c6cb5bba7462cd1283e7ede5b22db84a0df84aed6ef3",
+    "awakening": {
+      "name": "Ebony Stem",
+      "description_raw": "Skills Ebony Stem Gluttony Pierce Base Power 22 + Coin x + 7 = Max 29 1 . [On Hit] Inflict 2 Rupture [Heads Hit] Inflict 2 Bleed [On Hit] Inflict 2 Gluttony Fragility Rupture (Inflict) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 29,
+        "max_power_calculated": 29,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Ebony Stem",
+      "description_raw": "Corrosion Skill Corrosion Ebony Stem Gluttony Pierce Base Power 29 + Coin x + 7 = Max 36 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 5 Rupture [On Hit] Inflict 5 Bleed [On Hit] Inflict 3 Gluttony Fragility Rupture (Inflict) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 29,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 36,
+        "max_power_calculated": 36,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Stem of Distrust",
+      "description_raw": "At the start of the turn, gain 1 Pierce DMG Up . On hit with a Heads coin, inflict 1 Bind and +1 Rupture Count next turn.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "gluttony": 3,
+      "gloom": 1,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Endured",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-ryoshu",
+  "identity_name": "Liu Assoc. South Section 4 Ryōshū",
+  "meta_description": "Liu Assoc. South Section 4 Ryoshu (Liu Assoc. South Section 4 Ryōshū) is a ★★ Ryoshu identity in Limbus Company (Burn). See skills, passives, resistances, HP 245 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "All-out War",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn , Clash Power +1 If target has 10+ Burn , Coin Power +1 1 . [On Hit] Inflict 1 Burn 2 . [Heads Hit] Inflict 1 Burn [On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=liu-assoc-south-section-4-ryoshu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Fiery Knifehand",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn , Clash Power +1 If the target has 6+ Burn , Coin Power +1 1 . [On Hit] Inflict 2 Burn 2 . [On Hit] If target has 6+ Burn , deal +50% damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=66&aid=liu-assoc-south-section-4-ryoshu~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Flame Cleave",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn , Clash Power +1 If target has 6+ Burn , Coin Power +1 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn 3 . [On Hit] Inflict 1 Burn 4 . [On Hit] If target has 10+ Burn , deal +40% damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=68&aid=liu-assoc-south-section-4-ryoshu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Wrath Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Flame Spread",
+      "text": "Combat Flame Spread Wrath x 4 Owned , Own 4+ Wrath sin resources [ Enemy ] Burn Potency +4 When this unit defeats an enemy that has Burn , inflict 4 Burn to 2 random enemies that either have no Burn or have the least Burn Potency (2 times per turn) - In Focused Encounters, inflict to 2 random Parts"
+    },
+    {
+      "type": "support",
+      "name": "Spread Flame",
+      "text": "Support Spread Flame Wrath x 4 Owned , Own 4+ Wrath sin resources When 1 ally with the slowest Speed defeats an enemy that has Burn , inflict 3 Burn on 2 random enemies (once per turn) - In Focused Encounters, inflict on 2 random Parts"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-ryoshu",
+    "retrieved_at_utc": "2026-11-17T20:29:20.139089+00:00",
+    "sha256": "21071357221fe04b5c9be2f7cdd2e6f0d6a0c144f0bf9bed91d07b15850fe620",
+    "html_file": "data/external/limbusdeck/html/liu-assoc-south-section-4-ryoshu.html"
+  },
+  "collection_issues": []
+}
