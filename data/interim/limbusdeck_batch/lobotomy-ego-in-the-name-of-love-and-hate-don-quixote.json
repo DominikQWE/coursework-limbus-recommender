@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-in-the-name-of-love-and-hate-don-quixote",
+  "identity_name": "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote",
+  "meta_description": "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Charge, Rupture, Sinking). See skills, passives, resistances, HP 224 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "By Manager Esquire's Orders, I Am Here!",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Consume 5 Love-Hate Count on self to gain Coin Power +1 [On Use] Coin Power +1 for every 2 Love-Hate (max 2) [On Use] Gain +3 Love-Hate Count 2 . [On Hit] Gain +3 Love-Hate Count [On Hit] Inflict 3 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=lobotomy-ego-in-the-name-of-love-and-hate-don-quixote~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "With Love! Hyah!",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Deal +12.5% damage for every Love-Hate on self (max 75%) [On Use] Consume 6 Love-Hate Count on self to gain Coin Power +1 [On Use] Gain +5 Love-Hate Count 1 . [On Hit] Gain +4 Love-Hate Count 2 . [On Hit] Inflict 2 Rupture [On Hit] Inflict Mark of Villainy against the main target next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=6,5,2&alv=67&aid=lobotomy-ego-in-the-name-of-love-and-hate-don-quixote~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Arcana Beats!! / Minor Arcana Slave!!!",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Deal +30% damage for every Magical Arcana on self (max 90%) [On Use] At 2+ Love-Hate, deal +(Love-Hate x 25)% damage (max 125%) [On Use] At 2+ Love-Hate, Base Power +2 [On Use] Consume Love-Hate Count to gain Coin Power (Coin Power +1 for every 5 Count consumed, max 4) [On Use] Gain +6 Love-Hate Count [Attack End] Gain 1 Magical Arcana 1 . Unbreakable Coin 2 . Unbreakable Coin [On Hit without Cracking] Inflict 2 Rupture 3 . Unbreakable Coin [On Hit without Cracking] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=lobotomy-ego-in-the-name-of-love-and-hate-don-quixote~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Rapid Chant",
+      "text": "Envy Rapid Chant Guard Base Power 2 Coin × 1 + 10 Max 12 Clashable Guard [On Use] Base Power +1 for every Hysteria (max 3) [On Use] Gain +4 Love-Hate Count (2 times per turn) 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "In the Name of Love and Hate - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED!",
+      "text": "Combat In the Name of Love and Hate - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED! Gain 1 Love-Hate every time this unit consumes 10 cumulative Love-Hate Count in this Encounter Encounter Start: if this unit does not have Hysteria , gain Hysteria Encounter Start: if this unit does not have Love-Hate, gain Love-Hate Turn Start: - At 0 or higher SP, gain Here Comes Magical Girl! and lose Regressive Transformation - Reversed - At less than 0 SP, gain Regressive Transformation - Reversed and lose Here Comes Magical Girl! This unit's SP cannot drop below -40 due to the SP loss effects from this unit's Base Attack Skills"
+    },
+    {
+      "type": "combat",
+      "name": "Magical Girl of Love / Queen of Hatred",
+      "text": "Combat Magical Girl of Love / Queen of Hatred Envy x 4 Res , 4-skill Envy Resonance [ Self ] DMG +2% Deal +2% damage for every Love-Hate (max 10%) Combat Start: gain 1 Magical Arcana"
+    },
+    {
+      "type": "support",
+      "name": "Magical Power Charging Support",
+      "text": "Support Magical Power Charging Support Envy x 3 Res , 3-skill Envy Resonance [ Ally ] Charge Count +2 If, among allies that gain Charge Count using their Base Attack Skills, 1 ally that has the least Charge Count uses a Base Attack Skill that gains Charge Count, the said ally gains +2 Charge Count (2 times per turn) - At 0 or higher SP: heal ( Charge on target x 2) HP (max 10; heals up to 20 per turn) - At less than 0 SP: heal ( Charge on target) SP (max 5; heals up to 10 per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-in-the-name-of-love-and-hate-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:29:44.944310+00:00",
+    "sha256": "03e9de75db53dd5a207c1bfd934e6cf663e55b323139018757f596d3b397b4ca",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-in-the-name-of-love-and-hate-don-quixote.html"
+  },
+  "collection_issues": []
+}

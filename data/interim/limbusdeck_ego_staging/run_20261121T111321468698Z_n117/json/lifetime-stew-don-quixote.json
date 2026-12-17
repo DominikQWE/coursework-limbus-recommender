@@ -1,0 +1,78 @@
+{
+  "source_slug": "lifetime-stew-don-quixote",
+  "index_metadata": {
+    "display_name": "Lifetime Stew Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:55.957767+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lifetime Stew Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/lifetime-stew-don-quixote",
+    "source_html_sha256": "eaea364f073e997eb9e332280cf7f2d71281042312f8d0a36a57b42fb08edcf3",
+    "awakening": {
+      "name": "Lifetime Stew",
+      "description_raw": "Skills Lifetime Stew Lust Blunt Base Power 21 + Coin x + 4 = Max 25 Final Power +1 for every 4 ( Burn + Bleed ) on the main target (max 3) [Before Attack] Apply 1 Lust Power Up next turn to allies according to their Deployment Order for every 6 Lust E.G.O resource owned (max 5 units) [Before Attack] Deal +6% damage for every 1 Lust E.G.O resource owned (max 120%) 1 . [On Hit] Inflict +3 Burn Count [On Hit] Inflict +3 Bleed Count Burn (Inflict)",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 25,
+        "max_power_calculated": 25,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lifetime Stew",
+      "description_raw": "Corrosion Skill Corrosion Lifetime Stew Lust Blunt Base Power 22 + Coin x + 5 = Max 27 [Indiscriminate] Targets the unit with the most HP Final Power +1 for every 4 ( Burn + Bleed ) on the main target (max 3) [Before Attack] Apply 1 Lust Power Up and 1 Lust DMG Up next turn to allies according to their Deployment Order for every 6 Lust E.G.O resource owned (max 5 units) [Before Attack] - Deal +5% damage for every 1 Lust E.G.O resource owned (max 100%) - Then, consume (Lust Reson. x 2) Lust E.G.O resource (max 8) - Deal +20% damage for every 1 Lust E.G.O resource consumed (max 160%) 1 . Unbreakable Coin [On Hit] Inflict +4 Burn Count [On Hit] Inflict +4 Bleed Count Burn (Inflict)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 5,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Cauldron of Gorging",
+      "description_raw": "Turn Start: Convert 1 random non-Lust E.G.O resource into 1 Lust E.G.O resource\n- At 20+ Lust E.G.O resource, this effect does not activate and this unit gains 1 Lust Power Up instead\n\nLust Base Skills deal +1% damage for every Lust Resource owned Before Attack (max 10%)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 5
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

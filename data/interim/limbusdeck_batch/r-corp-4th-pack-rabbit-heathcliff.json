@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-rabbit-heathcliff",
+  "identity_name": "R Corp. 4th Pack Rabbit Heathcliff",
+  "meta_description": "R Corp. 4th Pack Rabbit Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Bleed, Charge, Rupture). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Graze the Grass",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "1 . Spend 1 Ammo 2 . Spend 1 Ammo 3 . [On Hit] Gain +3 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,3&alv=70&aid=r-corp-4th-pack-rabbit-heathcliff~s1",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Concentrated Fire",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 at 6+ Speed 1 . Spend 1 Ammo [On Hit] Inflict 1 Bleed 2 . Spend 1 Ammo [On Hit] Inflict 1 Bleed 3 . Spend 1 Ammo [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=70&aid=r-corp-4th-pack-rabbit-heathcliff~s2",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Quick Suppression",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 5,
+      "coin_power": 2,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Coin Power +2 at 6+ Speed 1 . Spend 1 Ammo [On Hit] Inflict 2 Fragile 2 . Spend 1 Ammo [On Hit] Inflict 2 Fragile 3 . [On Hit] Inflict 1 Rupture 4 . [On Hit] Inflict 2 Rupture 5 . [On Hit] Inflict 3 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,5&alv=70&aid=r-corp-4th-pack-rabbit-heathcliff~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Wrath Evade Evade Base Power 4 Coin × 1 + 10 Max 14 Charge (Boost) [On Use] Gain +1 Charge Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Raring to Graze",
+      "text": "Combat Raring to Graze Wrath x 3 Res , 3-skill Wrath Resonance [ Self ] Haste Gain (Wrath Reson.) Charge Count next turn. At 5+ Charge Count, gain 1 Haste and Attack Power Up . Always Activate: At the start of the stage, gain +3 Ammo ."
+    },
+    {
+      "type": "support",
+      "name": "Doggedness",
+      "text": "Support Doggedness Wrath x 5 Owned , Own 5+ Wrath sin resources [ Ally ] DMG +10% 1 ally with the fastest Speed deals +10% Pierce damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-rabbit-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:31:14.839800+00:00",
+    "sha256": "5232c70e02a2c9b30eb6a54a348cea4e006a217f83d028515b129ce7546b8c35",
+    "html_file": "data/external/limbusdeck/html/r-corp-4th-pack-rabbit-heathcliff.html"
+  },
+  "collection_issues": []
+}

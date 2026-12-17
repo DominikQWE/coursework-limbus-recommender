@@ -15,6 +15,11 @@ from src.recommender.build_profiles import (
     BuildProfile,
     get_build_profile,
 )
+from src.recommender.ego_recommender import (
+    EgoTeamRecommendation,
+    load_ego_dataset,
+    recommend_ego_for_team,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 INTERIM = PROJECT_ROOT / "data" / "interim"
@@ -389,6 +394,8 @@ class QualityAwareRecommender:
         team_size: int = 6,
         require_verified: bool = False,
         allow_unverified: bool = True,
+        include_ego: bool = False,
+        ego_top_n: int = 2,
     ) -> TeamRecommendation:
         return recommend_team(
             self,
@@ -396,6 +403,8 @@ class QualityAwareRecommender:
             team_size=team_size,
             require_verified=require_verified,
             allow_unverified=allow_unverified,
+            include_ego=include_ego,
+            ego_top_n=ego_top_n,
         )
 
 
@@ -418,6 +427,11 @@ class TeamRecommendation:
     attack_type_coverage: list[str]
     quality_risk_summary: str
     explanation: str
+    ego_recommendations: list[dict[str, Any]] = field(default_factory=list)
+    team_sin_generation: dict[str, Any] = field(default_factory=dict)
+    ego_resource_coverage: str = ""
+    ego_synergy_summary: str = ""
+    ego_per_member: list[dict[str, Any]] = field(default_factory=list)
 
     def to_summary_dict(self, profile_id: str) -> dict[str, Any]:
         member_codes = ";".join(m["id_code"] for m in self.members)
@@ -449,6 +463,8 @@ def recommend_team(
     team_size: int = 6,
     require_verified: bool = False,
     allow_unverified: bool = True,
+    include_ego: bool = False,
+    ego_top_n: int = 2,
 ) -> TeamRecommendation:
     profile = get_build_profile(profile_id)
     ranked = recommender.recommend_identities(
@@ -509,6 +525,38 @@ def recommend_team(
         f"гріхи: {', '.join(sorted(sin_cov)) or '—'}; {risk_summary}"
     )
 
+    ego_recs: list[dict[str, Any]] = []
+    team_sin_gen: dict[str, Any] = {}
+    ego_res_cov = ""
+    ego_syn = ""
+    ego_per_member: list[dict[str, Any]] = []
+
+    if include_ego:
+        ego_df = load_ego_dataset()
+        if not ego_df.empty:
+            team_rows: list[pd.Series] = []
+            for m in picked:
+                idc = cell_str(m.get("id_code"))
+                if idc in recommender.identities["id_code"].values:
+                    team_rows.append(
+                        recommender.identities[
+                            recommender.identities["id_code"] == idc
+                        ].iloc[0]
+                    )
+            if team_rows:
+                ego_team: EgoTeamRecommendation = recommend_ego_for_team(
+                    team_rows,
+                    profile,
+                    ego_df,
+                    top_n_per_sinner=ego_top_n,
+                )
+                ego_recs = ego_team.ego_recommendations
+                team_sin_gen = ego_team.team_sin_generation.to_dict()
+                ego_res_cov = ego_team.ego_resource_coverage
+                ego_syn = ego_team.ego_synergy_summary
+                ego_per_member = ego_team.per_member
+                explanation += f"; E.G.O: {ego_syn}"
+
     return TeamRecommendation(
         members=picked,
         total_score=total,
@@ -518,4 +566,9 @@ def recommend_team(
         attack_type_coverage=sorted(atk_cov),
         quality_risk_summary=risk_summary,
         explanation=explanation,
+        ego_recommendations=ego_recs,
+        team_sin_generation=team_sin_gen,
+        ego_resource_coverage=ego_res_cov,
+        ego_synergy_summary=ego_syn,
+        ego_per_member=ego_per_member,
     )

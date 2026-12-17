@@ -1,0 +1,79 @@
+{
+  "source_slug": "effervescent-corrosion-hong-lu",
+  "index_metadata": {
+    "display_name": "Effervescent Corrosion Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:39.505071+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Effervescent Corrosion Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/effervescent-corrosion-hong-lu",
+    "source_html_sha256": "9010a6c96de67fc0d6f33dda19853bf10a5fd506ce7b86d61688f581130dccae",
+    "awakening": {
+      "name": "Effervescent Corrosion",
+      "description_raw": "Skills Effervescent Corrosion Gluttony Pierce Base Power 17 + Coin x + 15 = Max 32 [Before Attack] At 50%- HP, Atk Weight +1; At 25%- HP, gain an additional Atk Weight +1 1 . [On Hit] Inflict Rupture by (Gluttony Reson. /2) [On Hit] Inflict 2 Gluttony Fragility next turn [On Hit] Inflict 2 Bind next turn",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 32,
+        "max_power_calculated": 32,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Effervescent Corrosion",
+      "description_raw": "Corrosion Skill Corrosion Effervescent Corrosion Gluttony Pierce Base Power 27 + Coin x -12 = Max 15 [Indiscriminate] Target the unit with the least HP [Before Attack] At 50%- HP, Atk Weight +1 At 25%- HP, additional Atk Weight +1 1 . [On Hit] Inflict Rupture Count by (Gluttony Reson. /3) [On Hit] Heal 50% of damage dealt [On Hit] Inflict 2 Bind next turn",
+      "numeric": {
+        "base_power": 27,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Green Slime",
+      "description_raw": "If struck at less than 50% HP, inflict 1 Rupture on the attacker. (Activates (Highest Gluttony A-Reson) times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gluttony": 6,
+      "gloom": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

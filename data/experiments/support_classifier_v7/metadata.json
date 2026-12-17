@@ -1,0 +1,39 @@
+{
+  "experiment": "support_effect_rule_based_v7",
+  "created_at_utc": "2026-11-14T14:24:36.985604+00:00",
+  "classifier_source": "src\\recommender\\support_effect_classifier.py",
+  "classifier_sha256": "8038be764797a7ea201f90696b32dc746794cb66aa63be3f874a58994eb26698",
+  "annotation_source": "data\\interim\\support_effect_annotation_sample.csv",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "sample_size": 30,
+  "dataset_role": "development_diagnostic",
+  "test_suite_result": "190 passed, step 327",
+  "new_classes": [
+    "assist_application",
+    "stagger_recovery",
+    "battlefield_retreat",
+    "bloodfeast_multiplier"
+  ],
+  "metrics": {
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0
+  },
+  "comparison": {
+    "previous_version": "v6",
+    "previous_micro_f1": 0.951219512195122,
+    "f1_improvement_percentage_points": 4.8780487804877986
+  },
+  "limitations": [
+    "Perfect development performance is not an independent evaluation.",
+    "Development annotations influenced rule design.",
+    "Gold annotations require independent semantic review.",
+    "Broad tooltip-aware regexes may create false positives.",
+    "Classifier is rule-based, not an ML-trained model.",
+    "Support effect presence does not model conditional activation.",
+    "Independent holdout remains unused."
+  ]
+}

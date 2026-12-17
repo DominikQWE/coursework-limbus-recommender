@@ -1,0 +1,79 @@
+{
+  "source_slug": "roseate-desire-hong-lu",
+  "index_metadata": {
+    "display_name": "Roseate Desire Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:02.897729+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Roseate Desire Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/roseate-desire-hong-lu",
+    "source_html_sha256": "8388d1ea5db2d3f97863f80a7abbca7cff752fce3ebd1d6b7188891222c2d181",
+    "awakening": {
+      "name": "Roseate Desire",
+      "description_raw": "Skills Roseate Desire Lust Pierce Base Power 19 + Coin x + 9 = Max 28 1 . [On Hit] Inflict 2 Defense Power Down [On Hit] Inflict 5 Defense Level Down",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Roseate Desire",
+      "description_raw": "Corrosion Skill Corrosion Roseate Desire Lust Pierce Base Power 30 + Coin x -15 = Max 15 [Indiscriminate] Targets the unit with the fastest Speed 1 . [On Hit] Inflict 2 Defense Power Down [On Hit] Inflict 5 Defense Level Down [On Hit] Inflict 4 Bind next turn",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -15,
+        "coin_count": 1,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Binding Ribbons",
+      "description_raw": "The target of the leftmost skill on the Dashboard is inflicted with (Lust A-Reson. / 4) Lust Fragility next turn.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 4,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Ineffective",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

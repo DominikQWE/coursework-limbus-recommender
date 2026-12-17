@@ -1,0 +1,80 @@
+{
+  "source_slug": "wishing-cairn-don-quixote",
+  "index_metadata": {
+    "display_name": "Wishing Cairn Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:15.765472+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Wishing Cairn Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/wishing-cairn-don-quixote",
+    "source_html_sha256": "b39f238f3a8a2f248b9806b485b223ddcf0f03e0e26afc867c3384bb007fbd7a",
+    "awakening": {
+      "name": "Wishing Cairn",
+      "description_raw": "Skills Wishing Cairn Sloth Blunt Base Power 18 + Coin x + 9 = Max 27 1 . [On Hit] Inflict +4 Bleed Count [On Hit] Inflict 5 Tremor [Heads Hit] Inflict 2 Paralyze Bleed (Inflict) Tremor (Inflict)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Wishing Cairn",
+      "description_raw": "Corrosion Skill Corrosion Wishing Cairn Sloth Blunt Base Power 24 + Coin x -10 = Max 14 [Indiscriminate] Targets randomly 1 . [On Crit] Trigger Tremor Burst [On Crit] Inflict 8 Bleed [Tails Hit] Trigger Tremor Burst [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 2 Bleed (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Fallen Stone Pagoda",
+      "description_raw": "Gain 2 Poise and +2 Poise Count when defeating an enemy with Bleed (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "sloth": 2,
+      "pride": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Ineffective",
+      "gluttony": "Fatal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

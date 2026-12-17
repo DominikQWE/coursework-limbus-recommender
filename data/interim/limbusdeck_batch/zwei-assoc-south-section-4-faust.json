@@ -1,0 +1,90 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-4-faust",
+  "identity_name": "Zwei Assoc. South Section 4 Faust",
+  "meta_description": "Zwei Assoc. South Section 4 Faust is a ★★ Faust identity in Limbus Company. See skills, passives, resistances, HP 265 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Patrolling",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=64&aid=zwei-assoc-south-section-4-faust~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Client Protection",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=64&aid=zwei-assoc-south-section-4-faust~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Law and Order",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,5,2&alv=64&aid=zwei-assoc-south-section-4-faust~s3",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gloom Guard Guard Base Power 12 Coin × 1 + 6 Max 18 [On Use] Gain +3 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Territory Protection",
+      "text": "Combat Territory Protection Gloom x 4 Owned , Own 4+ Gloom sin resources [ Ally ] Defense +2 Combat Start: Apply 2 Defense Level Up to the 2 allies adjacent to this unit on the Dashboard If the allies have less than 50% HP, apply an additional 2 Defense Level Up"
+    },
+    {
+      "type": "support",
+      "name": "Protection Request Received",
+      "text": "Support Protection Request Received Gloom x 2 Res , 2-skill Gloom Resonance [ Self ] Defense +2 Combat Start: Apply 2 Defense Level Up to the ally that has the lowest HP percentage If the ally has less than 50% HP, apply an additional 2 Defense Level Up"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-4-faust",
+    "retrieved_at_utc": "2026-11-17T20:39:32.434754+00:00",
+    "sha256": "743ef07a571bf70dcf2f407a3b1c1a91526e3094ea5c79515e1de3aa719647f6",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-south-section-4-faust.html"
+  },
+  "collection_issues": []
+}

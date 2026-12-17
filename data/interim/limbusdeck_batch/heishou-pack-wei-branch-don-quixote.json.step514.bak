@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-wei-branch-don-quixote",
+  "identity_name": "Heishou Pack",
+  "meta_description": "Heishou Pack - Wei Branch Don Quixote is a ★★★ Don Quixote identity in Limbus Company (Rupture, Sinking). See skills, passives, resistances, HP 265 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Breakthrough",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "If target has Shattermark , deal +25% damage Coin Power +1 for every 6 ( Rupture + Sinking ) on target (max 2) 1 . [On Hit] Inflict +1 Rupture Count [On Hit] Inflict +1 Sinking Count 2 . [On Hit] Inflict 1 Rupture [On Hit] Inflict 1 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=heishou-pack-wei-branch-don-quixote~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Seize the Momentum, Shatter the Wall",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 ( Rupture + Sinking ) on target (max 2) [Combat Start] If this unit has Burgeoning of Horns -發角-, convert the last Coin of this Skill into Unbreakable Coin ; the last Coin deals +5% damage for every Burgeoning of Horns -發角- Stack on this unit (max 15%) 1 . [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict +1 Sinking Count 3 . [On Hit] Inflict 2 Rupture [On Hit] Inflict 2 Sinking [On Hit] Deal Slash damage equal to 10% of this Coin's final damage for every Burgeoning of Horns -發角- Stack on this unit (max 30%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=heishou-pack-wei-branch-don-quixote~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Crushing Horns [破碎角]",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 ( Rupture + Sinking ) on target (max 2) [Combat Start] If this unit has Burgeoning of Horns -發角-, convert all Coins of this Skill into Unbreakable Coin and deal +10% damage for every Burgeoning of Horns -發角- Stack on this unit (max 30%) [On Use] Gain 3 Burgeoning of Horns -發角- 2 . [On Hit] Inflict +2 Rupture Count [On Hit] Inflict +2 Sinking Count 3 . [On Hit] Inflict 2 Rupture [On Hit] Inflict 2 Sinking 4 . - If target has any of the Panic type changing effects, +10% damage for every Stack (max 30%) [On Hit] Deal (25% of this Coin's final damage) Slash damage - If target has Shattermark , strengthen this effect and deal (50% of this Coin's final damage) Slash damage instead [On Hit] Inflict 3 Shattermark next turn - If target has any of the Panic type changing effects, inflict +3 Sinking Count (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=heishou-pack-wei-branch-don-quixote~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "I shall crush all that standeth in our way!",
+      "text": "Gluttony I shall crush all that standeth in our way! Counter Base Power 5 Coin × 2 + 4 Max 13 Rupture (Inflict) Sinking (Inflict) [Clashable Counter] Final Power +1 for every 3 ( Rupture + Sinking ) on target (max 3) [On Use] Gain 3 Burgeoning of Horns -發角- next turn 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Sinking"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Lament of the Lost Sheep [亡羊之嘆]",
+      "text": "Combat Lament of the Lost Sheep [亡羊之嘆] [ Enemy ] Sinking Potency +1 When activating Exalted Command , The Lord of Hongyuan Hong Lu gains the following effect as the Heishou Bolus Contamination -黑獸丸染- effect: - Inflict 1 Sinking upon inflicting Rupture Potency or Count by using a Skill (3 times per turn) On the turn this unit Substituted or Returned to the field, gain 3 Burgeoning of Horns -發角-"
+    },
+    {
+      "type": "combat",
+      "name": "Explosive Battering Ram",
+      "text": "Combat Explosive Battering Ram Gluttony x 3 Owned , Own 3+ Gluttony sin resources Gloom x 3 Owned , Own 3+ Gloom sin resources [ Self ] DMG +1% [ Self ] DMG +15% [ Self ] DMG +30% Deal (-Target's SP / 3)% more damage against targets at less than 0 SP (max 15%, rounded down) Deal +1% damage for every 2 ( Rupture + Sinking ) on target (max 15%) - Double this effect and max value against Non-SP targets If this unit has Burgeoning of Horns -發角-, the last Coin of this unit's Base Skills deals +15% damage - When attacking Skill Slots equipped with a Defense Skill, the last Coin deals +30% damage instead - When Clashing against a Clashable Guard Skill, Clash Power +3"
+    },
+    {
+      "type": "support",
+      "name": "Flesh-Rending Horn Growth",
+      "text": "Support Flesh-Rending Horn Growth Gluttony x 3 Owned , Own 3+ Gluttony sin resources Gloom x 3 Owned , Own 3+ Gloom sin resources [ Enemy ] Defense +1 Ally with the fastest Speed: On Hit using a Base Attack Skill against enemies that have 2+ Rupture Count or Sinking Count, inflict 1 Defense Level Down (2 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/heishou-pack-wei-branch-don-quixote",
+    "retrieved_at_utc": "2026-11-17T19:53:06.766707+00:00",
+    "sha256": "959ec52357035c19e3e85b8dcbdbcfd337101ca7e53eaae59180824f03fd971f",
+    "html_file": "data/external/limbusdeck/html/heishou-pack-wei-branch-don-quixote.html"
+  },
+  "collection_issues": []
+}

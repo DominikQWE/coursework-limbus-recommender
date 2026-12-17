@@ -1,0 +1,80 @@
+{
+  "source_slug": "great-trichiliocosm-[三千大世界]-ryoshu",
+  "index_metadata": {
+    "display_name": "Great Trichiliocosm [三千大世界] Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "WAW",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:44.797069+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Great Trichiliocosm [三千大世界] Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/great-trichiliocosm-[三千大世界]-ryoshu",
+    "source_html_sha256": "8837bfb283cc7d0370fd2f0122c0682a15f5b8e1ab4d6b490af73e9bfd1ee1f0",
+    "awakening": {
+      "name": "Great Trichiliocosm [三千大世界]",
+      "description_raw": "Skills Great Trichiliocosm [三千大世界] Wrath Slash Base Power 6 + Coin x + 5 = Max 21 [Before Attack] Gain (highest Reson.) Poise (max 7) [Before Attack] Gain +3 Poise Count [Attack End] Gain 1 Entangled Life -羅生- [Attack End] Lose 10 SP at Turn End for 3 turns 1 . Unbreakable Coin [On Hit] Inflict 2 Burn [On Hit] Inflict 1 Bind next turn 2 . Unbreakable Coin [On Hit] Inflict 2 Bleed [On Crit] Coin Power +5 for the final Coin (once per Skill) 3 . Unbreakable Coin +30% Damage on Critical Hit [Coin Start] Deal +1% damage for every 10 ( Burn Potency + Bleed Potency) on all targets (max 50%) [Coin Start] Coin Power +1 for every 10 ( Burn Count + Bleed Count) on all targets (max 5) [Coin Start] Consume all Entangled Life -羅生- on self and deal +1% damage for every 5 Entangled Life -羅生- consumed (max 198%) - When attacking just a single target, the damage modifying effect above is applied at 2x its value (in Focused Encounters, a Core and its connected Parts count as a single target) Burn (Inflict) Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 6,
+        "coin_power": 5,
+        "coin_count": 3,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Great Trichiliocosm [三千大世界]",
+      "description_raw": "Corrosion Skill Corrosion Great Trichiliocosm [三千大世界] Wrath Slash Base Power 14 + Coin x -3 = Max 5 [Indiscriminate] Targets randomly [Before Attack] Consume a maximum of 20 surplus Poise past 20 Poise on self, and for every Poise consumed, heal 1% of max HP (min 1 HP) and deal +1% damage with this Skill [Before Attack] Gain +5 Poise Count [Before Attack] At 999 Entangled Life -羅生-, Base Power +3 [Before Attack] Base Power -3 for every Cracked Coin (max -9) [Attack End] Gain 33 Entangled Life -羅生- 1 . Unbreakable Coin [On Hit] Inflict 2 Burn [On Hit] Inflict 1 Bind next turn 2 . Unbreakable Coin [On Hit] Inflict 2 Bleed [On Crit] Deal +50% damage with the final Coin (once per Skill) 3 . Unbreakable Coin +30% Damage on Critical Hit [Coin Start] Deal +1% damage for every 10 ( Burn Potency + Bleed Potency) on all targets (max 50%) [Coin Start] Final Power +1 for every 10 ( Burn Count + Bleed Count) on all targets (max 5) [Coin Start] Consume all Entangled Life -羅生- on self and deal +1.25% damage for every 5 Entangled Life -羅生- consumed (max 248%) - When attacking just a single target, the damage modifying effect above is applied at 2x its value (in Focused Encounters, a Core and its connected Parts count as a single target) Burn (Inflict) Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 14,
+        "coin_power": -3,
+        "coin_count": 3,
+        "max_power_displayed": 5,
+        "max_power_calculated": 5,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Sanzu [三途]",
+      "description_raw": "After using an Attack Skill, if the enemy is Staggered or defeated, gain 1 Crit DMG Up next turn (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 4,
+      "lust": 4,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Endured",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

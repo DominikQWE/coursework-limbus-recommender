@@ -1,0 +1,81 @@
+{
+  "source_slug": "dimension-shredder-outis",
+  "index_metadata": {
+    "display_name": "Dimension Shredder Outis",
+    "sinner": "Outis",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:38.129297+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Dimension Shredder Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/dimension-shredder-outis",
+    "source_html_sha256": "770c3d7cad913a6176df45854e03eddb569c448eb81897b44cb388902e4bb9d1",
+    "awakening": {
+      "name": "Dimension Shredder",
+      "description_raw": "Skills Dimension Shredder Envy Slash Base Power 21 + Coin x + 9 = Max 30 [Before Attack] Gain (highest Reson. - 2) Atk Weight (max 2) [Before Attack] At less than 10 Charge Count, consume 10% HP to gain +10 Charge Count (this damage does not reduce the unit's HP to 0; rounded down) [Before Attack] Consume up to 40 Charge Count and deal +1% damage for every Charge Count consumed (max 30%) 1 . [On Hit] Inflict ( Charge - 1) Dimensional Rift (max 2) [On Hit] Gain 1 Haste and 1 Load next turn for every Charge (max 3 of each per Skill) [On Kill] Gain +2 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Dimension Shredder",
+      "description_raw": "Corrosion Skill Corrosion Dimension Shredder Envy Slash Base Power 32 + Coin x -13 = Max 19 [Indiscriminate] Targets randomly [Before Attack] Gain (highest Reson. - 2) Atk Weight (max 2) [Before Attack] At less than maximum Charge Count, consume (missing Charge Count)% HP to gain up to max Charge Count (max Charge Count obtainable from this effect: 30. This damage does not reduce this unit's HP to 0; rounded down) [Before Attack] Consume up to 40 Charge Count and deal +2% damage for every Charge Count consumed (max 60%) 1 . [On Hit] Inflict ( Charge - 1) Dimensional Rift (max 4) [On Hit] Gain 1 Haste and 1 Load next turn for every Charge (max 3 of each per Skill) [On Kill] Gain +2 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 32,
+        "coin_power": -13,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Rambling Man",
+      "description_raw": "Max Charge Count +5 Skills that consume Charge Count deal +2% damage for every ( Charge - 1) (max 10%)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "gloom": 3,
+      "pride": 1,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "red-eyes-(open)-ryoshu",
+  "index_metadata": {
+    "display_name": "Red Eyes (Open) Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:59.691624+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Red Eyes (Open) Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/red-eyes-(open)-ryoshu",
+    "source_html_sha256": "34ec9915f477030b9e30e8bfae976fd148bee5e346213db505ab8baadd5aaa40",
+    "awakening": {
+      "name": "Red Eyes",
+      "description_raw": "Skills Red Eyes Envy Slash Base Power 22 + Coin x + 8 = Max 30 1 . [On Hit] Inflict 3 Bind next turn [On Hit] If target has 3+ Bind , inflict 1 Plus Coin Drop next turn [On Hit] If target's Speed is slower than user's, inflict 2 Slash Fragility next turn",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Red Eyes",
+      "description_raw": "Corrosion Skill Corrosion Red Eyes Envy Slash Base Power 33 + Coin x -14 = Max 19 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 3 Bind next turn [On Hit] If target has 3+ Bind , inflict 2 Plus Coin Drop next turn [On Hit] If target's Speed is slower than user's, inflict 1-3 Slash Fragility next turn",
+      "numeric": {
+        "base_power": 33,
+        "coin_power": -14,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Predator",
+      "description_raw": "If this unit healed more than 10% of its Max HP this turn, gain 1 Attack Power Up next turn.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Endured",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

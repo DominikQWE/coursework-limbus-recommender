@@ -1,0 +1,72 @@
+{
+  "source_slug": "snagharpoon-ishmael",
+  "index_metadata": {
+    "display_name": "Snagharpoon Ishmael",
+    "sinner": "Ishmael",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:05.249305+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Snagharpoon Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/snagharpoon-ishmael",
+    "source_html_sha256": "07b6585572da4e694f8291aa7d6236f9a678c3f247d6e0746d2584e7531fd77e",
+    "awakening": {
+      "name": "Snagharpoon",
+      "description_raw": "Skills Snagharpoon Gloom Blunt Base Power 19 + Coin x + 4 = Max 23 Targets the rearmost unit (In regular encounters) 1 . [On Hit] Inflict 6 Bind next turn [On Hit] Inflict 3 Tremor [On Hit] Trigger Tremor Burst Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Compulsion",
+      "description_raw": "Clash Power +2 in clashes whose win rate is in the unit’s favor. Clash Power -2 in clashes whose win rate is against the unit’s favor.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "gloom": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Endured",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

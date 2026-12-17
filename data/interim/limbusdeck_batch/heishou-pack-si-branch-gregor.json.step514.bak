@@ -1,0 +1,99 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-si-branch-gregor",
+  "identity_name": "Heishou Pack",
+  "meta_description": "Heishou Pack - Si Branch Gregor is a ★★★ Gregor identity in Limbus Company (Poise, Rupture). See skills, passives, resistances, HP 224 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Snake Fang",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 10 ( Poise on self + Rupture on target) (max 2) [On Use] Gain +2 Poise Count 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture [On Crit] If this unit has Serpent Arm , inflict +1 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=heishou-pack-si-branch-gregor~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Blindsiding Cleave",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 10 ( Poise on self + Rupture on target) (max 2) [Clash Win] Inflict +2 Rupture Count [Clash Win] Gain +2 Poise Count 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 2 Rupture [On Hit] At 30+ Poise , consume 10 Poise on self to Reuse Coin once (1 time max) [On Hit] Inflict Deathrite -Venom- [On Crit] Gain 1 Serpent Arm",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=heishou-pack-si-branch-gregor~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Serpentshear Puncturing Arm",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 14,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 8 ( Poise on self + Rupture on target) (max 4) - If this unit has Serpent Arm , Coin Power +1 for every 5 ( Poise on self + Rupture on target) instead (max 6) [On Use] Gain 3 Serpent Arm [Clash Win] If target has 5+ Rupture , gain 5 Poise 1 . Deal +10% damage for every ( Poise on self + Rupture on target) (max 200%) If this unit has Serpent Arm , deal +100% Damage on Critical Hit [On Hit] Reduce Deathrite -Venom- on target by 2 [On Crit] Reduce Deathrite -Venom- on target by 3 [On Crit] Inflict +2 Rupture Count [On Hit] Inflict Deathrite -Venom-",
+      "clash_calculator_href": "/en/clash-calculator?a=8,14,1&alv=69&aid=heishou-pack-si-branch-gregor~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Reversal Kick",
+      "text": "Gluttony Reversal Kick Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] Gain 3 Serpent Arm next turn [On Use] At 10+ Poise Count, Coin Power +1 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Heishou Mutation [Si]",
+      "text": "Combat Heishou Mutation [Si] Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Self ] DMG +5% If target has Deathrite -Venom-, deal +5% damage for every Serpent Arm on self (max 15%) If this unit reduced the target's Deathrite -Venom- down to 0 Stack, gain 1 Pierce DMG Up next turn (max 2)"
+    },
+    {
+      "type": "support",
+      "name": "Like a Serpent: Flexible, Elastic, and Unpredictable",
+      "text": "Support Like a Serpent: Flexible, Elastic, and Unpredictable Gluttony x 4 Owned , Own 4+ Gluttony sin resources If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 Poise to the Substituting Identity of the earliest Deployment order."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/heishou-pack-si-branch-gregor",
+    "retrieved_at_utc": "2026-11-17T19:52:58.778573+00:00",
+    "sha256": "66c52ec635ba7aa43ca6701540a21fd665d5188d49a75b1173a83f5ec8be0acd",
+    "html_file": "data/external/limbusdeck/html/heishou-pack-si-branch-gregor.html"
+  },
+  "collection_issues": []
+}

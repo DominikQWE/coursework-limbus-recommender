@@ -1,0 +1,108 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/shi-assoc-east-section-3-faust",
+  "identity_name": "Shi Assoc. East Section 3 Faust",
+  "meta_description": "Shi Assoc. East Section 3 Faust is a ★★★ Faust identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 243 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Cleave",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 4+ ( Poise on self + Bleed on target), Coin Power +1 [On Use] Gain 2 Poise 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=66&aid=shi-assoc-east-section-3-faust~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Positioning Maneuver",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Clash Power +1 for every 4 ( Poise on self + Bleed on target) (max 4) [On Use] Deal +11% damage for every 4 Poise on self (max 44%) [On Use] Deal +11% damage for every Arrow - Shi spent (max 44%) [On Use] Gain +1 Poise Count 1 . [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Gain 2 Poise 3 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=shi-assoc-east-section-3-faust~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Glimmering Bow [弓閃]",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 4 ( Poise on self + Bleed on target) (max 2) [On Use] Deal +11% damage for every 4 Poise on self (max 44%) [On Use] Deal +11% damage for every Arrow - Shi spent (max 44%) [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 2 Poise [On Crit] Gain +1 Poise Count 2 . [On Hit] Inflict +2 Bleed Count [On Crit] Inflict +1 Bleed Count 3 . [On Hit] Inflict 4 Bleed 4 . [On Crit] Inflict 2 Defense Level Down next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=shi-assoc-east-section-3-faust~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Unfold Bowblade [弓刀]",
+      "text": "Lust Unfold Bowblade [弓刀] Guard Base Power 14 Coin × 1 + 4 Max 18 If this unit does not have Arrow - Shi , activate \"Evade\" instead [Combat Start] If this unit is about to use \"Bow's Glimmer\", use \"Evade\" instead [Combat Start] If this unit has Ready to Loose , gain (60 / Target Aim Stack) Shield for the turn (once per turn) [Turn End] If this unit has Ready to Loose , and did not use an Attack Skill this turn, gain 1 Target Aim next turn (once per turn) [Turn End] If this unit does not have Ready to Loose , and has 1+ Arrow - Shi , gain 1 of each Ready to Loose and Target Aim next turn (once per turn)"
+    },
+    {
+      "name": "Evade",
+      "text": "Lust Evade Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [On Evade] Gain +1 Poise Count (3 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Snipe - Archery",
+      "text": "Combat Snipe - Archery [ Self ] DMG +11% [ Self ] DMG +22% [ Self ] DMG +44% If this unit is in Ready to Loose state, replace the leftmost Base Attack Skill equipped on the Dashboard with \"Bow's Glimmer\", then use it at Combat Start - If, at max Target Aim Stack, this unit's Skill 3 is on neither the Dashboard nor the upcoming list of Skills when this effect activates, the Defense Skill equipped on the leftmost Skill Slot counts as a Skill 3, and will be used to activate \"Bow's Glimmer\" Gain the following effects based on which Base Attack Skill was replaced (Sin Affinity carries over from the replaced Skill) - Skill 1: Base Power +1, deal +11% damage - Skill 2: Base Power +1, Coin Power +1, deal +22% damage - Skill 3: Base Power +4, Coin Power +4, deal +44% more damage ※ If an E.G.O Skill was equipped at Combat Start, remove Ready to Loose and this unit does not use \"Bow's Glimmer\""
+    },
+    {
+      "type": "combat",
+      "name": "Shi-no-Yumi",
+      "text": "Combat Shi-no-Yumi Lust x 3 Owned , Own 3+ Lust sin resources [ Self ] Poise Count +1 At 4 Arrow - Shi Stack: When this unit gains Poise Potency from Base Attack Skill effects, gain +1 Poise Count (3 times per Encounter; per-Encounter cap resets when Arrow - Shi drops to 3) If this unit used \"Bow's Glimmer\" Skill at 2+ Target Aim , gain 2 Slash DMG Up next turn"
+    },
+    {
+      "type": "support",
+      "name": "Aiming for the Bullseye",
+      "text": "Support Aiming for the Bullseye Lust x 4 Res , 4-skill Lust Resonance Turn End: Apply 1 Pierce DMG Up next turn to the ally who inflicted the most Bleed Potency to enemies with its Skills and Passives (includes those from E.G.O Skills; if multiple Identities share the highest Bleed inflicted record for the turn, select the Identity earliest in the Deployment order. Does not activate if no one inflicted Bleed Potency that turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/shi-assoc-east-section-3-faust",
+    "retrieved_at_utc": "2026-11-17T20:34:48.704577+00:00",
+    "sha256": "b3b8463a0e8eaf529c478a36744028611e85d715bed1598aa4bd5c64f43dbcf7",
+    "html_file": "data/external/limbusdeck/html/shi-assoc-east-section-3-faust.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "ardor-blossom-star-faust",
+  "index_metadata": {
+    "display_name": "Ardor Blossom Star Faust",
+    "sinner": "Faust",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:28.637149+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Ardor Blossom Star Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/ardor-blossom-star-faust",
+    "source_html_sha256": "b27ebfb48ca34b233f1a9bfe0624d56b380e04b01092d2fd14e832aeb445f43d",
+    "awakening": {
+      "name": "Ardor Blossom Star",
+      "description_raw": "Skills Ardor Blossom Star Wrath Blunt Base Power 10 + Coin x + 5 = Max 20 [Before Attack] Final Power +1 for every 10 ( Burn on all targets + Burn on self) (max 2) [Attack End] Gain 10 Burn and +1 Burn Count [Attack End] At 15+ Burn on self, gain 1 Wrath DMG Up next turn (once per turn) 1 . [On Hit] Inflict 1 Burn [On Hit] Inflict Burn equal to (Wrath Reson. / 2) (max 3; rounded down) 2 . [On Hit] Inflict Burn Count equal to (Wrath Reson. / 3) (max 2; rounded down) [Current Coin Attack End] At 15+ Burn on self, inflict 1 Embers to all targets (once per turn; in Focused Encounters, the Parts) Burn (Inflict)",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Ardor Blossom Star",
+      "description_raw": "Corrosion Skill Corrosion Ardor Blossom Star Wrath Blunt Base Power 17 + Coin x -3 = Max 8 [Indiscriminate] Targets randomly [Before Attack] Final Power +1 for every 10 ( Burn on all targets + Burn on self) (max 2) [Attack End] Gain 10 Burn and +1 Burn Count [Attack End] At 25+ Burn on self, gain 2 Wrath DMG Up next turn (once per turn) [Attack End] If this unit is missing 50%+ HP, heal 5 SP for every 10 Burn on self (max 15) 1 . [On Hit] Inflict +1 Burn Count [On Hit] Inflict Burn Count equal to (Wrath Reson. / 3) (max 2; rounded down) 2 . [On Hit] Inflict 2 Burn [On Hit] Inflict Burn equal to (Wrath Reson. / 2) (max 3; rounded down) 3 . [Current Coin Attack End] Randomly inflict 6 Embers between targets (once per turn, excluding targets that have maximum Embers Potency. In Focused Encounters, the Parts) Burn (Inflict)",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": -3,
+        "coin_count": 3,
+        "max_power_displayed": 8,
+        "max_power_calculated": 8,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Unsnuffed Embers",
+      "description_raw": "This effect triggers immediately after using E.G.O Skill\n\nFor every 10 Burn on self, increase Burn Potency inflicted on enemies with this unit's Base Attack Skill effects and Coin effects by 1 (max 2, excluding 'Unique Burn ')\n\nWhen this unit uses 'A.B.S Max Attunement 【Degraded Corrosion】'  Skill, this unit does not die at the Skill's Attack End; instead, heal 40% HP and gain 2 Blunt DMG Up and 1 Wrath DMG Up next turn (once per Encounter)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "sloth": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Endured",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

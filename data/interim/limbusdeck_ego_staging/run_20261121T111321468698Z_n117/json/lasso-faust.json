@@ -1,0 +1,80 @@
+{
+  "source_slug": "lasso-faust",
+  "index_metadata": {
+    "display_name": "Lasso Faust",
+    "sinner": "Faust",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:54.527900+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lasso Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/lasso-faust",
+    "source_html_sha256": "82377aa6ff2114dd5791816dd79f4345c1a4478608d71968264ddb1b0c1a97d3",
+    "awakening": {
+      "name": "Lasso",
+      "description_raw": "Skills Lasso Gluttony Slash Base Power 4 + Coin x + 3 = Max 13 If the sum of this unit and the target's Speed is 6 or greater, Coin Power +1 Coin Power +1 for every 7 Rupture on target (max 2) [Before Attack] Gain 2 Haste next turn [Before Attack] At 4+ highest Reson., Atk Weight +1 - If the said Reson. was a Gluttony Reson., Atk Weight +1 1 . [On Hit] Inflict +2 Rupture Count 2 . [On Hit] Inflict 2 Rupture 3 . [On Hit] Inflict 2 Rupture Rupture (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 3,
+        "coin_count": 3,
+        "max_power_displayed": 13,
+        "max_power_calculated": 13,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lasso",
+      "description_raw": "Corrosion Skill Corrosion Lasso Gluttony Slash Base Power 4 + Coin x + 4 = Max 16 [Indiscriminate] Targets randomly If the sum of this unit and the target's Speed is 6 or greater, Coin Power +1 Coin Power +1 for every 7 Rupture on target (max 2) [Before Attack] Gain 2 Haste next turn [Attack End] If target is Staggered or defeated, gain 1 Gluttony Power Up next turn 1 . [On Hit] Inflict +2 Rupture Count 2 . [On Hit] Inflict 4 Rupture 3 . [On Hit] Inflict 2 Lasso [On Hit] Deal +2% damage for every Rupture on target (max 60%) Rupture (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 4,
+        "coin_count": 3,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Sprawling Lasso",
+      "description_raw": "Attack End: If the target is Staggered or defeated, inflict +1 Rupture Count against 2 random enemies (once per turn; cannot stack; in Focused Encounters, against 2 random Parts)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 3,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

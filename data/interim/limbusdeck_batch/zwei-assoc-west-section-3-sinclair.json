@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-west-section-3-sinclair",
+  "identity_name": "Zwei Assoc. West Section 3 Sinclair",
+  "meta_description": "Zwei Assoc. West Section 3 Sinclair is a ★★ Sinclair identity in Limbus Company (Tremor). See skills, passives, resistances, HP 278 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Suppressing.",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn [On Use] Gain 2 Defense Level Up [On Use] If target has 4+ Tremor Count, Clash Power +2 [Clash Win] Gain +3 Tremor Count 1 . [Hit after Clash Win] Inflict +2 Tremor Count 2 . [On Hit] Gain 2 Defense Level Up next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=zwei-assoc-west-section-3-sinclair~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Combat Preparation",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=66&aid=zwei-assoc-west-section-3-sinclair~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Fence",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 4) [On Use] Coin Power +1 for every 3 Defense Level Up on self (max 3) 1 . [On Hit] On 1 other ally with the lowest HP percentage, apply 4 Defense Level Up next turn 3 . [On Hit] Consume up to 8 Tremor Count on self, and inflict the same amount of Tremor Count on target [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=67&aid=zwei-assoc-west-section-3-sinclair~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Zwei Knight's Greatsword Form - Guard",
+      "text": "Sloth Zwei Knight's Greatsword Form - Guard Guard Base Power 2 Coin × 1 + 9 Max 11 Tremor (Consume) Clashable Guard [Combat Start] Gain +5 Aggro to this Skill Slot next turn [On Use] Gain +3 Tremor Count (once per turn) [Clash Win] Trigger Tremor Burst 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Begin Protection Mission",
+      "text": "Combat Begin Protection Mission Sloth x 5 Owned , Own 5+ Sloth sin resources At Combat Start, gain Defense Level Up equal to Tremor Count on self (max 5)"
+    },
+    {
+      "type": "support",
+      "name": "Contract Target Protection",
+      "text": "Support Contract Target Protection Sloth x 4 Owned , Own 4+ Sloth sin resources [ Ally ] Defense +3 Turn End: apply 1 Haste and 3 Defense Level Up to 1 ally with the lowest HP percentage next turn"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-west-section-3-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:39:48.941788+00:00",
+    "sha256": "c78712d4daf146efade2dad03cdafa1ccd0b5b64d64a4c25e58a032cb12a66f1",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-west-section-3-sinclair.html"
+  },
+  "collection_issues": []
+}

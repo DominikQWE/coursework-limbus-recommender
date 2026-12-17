@@ -1,0 +1,79 @@
+{
+  "source_slug": "move-in-reg-gregor",
+  "index_metadata": {
+    "display_name": "Move-in Reg. Gregor",
+    "sinner": "Gregor",
+    "grade": "TETH",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:57.818169+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Move-in Reg. Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/move-in-reg-gregor",
+    "source_html_sha256": "4a252b9510ddca5ff9a8f4c9ec7cdc317492e231dfebf11308526dae7556f1fc",
+    "awakening": {
+      "name": "Move-in Reg.",
+      "description_raw": "Skills Move-in Reg. Envy Blunt Base Power 9 + Coin x + 6 = Max 21 Gain Coin Power based on the following conditions (max 3): - Coin Power +1 for every 6 Burn Potency on the main target - Gain Coin Power equal to ( Charge Potency on self - 1) [Before Attack] This Skill inflicts +( Charge Potency on self - 1) more Burn Potency (max 2) [Before Attack] Gain +(highest Reson. + 1) Charge Count (max 7) - At 3 or fewer Charge Count, gain 3 more Charge Count [Before Attack] Consume up to 15 Charge Count and deal +3% damage for every Charge Count consumed (max 45%) [Attack End] If the Before Attack effects consumed 15 Charge Count, gain +5 Charge Count 1 . [On Hit] Inflict 3 Burn [On Hit] If target has Resident Reg. Microchip or Bind , inflict +2 Burn Count 2 . [On Hit] Gain +2 Charge Count [On Hit] Inflict 2 Resident Reg. Microchip [On Hit] Inflict 1 Bind next turn Burn (Inflict) Charge (Boost)",
+      "numeric": {
+        "base_power": 9,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Move-in Reg.",
+      "description_raw": "Corrosion Skill Corrosion Move-in Reg. Envy Blunt Base Power 7 + Coin x + 7 = Max 21 [Indiscriminate] Targets randomly Gain Coin Power based on the following conditions (max 3): - Coin Power +1 for every 6 Burn Potency on the main target - Gain Coin Power equal to ( Charge Potency on self - 1) [Before Attack] Gain +(highest Reson. + 3) Charge Count (max 10) [Before Attack] Deal +(( Charge Potency + Count - 1) x 3)% damage (max 60%) [On Kill] - Gain +4 Charge Count - Gain 1 Damage Up next turn (once per turn) 1 . [On Hit] Inflict +3 Burn Count [On Hit] Inflict 2 Resident Reg. Microchip [On Hit] Inflict 1 Bind next turn 2 . [Coin Start] Consume up to 8 Charge Count [On Hit] If this Coin consumed Charge Count, deal Envy damage equal to ( Charge Count consumed x 5)% of this Coin's final damage (min 5%, max 40%) Burn (Inflict) Charge (Boost)",
+      "numeric": {
+        "base_power": 7,
+        "coin_power": 7,
+        "coin_count": 2,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Processing Transfer Reg",
+      "description_raw": "At 3+ highest Reson.: On Hit using a Skill, inflict 1 Bind next turn on the main target (once per turn) At 3+ Charge Potency, the following Base Skills deal +10% damage: - Base Skills that gain or consume Charge Count - Base Skills that inflict Burn Potency or Count on the enemy",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "envy": 5
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/family-hierarch-candidate-ishmael",
+  "identity_name": "Family Hierarch Candidate Ishmael",
+  "meta_description": "Family Hierarch Candidate Ishmael is a ★★★ Ishmael identity in Limbus Company (Poise, Rupture). See skills, passives, resistances, HP 218 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Crimson Strike",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] If target has 5+ types of negative effects, Clash Power +1 [On Use] Coin Power +1 for every 3 Rupture on target (max 2) [Clash Win] Gain 3 Poise and +2 Poise Count 1 . [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 2 Rupture [On Crit] Gain 1 Offense Level Up next turn (2 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=family-hierarch-candidate-ishmael~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Crimson Phoenix",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 2,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 5+ types of negative effects, Coin Power +1 [On Use] If target has 4+ Rupture , Coin Power +1 1 . [On Hit] Inflict +1 Rupture Count [On Crit] Inflict 2 Defense Level Down next turn 2 . [On Hit] Inflict +1 Rupture Count [On Crit] Inflict 2 Defense Level Down next turn 3 . [On Hit] Gain Poise equal to Rupture on target (max 5) [Heads Hit] Gain Poise Count equal to Rupture Count on target (max 3) 4 . Deal +(20 + Poise on self + Rupture on target)% damage on Critical Hit (max 50%) [On Crit Kill Against Enemy] Gain 3 Offense Level Up next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,4&alv=68&aid=family-hierarch-candidate-ishmael~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Crimson Spring",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 14,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Before Attack] If main target has 5+ types of negative effects, Atk Weight +1 [Before Attack] At 3+ Launcher -始-, Atk Weight +1 [On Use] Coin Power +2 for every 3 types of negative effect on the main target (max 6) [On Use] Coin Power +1 for every 7 ( Rupture + Rupture Count) on the main target (max 5) [Clash Win] Gain 4 Poise 1 . Unbreakable Coin Deal +(50 + Poise on self + Rupture on the main target)% damage (max 75%) Deal +(80 + Poise on self + Rupture on the main target)% damage on Critical Hit (max 105%) +5% Damage on Critical Hit for every Launcher -始- on self (max 30%) [On Hit] Inflict 5 Rupture [On Crit] Inflict +1 Rupture Count [On Crit] Gain 2 Poise and +1 Poise Count [On Crit Kill Against Enemy] Gain +2 Poise Count (3 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=8,14,1&alv=70&aid=family-hierarch-candidate-ishmael~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Adept Evasion",
+      "text": "Gloom Adept Evasion Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [Combat Start] At 3+ Launcher -始-, perform a Battlefield Retreat at Turn End. - Upon Retreat, move to the frontmost place in the Backup units' Deployment order (Returns first before the other Backup units Substitute in) [On Use] Gain +1 Poise Count (2 times per turn) [On Evade] Gain 2 Poise (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Launching Maneuver [始動]",
+      "text": "Combat Launching Maneuver [始動] Upon Retreat: apply 1 Offense Level Up next turn to allies in their Deployment order - Number of affected allies = Launcher -始- Stack on self - If the affected ally is a \"Jia Family\" unit, apply 2 Offense Level Up next turn instead - Does not affect allies that either Return or Substitute next turn On the turn this unit Substituted or Returned to the field, gain Ready -待-; then, at Combat Start, as the very first Skill in the Skill order, use 'Crimson Strike - Launcher【始】' against a random target."
+    },
+    {
+      "type": "combat",
+      "name": "Rupture-breathing Resolve [破吸自桓]",
+      "text": "Combat Rupture-breathing Resolve [破吸自桓] Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Enemy ] Rupture Potency +1 When killing the target with this unit's Attack Skills, gain Poise equal to Rupture on target (3 per 1 enemy; once per turn) - If this unit gained 3 Poise with the above effect, gain Poise Count equal to Rupture Count on target (2 per 1 enemy; once per turn) In a Clash, if this unit's Offense Level is higher than the target's, Clash Power +1 In a Clash, if this unit's Offense Level is higher than the target's, inflict +1 more Rupture Potency or Rupture Count with this unit's Base Attack Skills (2 times per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Lingering Resolve [餘桓]",
+      "text": "Support Lingering Resolve [餘桓] Gluttony x 4 Res , 4-skill Gluttony Resonance If this unit is defeated in an Encounter, apply Assist -援- to the subsequently Substituting Identity (the fastest Backup Unit in the Deployment Order) next turn In Chain Battles, if this unit is a Backup unit or has Retreated, activate the following: - Combat Start: Among units who 1) are at 50% HP or lower, and 2) used a Defense Skill, choose the Identity with the earliest Deployment order. At Turn End, that Identity recovers from Stagger due to damage and performs a Battlefield Retreat (2 times per Encounter)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/family-hierarch-candidate-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:52:00.697938+00:00",
+    "sha256": "720d5e9a8678d2e2d8f635d5c0769ca4bba77b1a6771d587f4214dd47dc1d126",
+    "html_file": "data/external/limbusdeck/html/family-hierarch-candidate-ishmael.html"
+  },
+  "collection_issues": []
+}

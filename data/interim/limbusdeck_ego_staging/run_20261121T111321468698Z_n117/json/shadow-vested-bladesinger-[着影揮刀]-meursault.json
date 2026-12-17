@@ -1,0 +1,80 @@
+{
+  "source_slug": "shadow-vested-bladesinger-[着影揮刀]-meursault",
+  "index_metadata": {
+    "display_name": "Shadow-vested Bladesinger [着影揮刀] Meursault",
+    "sinner": "Meursault",
+    "grade": "HE",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:04.780602+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Shadow-vested Bladesinger [着影揮刀] Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/shadow-vested-bladesinger-[着影揮刀]-meursault",
+    "source_html_sha256": "c4b6ea2b581909dfc6f2b30acb1935eb2e6edeb08b1f7fdf9d34e6b6c2c08c02",
+    "awakening": {
+      "name": "Shadow-vested Bladesinger [着影揮刀]",
+      "description_raw": "Skills Shadow-vested Bladesinger [着影揮刀] Pride Slash Base Power 12 + Coin x + 4 = Max 20 When used for the first time in an Encounter, consume 15 less SP - If Blade Lineage Mentor Meursault used this Skill, also consume 1 fewer Wrath, Pride, and Envy E.G.O resources Clash Power +1 and deal +6% damage for every 4 Poise on self (max 8, max 30% respectively) If this unit gained Drink to the Fallen during this Encounter, deal +100% damage against the main target - Blade Lineage Mentor Meursault deals +200% damage against the main target instead [Before Attack] Gain +(highest Reson. / 2) Atk Weight (max 2, rounded down) [Before Attack] (3 + highest Reson.) allies with the earliest Deployment orders gain +4 Poise Count [Attack End] 4 other Blade Lineage Identities that have the lowest SP heal 10 SP [Attack End] Gain 4 Drink to the Fallen next turn 1 . [On Hit] Inflict 4 Bleed 2 . [On Hit] Inflict +2 Bleed Count Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 4,
+        "coin_count": 2,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Shadow-vested Bladesinger [着影揮刀]",
+      "description_raw": "Corrosion Skill Corrosion Shadow-vested Bladesinger [着影揮刀] Pride Slash Base Power 13 + Coin x -2 = Max 5 [Indiscriminate] Targets randomly Clash Power +2 and deal +6% damage for every 4 Poise on self (max 16, max 30% respecitvely) If this unit gained Drink to the Fallen during this Encounter, deal +100% damage against the main target - Blade Lineage Mentor Meursault deals +200% damage against the main target [Before Attack] Base Power -2 for every Cracked Coin (max -8) [Before Attack] All enemies and allies gain +4 Poise Count, 1 Slash DMG Up and 1 Slash Fragility [Attack End] 4 other Blade Lineage Identities that have the lowest SP heal 10 SP [Attack End] Gain 4 Drink to the Fallen next turn 1 . Unbreakable Coin [On Crit] The final Coin gains Final Power +2 (once per Coin) [On Hit] Inflict 1 Bleed 2 . Unbreakable Coin [On Crit] The final Coin gains Final Power +2 (once per Coin) [On Hit] Inflict 1 Bleed 3 . Unbreakable Coin [On Crit] The final Coin gains Final Power +2 (once per Coin) [On Hit] Inflict 1 Bleed 4 . Unbreakable Coin [On Hit] Inflict +2 Bleed Count Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 13,
+        "coin_power": -2,
+        "coin_count": 4,
+        "max_power_displayed": 5,
+        "max_power_calculated": 5,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Beads of Liquor at Bladepoint",
+      "description_raw": "[Always Active - Blade Lineage Mentor Meursault Exclusive Effect] On Hit with a Base Skill, inflict 2 Bleed on target (once per Skill) This Identity counts as an Identity that applies Bleed and Poise - This Identity's Base Skills count as Skills that inflict Bleed and Poise [Effect on Use] When an ally is defeated, gain 1 Drink to the Fallen next turn - If the defeated ally is in Blade Lineage, gain 2 Drink to the Fallen instead Turn Start: If this unit has Drink to the Fallen , enter Resentment state - Blade Lineage Mentor Meursault gains Resentful Scabbard as well when the above effect activates Turn Start: If this unit does not have Drink to the Fallen , the following effects expire - Resentment , Growing Resentment (Meursault), and Resentful Scabbard When this unit has Drink to the Fallen : When this unit takes damage that brings its HP down to 0, heal ( Drink to the Fallen Stack x 25)% HP; then, Drink to the Fallen expires (once per Encounter, this effect activates after Identity Passives with similar effects) - When Staggered, recover from Stagger (excluding forced Staggers)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "pride": 4,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

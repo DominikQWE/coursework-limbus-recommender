@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/w-corp-l2-cleanup-agent-meursault",
+  "identity_name": "W Corp. L2 Cleanup Agent Meursault",
+  "meta_description": "W Corp. L2 Cleanup Agent Meursault is a ★★★ Meursault identity in Limbus Company (Charge, Rupture). See skills, passives, resistances, HP 256 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Rip",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Gain 2 Slash Protection Gain +3 Charge Count 1 . [On Hit] Gain +3 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,1&alv=65&aid=w-corp-l2-cleanup-agent-meursault~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Energy Cycle",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If at 5+ Charge Count, Coin Power +1 1 . [Heads Hit] Inflict 2 Rupture 2 . [Heads Hit] Inflict 2 Rupture 3 . [On Hit] Inflict 3 Rupture [On Hit] Spend 3 Charge Count to inflict 2 Slash Fragility",
+      "clash_calculator_href": "/en/clash-calculator?a=5,2,3&alv=65&aid=w-corp-l2-cleanup-agent-meursault~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Energy Current",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,2,4&alv=65&aid=w-corp-l2-cleanup-agent-meursault~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Envy Guard Guard Base Power 12 Coin × 1 + 5 Max 17 Charge (Boost) [Combat Start] Gain +2 Charge Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Enduring Spirit",
+      "text": "Combat Enduring Spirit Envy x 3 Owned , Own 3+ Envy sin resources [ Self ] Charge Count +1 [ Self ] Charge Count +1 When attacked, gain +1 Charge Count. (Up to 6 times) After losing a clash, gain +1 Charge Count. (Up to 6 times, counted independently of hits taken)"
+    },
+    {
+      "type": "support",
+      "name": "Taciturn",
+      "text": "Support Taciturn Envy x 4 Owned , Own 4+ Envy sin resources [ Enemy ] Rupture Potency +1 1 ally with the slowest Speed inflicts +1 Rupture ."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/w-corp-l2-cleanup-agent-meursault",
+    "retrieved_at_utc": "2026-11-17T20:37:18.617776+00:00",
+    "sha256": "464ae6c5ab2d6b9b018def36ec5d4fd2069bf99d3eff2894949b05bca97e6173",
+    "html_file": "data/external/limbusdeck/html/w-corp-l2-cleanup-agent-meursault.html"
+  },
+  "collection_issues": []
+}

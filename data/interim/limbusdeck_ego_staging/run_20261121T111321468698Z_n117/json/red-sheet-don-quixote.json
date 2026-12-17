@@ -1,0 +1,81 @@
+{
+  "source_slug": "red-sheet-don-quixote",
+  "index_metadata": {
+    "display_name": "Red Sheet Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:00.591623+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Red Sheet Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/red-sheet-don-quixote",
+    "source_html_sha256": "50a026e53c8cf8f94e72a48e9bb21e08483b62883886c512ac2c8891ca2608f9",
+    "awakening": {
+      "name": "Red Sheet",
+      "description_raw": "Skills Red Sheet Gluttony Slash Base Power 16 + Coin x + 4 = Max 24 1 . [On Hit] Inflict (4 + Gluttony Reson.) Twisted Curse Talisman (max 10) 2 . Deal +5% damage for every Twisted Curse Talisman on target (max 50%) [On Hit] Inflict ( Twisted Curse Talisman on target / 2) Rupture (max 4, rounded down) [On Hit] Inflict +( Twisted Curse Talisman on target / 4) Rupture Count (max 2, rounded down)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 4,
+        "coin_count": 2,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Red Sheet",
+      "description_raw": "Corrosion Skill Corrosion Red Sheet Gluttony Slash Base Power 26 + Coin x -10 = Max 6 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict (6 + Gluttony Reson.) Twisted Curse Talisman (max 10) 2 . Deal +10% damage for every Twisted Curse Talisman on target (max 100%) [On Hit] Inflict ( Twisted Curse Talisman on target / 2) Rupture (max 4, rounded down) [On Hit] Inflict +( Twisted Curse Talisman on target / 3) Rupture Count (max 2, rounded down)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": -10,
+        "coin_count": 2,
+        "max_power_displayed": 6,
+        "max_power_calculated": 6,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Enfeebling Talisman",
+      "description_raw": "On Hit with this unit's Skills: if the target either has 15+ Rupture , or if this unit dealt a Critical Hit, inflict 1 Defense Level Down (max 6) - When this Passive activates, its effects do not stack with the effects of E.G.O Gift \"Old Wooden Doll\".",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 5,
+      "gloom": 2,
+      "pride": 1
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,11 +1,22 @@
 from __future__ import annotations
 
+import importlib.util
 from pathlib import Path
 
 import pandas as pd
 
 from src.data_loader import load_identities
-from src.recommender import generate_candidate_teams, recommend_top_teams
+
+
+def _load_legacy_recommender_module():
+    project_root = Path(__file__).resolve().parent
+    module_path = project_root / "src" / "recommender.py"
+    spec = importlib.util.spec_from_file_location("legacy_recommender_module", module_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load legacy recommender module: {module_path}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def _prepare_display(df: pd.DataFrame) -> pd.DataFrame:
@@ -44,6 +55,7 @@ def _print_block(title: str, table_df: pd.DataFrame) -> None:
 
 
 def main() -> None:
+    legacy_recommender = _load_legacy_recommender_module()
     project_root = Path(__file__).resolve().parent
     dataset_path = project_root / "data" / "raw" / "identities_sample.csv"
 
@@ -53,26 +65,26 @@ def main() -> None:
     top_k = 10
     random_state = 42
 
-    candidates_df = generate_candidate_teams(
+    candidates_df = legacy_recommender.generate_candidate_teams(
         df=df,
         n_teams=n_teams,
         team_size=5,
         random_state=random_state,
     )
-    top_df = recommend_top_teams(
+    top_df = legacy_recommender.recommend_top_teams(
         df=df,
         n_teams=n_teams,
         top_k=top_k,
         random_state=random_state,
     )
-    bleed_top5 = recommend_top_teams(
+    bleed_top5 = legacy_recommender.recommend_top_teams(
         df=df,
         n_teams=n_teams,
         top_k=5,
         random_state=random_state,
         archetype="bleed",
     )
-    burn_top5 = recommend_top_teams(
+    burn_top5 = legacy_recommender.recommend_top_teams(
         df=df,
         n_teams=n_teams,
         top_k=5,

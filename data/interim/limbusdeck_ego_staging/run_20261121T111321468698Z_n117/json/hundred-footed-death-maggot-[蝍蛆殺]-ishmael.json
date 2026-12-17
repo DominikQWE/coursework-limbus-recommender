@@ -1,0 +1,79 @@
+{
+  "source_slug": "hundred-footed-death-maggot-[蝍蛆殺]-ishmael",
+  "index_metadata": {
+    "display_name": "Hundred-Footed Death Maggot [蝍蛆殺] Ishmael",
+    "sinner": "Ishmael",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:49.514455+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hundred-Footed Death Maggot [蝍蛆殺] Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/hundred-footed-death-maggot-[蝍蛆殺]-ishmael",
+    "source_html_sha256": "11260d5183274d8b648be816752707931245bf78fd9483a67c58022e1d7be6de",
+    "awakening": {
+      "name": "Hundred-Footed Death Maggot [蝍蛆殺]",
+      "description_raw": "Skills Hundred-Footed Death Maggot [蝍蛆殺] Gloom Blunt Base Power 10 + Coin x + 5 = Max 20 [Attack End] Inflict Centipede Venom equal to the sum of the types of negative effects on self and the main target (max 10) 1 . [On Hit] Inflict 2 Sinking 2 . [On Hit] Inflict 2 Rupture [On Hit] At 4+ Gluttony or Gloom Reson., inflict Centipede Venom by Reson. (max 5) Sinking (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Hundred-Footed Death Maggot [蝍蛆殺]",
+      "description_raw": "Corrosion Skill Corrosion Hundred-Footed Death Maggot [蝍蛆殺] Gloom Blunt Base Power 16 + Coin x -7 = Max 2 [Indiscriminate] Targets randomly [Attack End] Inflict Centipede Venom equal to the sum of the types of negative effects on self and the main target (max 10) 1 . [On Hit] Inflict 2 Sinking 2 . [On Hit] Inflict 2 Rupture [On Hit] At 4+ Gluttony or Gloom Reson., inflict Centipede Venom by Reson. (max 5) Sinking (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": -7,
+        "coin_count": 2,
+        "max_power_displayed": 2,
+        "max_power_calculated": 2,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Reversal Death by Gu Poison",
+      "description_raw": "Whenever this unit inflicts Sinking Potency, Sinking Count, or 'Unique Sinking ' using its Attack Skills, gain 1 Offense Level Up next turn (max 2) - At 3+ Reson., with the same conditionals, gain 1 Offense Level Up next turn instead (max 3)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/n-corp-mittelhammer-don-quixote",
+  "identity_name": "N Corp. Mittelhammer Don Quixote",
+  "meta_description": "N Corp. Mittelhammer Don Quixote is a ★★ Don Quixote identity in Limbus Company (Tremor, Bleed). See skills, passives, resistances, HP 265 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Rightful Purge",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [Heads Hit] Inflict 2 Nails [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict 2 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=n-corp-mittelhammer-don-quixote~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Enactment!",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "1 . [On Hit] Trigger Tremor Burst +30% damage to targets that have 5+ Nails",
+      "clash_calculator_href": "/en/clash-calculator?a=4,12,1&alv=66&aid=n-corp-mittelhammer-don-quixote~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Fanatical Judgement",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Nails 2 . [Heads Hit] Inflict 2 Nails [On Hit] Inflict +1 Tremor Count 3 . [Heads Hit] If target has 5+ Nails, inflict 1 Attack Power Down next turn [Heads Hit] If target has 5+ Nails, inflict 2 Paralyze next turn [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=66&aid=n-corp-mittelhammer-don-quixote~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Lust Guard Guard Base Power 10 Coin × 1 + 5 Max 15"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Thou Shalt Hammer!",
+      "text": "Combat Thou Shalt Hammer! Lust x 3 Owned , Own 3+ Lust sin resources [ Enemy ] Tremor Count +1 If the target has Nails, inflict +1 Tremor Count. If this unit is Fanatic, inflict +1 Nails."
+    },
+    {
+      "type": "support",
+      "name": "Hammer of Zealotry",
+      "text": "Support Hammer of Zealotry Lust x 4 Owned , Own 4+ Lust sin resources [ Self ] DMG +10% 1 Fanatic ally that has the least SP deals +10% damage"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/n-corp-mittelhammer-don-quixote",
+    "retrieved_at_utc": "2026-11-17T20:31:01.538178+00:00",
+    "sha256": "b00c6a5383784b89fb132a4e6678509120b780c6807173cc2535c11fff25afba",
+    "html_file": "data/external/limbusdeck/html/n-corp-mittelhammer-don-quixote.html"
+  },
+  "collection_issues": []
+}

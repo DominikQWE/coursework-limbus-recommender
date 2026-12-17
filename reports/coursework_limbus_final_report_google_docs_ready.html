@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Курсова робота — Limbus recommender</title>
+<style>
+body { font-family: "Times New Roman", Times, serif; font-size: 14pt; line-height: 1.5; color: #000; max-width: 17cm; margin: 0 auto; }
+h1 { font-size: 18pt; font-weight: bold; margin-top: 1.2em; margin-bottom: 0.6em; }
+h2 { font-size: 16pt; font-weight: bold; margin-top: 1.1em; margin-bottom: 0.5em; }
+h3 { font-size: 14pt; font-weight: bold; margin-top: 0.8em; margin-bottom: 0.4em; }
+p { text-align: justify; margin: 0.4em 0; text-indent: 1.25cm; }
+p:first-of-type, h1 + p, h2 + p, h3 + p { text-indent: 0; }
+table.data-table { width: 100%; border-collapse: collapse; margin: 0.8em 0; font-size: 13pt; }
+table.data-table th, table.data-table td { border: 1px solid #333; padding: 6px 8px; vertical-align: top; }
+table.data-table th { background: #f2f2f2; font-weight: bold; text-align: center; }
+figure { margin: 1em 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+figcaption { font-size: 12pt; font-style: italic; margin-top: 0.4em; }
+pre { background: #f8f8f8; padding: 8px; border: 1px solid #ddd; overflow-x: auto; }
+code { font-family: Consolas, monospace; font-size: 11pt; }
+</style>
+</head>
+<body>
+<h1>РОЗРОБКА РЕКОМЕНДАЦІЙНОЇ СИСТЕМИ ДЛЯ ФОРМУВАННЯ БІЛДІВ У LIMBUS COMPANY</h1>
+<br>
+<p><em>(Фінальна версія звіту — coursework_limbus_final_report)</em></p>
+<br>
+<h1>ТИТУЛЬНА СТОРІНКА</h1>
+<br>
+<p><em>[Placeholder: оформити за вимогами кафедри.]</em></p>
+<br>
+<hr>
+<br>
+<h1>ЗАВДАННЯ ТА КАЛЕНДАРНИЙ ПЛАН</h1>
+<br>
+<p><em>[Placeholder: вставити офіційне завдання та календарний графік.]</em></p>
+<br>
+<hr>
+<br>
+<h1>АНОТАЦІЯ</h1>
+<br>
+<p>У роботі реалізовано data-centric ML MVP для комбінаторної рекомендації команди під build profile. Limbus Company — контрольована предметна область. Пайплайн: збір і аудит даних, rule-based baseline, LimbusDeck weak supervision, human annotations, few-shot ML та active learning.</p>
+<br>
+<p>Система не подається як supervised-модель на офіційному ground truth. **proxy-score** — rule-based heuristic baseline; основний ML — few-shot на `human_score` з human-in-the-loop active learning.</p>
+<br>
+<hr>
+<br>
+<h1>ЗМІСТ</h1>
+<br>
+<p><em>[Placeholder: оновити після верстки.]</em></p>
+<br>
+<hr>
+<br>
+<h1>ПЕРЕЛІК СКОРОЧЕНЬ</h1>
+<br>
+<p>- **MVP** — minimum viable product</p>
+<p>- **EDA** — exploratory data analysis</p>
+<p>- **LTR** — Learning-to-Rank</p>
+<p>- **POC** — proof of concept</p>
+<p>- **API** — application programming interface</p>
+<p>- **AL** — active learning</p>
+<br>
+<hr>
+<br>
+<h1>ВСТУП</h1>
+<br>
+<p>Задача — підтримка вибору комбінації Identity у дискретному просторі з нелінійними взаємодіями без зовнішньої числової цілі (ground truth). Реалізовано на даних Limbus Company з методологічними паралелями до інших доменів (командний драфт, підбір конфігурацій).</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 1. БІЗНЕС-АНАЛІЗ ТА АНАЛІЗ ДАНИХ</h1>
+<br>
+<h2>1.1 Business objective -&gt; ML objective</h2>
+<br>
+<table class="data-table">
+<tr>
+<th>Business objective</th>
+<th>ML objective</th>
+<th>Artifact</th>
+</tr>
+<tr>
+<td>Скоротити час ручного підбору</td>
+<td>Ранжувати top-N команд</td>
+<td>`scripts/run_full_demo.py`</td>
+</tr>
+<tr>
+<td>Пояснюваність</td>
+<td>score breakdown</td>
+<td>evaluation CSV</td>
+</tr>
+<tr>
+<td>Працювати без official GT</td>
+<td>proxy-score + weak external prior</td>
+<td>`evaluation.py`, LimbusDeck import</td>
+</tr>
+<tr>
+<td>Few-shot ML</td>
+<td>human_score + active learning</td>
+<td>`human_annotated_teams.csv`</td>
+</tr>
+</table>
+<h2>1.2 Data sources</h2>
+<br>
+<p>- `identities_seed.csv` — frozen seed (175 Identity), не змінюється mass merge.</p>
+<p>- LimbusDeck — fan-resource (`data/external/limbusdeck/`, `source_based_*`).</p>
+<p>- Demo/eval: `final_demo_summary.csv`, `recommendation_evaluation_summary.csv`.</p>
+<br>
+<h2>1.3 Data quality / EDA</h2>
+<br>
+<p>- 175 rows, 5 verified / 170 unverified.</p>
+<p>- Audit issues зафіксовані; passive uncertainty у штрафах.</p>
+<br>
+<h2>1.4 Зовнішні джерела даних та weak supervision</h2>
+<br>
+<p>[LimbusDeck](https://limbusdeck.com/) — **fan-resource external source**, не official ground truth. Recommended comps імпортуються як weak prior (`aggregated_external_tier_score`). Деталі: `docs/external_data_sources.md`.</p>
+<br>
+<h2>1.5 Machine Learning Canvas (скорочено)</h2>
+<br>
+<table class="data-table">
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+<tr>
+<td>Predictive task</td>
+<td>Релевантність команди під profile</td>
+</tr>
+<tr>
+<td>Тип моделі</td>
+<td>**Rule-based heuristic baseline** (ваги не навчені)</td>
+</tr>
+<tr>
+<td>ML-контур</td>
+<td>Few-shot + active learning на human labels</td>
+</tr>
+<tr>
+<td>Metrics</td>
+<td>Proxy metrics; MAE/ρ на human/external weak labels</td>
+</tr>
+</table>
+<h2>1.6 Висновки до розділу 1</h2>
+<br>
+<p>Зафіксовано бізнес-цілі, джерела та обмеження даних (мало verified). LimbusDeck підключено як weak supervision. Наступний етап — інженерія ознак і baseline без претензії на ML ground truth.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 2. ІНЖЕНЕРІЯ ДАНИХ</h1>
+<br>
+<p>1. Імпорт wiki.gg / Fandom; freeze manual seed.</p>
+<p>2. Аудит тегів; quality tiers.</p>
+<p>3. `import_limbusdeck_sources.py` → source-based teams.</p>
+<p>4. `prepare_human_annotated_team_dataset.py` → human annotation layer.</p>
+<br>
+<p>Ключове: seed не змінюється автоматичними merge.</p>
+<br>
+<h2>2.8 Висновки до розділу 2</h2>
+<br>
+<p>Побудовано reproducible data layer: internal seed + external fan-resource + таблиця для human labels. Source URL зберігаються окремо від робочої розмітки.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 3. ІНЖЕНЕРІЯ МОДЕЛІ МАШИННОГО НАВЧАННЯ</h1>
+<br>
+<h2>3.1 Baseline (rule-based, not ML)</h2>
+<br>
+<p>- quality-aware recommender + combinatorial optimizer</p>
+<p>- **proxy-score** — внутрішня евристика (не target для ML)</p>
+<p>- few-shot + active learning — основний ML-контур</p>
+<br>
+<h2>3.2 Формула final_score (legacy weighted heuristic)</h2>
+<br>
+<p>\[</p>
+<p>final\_score = 0.35 \cdot syn + 0.25 \cdot aff + 0.20 \cdot clh + 0.12 \cdot sta + 0.08 \cdot spd</p>
+<p>\]</p>
+<br>
+<p>**Ваги 0.35 / 0.25 / 0.20 / 0.12 / 0.08 не є навченими параметрами моделі.** Вони визначені евристично на основі доменних знань і використовуються виключно як стартовий baseline для порівняння з навченою моделлю. Оптимізація ваг є частиною наступного етапу.</p>
+<br>
+<p>`final_score` у `run_demo.py` — **Rule-based heuristic baseline (ваги не навчені)**, не ML-модель.</p>
+<br>
+<h2>3.3 Coursework pipeline</h2>
+<br>
+<p>`quality_aware_recommender.py`, `ego_recommender.py` (POC), `combinatorial_optimizer.py`. Система не гарантує глобальний optimum.</p>
+<br>
+<h2>3.4 Формування анотованого датасету команд</h2>
+<br>
+<p>Ручна розмітка виконана у таблиці `reports/limbus_source_based_labeling_queue_52_named_no_links.xlsx` (лист `named_queue_no_links`) і імпортована скриптом `import_manual_source_based_queue.py` [1].</p>
+<br>
+<p>- **52** source-based команди з повними назвами Identity;</p>
+<p>- **52** human labels (`expert_rating_1_5` → `human_score`, шкала 1–5);</p>
+<p>- `keep_for_ml=yes` для всіх релевантних рядків; `aggregated_external_tier_score` з LimbusDeck — **опційний weak prior**, не target.</p>
+<br>
+<p>Артефакти: `data/interim/source_based_recommended_teams.csv`, `data/interim/human_annotated_teams.csv`. LimbusDeck raw comps (21) зберігаються окремо в `data/external/limbusdeck/` і **не перезаписують** ручну таблицю.</p>
+<br>
+<h2>3.5 Few-shot фаза</h2>
+<br>
+<p>`scripts/train_few_shot_team_ranker.py` — target **human_score**, не heuristic_proxy_score / final_score [8].</p>
+<br>
+<p>На **52** labels (KFold=5): Ridge MAE≈**1.04**, RandomForest MAE≈**1.04**; few-shot KNN (seed=10, holdout=5) MAE≈**0.67**. R² на малій вибірці нестабільний і не інтерпретується як доказ якості рекомендацій.</p>
+<br>
+<h2>3.6 Active Learning loop</h2>
+<br>
+<p>`scripts/run_active_learning_simulation.py` — query-by-committee (два RandomForest, disagreement = |pred₁−pred₂|) [9]. При **52** labels виконано 5 ітерацій симуляції.</p>
+<br>
+<p>У поточній симуляції active learning використано query-by-committee на двох RandomForestRegressor. Отримана крива **не демонструє стабільної переваги QBC** над випадковим добором: на окремих ітераціях random sampling має менший MAE. Тому результат слід трактувати обережно. У межах курсової роботи active learning показує не гарантоване покращення якості моделі, а **працездатність human-in-the-loop pipeline**: система може вибирати наступні приклади для розмітки за критерієм невизначеності.</p>
+<br>
+<p><em>Таблиця 3.3 — Результати active learning симуляції</em></p>
+<br>
+<table class="data-table">
+<tr>
+<th>Ітерація</th>
+<th>Train size</th>
+<th>MAE QBC</th>
+<th>MAE random</th>
+<th>Кращий підхід на ітерації</th>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>0.9711</td>
+<td>1.2319</td>
+<td>QBC</td>
+</tr>
+<tr>
+<td>2</td>
+<td>15</td>
+<td>0.9652</td>
+<td>0.7246</td>
+<td>Random sampling</td>
+</tr>
+<tr>
+<td>3</td>
+<td>20</td>
+<td>1.0539</td>
+<td>0.8886</td>
+<td>Random sampling</td>
+</tr>
+<tr>
+<td>4</td>
+<td>25</td>
+<td>1.0238</td>
+<td>0.8901</td>
+<td>Random sampling</td>
+</tr>
+<tr>
+<td>5</td>
+<td>30</td>
+<td>0.9584</td>
+<td>0.9845</td>
+<td>QBC</td>
+</tr>
+</table>
+<p>За даними таблиці 3.3 QBC має кращий MAE на ітераціях **1 та 5**, тоді як random sampling кращий на ітераціях **2–4**. Це означає, що на малому наборі з 52 ручними мітками **перевага QBC статистично не підтверджена**. Основним результатом цього експерименту є не доведення переваги конкретної query strategy, а демонстрація можливості організувати цикл: розмітка → навчання → вибір наступних прикладів → повторне навчання.</p>
+<br>
+<p>QBC не має стабільної переваги в усіх ітераціях. Це очікувано для малого набору міток і нестабільного holdout. Тому результат AL-симуляції використовується як **POC процесу**, а не як доказ переваги QBC.</p>
+<br>
+<p>**Рисунок 3.2 – Порівняння QBC та випадкового добору в active learning симуляції** (`defense_artifacts/figures/active_learning_curve.png`).</p>
+<br>
+<p>З графіка видно, що QBC не забезпечує стабільного виграшу на всіх ітераціях. На малому наборі міток random sampling у частині ітерацій має менший MAE. Тому рисунок використовується для демонстрації AL-процесу, **а не як доказ переваги QBC**.</p>
+<br>
+<h2>3.7 External weak supervision через LimbusDeck</h2>
+<br>
+<p>[LimbusDeck](https://limbusdeck.com/) [1] — fan-resource: recommended comps, identities, E.G.O (`import_limbusdeck_sources.py`, rate-limited). Це **weak external prior**, не official ground truth [10].</p>
+<br>
+<h2>3.8 Технічна sanity-check апроксимації proxy-score</h2>
+<br>
+<p>`train_proxy_score_model.py` (R²≈0.99) — **sanity-check апроксимації власної rule-based евристики**, не ML-результат і не метрика якості рекомендацій для користувача.</p>
+<br>
+<h2>3.9 Висновки до розділу 3</h2>
+<br>
+<p>Розділено rule-based baseline (ненавчені ваги) та ML-контур на human labels. Few-shot реалізовано на 52 командах. **Active learning** у роботі реалізовано як human-in-the-loop механізм, а не як остаточно доведений спосіб підвищення точності: порівняння QBC із random sampling показало змішані результати (табл. 3.3). Цей блок — proof of concept для майбутнього розширення датасету, а не фінальне підтвердження переваги query strategy. Наступний етап — більша розмітка, Learning-to-Rank [11] та user study.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 4. ОЦІНЮВАННЯ МОДЕЛІ</h1>
+<br>
+<h2>4.1 Offline proxy evaluation</h2>
+<br>
+<p>Coverage, diversity, quality risk, overall proxy score — для порівняння команд без official GT.</p>
+<br>
+<h2>4.2 Результати по профілях (best proxy)</h2>
+<h1>Evaluation summary</h1>
+<br>
+<table class="data-table">
+<tr>
+<th>Metric</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+<tr>
+<td>demo_status</td>
+<td>passed</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>build_profiles_count</td>
+<td>7</td>
+<td>final_demo_summary.csv / recommendation_evaluation_summary.csv</td>
+</tr>
+<tr>
+<td>best profile by proxy score</td>
+<td>tremor</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>best proxy score</td>
+<td>87.58</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>weakest profile by proxy score</td>
+<td>sinking</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>weakest proxy score</td>
+<td>69.76</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>average proxy score</td>
+<td>79.78</td>
+<td>final_demo_summary.csv</td>
+</tr>
+</table>
+<br>
+<h2>4.3 External weak validation / Spearman</h2>
+<br>
+<p>`build_external_tier_validation_dataset.py` — порівняння profile-level heuristic proxy (1–5) із fan-resource та human сигналами.</p>
+<br>
+<p>- Spearman ρ (heuristic_proxy vs **human_score**, n=52): **≈−0.09** (p≈0.53) — слабкий зв’язок підтверджує, що rule-based baseline не замінює експертну оцінку.</p>
+<p>- Для LimbusDeck comps із `aggregated_external_tier_score` (n=21) ρ(heuristic, external) **≈−0.32** — також не доказ якості евристики.</p>
+<br>
+<p>Рисунок: `defense_artifacts/figures/external_tier_validation_scatter.png`.</p>
+<br>
+<h2>4.4 Few-shot results</h2>
+<br>
+<p>Див. `defense_artifacts/tables/few_shot_ml_results.md`, рисунок `few_shot_model_comparison.png`. Target: human_score. **Не** подавати proxy-RF R²≈0.99 як ML-результат.</p>
+<br>
+<h2>4.5 Active learning</h2>
+<br>
+<p>`defense_artifacts/tables/active_learning_results.md`, рисунок 3.2 — симуляція на 52 labels.</p>
+<br>
+<h3>4.5.1 Оцінювання active learning</h3>
+<br>
+<p>Результати active learning оцінювалися обережно, оскільки кількість ручних міток становить **52** команди. Порівняння QBC із random sampling **не показало стабільної переваги QBC**: випадковий добір мав нижчий MAE на ітераціях 2, 3 і 4 (табл. 3.3). Це свідчить, що в межах поточного MVP active learning варто розглядати як **організаційний механізм добору прикладів** для наступної розмітки, а не як доведений спосіб покращення точності моделі.</p>
+<br>
+<p>Active learning simulation у роботі демонструє реалізацію human-in-the-loop процесу добору прикладів, але **не доводить стабільної переваги QBC** над random sampling на малому наборі з 52 ручними мітками.</p>
+<br>
+<h2>4.6 Фінальна порівняльна таблиця моделей</h2>
+<br>
+<p>`defense_artifacts/tables/final_model_comparison.md` — proxy baseline, few-shot KNN, Ridge/RF, active learning iterations. Порожні метрики позначені «not available», без вигаданих чисел.</p>
+<br>
+<h2>4.7 Обмеження оцінювання</h2>
+<br>
+<p>- LimbusDeck / tier — fan-resource weak supervision, не official ground truth [1], [10].</p>
+<p>- Одноанотатор (`student_annotator_1`) — обмеження без inter-rater agreement.</p>
+<p>- 52 labels достатні для few-shot POC, але недостатні для стабільного production ML.</p>
+<p>- **Active learning simulation** має обмеження: малий labeled dataset, один анотатор, невеликий holdout і висока варіативність MAE. Через це **перевага QBC над random sampling не може вважатися доведеною**.</p>
+<br>
+<h2>4.8 Висновки до розділу 4</h2>
+<br>
+<p>Proxy evaluation, external weak validation та ML на human labels **розведені методологічно**. Слабкий Spearman між евристикою та human_score — аргумент на користь few-shot ML, а не «провал» проєкту. Наступний крок — більша розмітка та LTR [11].</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 5. РОЗГОРТАННЯ MVP</h1>
+<br>
+<h2>5.1 Контури</h2>
+<br>
+<p>- Legacy: `run_demo.py`, `api/main.py`</p>
+<p>- Main: `scripts/run_full_demo.py`, `src/recommender/`</p>
+<br>
+<h2>5.2 Deployment commands</h2>
+<br>
+<pre><code>```bash</code></pre>
+<p>python run_demo.py</p>
+<p>python scripts/run_full_demo.py</p>
+<p>python scripts/import_manual_source_based_queue.py</p>
+<p>python scripts/import_limbusdeck_sources.py</p>
+<p>python scripts/train_few_shot_team_ranker.py</p>
+<p>python scripts/run_active_learning_simulation.py</p>
+<p>python scripts/export_final_report_for_google_docs.py</p>
+<pre><code>```</code></pre>
+<br>
+<h2>5.3 Web-MVP / roadmap</h2>
+<br>
+<p>LimbusDeck [1] — **functional reference** (аналог функцій), без копіювання дизайну, текстів або branding.</p>
+<br>
+<p>Плановий web-MVP (FastAPI [6] + frontend):</p>
+<br>
+<table class="data-table">
+<tr>
+<th>Модуль</th>
+<th>Призначення</th>
+</tr>
+<tr>
+<td>Deck Builder</td>
+<td>збір команди під profile</td>
+</tr>
+<tr>
+<td>Recommended Teams</td>
+<td>top-N з rule-based + few-shot ranker</td>
+</tr>
+<tr>
+<td>Identities Database</td>
+<td>перегляд seed + weak external refs</td>
+</tr>
+<tr>
+<td>Team Analysis</td>
+<td>score breakdown, пояснюваність</td>
+</tr>
+<tr>
+<td>My Pool</td>
+<td>персоналізація (майбутній етап)</td>
+</tr>
+</table>
+<p>Поточний POC: `run_demo.py`, `api/main.py`, `scripts/run_full_demo.py`.</p>
+<br>
+<h2>5.4 Моніторинг розгортання</h2>
+<br>
+<p>Логи демо, `check_project_consistency.py`, експорт звіту в DOCX/HTML для Google Docs.</p>
+<br>
+<h2>5.5 Висновки до розділу 5</h2>
+<br>
+<p>Демонстраційний контур відтворюваний локально. Інтегровано LimbusDeck weak supervision та 52 human-labeled команди. Повноцінний web-UI — roadmap без копіювання стороннього продукту.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 6. МОНІТОРИНГ ТА СУПРОВІД</h1>
+<br>
+<h2>6.1 Monitoring plan</h2>
+<br>
+<p>Audit drift, schema drift, proxy score drift, retraining trigger після human labels.</p>
+<br>
+<h2>6.2 Source-based dataset monitoring</h2>
+<br>
+<p>- оновлення LimbusDeck import (rate-limited);</p>
+<p>- контроль `source_based_team_sources.csv`;</p>
+<p>- перевірка розбіжності weak prior vs human_score.</p>
+<br>
+<h2>6.3 Active learning як цикл підтримки</h2>
+<br>
+<p>Після накопичення labels — `train_few_shot_team_ranker.py` + `run_active_learning_simulation.py` → `active_learning_next_batch.csv`. QBC використовується як query strategy для POC; **стабільна перевага над random sampling не доведена** — потрібні більший labeled set і повторні експерименти.</p>
+<br>
+<h2>6.4 Обмеження MVP</h2>
+<br>
+<p>- proxy-score ≠ бойова ефективність;</p>
+<p>- few-shot потребує ≥20–40 human labels;</p>
+<p>- proxy ML R²≈0.99 — лише sanity-check евристики.</p>
+<br>
+<h2>6.5 Висновки до розділу 6</h2>
+<br>
+<p>Monitoring включає human-in-the-loop, source-based dataset і retraining trigger після накопичення `expert_rating_1_5`.</p>
+<br>
+<hr>
+<br>
+<h1>ВИСНОВКИ</h1>
+<br>
+<p>Реалізовано data-centric MVP: rule-based baseline, LimbusDeck weak supervision, human annotation dataset (52 команди), few-shot ML на `human_score`. Додатково реалізовано **active learning simulation**. Її результати **не доводять стабільної переваги QBC** над випадковим добором, однак показують, як у подальшому організувати human-in-the-loop цикл: модель пропонує приклади для наступної ручної оцінки, а після розмітки ці приклади додаються до навчального набору.</p>
+<br>
+<p>ML target — human_score; proxy-score залишається евристикою (ваги не навчені); LimbusDeck — fan-resource weak supervision, не official ground truth.</p>
+<br>
+<hr>
+<br>
+<br>
+<h2>Ілюстрації</h2>
+<br>
+<figure><img src="../defense_artifacts/figures/build_profile_proxy_scores.png" alt="Рисунок — Proxy score за build profile (rule-based baseline)"><figcaption>Рисунок — Proxy score за build profile (rule-based baseline)</figcaption></figure>
+<br>
+<p><em>Рисунок — Proxy score за build profile (rule-based baseline)</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/few_shot_model_comparison.png" alt="Рисунок — Few-shot ML (CV MAE)"><figcaption>Рисунок — Few-shot ML (CV MAE)</figcaption></figure>
+<br>
+<p><em>Рисунок — Few-shot ML (CV MAE)</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/active_learning_curve.png" alt="Рисунок 3.2 – Порівняння QBC та випадкового добору в active learning симуляції"><figcaption>Рисунок 3.2 – Порівняння QBC та випадкового добору в active learning симуляції</figcaption></figure>
+<br>
+<p><em>Рисунок 3.2 – Порівняння QBC та випадкового добору в active learning симуляції</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/identity_verification_distribution.png" alt="Рисунок — Розподіл verified/unverified"><figcaption>Рисунок — Розподіл verified/unverified</figcaption></figure>
+<br>
+<p><em>Рисунок — Розподіл verified/unverified</em></p>
+<br>
+<h1>СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ</h1>
+<br>
+<p>1. Limbus Deck. Limbus Company Team Builder &amp; Deck Comp Guide. URL: https://limbusdeck.com/ (дата звернення: 27.05.2026).</p>
+<p>2. Limbus Company Wiki (wiki.gg). URL: https://limbuscompany.wiki.gg/ (дата звернення: 27.05.2026).</p>
+<p>3. Project Moon. *Limbus Company* — предметна область.</p>
+<p>4. Ricci F., Rokach L., Shapira B. Recommender Systems Handbook. Springer.</p>
+<p>5. Burges C. From RankNet to LambdaRank to LambdaMART: An Overview. Learning-to-Rank, 2010.</p>
+<p>6. FastAPI Documentation. URL: https://fastapi.tiangolo.com/ (дата звернення: 27.05.2026).</p>
+<p>7. Pedregosa F. et al. scikit-learn: Machine Learning in Python. JMLR, 2011.</p>
+<p>8. Scikit-learn User Guide — Regression metrics. URL: https://scikit-learn.org/ (дата звернення: 27.05.2026).</p>
+<p>9. Settles B. Active Learning Literature Survey. UW-Madison, 2009.</p>
+<p>10. Sambasivan N. et al. Everyone wants to do the model work, not the data work: Data Cascades in ML. CHI, 2021.</p>
+<p>11. Sculley D. et al. Hidden Technical Debt in Machine Learning Systems. NIPS, 2015.</p>
+<p>12. Lundberg S., Lee S.-I. A Unified Approach to Interpreting Model Predictions (SHAP). NeurIPS, 2017.</p>
+<p>13. Chen T., Guestrin C. XGBoost: A Scalable Tree Boosting System. KDD, 2016.</p>
+<br>
+<hr>
+<br>
+<h1>ДОДАТКИ</h1>
+<br>
+<h2>ДОДАТОК А. Посилання на репозиторій та команди запуску</h2>
+<br>
+<pre><code>```bash</code></pre>
+<p>python scripts/check_project_consistency.py</p>
+<p>python scripts/import_manual_source_based_queue.py</p>
+<p>python scripts/import_limbusdeck_sources.py</p>
+<p>python scripts/build_external_tier_validation_dataset.py</p>
+<p>python scripts/train_few_shot_team_ranker.py</p>
+<p>python scripts/run_active_learning_simulation.py</p>
+<p>python scripts/build_final_model_comparison.py</p>
+<p>python scripts/export_final_report_for_google_docs.py</p>
+<pre><code>```</code></pre>
+<br>
+<h2>ДОДАТОК Б. Скорочена структура репозиторію</h2>
+<br>
+<p>`data/` (raw, interim, external), `src/recommender/`, `scripts/`, `defense_artifacts/`, `docs/`, `reports/`.</p>
+<br>
+<h2>ДОДАТОК В. Джерела зовнішнього weak supervision</h2>
+<br>
+<p>`docs/external_data_sources.md`, `data/external/limbusdeck/`, `source_based_team_sources.csv`.</p>
+<br>
+<h2>ДОДАТОК Г. Результати few-shot та active learning</h2>
+<br>
+<p>`defense_artifacts/tables/few_shot_ml_results.md`, `active_learning_results.md`, `final_model_comparison.md`.</p>
+</body>
+</html>

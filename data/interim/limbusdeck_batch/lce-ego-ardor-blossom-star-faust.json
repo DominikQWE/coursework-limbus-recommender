@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-ardor-blossom-star-faust",
+  "identity_name": "LCE E.G.O::Ardor Blossom Star Faust",
+  "meta_description": "LCE E.G.O::Ardor Blossom Star Faust is a ★★★ Faust identity in Limbus Company (Burn). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Ignition",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] At 10+ Burn , deal +10% damage [On Use] Gain 7 Burn and +1 Burn Count [On Use] Coin Power +1 for every 10 ( Burn on self + Burn on target) (max 2) 1 . [On Hit] Inflict 1 Burn [On Hit] Gain 2 Burn 2 . [On Hit] Inflict 1 Burn [On Hit] At 10+ Burn , inflict additional 3 Burn [On Hit] Gain 2 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=lce-ego-ardor-blossom-star-faust~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "E.G.O - A.B.S Activation",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Deal +10% damage for every 10 Burn on self (max 20%) [On Use] Gain +4 Burn Count [On Use] Coin Power +1 for every 4 ( Burn on self + Burn on target) (max 2) 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn 3 . Unbreakable Coin [On Hit without Cracking] Inflict 3 Burn [On Hit] If target has 15+ Burn , inflict +2 Burn Count on target",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=lce-ego-ardor-blossom-star-faust~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Drawn by Flame",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[Combat Start] Gain 7 Burn and +1 Burn Count [Before Use] At 30+ Burn , activate \"A.B.S Max Attunement 【Degraded Corrosion】\" instead Deal +12.5% damage for every 5 Burn on self (max 50%) [On Use] Base Power +1 for every 10 ( Burn on self + Burn on target) (max 2) [On Use] For every 30% missing HP on this unit, Coin Power +1 (max 2) 1 . [On Hit] Inflict 3 Burn 2 . [On Hit] Inflict 3 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=lce-ego-ardor-blossom-star-faust~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Resonating by Raising A.B.S Attunement.",
+      "text": "Wrath Resonating by Raising A.B.S Attunement. Evade Base Power 4 Coin × 1 + 10 Max 14 [On Use] At 10+ Burn , Coin Power +3 [On Use] Lose 5 Burn (once per turn) [On Evade] Lose 5 Burn (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Fireproof",
+      "text": "Combat Fireproof Cannot be Staggered or fall below 1 HP due to Burn damage"
+    },
+    {
+      "type": "combat",
+      "name": "Flame Moth",
+      "text": "Combat Flame Moth Wrath x 3 Owned , Own 3+ Wrath sin resources Combat Start: At 80%+ missing HP, and at less than 30 Burn , gain up to 30 Burn (once per Encounter) Turn End: Gain 1 Offense Level Up next turn for every 6 Burn on self (max 5) On death, activate the following: - Inflict 2 Burn on all enemies and inflict this unit's Burn between all enemies (max 3 per enemy) - Gain 2 E.G.O resource for the 2 least-owned Affinities If this unit died due to the A.B.S. Max Attunement 【Degraded Corrosion】 Skill, enhance the effect: - Inflict 3 Burn on all enemies and inflict this unit's Burn between all enemies (max 5 per enemy) - Gain 2 E.G.O resource for 2 least-owned E.G.O resources - If this unit had 30+ Burn , apply 3 Offense Level Up to 1 ally that Substitutes in"
+    },
+    {
+      "type": "support",
+      "name": "Residual Heat",
+      "text": "Support Residual Heat Wrath x 3 Res , 3-skill Wrath Resonance [ Enemy ] Burn Count +1 When 1 ally that has the lowest SP inflicts Burn with a Base Skill's On Hit effect, inflict 2 additional Burn (3 times max) - If the target the ally is attacking has 30+ Burn , inflict +1 Burn Count instead (max 3 times)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lce-ego-ardor-blossom-star-faust",
+    "retrieved_at_utc": "2026-11-17T20:28:58.825541+00:00",
+    "sha256": "0b4301e4fe19c98cf387e981d35b91a03eedcb3e89f14be00e8e94fe719bd0ac",
+    "html_file": "data/external/limbusdeck/html/lce-ego-ardor-blossom-star-faust.html"
+  },
+  "collection_issues": []
+}

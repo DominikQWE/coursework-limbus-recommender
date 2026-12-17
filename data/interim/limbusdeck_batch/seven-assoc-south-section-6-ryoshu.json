@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-6-ryoshu",
+  "identity_name": "Seven Assoc. South Section 6 Ryōshū",
+  "meta_description": "Seven Assoc. South Section 6 Ryoshu (Seven Assoc. South Section 6 Ryōshū) is a ★★ Ryoshu identity in Limbus Company (Rupture). See skills, passives, resistances, HP 204 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Slash",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 8,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=4,8,1&alv=70&aid=seven-assoc-south-section-6-ryoshu~s1",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Upper Slash",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 14,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,14,1&alv=70&aid=seven-assoc-south-section-6-ryoshu~s2",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Swash",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 19,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,3&alv=70&aid=seven-assoc-south-section-6-ryoshu~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Gluttony Counter Counter Base Power 8 Coin × 1 + 4 Max 12 1 . [On Hit] Inflict 1 Slash Fragility"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "C. I. H.",
+      "text": "Combat C. I. H. Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Self ] DMG +10% Deal +10% Slash damage this turn."
+    },
+    {
+      "type": "support",
+      "name": "Ice Breaker",
+      "text": "Support Ice Breaker Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Enemy ] Rupture Potency +1 1 ally that has the lowest Max HP inflicts +1 Rupture"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/seven-assoc-south-section-6-ryoshu",
+    "retrieved_at_utc": "2026-11-17T20:34:42.072018+00:00",
+    "sha256": "ca336c4e9fb058e30a575b18576b8c03b9c80c56ef362cc38a0b67de36ba2209",
+    "html_file": "data/external/limbusdeck/html/seven-assoc-south-section-6-ryoshu.html"
+  },
+  "collection_issues": []
+}

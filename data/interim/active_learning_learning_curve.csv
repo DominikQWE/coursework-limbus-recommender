@@ -1,0 +1,6 @@
+﻿iteration,train_size,mae_query_by_committee,mae_random_sampling,better_approach
+1,10,0.9711,1.2319,QBC
+2,15,0.9652,0.7246,Random sampling
+3,20,1.0539,0.8886,Random sampling
+4,25,1.0238,0.8901,Random sampling
+5,30,0.9584,0.9845,QBC

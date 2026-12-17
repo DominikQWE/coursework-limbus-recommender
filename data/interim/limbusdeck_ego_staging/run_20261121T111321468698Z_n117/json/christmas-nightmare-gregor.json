@@ -1,0 +1,81 @@
+{
+  "source_slug": "christmas-nightmare-gregor",
+  "index_metadata": {
+    "display_name": "Christmas Nightmare Gregor",
+    "sinner": "Gregor",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:34.474917+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Christmas Nightmare Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/christmas-nightmare-gregor",
+    "source_html_sha256": "0ccf69837e9f8ef14f3e9edaf83935d146d7398f25fdfdb397ed4ee77269b904",
+    "awakening": {
+      "name": "Christmas Nightmare",
+      "description_raw": "Skills Christmas Nightmare Sloth Slash Base Power 12 + Coin x + 4 = Max 20 If target has less than 0 SP, deal +1% damage for every SP value below 0 (max 45%) [Attack End] At max HP, heal 15 SP at Turn End and gain 1 Attack Power Up next turn 1 . [On Hit] Inflict 5 Tremor [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 2 . [On Hit] Heal (3 + highest Reson.)% of the missing HP on self (max 30% per Skill) [On Hit] Inflict 4 Sinking [On Hit] If target is in Staggered, Low Morale, or Panic states, inflict 1 Attack Power Down and Fragility against the Affinity of the highest Reson. next turn Tremor (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 4,
+        "coin_count": 2,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Christmas Nightmare",
+      "description_raw": "Corrosion Skill Corrosion Christmas Nightmare Sloth Slash Base Power 22 + Coin x -6 = Max 10 [Indiscriminate] Targets randomly If target has less than 0 SP, deal +1% damage for every SP value below 0 (max 45%) [Before Attack] Heal 10 HP on self [Attack End] At max HP, heal 20 SP at Turn End and gain 1 Attack Power Up next turn 1 . [On Hit] Inflict 5 Tremor [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 2 . [On Hit] Heal (3 + highest Reson.)% of the missing HP on self (max 30% per Skill) [On Hit] Inflict 4 Sinking [On Hit] If target is in Staggered, Low Morale, or Panic states, inflict 1 Attack Power Down and 2 Fragility against the Affinity of the highest Reson. next turn Tremor (Inflict) Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": -6,
+        "coin_count": 2,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Insomniac Night",
+      "description_raw": "Combat Start: against all enemies, inflict 1 Offense Level Down or 1 Defense Level Down to all enemies (# of enemies in Staggered, Low Morale, or Panic states) times. (2 times per turn) - Effect does not stack with E.G.O Gifts with the same effect.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Endured",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

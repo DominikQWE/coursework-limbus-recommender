@@ -1,0 +1,80 @@
+{
+  "source_slug": "ya-śunyatā-tad-rupam-outis",
+  "index_metadata": {
+    "display_name": "Ya Śūnyatā Tad Rūpam Outis",
+    "sinner": "Outis",
+    "grade": "TETH",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:14:17.179382+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Ya Śūnyatā Tad Rūpam Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/ya-śunyatā-tad-rupam-outis",
+    "source_html_sha256": "445456084b61e1ac152dc4c420ee929dc9969031193864e486de8a069e998528",
+    "awakening": {
+      "name": "Ya Śūnyatā Tad Rūpam",
+      "description_raw": "Skills Ya Śūnyatā Tad Rūpam Lust Slash Base Power 19 + Coin x + 4 = Max 23 [Attack End] Heal 18 SP [Attack End] Apply 1 Attack Power Up to 2 random other allies 1 . [On Hit] Inflict 2 Lust Fragility",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Ya Śūnyatā Tad Rūpam",
+      "description_raw": "Corrosion Skill Corrosion Ya Śūnyatā Tad Rūpam Lust Slash Base Power 25 + Coin x -8 = Max 17 [Indiscriminate] Targets randomly [Attack End] Apply 1 Attack Power Up to 2 random other allies 1 . [On Hit] Inflict 2 Lust Fragility [On Hit] Inflict 2 Fragile [Tails Hit] Gain 2 Fragile",
+      "numeric": {
+        "base_power": 25,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 17,
+        "max_power_calculated": 17,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Emptying",
+      "description_raw": "Gain 1 Lust DMG Up every turn\nGain 1 more when this unit has less than 0 SP",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "sloth": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

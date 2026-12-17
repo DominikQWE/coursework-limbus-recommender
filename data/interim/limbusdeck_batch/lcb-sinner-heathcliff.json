@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-heathcliff",
+  "identity_name": "LCB Sinner Heathcliff",
+  "meta_description": "LCB Sinner Heathcliff is a ★ Heathcliff identity in Limbus Company (Tremor). See skills, passives, resistances, HP 253 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Bat Bash",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 3 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=65&aid=lcb-sinner-heathcliff~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Smackdown",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain 1 Attack Power Up and Damage Up next turn 1 . [Heads Hit] Inflict 2 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=65&aid=lcb-sinner-heathcliff~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Upheaval",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 8,
+      "shown_max": 20,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "1 . [Heads Hit] Next Coin has +2 Power 2 . [On Hit] Trigger Tremor Burst",
+      "clash_calculator_href": "/en/clash-calculator?a=4,8,2&alv=65&aid=lcb-sinner-heathcliff~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Envy Counter Counter Base Power 7 Coin × 1 + 4 Max 11"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Ressentiment",
+      "text": "Combat Ressentiment Envy x 4 Res , 4-skill Envy Resonance [ Self ] DMG +10% Deal +10% damage to targets that have higher Max HP."
+    },
+    {
+      "type": "support",
+      "name": "Spite-driven",
+      "text": "Support Spite-driven Envy x 5 Owned , Own 5+ Envy sin resources [ Ally ] DMG +10% 1 ally that has the lowest Max HP deals +10% Blunt damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:54:06.085557+00:00",
+    "sha256": "3020bc40d998671a8a29f4c8040e1f06e6cd202cea2ec855813d52859052f320",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-heathcliff.html"
+  },
+  "collection_issues": []
+}

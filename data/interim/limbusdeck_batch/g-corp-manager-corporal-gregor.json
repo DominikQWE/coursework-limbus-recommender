@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/g-corp-manager-corporal-gregor",
+  "identity_name": "G Corp. Manager Corporal Gregor",
+  "meta_description": "G Corp. Manager Corporal Gregor is a ★★★ Gregor identity in Limbus Company (Rupture). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Hack",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=70&aid=g-corp-manager-corporal-gregor~s1",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Dismember",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 10,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 5+ Rupture , deal +50% damage 1 . [On Hit] Inflict 5 Rupture [On Hit] Heal by 50% of damage dealt",
+      "clash_calculator_href": "/en/clash-calculator?a=6,10,1&alv=70&aid=g-corp-manager-corporal-gregor~s2",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Eviscerate",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=70&aid=g-corp-manager-corporal-gregor~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gluttony Guard Guard Base Power 10 Coin × 1 + 4 Max 14"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Emergency Rations",
+      "text": "Combat Emergency Rations Gluttony x 4 Owned , Own 4+ Gluttony sin resources At less than 25% HP, heal by 5% of Max HP after winning a clash."
+    },
+    {
+      "type": "support",
+      "name": "Gene Code G-3",
+      "text": "Support Gene Code G-3 Gluttony x 4 Owned , Own 4+ Gluttony sin resources The ally with the least HP heals 5 HP after winning a clash."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/g-corp-manager-corporal-gregor",
+    "retrieved_at_utc": "2026-11-17T19:52:21.579107+00:00",
+    "sha256": "a91eeb7878801915a78f0cc15021606fd9f21d2014bed6d096e9604c39a60ffc",
+    "html_file": "data/external/limbusdeck/html/g-corp-manager-corporal-gregor.html"
+  },
+  "collection_issues": []
+}

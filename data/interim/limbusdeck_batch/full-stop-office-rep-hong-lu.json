@@ -1,0 +1,105 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/full-stop-office-rep-hong-lu",
+  "identity_name": "Full-Stop Office Rep Hong Lu",
+  "meta_description": "Full-Stop Office Rep Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Poise). See skills, passives, resistances, HP 226 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Take the Shot",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +3 Poise Count 1 . Spend 1 Ammo 2 . Spend 1 Ammo [On Hit] Gain 2 Poise 3 . Spend 1 Ammo [On Hit] Gain 2 Poise",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,3&alv=66&aid=full-stop-office-rep-hong-lu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Target Marked",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "Base Power +1 for every Ammo about to be spent by this Skill [On Use] If Full-Stop Office Fixer Heathcliff is on the field, every Reson. of the highest Reson. adds 25% chance that this unit activates Target Spotted [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 2 Poise 2 . Spend up to 3 Ammo Deal +( Ammo spent x 10)% damage +( Ammo spent x 10)% Damage on Critical Hit 3 . +20% Damage on Critical Hit [On Hit] Inflict 1 Bind next turn [On Hit] Inflict 1 Attack Power Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=full-stop-office-rep-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Full-Stop to Life",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 7,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 19,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "Base Power +1 for every Ammo about to be spent by this Skill [On Use] If Full-Stop Office Fixer Heathcliff is on the field, activate Target Spotted [On Use] Gain 5 Poise [Clash Win] Gain +2 Poise Count 1 . Spend 1 Ammo Deal +( Ammo spent x 15)% damage [On Hit] Raise the target's Stagger Threshold by 15% of damage dealt 2 . Spend up to 2 Ammo Deal +( Ammo spent x 15)% damage [On Hit] Raise the target's Stagger Threshold by 15% of damage dealt 3 . If target is Staggered, +30% Damage on Critical Hit [On Hit] Inflict 2 Bind next turn [On Hit] Inflict 2 Pierce Fragility",
+      "clash_calculator_href": "/en/clash-calculator?a=7,4,3&alv=68&aid=full-stop-office-rep-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Combat Poise",
+      "text": "Pride Combat Poise Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) Turn Start: at 0 Ammo , activate 'Beyond the Shadow' instead [On Evade] Gain 1 Poise (5 times per turn)"
+    },
+    {
+      "name": "Beyond the Shadow",
+      "text": "Pride Beyond the Shadow Counter Base Power 5 Coin × 2 + 4 Max 13 Poise (Boost) [Clashable Counter] +20% Damage on Critical Hit [On Use] Gain +2 Poise Count [Turn End] Reload (once per Encounter) 1 . [On Hit] Gain 1 Poise 2 . [On Hit] Gain 1 Poise"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Concentration",
+      "text": "Combat Concentration When flipping a Coin that consumes Ammo : even when this unit is out of Ammo , the attack does not get canceled. However, the affected Coins' On Hit effects do not activate in such cases."
+    },
+    {
+      "type": "combat",
+      "name": "Tactical Fire Support",
+      "text": "Combat Tactical Fire Support Pride x 5 Owned , Own 5+ Pride sin resources [ Self ] Poise Count +1 If the Full-Stop Office Fixer Heathcliff is in Overwatch Assignment state, or has been Deployed as a Backup unit, empower Full-Stop Office Rep. Hong Lu's Skill 2 and Skill 3 Combat Start: at 20+ Poise Potency, gain +1 Poise Count"
+    },
+    {
+      "type": "support",
+      "name": "Suppressing Fire",
+      "text": "Support Suppressing Fire Pride x 5 Owned , Own 5+ Pride sin resources [ Self ] DMG +10% Ally Identity that has the most Ammo deals +10% damage using Skills that spend Ammo (Does not activate when out of Ammo )"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/full-stop-office-rep-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:52:14.631816+00:00",
+    "sha256": "9a05875965383d80595fb2c24c00b6627c3893f6fe615362358c4188a60630d4",
+    "html_file": "data/external/limbusdeck/html/full-stop-office-rep-hong-lu.html"
+  },
+  "collection_issues": []
+}

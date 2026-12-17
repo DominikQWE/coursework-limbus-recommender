@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "wiki_identity",
+    "source_slug": "kurokumo-clan-wakashu-rodion",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion",
+    "html_file": "wiki_identity--kurokumo-clan-wakashu-rodion.html.gz",
+    "sha256": "3a269a5b6333b7d48c8b1d3702d08d66435194ee846c2acda3248b8d304f8619",
+    "collected_at": "2026-12-03T21:49:11.321351+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "wild-hunt-heathcliff",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Wild_Hunt_Heathcliff",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Wild_Hunt_Heathcliff",
+    "html_file": "wiki_identity--wild-hunt-heathcliff.html.gz",
+    "sha256": "38492fd988bdb8fff2dcbaf2bf87457790d4367578b882bb5f25c890cde2e482",
+    "collected_at": "2026-12-03T21:49:11.328578+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "the-manager-of-la-manchaland-don-quixote",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote",
+    "html_file": "wiki_identity--the-manager-of-la-manchaland-don-quixote.html.gz",
+    "sha256": "10b5412f35ad8c9f9404f1ed0351032eb9d1b53d6c4b2109a0068aedc1afc8c8",
+    "collected_at": "2026-12-03T21:49:11.305742+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "lcb-sinner-ishmael",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ishmael",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ishmael",
+    "html_file": "wiki_identity--lcb-sinner-ishmael.html.gz",
+    "sha256": "8852b442b61a30c2d1b16f1e9448b791b7922d9255237e55fe0733eb9cf14eba",
+    "collected_at": "2026-12-03T21:49:11.697447+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "lcb-sinner-heathcliff",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Heathcliff",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Heathcliff",
+    "html_file": "wiki_identity--lcb-sinner-heathcliff.html.gz",
+    "sha256": "9a1845075064d573d128ebc453b96ed63c3cbfd7c12857209c0a77fc6674985d",
+    "collected_at": "2026-12-03T21:49:11.800990+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "blind-obsession-ishmael",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Blind_Obsession_Ishmael",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Blind_Obsession_Ishmael",
+    "html_file": "wiki_ego--blind-obsession-ishmael.html.gz",
+    "sha256": "26523acfe23340c194fb33131a5cb937cb3c00ce955d5da23cb689d12a344399",
+    "collected_at": "2026-12-03T21:49:11.654710+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "blind-obsession-ryoshu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Blind_Obsession_Ry%C5%8Dsh%C5%AB",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Blind_Obsession_Ry%C5%8Dsh%C5%AB",
+    "html_file": "wiki_ego--blind-obsession-ryoshu.html.gz",
+    "sha256": "f3700fb832138ad7583814f2d124458150176564fad48fe3a0465e714ac558f1",
+    "collected_at": "2026-12-03T21:49:11.949209+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "fluid-sac-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Fluid_Sac_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Fluid_Sac_Faust",
+    "html_file": "wiki_ego--fluid-sac-faust.html.gz",
+    "sha256": "9178b18b14da5bc1907e5cad9cfe01cf3b8c796c3e7ad0acdde4c16c78c3815a",
+    "collected_at": "2026-12-03T21:49:12.007885+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "dimensional-shredder-hong-lu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Dimension_Shredder_Hong_Lu",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Dimension_Shredder_Hong_Lu",
+    "html_file": "wiki_ego--dimensional-shredder-hong-lu.html.gz",
+    "sha256": "f7e60a0e762bc4277e0b950f398c908238411158bba2cf15203d46fde4561f06",
+    "collected_at": "2026-12-03T21:49:12.200013+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "pursuance-meursault",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Pursuance_Meursault",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Pursuance_Meursault",
+    "html_file": "wiki_ego--pursuance-meursault.html.gz",
+    "sha256": "e1642b0c6c0f470392ba7b0eadc32770d2c1a373a0533b59d2502f8518c4bb30",
+    "collected_at": "2026-12-03T21:49:12.372614+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "sunshower-yi-sang",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Sunshower_Yi_Sang",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Sunshower_Yi_Sang",
+    "html_file": "wiki_ego--sunshower-yi-sang.html.gz",
+    "sha256": "0e5ac0eef35b97a5ed8bb1745baf4e4d2faa08ec789a075a273abb7667481ce4",
+    "collected_at": "2026-12-03T21:49:12.294162+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "telepole-don-quixote",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Telepole_Don_Quixote",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Telepole_Don_Quixote",
+    "html_file": "wiki_ego--telepole-don-quixote.html.gz",
+    "sha256": "8ac1523691c34c25a62078cf0d9aee6f85179e959f6385d8e51f6e7424d968d2",
+    "collected_at": "2026-12-03T21:49:12.493103+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "rime-shank-rodion",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Rime_Shank_Rodion",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Rime_Shank_Rodion",
+    "html_file": "wiki_ego--rime-shank-rodion.html.gz",
+    "sha256": "0ddda452b084cdf29bf9dda9bb5e8a22d6ded9d0ac5c1b9ab271d236a1c28750",
+    "collected_at": "2026-12-03T21:49:12.772923+00:00"
+  },
+  {
+    "kind": "wiki_skill_rules",
+    "source_slug": "skill",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Skill",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Skill",
+    "html_file": "wiki_skill_rules--skill.html.gz",
+    "sha256": "3ed47d7524f73a7a37bf6f550b5d9ad36b97127ef459fa3b2162ac16829f09ab",
+    "collected_at": "2026-12-03T21:49:12.996663+00:00"
+  }
+]

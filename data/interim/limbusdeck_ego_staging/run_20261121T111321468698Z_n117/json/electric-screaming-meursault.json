@@ -1,0 +1,79 @@
+{
+  "source_slug": "electric-screaming-meursault",
+  "index_metadata": {
+    "display_name": "Electric Screaming Meursault",
+    "sinner": "Meursault",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:40.925133+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Electric Screaming Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/electric-screaming-meursault",
+    "source_html_sha256": "8e061e938457ded9df94a36cdc8e46cbff4cdafea5201f0f345a5ac568e76bef",
+    "awakening": {
+      "name": "Electric Screaming",
+      "description_raw": "Skills Electric Screaming Envy Pierce Base Power 22 + Coin x + 4 = Max 26 [Before Attack] Gain +12 Charge Count [Attack End] Apply +8 Charge Count to 1 other ally that has the least Charge Count - Number of affected allies grows by (highest Envy Reson. - 2) (max 5) - At 4+ (highest Envy Reson.), apply 1 Envy DMG Up to self and all affected allies - At 6+ (highest Envy Reson.), apply 1 Envy DMG Up to self and all affected allies 1 . [On Hit] Inflict 3 Rupture Rupture (Inflict) Charge (Boost)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Electric Screaming",
+      "description_raw": "Corrosion Skill Corrosion Electric Screaming Envy Pierce Base Power 28 + Coin x -12 = Max 16 [Indiscriminate] Targets Randomly [Before Attack] Gain Atk Weight equal to (highest Envy Reson. - 2) (max 3) [Before Attack] At 10+ Charge Count, apply the effects applied from 'On Hit' twice [Before Attack] If this unit has 10+ Charge Count, spend up to 20 Charge Count; deal +3% damage for every Charge Count consumed (max 60%) 1 . [On Hit] Inflict 1 Paralyze [On Hit] Inflict 3 Rupture Rupture (Inflict)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Overloading Cables",
+      "description_raw": "Combat Start: At 4+ Reson., gain 2 Offense Level Up and 2 Defense Level Up . If the Reson. was an Envy Reson., apply the the above effects to the 2 units adjacent to this unit on the Dashboard as well",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

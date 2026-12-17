@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/multicrack-office-rep-faust",
+  "identity_name": "MultiCrack Office Rep Faust",
+  "meta_description": "MultiCrack Office Rep Faust is a ★★★ Faust identity in Limbus Company (Charge). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "40Y-3 Activation",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Consume 5 Charge Count to gain Coin Power +2 2 . [On Hit] Gain +3 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=multicrack-office-rep-faust~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Charge Countercurrent",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=69&aid=multicrack-office-rep-faust~s2",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "40Y-3 Charge",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=multicrack-office-rep-faust~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Charge",
+      "text": "Envy Charge Guard Base Power 12 Coin × 1 + 6 Max 18 Charge (Boost) [On Use] Gain +4 Charge Count (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Electrocurrent Dismantling",
+      "text": "Combat Electrocurrent Dismantling Envy x 3 Owned , Own 3+ Envy sin resources [ Ally ] Charge Potency +1 Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter At 2+ Charge , deal +( Charge x 3)% damage (max 15%) - If the target is at less than 50% HP, deal +( Charge x 5)% more damage (max 25%) On Kill, this unit and 2 allies that have the lowest Charge Count gain Charge Count equal to ( Charge + 2) (max 5, prioritizes allies that consume or gain Charge )"
+    },
+    {
+      "type": "support",
+      "name": "Auxiliary Dismantling Current",
+      "text": "Support Auxiliary Dismantling Current Envy x 5 Owned , Own 5+ Envy sin resources [ Ally ] Charge Count +3 When 1 ally that has the lowest Charge Count kills an enemy, the ally gains +3 Charge Count (once per turn, prioritizes allies that consume or gain Charge )"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/multicrack-office-rep-faust",
+    "retrieved_at_utc": "2026-11-17T20:30:43.210828+00:00",
+    "sha256": "e0b147137da80fe02448ef73afaedae7daaf84a7646e20a4a54099ea02b7fdde",
+    "html_file": "data/external/limbusdeck/html/multicrack-office-rep-faust.html"
+  },
+  "collection_issues": []
+}

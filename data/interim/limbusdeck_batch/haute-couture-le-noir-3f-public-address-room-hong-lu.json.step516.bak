@@ -1,0 +1,108 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+  "identity_name": "Haute Couture::Le Noir 3F Public Address Room Hong Lu | Limbus Company",
+  "meta_description": "Haute Couture::Le Noir 3F Public Address Room Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Tremor, Charge). See skills, passives, resistances, HP 316 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Please Listen to Me",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Deal +5% damage for every 2 Preservation Potency on self (max 10%) [On Use] Consume 3 Preservation Count to gain Coin Power +1 (max 2 times) [Skill End] At fewer than 10 Preservation Count, gain +3 Preservation Count 1 . [On Hit] Gain +4 Preservation Count 2 . [On Hit] Inflict 3 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=haute-couture-le-noir-3f-public-address-room-hong-lu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Repeat on Repeat",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Deal +10% damage for every 2 Preservation Potency on self (max 20%) [On Use] Consume 3 Preservation Count to gain Coin Power +1 (max 2 times) 1 . [On Hit] Inflict +3 Tremor Count [On Hit] Gain +5 Preservation Count 2 . If this unit has Time to Listen , Reuse this Coin once (once per Skill) [On Hit] Inflict 1 Auditive Punishment [Reuse - On Hit] Deal 3 SP damage [Reuse - On Hit] Inflict 1 Sloth Resist Down this turn and next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=67&aid=haute-couture-le-noir-3f-public-address-room-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Horribly Infinite Replay",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "Deal +10% damage for every 2 Preservation Potency on self (max 30%) [On Use] Gain ( Preservation Potency on self x 3) Le Noir: Worsted Overcoat (max 15 per Skill) [On Use] Consume 5 Preservation Count to gain Coin Power +1 (max 3 times) [Attack End] If this unit does not have Time to Listen , gain 1 Ready to Narrate (once per turn) 1 . [On Hit] Inflict 3 Tremor 2 . [On Hit] Inflict +3 Tremor Count [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . If this unit has Time to Listen , Reuse this Coin once (once per Skill) [On Hit] At 2+ Preservation Potency, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Inflict 1 Auditive Punishment [Reuse - On Hit] Deal 5 SP damage [Reuse - On Hit] Deal Sloth Damage equal to 30% of this Coin's final damage",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=haute-couture-le-noir-3f-public-address-room-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Customer Announcement",
+      "text": "Sloth Customer Announcement Counter Base Power 5 Coin × 2 + 4 Max 13 Tremor (Inflict) Charge (Boost) [Clashable Counter] Deal +25% damage for every 2 Preservation Potency on self (max 75%) [Combat Start] If this unit does not have Assist Defense , gain 1 Assist Defense [Before Use] If this unit has Time to Listen , activate \"Horribly Infinite Replay\" instead (once per Encounter) [On Use] Coin Power +1 for every 3 Preservation Potency on self (max 2) [On Use] Gain ( Preservation Potency on self x 3) Le Noir: Worsted Overcoat (max 15 per Skill) [On Use] Gain +4 Preservation Count 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Inflict 1 Tremor"
+    },
+    {
+      "name": "Warning Announcement",
+      "text": "Sloth Warning Announcement Guard Base Power 4 Coin × 1 + 10 Max 14 Charge (Boost) Tremor (Consume) Clashable Guard Assist Defense exclusive Skill Final Power +1 for every 2 Preservation Potency on self (max 3) [On Use] Consume 6 Preservation Count to gain 1 Assist Defense next turn (once per turn) [On Use] If this unit does not have Time to Listen , gain 1 Ready to Narrate (once per turn) [Clash Win] Gain +4 Preservation Count [Clash Win] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "You Should Listen, You Know?",
+      "text": "Combat You Should Listen, You Know? Gain 1 Preservation Potency every time this unit consumes 10 cumulative Preservation Count in this Encounter Can gain up to 1 Ready to Narrate per turn - If this unit has Time to Listen , this unit cannot gain Ready to Narrate Turn End: At 2 Ready to Narrate , consume all Stacks and apply the following effects next turn: - Gain 2 Time to Listen - Inflict 2 Auditive Punishment on all enemies on the field (once per turn; in Focused Encounters, all Parts) - Reset the activation limit on the \"Before Use\" effect on the \"Customer Announcement\" Skill"
+    },
+    {
+      "type": "combat",
+      "name": "Le Noir: Worsted",
+      "text": "Combat Le Noir: Worsted Envy x 3 Owned , Own 3+ Envy sin resources Defense Skill Clash Power +1 for every Preservation Potency on self (max 5) At 8+ Le Noir: Worsted Overcoat , after this unit consumes Preservation Count using the \"Warning Announcement\" Skill, gain +( Preservation Count consumed by said Skill) Preservation Count at Skill End (once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Tuck Them Under a Blanket",
+      "text": "Support Tuck Them Under a Blanket Sloth x 3 Res , 3-skill Sloth Resonance [ Self ] Defense +1 The first Identity to use an Assist Defense exclusive Skill in a turn gains 1 Protection on said Skill Use (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:52:32.100214+00:00",
+    "sha256": "298a08b797587498cea1893a376b8d1acff68598300477bc08d2b8242da804e0",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-noir-3f-public-address-room-hong-lu.html"
+  },
+  "collection_issues": []
+}

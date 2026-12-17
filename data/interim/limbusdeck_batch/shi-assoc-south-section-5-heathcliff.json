@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/shi-assoc-south-section-5-heathcliff",
+  "identity_name": "Shi Assoc. South Section 5 Heathcliff",
+  "meta_description": "Shi Assoc. South Section 5 Heathcliff is a ★★ Heathcliff identity in Limbus Company (Poise). See skills, passives, resistances, HP 265 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Extreme Edge",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At less than 50% HP, Skill Power +2 [On Use] Gain +3 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,1&alv=66&aid=shi-assoc-south-section-5-heathcliff~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Flying Sword",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 10,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At less than 50% HP, +2 Skill Power [On Use] Gain 3 Poise",
+      "clash_calculator_href": "/en/clash-calculator?a=5,10,1&alv=66&aid=shi-assoc-south-section-5-heathcliff~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Flashing Strike",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=66&aid=shi-assoc-south-section-5-heathcliff~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Wrath Counter Counter Base Power 8 Coin × 1 + 5 Max 13 [On Use] Lose 5 HP At 3+ Poise Count, Damage +50%"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Respiration",
+      "text": "Combat Respiration Wrath x 3 Res , 3-skill Wrath Resonance [ Self ] DMG +10% After taking damage from attacks this turn, deal +10% damage."
+    },
+    {
+      "type": "support",
+      "name": "Self-neglect",
+      "text": "Support Self-neglect Wrath x 3 Res , 3-skill Wrath Resonance 1 ally with the least HP deals and takes +20% damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/shi-assoc-south-section-5-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:34:55.343885+00:00",
+    "sha256": "5ab591826017614c32eca0a834d0fd39b40c82d575fe4b93f49e603e5e055541",
+    "html_file": "data/external/limbusdeck/html/shi-assoc-south-section-5-heathcliff.html"
+  },
+  "collection_issues": []
+}

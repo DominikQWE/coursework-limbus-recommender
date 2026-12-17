@@ -1,0 +1,84 @@
+{
+  "source_slug": "garden-of-thorns-gregor",
+  "index_metadata": {
+    "display_name": "Garden of Thorns Gregor",
+    "sinner": "Gregor",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:44.362218+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Garden of Thorns Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/garden-of-thorns-gregor",
+    "source_html_sha256": "d746a3626f7a53c83c290ab054db9fd0a8b4a59b9d9b8d4ec0d708ee9c46eea2",
+    "awakening": {
+      "name": "Garden of Thorns",
+      "description_raw": "Skills Garden of Thorns Lust Slash Base Power 20 + Coin x + 10 = Max 30 [Before Attack] Gain (# of highest Reson. - 2) Atk Weight (Max 3) [On Use] Apply 1 '(Corresponding Sin Affinity) Damage Up ' and 1 '(Corresponding Sin Affinity) Power Up ' to (4 + # of highest Reson.) allies. - At 4+ Corresponding Reson., apply 1 additional '(Corresponding Sin Affinity) Damage Up ' - At 5+ Corresponding Reson., apply 1 additional '(Corresponding Sin Affinity) Power Up ' - At 6+ Corresponding A-Reson., apply the above effects next turn as well 1 . [Attack End] Heal 4 allies with the lowest HP percentages for 22% HP of their max HP - Heal (highest Reson. - 2) more allies (max 3)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Garden of Thorns",
+      "description_raw": "Corrosion Skill Corrosion Garden of Thorns Lust Slash Base Power 30 + Coin x -10 = Max 20 [Indiscriminate] Targets Randomly [Before Attack] Gain (highest Reson. - 2) Atk Weight (max 3) 1 . [On Hit] Inflict 1 Damage Down . Inflict 2 Bind next turn [On Hit] Inflict 1 'Fragility' and 1 ' Power Down ' for the Sin Affinity with the highest Resonance count - At 4+ Corresponding Reson., inflict 1 additional '(Corresponding Sin Affinity) Fragility' - At 5+ Corresponding Reson., inflict 1 additional '(Corresponding Sin Affinity) Power Down ' - At 6+ Corresponding A-Reson., apply the above effects next turn as well",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Crown of Roses",
+      "description_raw": "Turn Start: Inflict 2 Rupture Potency on a random enemy(In Focused Encounters, all parts) When activating Absolute Resonance, inflict 2 Rupture Potency on all enemies at Combat Start",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 30,
+      "second_value": 60,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Ineffective",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

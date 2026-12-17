@@ -1,0 +1,81 @@
+{
+  "source_slug": "yearning-mircalla-don-quixote",
+  "index_metadata": {
+    "display_name": "Yearning-Mircalla Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:17.660474+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Yearning-Mircalla Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/yearning-mircalla-don-quixote",
+    "source_html_sha256": "d68e914df881e6a4dd78c3881679437d2a461f239f60a041c32b6f16059dae57",
+    "awakening": {
+      "name": "Yearning - Mircalla",
+      "description_raw": "Skills Yearning - Mircalla Lust Pierce Base Power 3 + Coin x + 3 = Max 15 This unit's HP does not drop below 1 while using this Skill. Coin Power +1 for every 10 Bleed on target (max 2) Clash Power +1 for every 100 Bloodfeast Consumed by this unit (max 5) [Before Attack] At less than 100 Bloodfeast , inflict 1 Bleed with every Hit [Attack End] For 3 turns, lose 10 SP at Turn End. 1 . Unbreakable Coin Deal +0.1% damage for every Bloodfeast Consumed (shared) (max 10%) 2 . Unbreakable Coin At 100+ Bloodfeast Consumed (shared) : deal +0.1% damage for every value (max 20%) 3 . Unbreakable Coin At 200+ Bloodfeast Consumed (shared) : deal +0.1% damage for every value (max 30%) 4 . Unbreakable Coin At 300+ Bloodfeast Consumed (shared) : deal +0.1% damage for every value (max 50%) [Hit after Clash Win] Inflict Polydipsic Rose based on the highest Lust A-Reson. (max 4) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 3,
+        "coin_power": 3,
+        "coin_count": 4,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Yearning - Mircalla",
+      "description_raw": "Corrosion Skill Corrosion Yearning - Mircalla Lust Pierce Base Power 30 + Coin x -10 = Max 10 [Indiscriminate] Targets randomly This unit's HP does not drop below 1 while using this Skill. If target has 10+ Bleed , Coin Power -1 At 200+ Bloodfeast Consumed by this unit, Coin Power -1 [Before Attack] At less than 150 Bloodfeast , inflict 1 Bleed with every hit [Before Attack] Gain 20 Bleed , and activate Bleed on self immediately. Lose 2 Bleed Count 1 . [On Hit] Inflict 1 Bleed for every 50 Bloodfeast Consumed (shared) (max 10) [On Hit] At 100- Bloodfeast , inflict 10 Bleed 2 . Deal +20% damage for every 100 Bloodfeast Consumed (shared) (max 100%) [Hit after Clash Win] Inflict Polydipsic Rose based on the highest Lust A-Reson. (max 5) [Hit after Clash Win] Heal by 50% of the HP damage dealt (max 10) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -10,
+        "coin_count": 2,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Spiring Crimson Blossom",
+      "description_raw": "Every time 10+ Bleed damage occurs, heal 1 SP on self (10 per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 5,
+      "gluttony": 3,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Ineffective",
+      "gloom": "Fatal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

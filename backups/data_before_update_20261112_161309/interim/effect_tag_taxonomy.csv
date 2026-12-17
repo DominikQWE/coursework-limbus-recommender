@@ -1,0 +1,68 @@
+tag,display_name,category,scope,description,is_core_status,is_unique_mechanic,is_buff,is_debuff,is_resource,related_tags,aliases,source_url,source_note,is_verified,audit_strength,audit_expected_when,audit_notes
+bleed,Bleed,status,combat,Core combat status: Bleed.,True,False,False,False,False,bleed_count,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+bleed_count,Bleed Count,status,combat,Core combat status: Bleed Count.,True,False,False,False,False,bleed,,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+rupture,Rupture,status,combat,Core combat status: Rupture.,True,False,False,False,False,rupture_count,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+rupture_count,Rupture Count,status,combat,Core combat status: Rupture Count.,True,False,False,False,False,rupture,,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+tremor,Tremor,status,combat,Core combat status: Tremor.,True,False,False,False,False,tremor_count;tremor_burst,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+tremor_count,Tremor Count,status,combat,Core combat status: Tremor Count.,True,False,False,False,False,tremor;tremor_burst,,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+tremor_burst,Tremor Burst,status,combat,Core combat status: Tremor Burst.,True,False,False,False,False,tremor;tremor_count,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+burn,Burn,status,combat,Core combat status: Burn.,True,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+sinking,Sinking,status,combat,Core combat status: Sinking.,True,False,False,False,False,sinking_count,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+sinking_count,Sinking Count,status,combat,Core combat status: Sinking Count.,True,False,False,False,False,sinking,,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+poise,Poise,status,combat,Core combat status: Poise.,True,False,False,False,False,poise_count,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+poise_count,Poise Count,status,combat,Core combat status: Poise Count.,True,False,False,False,False,poise,,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+charge,Charge,resource,combat,Generic Charge resource (distinct from Love/Hate unique mechanic).,False,False,False,False,True,charge_count,Charge,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+charge_count,Charge Count,resource,combat,Generic Charge count/potency wording (not Love/Hate Count).,False,False,False,False,True,charge,Charge Count,,manual_core_taxonomy_mvp_0_6_13,True,required,explicit_count,mvp_0_6_14_1
+haste,Haste,buff,combat,Combat buff: Haste.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+bind,Bind,debuff,combat,Combat debuff: Bind.,False,False,False,True,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+paralyze,Paralyze,debuff,combat,Combat debuff: Paralyze.,False,False,False,True,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+protection,Protection,buff,combat,Combat buff: Protection.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+damage_up,Damage Up,buff,combat,Combat buff: Damage Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+damage_down,Damage Down,debuff,combat,Combat debuff: Damage Down.,False,False,False,True,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+offense_level_up,Offense Level Up,buff,combat,Combat buff: Offense Level Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+defense_level_up,Defense Level Up,buff,combat,Combat buff: Defense Level Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+attack_power_up,Attack Power Up,buff,combat,Combat buff: Attack Power Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+pierce_dmg_up,Pierce Damage Up,buff,combat,Combat buff: Pierce Damage Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+blunt_dmg_up,Blunt Damage Up,buff,combat,Combat buff: Blunt Damage Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+slash_dmg_up,Slash Damage Up,buff,combat,Combat buff: Slash Damage Up.,False,False,True,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+damage_bonus,Damage Bonus,skill_modifier,combat,Percentage or conditional damage bonus (often tagged as damage_bonus in seed).,False,False,True,False,False,damage_up,Deal +X% damage,,manual_core_taxonomy_mvp_0_6_13,True,context_only,,mvp_0_6_14_1
+coin_power,Coin Power,skill_modifier,combat,Skill coin power modifiers.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+clash_power,Clash Power,skill_modifier,combat,Clash power modifiers.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+base_power,Base Power,skill_modifier,combat,Base skill power.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+final_power,Final Power,skill_modifier,combat,Final skill power.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+coin_reuse,Reuse Coin,skill_modifier,combat,Coin reuse mechanics.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+unbreakable_coin,Unbreakable Coin,skill_modifier,combat,Unbreakable coin skill property.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,recommended,,mvp_0_6_14_1
+attack_weight,Attack Weight,skill_modifier,combat,Attack weight / atk weight mechanics.,False,False,False,False,False,atk_weight_scaling,Atk Weight;Attack Weight,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+atk_weight_scaling,Attack Weight Scaling,skill_modifier,combat,Scaling tied to attack weight (seed naming).,False,False,False,False,False,attack_weight,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+speed,Speed,skill_modifier,combat,Speed-related skill effects.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,context_only,,mvp_0_6_14_1
+speed_difference,Speed Difference,skill_modifier,combat,Effects keyed on speed difference.,False,False,False,False,False,speed_scaling_damage,,,manual_core_taxonomy_mvp_0_6_13,True,context_only,,mvp_0_6_14_1
+speed_scaling_damage,Speed Scaling Damage,skill_modifier,combat,Damage scales with speed.,False,False,False,False,False,speed_difference,,,manual_core_taxonomy_mvp_0_6_13,True,context_only,,mvp_0_6_14_1
+hp_heal,HP Heal,skill_modifier,combat,HP healing.,False,False,False,False,False,healing;self_heal_on_hit,Heal HP,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+sp_heal,SP Heal,skill_modifier,combat,SP healing.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+sp_loss,SP Loss,skill_modifier,combat,SP loss / damage.,False,False,False,True,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+nails,Nails,unique_mechanic,combat,N Corp. nails mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+gaze,Gaze,unique_mechanic,combat,Gaze mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,required,,mvp_0_6_14_1
+fanatic,Fanatic,unique_mechanic,combat,Fanatic state.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+bloodfeast,Bloodfeast,unique_mechanic,combat,Bloodfeast resource/mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+hardblood,Hardblood,unique_mechanic,combat,Hardblood / blood armor style mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+deathrite,Deathrite,unique_mechanic,combat,Deathrite mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+linebreaker,Linebreaker,unique_mechanic,combat,Linebreaker.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+strider,Strider,unique_mechanic,combat,Strider identity mechanic (generic).,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+strider_wu,Strider (Wu),unique_mechanic,combat,Heishou Wu strider branch.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+strider_mao,Strider (Mao),unique_mechanic,combat,Heishou Mao strider branch.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+tianjiu_stars_blade,Tianjiu Stars Blade,unique_mechanic,combat,Tianjiu / stars blade mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+borrowed_time,Borrowed Time,unique_mechanic,combat,Borrowed Time.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+love_hate,Love/Hate,unique_mechanic,combat,Unique Love/Hate mechanic — NOT generic Charge (do not alias to charge).,False,True,False,False,True,love_hate_count,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+love_hate_count,Love/Hate Count,unique_mechanic,combat,Love/Hate count — distinct from charge_count.,False,True,False,False,True,love_hate,,,manual_core_taxonomy_mvp_0_6_13,True,optional,explicit_count,mvp_0_6_14_1
+hysteria,Hysteria,unique_mechanic,combat,Hysteria stacks/mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+magical_arcana,Magical Arcana,unique_mechanic,combat,Magical Arcana stacks.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+shimmering_bloodfiend,Shimmering Bloodfiend,unique_mechanic,combat,Combined shimmering + bloodfiend theme mechanic.,False,True,False,False,False,shimmering;bloodfiend,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+shimmering,Shimmering,unique_mechanic,combat,Shimmering (component).,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+bloodfiend,Bloodfiend,unique_mechanic,combat,Bloodfiend (component).,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+responsibility,Responsibility,unique_mechanic,combat,Responsibility mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+commanding_cry,Commanding Cry,unique_mechanic,combat,Commanding Cry.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+heishou_bolus_contamination,Heishou Bolus Contamination,unique_mechanic,combat,Heishou contamination/bolus mechanic.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+mark_of_decay,Mark of Decay,unique_mechanic,combat,Mark of Decay.,False,True,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+assist_defense,Assist Defense,skill_modifier,combat,Assist defense keyword.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1
+shield,Shield,skill_modifier,combat,Shield / Shield HP.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,context_only,,mvp_0_6_14_1
+concussion,Concussion,skill_modifier,combat,Concussion.,False,False,False,False,False,,,,manual_core_taxonomy_mvp_0_6_13,True,optional,,mvp_0_6_14_1

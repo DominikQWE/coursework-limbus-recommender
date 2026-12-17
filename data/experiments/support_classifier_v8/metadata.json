@@ -1,0 +1,50 @@
+{
+  "experiment": "support_effect_rule_based_v8",
+  "revision_type": "regex_safety",
+  "created_at_utc": "2026-11-14T14:33:35.938360+00:00",
+  "classifier_source": "src\\recommender\\support_effect_classifier.py",
+  "classifier_sha256": "0fff62dabc710b059cd2f70ebb8065fad6fd5f3072bf1d4cb07d0640d16bbefe",
+  "annotation_source": "data\\interim\\support_effect_annotation_sample.csv",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "sample_size": 30,
+  "dataset_role": "development_diagnostic",
+  "test_suite_result": "196 passed, step 332",
+  "new_classes": [],
+  "safety_fixes": [
+    "bleed_count_application",
+    "tremor_count_bonus",
+    "bloodfeast_multiplier"
+  ],
+  "metrics": {
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0
+  },
+  "comparison": {
+    "previous_version": "v7",
+    "previous_micro_f1": 1.0,
+    "f1_improvement_percentage_points": 0.0
+  },
+  "non_holdout_audit": {
+    "sample_size": 115,
+    "classified_descriptions": 97,
+    "unclassified_descriptions": 18,
+    "bleed_count_application": 2,
+    "tremor_count_bonus": 1,
+    "bloodfeast_multiplier": 0,
+    "note": "Unlabeled coverage audit; not a precision or recall evaluation."
+  },
+  "limitations": [
+    "Development data influenced rule design.",
+    "Perfect development F1 is not independent accuracy.",
+    "Gold labels require independent semantic review.",
+    "Some regexes depend on specific wiki tooltip wording.",
+    "The classifier is rule-based, not ML-trained.",
+    "The 115-description audit has no gold labels.",
+    "The independent holdout remains unused.",
+    "Effect tags do not encode probabilities or conditions."
+  ]
+}

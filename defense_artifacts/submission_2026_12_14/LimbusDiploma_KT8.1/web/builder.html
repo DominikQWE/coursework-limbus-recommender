@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LimbusDiploma · Конструктор команди</title>
+    <link rel="stylesheet" href="/builder/builder.css">
+</head>
+<body>
+<header class="masthead">
+    <div class="masthead-inner">
+        <div class="brand">
+            <span class="brand-mark" aria-hidden="true">LD</span>
+            <div><strong>LimbusDiploma</strong><span class="note">Limbus Company</span></div>
+        </div>
+        <p class="masthead-caption">7 активних Identity · 5 підтримок</p>
+        <a class="mobile-setup" href="#builder-setup">Налаштування</a>
+    </div>
+</header>
+
+<main class="builder-shell">
+    <aside class="panel setup" id="builder-setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">Налаштування</h2>
+        <div class="controls">
+            <div class="field">
+                <label for="profile">Архетип</label>
+                <select id="profile">
+                    <option value="poise">Poise</option>
+                    <option value="bleed">Bleed</option>
+                    <option value="burn">Burn</option>
+                    <option value="rupture">Rupture</option>
+                    <option value="sinking">Sinking</option>
+                    <option value="tremor">Tremor</option>
+                    <option value="charge">Charge</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="battle-mode">Режим аналізу</label>
+                <select id="battle-mode" aria-describedby="battle-mode-hint">
+                    <option value="general">Загальний склад</option>
+                    <option value="reserve">Chain Battle · резерв</option>
+                </select>
+                <p id="battle-mode-hint" class="note" hidden>Аналітична заміна після вибуття.</p>
+            </div>
+            <div class="field">
+                <label for="selection-policy">Метод підбору</label>
+                <select id="selection-policy">
+                    <option value="mechanical">Механічний відбір</option>
+                    <option value="baseline">Базовий Score</option>
+                </select>
+            </div>
+        </div>
+        <details>
+            <summary>Зафіксовані Identity (<span id="count">0</span>/7)</summary>
+            <div class="stack">
+                <div class="field">
+                    <label for="sinner">Sinner</label>
+                    <select id="sinner"></select>
+                </div>
+                <div class="field wide">
+                    <label for="identity">Identity</label>
+                    <select id="identity"></select>
+                </div>
+                <button id="addBtn" type="button" class="secondary" disabled>Зафіксувати</button>
+                <div id="selected" class="fixed-list"></div>
+            </div>
+        </details>
+        <details>
+            <summary>Поточний запас Sin</summary>
+            <p class="note">Порожнє поле означає невідомий запас.</p>
+            <div id="stock-controls" class="grid"></div>
+        </details>
+        <div class="actions">
+            <button id="buildBtn" type="button" class="primary" disabled>Підібрати команду</button>
+        </div>
+        <div class="demo-picker" aria-label="Демонстраційні сценарії">
+            <h3>Демо-сценарії</h3>
+            <div class="demo-actions">
+                <button id="exampleBtn" type="button" class="secondary" data-demo="poise" disabled>Poise</button>
+                <button type="button" class="secondary" data-demo="bleed" disabled>Bleed</button>
+                <button type="button" class="secondary" data-demo="burn" disabled>Burn</button>
+            </div>
+        </div>
+        <details id="control-builds">
+            <summary>18 складів LimbusDeck</summary>
+            <div id="controls-result" aria-live="polite"></div>
+        </details>
+    </aside>
+    <section class="workspace" aria-labelledby="builder-title">
+        <div class="workspace-intro">
+            <h1 id="builder-title">Конструктор команди</h1>
+            <div id="build-context" class="chips" aria-label="Поточний склад"></div>
+        </div>
+        <p id="status" class="status-line muted" role="status" aria-live="polite"></p>
+        <div id="results"></div>
+    </section>
+</main>
+
+<dialog id="identity-dialog" aria-labelledby="identity-dialog-title">
+    <header class="dialog-top">
+        <div><p id="identity-dialog-sinner" class="sinner"></p><h2 id="identity-dialog-title">Деталі Identity</h2></div>
+        <button id="identity-dialog-close" type="button" class="secondary" autofocus>Закрити</button>
+    </header>
+    <div id="identity-dialog-body" class="dialog-body"></div>
+</dialog>
+
+<script>
+    let identities = [];
+    let iconUrls = {};
+    let fixed = [];
+    let busy = false;
+    let openView = null;
+    let detailRequest = 0;
+    const detailCache = new Map();
+    const sinColors = {wrath: "#e27677", lust: "#f5a36b", sloth: "#e9c960", gluttony: "#9ed679", gloom: "#7ed6e1", pride: "#8da8ff", envy: "#ce9ae6"};
+    const statuses = {present: "Є джерело", absent: "Відсутнє", unknown: "Невідомо"};
+    const activation = {active: "Умова виконана", inactive: "Умова не виконана", potential: "Потенційно", unknown: "Невідомо"};
+    const requirementTypes = {owned: "Owned", res: "Resonance", absolute_res: "Absolute Resonance"};
+    const unknown = "Невідомо";
+    const evidenceLabels = {verified: "Confirmed", confirmed: "Confirmed", candidate: "Candidate", unknown: "Unknown", conflict: "Conflict"};
+    const evidenceHelp = {
+        verified: "Підтверджено для зазначеного поля або ефекту.",
+        confirmed: "Збіг LimbusDeck і незалежного джерела для цього поля.",
+        candidate: "Спостереження зі знімка або кандидатна інтерпретація.",
+        unknown: "Доступних даних недостатньо.",
+        conflict: "Джерела містять розбіжність."
+    };
+    const sinnerSelect = document.getElementById("sinner");
+    const identitySelect = document.getElementById("identity");
+    const selectedEl = document.getElementById("selected");
+    const resultsEl = document.getElementById("results");
+    const statusEl = document.getElementById("status");
+    const addBtn = document.getElementById("addBtn");
+    const buildBtn = document.getElementById("buildBtn");
+    const demoButtons = [...document.querySelectorAll("[data-demo]")];
+    const profileSelect = document.getElementById("profile");
+    const policySelect = document.getElementById("selection-policy");
+    const stockControls = document.getElementById("stock-controls");
+    const battleMode = document.getElementById("battle-mode");
+    const dialog = document.getElementById("identity-dialog");
+    const drawer = document.getElementById("identity-dialog-body");
+
+    function node(tag, text = "", className = "") {
+        const item = document.createElement(tag);
+        item.textContent = text;
+        item.className = className;
+        return item;
+    }
+
+    function details(title, content) {
+        const item = node("details");
+        item.append(node("summary", title), content);
+        return item;
+    }
+
+    function panel(title) {
+        const item = node("section", "", "panel");
+        item.append(node("h2", title));
+        return item;
+    }
+
+    function titleCase(value) {
+        return value ? value[0].toUpperCase() + value.slice(1) : unknown;
+    }
+
+    function sinnerKey(name) {
+        const key = name.trim().toLowerCase().normalize("NFC");
+        return key === "ryōshū" ? "ryoshu" : key;
+    }
+
+    function sourceLink(url) {
+        const anchor = node("a", "Джерело", "note");
+        if (!url || !/^https?:\/\//i.test(url)) return document.createTextNode("");
+        anchor.href = url;
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+        return anchor;
+    }
+
+    function showStatus(message, error = false) {
+        statusEl.textContent = message;
+        statusEl.className = `status-line ${error ? "error" : "muted"}`;
+    }
+
+    async function jsonRequest(url, payload) {
+        const options = payload ? {
+            method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
+        } : {};
+        const response = await fetch(url, options);
+        const data = await response.json();
+        if (!response.ok) {
+            const detail = data.detail;
+            throw new Error(Array.isArray(detail) ? detail.map(item => item.msg).join(" · ") : detail ?? "Запит не виконано");
+        }
+        return data;
+    }
+
+    function makeOption(value, label) {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = label;
+        return option;
+    }
+
+    async function loadIdentities() {
+        try {
+            const [data, icons] = await Promise.all([jsonRequest("/identities"), jsonRequest("/builder/icons").catch(() => ({}))]);
+            iconUrls = icons;
+            identities = data.identities;
+            const sinners = [...new Set(identities.map(item => item.sinner))].sort();
+            sinnerSelect.replaceChildren(...sinners.map(sinner => makeOption(sinner, sinner)));
+            updateIdentityOptions();
+            updateControls();
+            await buildTeam(true);
+        } catch (error) {
+            showStatus(`Каталог Identity · ${error.message}`, true);
+        }
+    }
+
+    function updateIdentityOptions() {
+        identitySelect.replaceChildren();
+
+        identities
+            .filter(item => item.sinner === sinnerSelect.value)
+            .forEach(item => {
+                identitySelect.appendChild(
+                    makeOption(item.id_code, item.display_name)
+                );
+            });
+    }
+
+    function renderFixed() {
+        document.getElementById("count").textContent = fixed.length;
+        selectedEl.replaceChildren(...fixed.map(item => {
+            const row = node("div", "", "fixed-item");
+            const remove = node("button", "×", "secondary");
+            remove.setAttribute("aria-label", `Зняти фіксацію «${item.display_name}»`);
+            remove.type = "button";
+            remove.onclick = () => {
+                fixed = fixed.filter(chosen => chosen.id_code !== item.id_code);
+                renderFixed();
+                showStatus("Фіксації застосуються під час наступного підбору.");
+            };
+            row.append(node("p", item.display_name), remove);
+            return row;
+        }));
+        updateControls();
+    }
+
+    function updateControls() {
+        addBtn.disabled = busy || !identities.length || fixed.length >= 7;
+        buildBtn.disabled = busy || !identities.length;
+        policySelect.disabled = busy;
+        for (const button of demoButtons) button.disabled = busy || !identities.length;
+        selectedEl.querySelectorAll("button").forEach(button => { button.disabled = busy; });
+    }
+
+    function addIdentity() {
+        const item = identities.find(entry => entry.id_code === identitySelect.value);
+        if (!item || fixed.length >= 7) return;
+        if (fixed.some(entry => sinnerKey(entry.sinner) === sinnerKey(item.sinner))) {
+            showStatus("Для цього Sinner уже є зафіксована Identity.", true);
+            return;
+        }
+        fixed.push(item);
+        renderFixed();
+        showStatus("Фіксації застосуються під час наступного підбору.");
+    }
+
+    function portrait(member, url, grade) {
+        const plate = node("div", "", `portrait${grade ? " ego-portrait" : ""}`);
+        plate.dataset.sinner = sinnerKey(member.sinner ?? "");
+        const initials = (member.sinner ?? "").split(/\s+/).slice(0, 2).map(word => word[0] ?? "").join("").toUpperCase();
+        const mark = node("span", grade ? "" : initials, grade ? "ego-mark" : "portrait-mark");
+        mark.setAttribute("aria-hidden", "true");
+        const label = node("div", "", "portrait-label");
+        label.append(node("span", grade || "Identity", "entity-badge"));
+        if (member.sinner) label.append(node("b", member.sinner));
+        plate.append(mark, label);
+        if (/^\/builder\/(?:ego-)?portraits\/(?:[a-z0-9_-]|%[0-9a-f]{2})+$/i.test(url ?? "")) {
+            const img = node("img");
+            img.alt = "";
+            img.loading = "lazy";
+            img.addEventListener("load", () => plate.classList.add("has-image"), {once: true});
+            img.addEventListener("error", () => img.remove(), {once: true});
+            img.src = url;
+            plate.append(img);
+        }
+        return plate;
+    }
+
+    function badge(state, label = evidenceLabels[state] ?? unknown) {
+        const chip = node("span", label, `tag ${state}`);
+        if (evidenceHelp[state] && label === evidenceLabels[state]) chip.title = evidenceHelp[state];
+        return chip;
+    }
+
+    function gameIcon(key, fallbackClass = "") {
+        const icon = node("span", "", "game-icon");
+        icon.setAttribute("aria-hidden", "true");
+        if (fallbackClass) icon.append(node("span", "", fallbackClass));
+        const url = iconUrls[key];
+        if (/^\/builder\/icons\/[a-z-]+$/.test(url ?? "")) {
+            const image = node("img");
+            image.alt = "";
+            image.onload = () => icon.classList.add("loaded");
+            image.onerror = () => image.remove();
+            image.src = url;
+            icon.append(image);
+        }
+        return icon;
+    }
+
+    function sinIcon(sin) {
+        const key = sin?.toLowerCase();
+        return gameIcon(`sin-${key}`, `sin-icon ${sinColors[key] ? key : ""}`);
+    }
+
+    function sinChip(text, sin, className = "") {
+        const chip = node("span", text, `sin-chip ${className}`);
+        chip.style.setProperty("--sin", sinColors[sin?.toLowerCase()] ?? "#777067");
+        if (text && sin) chip.prepend(sinIcon(sin));
+        return chip;
+    }
+
+    function attackBadge(type) {
+        const kind = type.toLowerCase();
+        const supported = ["slash", "pierce", "blunt", "guard", "evade", "counter", "defense"].find(value => kind.split(" ").includes(value));
+        const chip = node("span", type, `attack-chip ${supported ?? ""}`);
+        if (supported) chip.prepend(gameIcon(`type-${supported}`, "type-mark"));
+        return chip;
+    }
+
+    function tagStrip(tags) {
+        const row = node("div", "", "chips");
+        for (const tag of tags) {
+            const chip = node("span", tag, "chip status");
+            chip.dataset.status = tag.toLowerCase();
+            const key = `status-${chip.dataset.status.split(" ")[0]}`;
+            if (iconUrls[key]) chip.prepend(gameIcon(key, "status-mark"));
+            row.append(chip);
+        }
+        return row;
+    }
+
+    function dataNotice(content) {
+        return details("Частина даних не підтверджена", content);
+    }
+
+    function supportContext(team, member) {
+        const slug = member.source_slug;
+        const selected = team.support_evidence?.support.find(row => row.identity.source_slug === slug);
+        const passive = team.passives.support.find(row => row.source_slug === slug && row.passive_name);
+        const poise = [...team.statuses.verified, ...team.statuses.candidate].filter(row => row.support_identity.slug === slug);
+        const statuses = [...new Set(selected?.support_links.filter(link => link.category === "status").map(link => link.mechanic) ?? [])];
+        if (poise.length && !statuses.includes("Poise")) statuses.push("Poise");
+        const bonuses = [...new Set(selected?.support_links.filter(link => link.category === "universal").map(link => link.mechanic) ?? [])];
+        return {selected, passive, statuses, bonuses};
+    }
+
+    function renderRoster(team, role, profile) {
+        const members = team.roster[role];
+        const bench = role === "support";
+        const section = node("section", "", `panel roster-panel ${bench ? "support-panel" : ""}`);
+        section.id = bench ? "support-roster" : "active-roster";
+        const heading = node("div", "", "section-title");
+        heading.append(node("h2", bench ? "Підтримка" : "Бойовий склад"),
+            node("span", `${members.length} з ${bench ? 5 : 7} слотів`, "count"));
+        const group = node("div", "", `roster-grid ${bench ? "bench-grid" : ""}`);
+        for (const member of members) {
+            const summary = team.identity_cards?.[member.source_slug];
+            const card = node("article", "", `card member ${bench ? "bench" : ""}`);
+            card.dataset.identity = member.id_code;
+            const info = node("div", "", "member-info");
+            info.append(node("h3", member.name));
+            if (member.fixed) info.append(badge("verified", "Зафіксовано"));
+            if (bench) {
+                const {passive, statuses, bonuses} = supportContext(team, member);
+                const facts = node("div", "", "support-facts");
+                if (passive) facts.append(node("p", passive.passive_name, "member-passive"));
+                if (statuses.length || bonuses.length) facts.append(tagStrip([...statuses, ...bonuses].slice(0, 3)));
+                if (facts.childElementCount) info.append(facts);
+            } else {
+                const sinSlots = node("div", "", "sin-slots");
+                for (const skill of summary?.skills ?? []) {
+                    if (!skill.sin && !skill.attack_type) continue;
+                    const chip = sinChip("", skill.sin, "skill-chip");
+                    chip.title = skill.name ?? `S${skill.slot}`;
+                    chip.append(node("small", `S${skill.slot}`));
+                    if (skill.sin) {
+                        const sin = sinChip(titleCase(skill.sin), skill.sin, "skill-affinity");
+                        chip.append(sin);
+                    }
+                    if (skill.attack_type) chip.append(attackBadge(skill.attack_type));
+                    sinSlots.append(chip);
+                }
+                for (const defense of summary?.defense_skills?.slice(0, 1) ?? []) {
+                    if (!defense.type) continue;
+                    const chip = sinChip("", defense.sin, "skill-chip defense-chip");
+                    chip.title = defense.name;
+                    chip.append(node("small", "D"));
+                    if (defense.sin) chip.append(sinChip(titleCase(defense.sin), defense.sin, "skill-affinity"));
+                    chip.append(attackBadge(defense.type));
+                    sinSlots.append(chip);
+                }
+                if (sinSlots.childElementCount) info.append(sinSlots);
+                const tags = summary?.status_tags ?? [];
+                if (tags.length) {
+                    const ordered = [...tags.filter(tag => tag.toLowerCase() === profile), ...tags.filter(tag => tag.toLowerCase() !== profile)];
+                    info.append(tagStrip(ordered.slice(0, 3)));
+                }
+            }
+            const open = node("button", "Деталі Identity", "secondary description-button");
+            open.type = "button";
+            open.setAttribute("aria-label", `Деталі Identity «${member.name}»`);
+            open.onclick = () => showIdentity(member, summary?.portrait_url, team);
+            info.append(open);
+            card.append(portrait(member, summary?.portrait_url), info);
+            group.append(card);
+        }
+        section.append(heading, group);
+        if (!bench) {
+            const evidence = node("div", "", "evidence-explainer");
+            for (const state of ["verified", "candidate", "unknown"]) {
+                const row = node("p", "", "note");
+                row.append(badge(state), document.createTextNode(` ${evidenceHelp[state]}`));
+                evidence.append(row);
+            }
+            evidence.append(node("p", "Теги на складі взято зі знімків навичок. Перевірені значення й прогалини доступні в деталях Identity.", "note"));
+            section.append(dataNotice(evidence));
+        }
+        return section;
+    }
+
+    function statGrid(entries) {
+        const grid = node("div", "", "stat-grid");
+        for (const [label, data] of entries) {
+            const item = node("div", "", "stat-box");
+            item.append(node("span", label, "note"), node("strong", data?.value == null ? unknown : String(data.value)),
+                badge(data?.status ?? "unknown"));
+            if (data?.observation?.primary != null && data.observation.independent != null) {
+                item.append(node("p", `LimbusDeck · ${data.observation.primary} / wiki.gg · ${data.observation.independent}`, "note"));
+            }
+            grid.append(item);
+        }
+        return grid;
+    }
+
+    function costChips(cost) {
+        const row = node("div", "", "cost-grid");
+        const entries = Object.entries(cost ?? {});
+        for (const [sin, amount] of entries) row.append(sinChip(`${titleCase(sin)} ×${amount}`, sin));
+        return row;
+    }
+
+    function detailSection(id, title) {
+        const section = node("section", "", "panel dialog-section");
+        section.id = `identity-${id}`;
+        section.append(node("h3", title));
+        return section;
+    }
+
+    function renderIdentity(info, team) {
+        const nav = node("nav", "", "dialog-nav");
+        nav.setAttribute("aria-label", "Розділи деталей Identity");
+        const recommendation = team.identity_recommendations?.[info.identity.id_code];
+        const sections = [["general", "Загальне"], ["skills", "Навички"], ["passives", "Пасивки"], ["ego", "E.G.O."], ["source", "Джерела"]];
+        if (recommendation) sections.splice(1, 0, ["recommendation", "Роль у складі"]);
+        for (const [id, title] of sections) {
+            const link = node("a", title);
+            link.href = `#identity-${id}`;
+            link.onclick = event => { event.preventDefault(); drawer.querySelector(link.hash).scrollIntoView({block: "start"}); };
+            nav.append(link);
+        }
+        const general = detailSection("general", "Характеристики");
+        const stats = [["HP", info.stats.hp], ["Захист", info.stats.defense_level],
+            ["Мін. швидкість", info.stats.speed_min], ["Макс. швидкість", info.stats.speed_max]];
+        const confirmed = stats.filter(([, field]) => field.status === "verified");
+        const uncertain = stats.filter(([, field]) => field.status !== "verified");
+        if (confirmed.length) general.append(statGrid(confirmed));
+        const labels = node("div", "", "identity-tags");
+        for (const [state, tags] of [["verified", info.verified_status_tags],
+            ["candidate", info.candidate_status_tags.filter(tag => !info.verified_status_tags.includes(tag))]]) {
+            if (tags.length) {
+                const row = tagStrip(tags);
+                row.prepend(badge(state));
+                labels.append(row);
+            }
+        }
+        if (labels.childElementCount) general.append(labels);
+        if (uncertain.length || info.source_issue) {
+            const evidence = node("div", "", "stack");
+            if (uncertain.length) evidence.append(statGrid(uncertain));
+            if (info.source_issue) evidence.append(node("p", "Локальний знімок неповний або відсутній.", "note"));
+            general.append(dataNotice(evidence));
+        }
+
+        const skills = detailSection("skills", "Навички");
+        if (!info.skills.length) skills.append(dataNotice(node("p", "Навички відсутні у локальному знімку.", "note")));
+        for (const skill of info.skills) {
+            const block = node("article", "", "card skill-detail");
+            const slot = skill.kind === "attack" ? `S${skill.slot}` : "Defense / альтернативна";
+            const header = node("div", "", "line-heading");
+            header.append(node("h4", [slot, skill.name].filter(Boolean).join(" · ")));
+            const icons = node("div", "", "chips");
+            if (skill.fields.sin.value) icons.append(sinChip(skill.fields.sin.value, skill.fields.sin.value));
+            if (skill.fields.attack_type.value) icons.append(attackBadge(skill.fields.attack_type.value));
+            header.append(icons);
+            const evidence = node("div", "", "stack");
+            if (skill.name_status) evidence.append(badge(skill.name_status, `${evidenceLabels[skill.name_status]} · назва`));
+            evidence.append(statGrid([
+                ["Sin", skill.fields.sin], ["Тип", skill.fields.attack_type], ["Base Power", skill.fields.base_power],
+                ["Coin Power", skill.fields.coin_power], ["Монети", skill.fields.coin_count],
+                ...(skill.kind === "attack" ? [["Копії", skill.fields.copies]] : [])
+            ]));
+            if (skill.effect_excerpt) {
+                const excerpt = node("div", "", "stack");
+                excerpt.append(badge("confirmed", "Confirmed · фрагмент ефекту"), node("p", skill.effect_excerpt, "note"));
+                evidence.append(excerpt);
+            }
+            if (skill.effects_text) evidence.append(badge(skill.effects_status || "candidate"), node("p", skill.effects_text, "note"));
+            else evidence.append(node("p", "Текст ефектів відсутній у знімку.", "note"));
+            block.append(header, details("Значення й текст ефектів", evidence));
+            skills.append(block);
+        }
+
+        const passives = detailSection("passives", "Пасивки");
+        const inSupport = team.roster.support.some(row => row.id_code === info.identity.id_code);
+        const passiveType = inSupport ? "support" : "combat";
+        const applicablePassives = info.passives.filter(row => row.type === passiveType);
+        if (!applicablePassives.length) passives.append(dataNotice(node("p", "Пасивки для цієї ролі відсутні у локальному знімку.", "note")));
+        const context = supportContext(team, info.identity);
+        for (const passive of applicablePassives) {
+            const block = node("article", "", "card stack");
+            block.append(node("h4", [passive.type === "support" ? "Support Passive" : "Combat Passive", passive.name].filter(Boolean).join(" · ")));
+            const req = passive.requirement.value;
+            const evidence = node("div", "", "stack");
+            if (req) block.append(sinChip(`${requirementTypes[req.activation_type]} · ${req.sin} ×${req.amount}`, req.sin), badge(passive.requirement.status));
+            else evidence.append(node("p", "Ресурсна умова невідома.", "note"));
+            const current = (team.passives[passive.type] ?? []).find(row => row.source_component_key === passive.source_component_key);
+            if (current && current.resource_activation.status !== "unknown") block.append(badge(current.resource_activation.status, activation[current.resource_activation.status]));
+            for (const link of context.selected?.support_links.filter(row => row.source_component_key === passive.source_component_key) ?? []) {
+                const value = link.conditional_value == null ? "" : ` · ${link.conditional_value}% за умовою`;
+                evidence.append(node("p", `${link.mechanic}${value} · спрацювання невідоме`, "note"));
+            }
+            if (passive.text) evidence.append(node("p", passive.text, "note"));
+            if (evidence.childElementCount) block.append(details("Умова й текст пасивки", evidence));
+            passives.append(block);
+        }
+        if (inSupport) {
+            const member = info.identity;
+            const alternatives = identities.filter(row => sinnerKey(row.sinner) === sinnerKey(member.sinner) && row.id_code !== member.id_code)
+                .map(row => ({id_code: row.id_code, name: row.display_name}));
+            passives.append(supportComparison(team, {
+                identity: member, baseline: context.selected?.baseline ?? member, alternatives,
+            }));
+        }
+
+        const ego = detailSection("ego", "E.G.O. цього Sinner");
+        if (!info.ego.length) ego.append(dataNotice(node("p", "Пов’язаних записів E.G.O. в каталозі немає.", "note")));
+        for (const record of info.ego) {
+            const contents = node("div", "", "stack");
+            contents.append(portrait({sinner: info.identity.sinner}, record.portrait_url, record.grade || "E.G.O."));
+            if (Object.keys(record.sin_cost).length) contents.append(costChips(record.sin_cost));
+            contents.append(badge("candidate"));
+            if (record.verified_fields.length) contents.append(node("p", "Є підтверджені поля Threadspin IV.", "note"));
+            const unavailable = [];
+            for (const [key, label] of [["awakening", "Awakening"], ["corrosion", "Corrosion"], ["passive", "Пасивка"]]) {
+                const component = record.components?.[key];
+                if (component?.description_raw) contents.append(node("h4", label), node("p", component.description_raw, "note"));
+                else unavailable.push(`${label} · ${component?.extraction_status === "absent_in_source" ? "відсутнє у знімку" : "бракує даних"}`);
+            }
+            for (const alternative of record.components?.alternative_skills ?? []) {
+                const name = alternative.name ?? "Альтернативна навичка";
+                if (alternative.description_raw) contents.append(node("h4", name), node("p", alternative.description_raw, "note"));
+                else unavailable.push(`${name} · бракує даних`);
+            }
+            if (unavailable.length) contents.append(dataNotice(list(unavailable)));
+            contents.append(sourceLink(record.source_url));
+            ego.append(details([record.grade, record.name].filter(Boolean).join(" · "), contents));
+        }
+        const source = detailSection("source", "Джерела й достовірність");
+        source.append(sourceLink(info.identity.source_url), node("p", info.evidence_status === "field_reviewed"
+            ? "Перевірено окремі поля Identity." : "Доступні спостереження зі знімка.", "note"));
+        if (info.independent_source_url) {
+            const link = sourceLink(info.independent_source_url);
+            link.textContent = "Звірка wiki.gg · Uptie IV";
+            source.append(link);
+        }
+        if (info.official_reference) {
+            const link = sourceLink(info.official_reference.url);
+            link.textContent = info.official_reference.label;
+            source.append(link);
+        }
+        if (info.snapshot?.retrieved_at_utc) source.append(node("p", `Знімок від ${info.snapshot.retrieved_at_utc.slice(0, 10)}`, "note"));
+        if (info.source_issue) source.append(badge("unknown", "Локальний знімок неповний або відсутній"));
+        drawer.replaceChildren(portrait(info.identity, info.portrait_url), nav, general,
+            ...(recommendation ? [renderIdentityRole(recommendation, team)] : []), skills, passives, ego, source);
+    }
+
+    function getIdentityDetails(id) {
+        if (!detailCache.has(id)) detailCache.set(id, jsonRequest(`/builder/identities/${encodeURIComponent(id)}`).catch(error => {
+            detailCache.delete(id);
+            throw error;
+        }));
+        return detailCache.get(id);
+    }
+
+    async function showIdentity(member, image, team) {
+        const request = ++detailRequest;
+        document.getElementById("identity-dialog-title").textContent = member.name;
+        document.getElementById("identity-dialog-sinner").textContent = member.sinner;
+        drawer.replaceChildren(portrait(member, image), node("p", "Завантажуємо навички й пасивки…", "note"));
+        dialog.showModal();
+        dialog.scrollTop = 0;
+        try {
+            const info = await getIdentityDetails(member.id_code);
+            if (dialog.open && request === detailRequest) renderIdentity(info, team);
+        } catch (error) {
+            if (dialog.open && request === detailRequest) drawer.append(node("p", error.message, "error"));
+        }
+    }
+
+    function renderSin(profile) {
+        const section = panel("Покриття Sin");
+        section.id = "sin-coverage";
+        const group = node("div", "", "sin-chart");
+        const evidence = node("div", "", "sin-evidence");
+        const scale = Math.max(1, ...profile.affinities.map(row => row.catalog_slots_observed));
+        for (const row of profile.affinities) {
+            const line = node("div", "", "sin-row");
+            line.style.setProperty("--sin", sinColors[row.sin]);
+            const track = node("span", "", "sin-track");
+            const bar = node("i");
+            bar.style.setProperty("--observed", `${row.catalog_slots_observed / scale * 100}%`);
+            track.setAttribute("aria-hidden", "true");
+            track.append(bar);
+            const value = row.catalog_slots_observed || (row.catalog_availability === "absent" ? 0 : "—");
+            const copies = row.verified_copies_total ?? (row.verified_copies_observed ? `${row.verified_copies_observed}+` : unknown);
+            const verified = row.verified_slots_observed || (row.verified_availability === "absent" ? 0 : unknown);
+            line.append(sinChip(titleCase(row.sin), row.sin, "sin-name"), track, node("strong", String(value), "metric-value"));
+            evidence.append(node("p", `${titleCase(row.sin)} · ${statuses[row.catalog_availability]} · Uptie IV: ${verified} · копії: ${copies}`, "note"));
+            group.append(line);
+        }
+        evidence.append(node("p", "Знак + позначає підтверджений мінімум копій.", "note"));
+        section.append(node("p", "Спостережені слоти S1–S3 за каталогом.", "note"), group, dataNotice(evidence));
+        return section;
+    }
+
+    function renderAttacks(team) {
+        const section = panel("Типи атак");
+        const observed = team.roster.active.flatMap(item => team.identity_cards?.[item.source_slug]?.skills ?? []);
+        const chart = node("div", "", "attack-chart");
+        let known = 0;
+        for (const type of ["Slash", "Pierce", "Blunt"]) {
+            const count = observed.filter(skill => skill.attack_type === type).length;
+            known += count;
+            const line = node("div", "", `attack-row ${type.toLowerCase()}`);
+            const track = node("span", "", "attack-bar");
+            const fill = node("b");
+            fill.style.setProperty("--fraction", `${count / (team.roster.active.length * 3) * 100}%`);
+            track.setAttribute("aria-hidden", "true");
+            track.append(fill);
+            line.append(attackBadge(type), track, node("strong", String(count), "metric-value"));
+            chart.append(line);
+        }
+        section.append(chart, node("p", `Спостережено ${known} з ${team.roster.active.length * 3} слотів S1–S3.`, "note"));
+        return section;
+    }
+
+    function renderPassives(team) {
+        const section = panel("Пасивні здібності");
+        const supplied = Object.entries(team.passives.provided_owned_stock);
+        if (supplied.length) section.append(costChips(Object.fromEntries(supplied)));
+        section.append(node("p", "Resonance залежить від вибору навичок, Absolute Resonance також залежить від їх порядку.", "note"));
+        for (const [role, title] of [["combat", "Combat Passive"], ["support", "Support Passive"]]) {
+            const grid = node("div", "", "grid");
+            for (const passive of team.passives[role]) {
+                const card = node("article", "", "card passive-card");
+                card.dataset.identity = passive.identity_id;
+                card.dataset.role = passive.role;
+                const condition = passive.verified_requirement ?? passive.candidate_requirement;
+                const state = passive.resource_activation.status;
+                card.append(node("span", passive.identity_name, "sinner"), node("strong", passive.passive_name ?? "Пасивка невідома"));
+                card.append(node("div", condition
+                    ? `${condition.sin} ×${condition.amount} · ${requirementTypes[condition.activation_type]} · ${passive.verified_requirement ? "Підтверджена вимога" : "Кандидатна вимога"}`
+                    : "Ресурсна умова невідома", "note"));
+                if (passive.legacy_observation?.status === "conflict") {
+                    card.append(node("div", "Є розбіжність із попереднім імпортом вимоги", "note"));
+                }
+                card.append(node("span", activation[state], `tag ${state}`), node("div", "Спрацювання ефекту невідоме", "note"));
+                if (passive.source_text) {
+                    const text = node("div");
+                    text.append(node("p", passive.source_text, "note"), sourceLink(passive.source_url));
+                    if (condition?.activation_type !== "absolute_res" && passive.absolute_resonance_mention) {
+                        card.append(node("div", "Згадка Absolute Resonance · спрацювання невідоме", "note"));
+                    }
+                    card.append(details("Текст пасивки", text));
+                }
+                grid.append(card);
+            }
+            section.append(node("h3", title), grid);
+        }
+        return section;
+    }
+
+    function list(items) {
+        const item = node("ul");
+        item.append(...items.map(text => node("li", text)));
+        return item;
+    }
+
+    function renderStatuses(data) {
+        const section = panel(`Взаємодії підтримки · ${data.mechanic}`);
+        section.id = "status-links";
+        const legend = node("div", "", "chips");
+        for (const [key, count] of Object.entries({verified: data.verified.length, candidate: data.candidate.length, unknown: data.unknown.length})) {
+            if (count) legend.append(badge(key, `${evidenceLabels[key]} · ${count}`));
+        }
+        const group = node("div", "", "mechanics-list");
+        const additional = node("div", "", "mechanics-list");
+        for (const key of ["verified", "candidate"]) {
+            for (const link of data[key]) {
+                const unit = link.rule.required_gain_unit === "poise_count" ? "Poise Count" : "Poise Potency";
+                const evidence = node("div", "", "stack");
+                const effect = link.provenance.support_effect;
+                evidence.append(node("p", effect.source_text, "note"), sourceLink(effect.source_url));
+                for (const {effect: skill} of link.provenance.matching_skill_effects) {
+                    const entry = node("p", skill.source_text + " ", "note");
+                    entry.append(sourceLink(skill.source_url));
+                    evidence.append(entry);
+                }
+                const card = node("article", "", `card link-card ${key}`);
+                card.append(node("h3", link.passive_name), node("p", `${link.support_identity.sinner} → ${link.recipient_identity.sinner}`, "note"),
+                    tagStrip([unit]), details("Умови й джерела", evidence));
+                (group.childElementCount < 2 ? group : additional).append(card);
+            }
+        }
+        if (legend.childElementCount) section.append(legend);
+        if (group.childElementCount) section.append(group);
+        else section.append(node("p", "Доступні дані не виявили зв’язків підтримки Poise для цього складу.", "note"));
+        if (additional.childElementCount) section.append(details(`Ще ${additional.childElementCount} зв’язків`, additional));
+        const missing = new Set(data.unknown.map(row => `${row.support_identity.sinner} → ${row.recipient_identity.sinner}`));
+        if (missing.size) section.append(dataNotice(list([...missing])));
+        section.append(node("p", "Спрацювання залежить від ресурсів, вибору цілі та стану бою.", "note"));
+        return section;
+    }
+
+    function renderProfileEvidence(team, profile) {
+        const name = titleCase(profile);
+        const section = panel(`Спостереження · ${name}`);
+        section.id = "profile-evidence";
+        const active = team.roster.active;
+        const matching = active.filter(member => team.identity_cards[member.source_slug]?.status_tags
+            .some(tag => tag.toLowerCase() === profile));
+        const links = team.support_evidence?.links.filter(link => link.mechanic.toLowerCase() === profile) ?? [];
+        const header = tagStrip([name]);
+        header.append(badge("candidate"));
+        section.append(header);
+        const facts = node("div", "", "profile-metrics");
+        for (const [value, label] of [[`${matching.length}/${active.length}`, "Identity з тегом у знімках"],
+            ...(team.support_evidence ? [[links.length, "кандидатних зв’язків між навичками"]] : [])]) {
+            const metric = node("div");
+            metric.append(node("strong", value), node("span", label, "note"));
+            facts.append(metric);
+        }
+        section.append(facts);
+        if (matching.length) section.append(node("p", matching.map(member => member.sinner).join(" · "), "note"));
+        return section;
+    }
+
+    function effectCaption(effect) {
+        const unit = effect.count_delta != null ? " Count" : effect.potency_delta != null ? " Potency" : "";
+        const type = {
+            apply: "Накладає", gain: "Отримує", prevent_count_loss: "Зберігає",
+            amplify_application: "Посилює накладання", conditional_benefit: "Використовує", consume: "Споживає",
+            heal: "Відновлює", protect: "Захист", modify_power: "Бонус",
+            modify_damage: "Бонус шкоди", resource_change: effect.other_value_unit === "loss" ? "Втрачає" : "Дає",
+        }[effect.effect_type] ?? "Ефект";
+        const label = effect.effect_type === "prevent_count_loss" ? " Count"
+            : effect.effect_type === "amplify_application" ? " " + titleCase(effect.other_value_unit.split("_")[0]) : unit;
+        return type + " " + effect.mechanic + label;
+    }
+
+    function mechanicEffect(row) {
+        const effect = row.effect;
+        const interaction = row.interaction;
+        const mode = {awakening: "Awakening", corrosion: "Corrosion", passive: "E.G.O. Passive",
+            alternative_skills: "Альтернативна навичка"}[effect.source_group];
+        const body = node("div", "", "stack");
+        body.append(badge(effect.mechanics_verified ? "confirmed" : "candidate"));
+        if (mode) body.append(node("p", mode, "note"));
+        if (effect.trigger) body.append(node("p", "Тригер · " + effect.trigger.replaceAll("_", " "), "note"));
+        const targets = {main_target: "основна ціль", random: "випадкова ціль", self: "власник",
+            enemy: "ворог", target: "ціль", ally: "союзник", all_allies: "усі союзники", unknown: "невідома"};
+        body.append(node("p", "Ціль · " + (targets[interaction.target] ?? interaction.target), "note"));
+        if (interaction.requires_same_target) body.append(node("p", "Для взаємодії потрібна та сама ціль.", "note"));
+        if (interaction.tradeoff === "spends_status") body.append(node("p", "Ефект витрачає частину наявного статусу.", "note"));
+        const conditions = {
+            duration: item => item.source_text === "for this turn" ? "Діє до кінця поточного ходу." : item.source_text,
+            owner_leftmost_skill_application: () => "Умова · крайня ліва навичка власника накладає цей статус.",
+            activation_limit: item => item.period === "turn" ? "Ліміт за хід · " + item.count : "",
+            ego_passive_active: () => "Умова · пасивка E.G.O. активна.",
+            critical_hit: () => "Потрібне критичне влучання.",
+            target_status_at_least: item => "Поріг · " + item.mechanic + " " + item.unit + " ≥ " + item.amount,
+        };
+        for (const condition of interaction.conditions) {
+            const label = conditions[condition.condition_type]?.(condition);
+            if (label) body.append(node("p", label, "note"));
+        }
+        if (interaction.partners.length) {
+            body.append(node("p", "Пов’язані навички · " + interaction.partners
+                .map(partner => partner.identity_name + " · " + partner.component_name).join("; "), "note"));
+            body.append(node("p", "Зв’язок зі складом кандидатний. Спрацювання залежить від ходу.", "note"));
+        }
+        if (interaction.potential_recipients.length) {
+            body.append(node("p", "Потенційні отримувачі · " +
+                interaction.potential_recipients.map(member => member.identity_name).join(", "), "note"));
+        }
+        body.append(node("p", effect.source_text, "note"), sourceLink(effect.source_url));
+        if (row.corroboration?.source_url) {
+            const link = sourceLink(row.corroboration.source_url);
+            link.textContent = "Незалежна звірка";
+            body.append(link);
+        }
+        if (row.corroboration?.status === "partially_corroborated") {
+            body.append(node("p", "Звірено механіку ефекту. Для тригера є розбіжність між рівнями Threadspin.", "note"));
+        }
+        return details((row.component_name ? row.component_name + " · " : "") + effectCaption(effect), body);
+    }
+
+    function renderIdentityRole(recommendation, team) {
+        const section = detailSection("recommendation", "Роль у складі");
+        const linked = recommendation.effects.filter(row => row.interaction.partners.length);
+        const own = recommendation.effects.filter(row => !row.interaction.partners.length);
+        const observed = node("div", "", "stack");
+        const effects = [...linked, ...own];
+        if (effects.length) {
+            const captions = [...new Set(effects.map(row => effectCaption(row.effect)))];
+            section.append(node("p", captions.slice(0, 5).join(" · "), "note"));
+            for (const effect of effects) observed.append(mechanicEffect(effect));
+            section.append(details("Навички й механічні зв’язки", observed));
+        }
+        for (const link of recommendation.support_links) {
+            const content = node("div", "", "stack");
+            content.append(badge(link.verification_status === "verified_effect" ? "confirmed" : "candidate"),
+                node("p", link.source_text, "note"), sourceLink(link.source_url));
+            const targets = new Set(link.matches.map(match => typeof match === "string" ? match : match.source_component_key?.split(":")[0]));
+            const members = team.roster.active.filter(member => targets.has(member.source_slug)).map(member => member.name);
+            if (members.length) content.append(node("p", "Сумісні учасники · " + members.join(", "), "note"));
+            if (link.resource_requirement) {
+                const req = link.resource_requirement;
+                content.append(node("p", req.sin + " ×" + req.amount + " · " + requirementTypes[req.activation_type], "note"));
+            }
+            section.append(details(link.passive_name + " · " + link.mechanic, content));
+        }
+        for (const poise of recommendation.poise_links) {
+            const content = node("div", "", "stack");
+            content.append(badge(poise.verification_status === "verified" ? "confirmed" : "candidate"),
+                node("p", poise.provenance.support_effect.source_text, "note"),
+                sourceLink(poise.provenance.support_effect.source_url));
+            section.append(details(poise.passive_name + " · " + poise.support_identity.sinner + " → " +
+                poise.recipient_identity.sinner + " · " + (poise.rule.required_gain_unit === "poise_count" ? "Poise Count" : "Poise Potency"), content));
+        }
+        if (recommendation.status === "unknown") section.append(node("p", "Для цієї Identity бракує зіставних механічних доказів.", "note"));
+        if (recommendation.alternatives.length) {
+            section.append(details("Варіанти заміни того самого Sinner",
+                list(recommendation.alternatives.map(item => item.name))));
+        }
+        return section;
+    }
+
+    function egoOptionEvidence(option) {
+        const body = node("div", "", "stack");
+        if (option.equipment_status !== "valid") {
+            body.append(badge(option.equipment_status === "invalid" ? "conflict" : "unknown", "Потрібна перевірка спорядження"));
+        }
+        body.append(node("h4", "Механічна роль"));
+        const effects = option.mechanical.effects;
+        if (effects.length) {
+            const group = node("div");
+            for (const row of effects) group.append(mechanicEffect(row));
+            body.append(group);
+        } else body.append(node("p", "Зіставних механічних ефектів у знімку бракує.", "note"));
+        body.append(node("h4", "Ресурсна доступність"));
+        const resources = option.resources;
+        if (resources.sin_cost) body.append(costChips(resources.sin_cost), badge(resources.cost_status));
+        else body.append(node("p", "Вартість Sin невідома.", "note"));
+        const payment = {insufficient: "Наданий запас менший за показану вартість.",
+            sufficient_for_single_use: "Запас покриває показану вартість одного використання.",
+            unknown: "Оплата невідома за наданим запасом."};
+        if (resources.owned_stock) body.append(node("p", "Наданий запас", "note"), costChips(resources.owned_stock));
+        body.append(node("p", payment[resources.payment_status], "note"));
+        if (Object.keys(resources.deficits).length) body.append(costChips(resources.deficits));
+        const sources = Object.entries(resources.potential_generation.sources);
+        if (resources.cost_source_url) {
+            const link = sourceLink(resources.cost_source_url);
+            link.textContent = "Звірка вартості Sin";
+            body.append(link);
+        }
+        if (sources.length) {
+            body.append(details("Потенційні джерела Sin · S1–S3", list(sources.map(([sin, owners]) =>
+                titleCase(sin) + " · " + (owners.length ? owners.map(member => member.identity_name + " (" +
+                    member.slots.map(slot => "S" + slot).join(", ") + ")").join(", ") : "джерело не спостережено")))));
+        }
+        for (const [mode, label] of [["awakening", "Awakening"], ["corrosion", "Corrosion"]]) {
+            if (mode === "corrosion" && option.use.corrosion === "absent_in_source") continue;
+            const sp = resources.sp[mode];
+            const text = sp.status === "confirmed" ? sp.cost + " SP" : sp.status === "conflict"
+                ? "розбіжність SP · " + sp.source_display + " / " + sp.independent_value : "вартість SP невідома";
+            const line = node("p", label + " · " + text + " ", "note");
+            if (sp.source_url) line.append(sourceLink(sp.source_url));
+            body.append(line);
+        }
+        body.append(node("h4", "Умови використання"),
+            node("p", "Поточне SP, стан цілі, фактичне спрацювання та наявність у колекції невідомі. Corrosion оцінюється окремо.", "note"),
+            sourceLink(option.source_url));
+        return body;
+    }
+
+    function egoAlternatives(slot, portraits) {
+        const group = node("div", "", "stack");
+        for (const option of slot.alternatives) {
+            const usefulEffect = option.mechanical.effects.find(row =>
+                row.effect.source_group === "awakening" && row.effect.effect_type === "apply")
+                ?? option.mechanical.effects.find(row => row.effect.source_group !== "corrosion");
+            const placeholder = node("div");
+            const entry = details(option.name + (usefulEffect ? " · " + effectCaption(usefulEffect.effect) : ""), placeholder);
+            entry.dataset.egoSlug = option.source_slug;
+            entry.dataset.egoSlot = slot.slot;
+            entry.addEventListener("toggle", () => {
+                if (!entry.open || placeholder.childElementCount) return;
+                const content = egoOptionEvidence(option);
+                const art = portraits?.[option.source_slug];
+                if (art) content.prepend(portrait(option, art, slot.slot));
+                placeholder.append(content);
+            });
+            group.append(entry);
+        }
+        return group;
+    }
+
+    function renderEgo(data) {
+        const section = panel("Кандидати E.G.O.");
+        section.id = "ego-cards";
+        const cards = node("div", "", "grid ego-grid");
+        const slots = data.slot_recommendations ?? [];
+        const selected = new Map(slots.filter(slot => slot.selected).map(slot => [slot.selected.source_slug, slot]));
+        if (data.recommendation_policy) section.append(node("p", "Механічний добір за категоріями спорядження. Вартість і джерела Sin показано окремо.", "note"));
+        if (!data.requested_selections.length) section.append(node("p", "Для цього складу E.G.O не вибрано.", "note"));
+        for (const item of data.resource_coverage) {
+            const report = item.report;
+            const assignment = data.equipment.assignments[item.assignment_index];
+            const card = node("article", "", "card ego-card");
+            card.dataset.egoSlot = assignment.slot;
+            card.dataset.egoSlug = report.ego.slug;
+            card.append(portrait(report.ego, data.portrait_urls?.[report.ego.slug], assignment.slot || "E.G.O."));
+            const body = node("div", "", "ego-card-body");
+            body.append(node("h3", report.ego.name ?? report.ego.slug));
+            const crosscheck = data.field_reviews?.[report.ego.slug];
+            const fieldReviews = crosscheck?.fields ?? {};
+            const flags = node("div", "", "chips");
+            flags.append(badge("candidate", "Candidate · підбір"));
+            if (fieldReviews.resource_cost?.status === "confirmed") flags.append(badge("confirmed", "Confirmed · вартість"));
+            if (Object.values(fieldReviews).some(field => field.status === "conflict")) flags.append(badge("conflict"));
+            body.append(flags);
+            const cost = report.ego.resource_cost;
+            if (Object.keys(cost ?? {}).length) body.append(costChips(cost));
+            const slot = selected.get(report.ego.slug);
+            if (slot) {
+                const items = slot.selected.mechanical.effects;
+                const ordered = [...items.filter(row => row.effect.mechanics_verified), ...items.filter(row => !row.effect.mechanics_verified)];
+                const captions = [...new Set(ordered.filter(row => row.effect.source_group !== "corrosion")
+                    .map(row => effectCaption(row.effect)))];
+                if (captions.length) body.append(node("p", captions.slice(0, 2).join(" · "), "note"));
+                if (slot.selected.resources.payment_status === "insufficient") body.append(badge("inactive", "Наданого Sin бракує"));
+                body.append(details("Механіка, ресурси й умови", egoOptionEvidence(slot.selected)));
+                if (slot.alternatives.length) {
+                    body.append(details("Альтернативи · " + slot.sinner + " " + slot.slot, egoAlternatives(slot, data.portrait_urls)));
+                }
+            }
+            const limits = ["Фактична оплата й використання залежать від стану бою."];
+            const evidence = node("div", "", "stack");
+            if (!Object.keys(cost ?? {}).length) limits.push("Вартість Sin невідома.");
+            if (report.required_sin_coverage) {
+                evidence.append(node("p", `Джерела Sin · ${Object.entries(report.required_sin_coverage).map(([sin, value]) => `${titleCase(sin)} (${statuses[value].toLowerCase()})`).join(" · ")}`, "note"));
+            }
+            if (assignment.violations.length) body.append(node("p", `Конфлікти спорядження · ${assignment.violations.join(" · ")}`, "error"));
+            const reviewed = data.threadspin_evidence[report.ego.slug];
+            if (reviewed) {
+                for (const [component, label] of [["awakening", "Awakening"], ["corrosion", "Corrosion"], ["passive", "E.G.O. Passive"]]) {
+                    const field = reviewed.fields[`${component}.description_raw`];
+                    const textReview = fieldReviews[`${component}.description_raw`];
+                    if (field?.local?.value) {
+                        evidence.append(node("h4", label));
+                        const skillReview = node("div", "", "chips");
+                        for (const [key, caption] of [["sin", "Sin"], ["attack_type", "Тип"], ["base_power", "Base"],
+                            ["coin_power", "Coin"], ["coin_count", "Монети"]]) {
+                            const observation = fieldReviews[`${component}.${key}`];
+                            if (observation?.primary != null) {
+                                const value = observation.status === "conflict" ? `LimbusDeck ${observation.primary} / Wiki ${observation.independent}` : observation.primary;
+                                const detail = badge(observation.status, `${caption} · ${value}`);
+                                detail.title = `${evidenceLabels[observation.status]} · ${observation.scope}`;
+                                skillReview.append(detail);
+                            }
+                        }
+                        if (skillReview.childElementCount) evidence.append(skillReview);
+                        const clause = fieldReviews[`${component}.effect_clause`];
+                        if (clause?.status === "confirmed") {
+                            evidence.append(badge("confirmed", "Confirmed · фрагмент ефекту"), node("p", clause.primary, "note"));
+                        }
+                        const textStatus = textReview?.status ?? "candidate";
+                        const text = node("div", "", "stack");
+                        text.append(badge(textStatus));
+                        if (textReview?.status === "conflict") {
+                            text.append(node("p", `LimbusDeck · ${textReview.primary}. wiki.gg · ${textReview.independent}.`, "note"));
+                        }
+                        text.append(node("p", field.local.value, "note"));
+                        evidence.append(details("Текст зі знімка", text));
+                    } else if (fieldReviews[`${component}.present`]?.primary === false) {
+                        evidence.append(node("p", `${label} відсутнє в обох джерелах.`, "note"));
+                    } else limits.push(`${label} · текст у локальному джерелі відсутній.`);
+                }
+                const resistances = Object.entries(reviewed.fields).filter(([key, field]) => key.startsWith("resistance_display.") && field.local.value);
+                if (resistances.length) evidence.append(node("p", resistances.map(([key, field]) => `${titleCase(key.split(".")[1])} ${field.local.value}`).join(" · "), "note"));
+                if (report.ego.sanity_display?.first_value !== null && report.ego.sanity_display?.first_value !== undefined) {
+                    evidence.append(node("p", `Показано біля SP · ${report.ego.sanity_display.first_value}. Семантика витрат потребує підтвердження.`, "note"));
+                }
+                for (const [key, field] of Object.entries(reviewed.fields)) {
+                    if (key.startsWith("alternative_skills.") && key.endsWith(".description_raw") && field.local.value) {
+                        evidence.append(node("h4", "Альтернативна навичка"), node("p", field.local.value, "note"));
+                    }
+                }
+                const fields = Object.keys(reviewed.verified_iv_fields);
+                if (fields.length) {
+                    const entry = node("div", "", "chips");
+                    entry.append(badge("verified"), node("span", `${fields.length} полів Threadspin IV`, "note"));
+                    evidence.prepend(entry);
+                } else limits.push("Підтверджених полів Threadspin IV немає.");
+                evidence.append(sourceLink(reviewed.snapshot?.source_url));
+            } else {
+                limits.push("Поля Threadspin IV потребують перевірки.");
+            }
+            if (crosscheck?.independent_url) {
+                const link = sourceLink(crosscheck.independent_url);
+                link.textContent = "Звірка wiki.gg · Threadspin IV";
+                evidence.append(link);
+            }
+            if (crosscheck?.official_reference) {
+                const link = sourceLink(crosscheck.official_reference.url);
+                link.textContent = crosscheck.official_reference.label;
+                evidence.append(link);
+            }
+            evidence.append(dataNotice(list(limits)));
+            body.append(details("Ефекти й джерела", evidence));
+            card.append(body);
+            cards.append(card);
+        }
+        if (cards.childElementCount) section.append(cards);
+        const unresolved = node("div", "", "stack");
+        for (const slot of slots.filter(item => !item.selected)) {
+            unresolved.append(details(slot.sinner + " · " + slot.slot, egoAlternatives(slot, data.portrait_urls)));
+        }
+        if (unresolved.childElementCount) section.append(details("Слоти з альтернативами без однозначного вибору", unresolved));
+        if (data.unavailable_selections.length) section.append(dataNotice(list(data.unavailable_selections.map(item =>
+            `${item.sinner} · ${item.source_slug} · локальні дані відсутні`))));
+        return section;
+    }
+
+    function coverageText(counts) {
+        return Object.entries(counts).map(([key, count]) => `${key} ${count}`).join(" · ") || "Даних недостатньо";
+    }
+
+    function supportComparison(team, item) {
+        const alternatives = [...new Map([item.baseline, ...item.alternatives].map(row => [row.id_code, row])).values()]
+            .filter(row => row.id_code !== item.identity.id_code);
+        if (!alternatives.length) return document.createTextNode("");
+        const form = node("div");
+        const select = node("select");
+        select.setAttribute("aria-label", `Альтернатива для ${item.identity.sinner}`);
+        select.append(...alternatives.map(row => makeOption(row.id_code, row.name)));
+        const button = node("button", "Зіставити підтримку", "secondary");
+        button.type = "button";
+        const result = node("div");
+        result.setAttribute("aria-live", "polite");
+        form.append(select, button, result);
+        button.onclick = async () => {
+            button.disabled = true;
+            result.replaceChildren();
+            try {
+                const report = await jsonRequest("/builder/support-comparison", {
+                    active_identity_ids: team.roster.active.map(row => row.id_code),
+                    support_identity_ids: team.roster.support.map(row => row.id_code),
+                    outgoing_identity_id: item.identity.id_code, incoming_identity_id: select.value,
+                    owned_resources: team.passives.provided_owned_stock
+                });
+                const columns = node("div", "", "compare-columns");
+                for (const [index, candidate] of [report.before, report.after].entries()) {
+                    const card = comparisonCard(index ? "Альтернатива" : "Поточна підтримка", index === 1);
+                    card.append(node("h4", candidate.identity.name));
+                    const observations = candidate.support_links.map(link => {
+                        const req = link.resource_requirement;
+                        const prefix = req?.sin && req?.amount ? `${requirementTypes[req.activation_type]} ${req.sin} ×${req.amount} · ` : "";
+                        return `${link.passive_name} · ${link.mechanic} · ${prefix}${activation[link.resource_gate]}`;
+                    });
+                    card.append(observations.length ? list(observations) : node("p", "Механічні зв’язки невідомі.", "note"),
+                        node("p", `Sin · ${coverageText(candidate.reserve.sin_slots)}`, "note"),
+                        node("p", `Типи атак · ${coverageText(candidate.reserve.attack_slots)}`, "note"));
+                    columns.append(card);
+                }
+                result.append(columns);
+            } catch (error) {
+                result.replaceChildren(node("p", error.message, "error"));
+            } finally {
+                button.disabled = false;
+            }
+        };
+        return details("Порівняти варіант підтримки", form);
+    }
+
+    function renderSupportEvidence(team) {
+        const {support, links, active_coverage: coverage, status_dictionary: dictionary} = team.support_evidence;
+        const section = panel("Чому обрано підтримку");
+        section.append(node("p", `Типи атак S1–S3 за знімками · ${coverageText(coverage.attack_slots)}`, "note"));
+        const group = node("div", "", "grid");
+        for (const item of support) {
+            const card = node("article", "", "card");
+            card.append(node("span", item.identity.sinner, "sinner"), node("h3", item.identity.name));
+            const reason = item.reason === "missing_comparable_evidence"
+                ? "Початковий вибір за браку зіставних доказів."
+                : "Вибір із варіантів, для яких є механічні свідчення.";
+            card.append(node("p", reason, "note"));
+            for (const link of item.support_links) {
+                const label = link.category === "universal" ? "Бойовий бонус" : "Статусна підтримка";
+                const proof = node("div");
+                const condition = team.passives.support.find(row => row.source_component_key === link.source_component_key);
+                if (condition) {
+                    const requirement = condition.verified_requirement ?? condition.candidate_requirement;
+                    if (requirement) proof.append(node("p", `${requirement.sin} ×${requirement.amount} · ${requirementTypes[requirement.activation_type]}`, "note"));
+                    proof.append(node("p", `Ресурсна умова · ${activation[condition.resource_activation.status]}`, "note"));
+                }
+                proof.append(node("p", link.source_text, "note"), sourceLink(link.source_url));
+                if (link.independent_source_url) {
+                    const corroboration = sourceLink(link.independent_source_url);
+                    corroboration.textContent = "Незалежне джерело для тексту";
+                    proof.append(document.createTextNode(" · "), corroboration);
+                }
+                if (link.conditional_value !== null && link.conditional_value !== undefined) {
+                    proof.append(node("p", `Умовний бонус за джерелом · ${link.conditional_value}%`, "note"));
+                }
+                card.append(details(`${label} · ${link.mechanic} · ${link.verification_status === "verified_effect" ? "Ефект перевірено" : "Кандидатний ефект"}`, proof));
+            }
+            if (!item.support_links.length) card.append(node("p", "Прямі зв’язки пасивки для складу невідомі.", "note"));
+            const reserve = node("div");
+            for (const skill of item.identity.skills) {
+                reserve.append(node("p", `S${skill.slot} · ${skill.name ?? unknown} · ${skill.sin ?? unknown} · ${skill.attack_type ?? unknown}`, "note"));
+            }
+            reserve.append(node("p", `Захист · ${item.identity.defense_skills.map(skill => skill.name).join(" · ") || unknown}`, "note"));
+            reserve.append(node("p", `Статусні дії · ${item.reserve.status_sources.join(" · ") || unknown}`, "note"));
+            if (item.baseline.source_slug !== item.identity.source_slug) {
+                reserve.append(node("p", `Початкова LCB Identity · ${item.baseline.name}`, "note"));
+            }
+            card.append(details("Бойовий резерв · дані зі знімка", reserve));
+            card.append(supportComparison(team, item));
+            group.append(card);
+        }
+        section.append(group, node("p", "Фактична дія пасивок залежить від умови, вибору цілі та перебігу бою.", "note"));
+        const interactions = panel("Взаємодії навичок за статусами");
+        if (dictionary.count) {
+            const source = node("p", `Індекс статусів · ${dictionary.count} записів `, "note");
+            source.append(sourceLink(dictionary.source_url));
+            interactions.append(source);
+        }
+        const names = new Map(team.roster.active.map(row => [row.source_slug, row.sinner]));
+        const byMechanic = new Map();
+        for (const link of links) {
+            if (!byMechanic.has(link.mechanic)) byMechanic.set(link.mechanic, []);
+            byMechanic.get(link.mechanic).push(link);
+        }
+        for (const [mechanic, collection] of byMechanic) {
+            const block = node("div");
+            for (const link of collection) {
+                const proof = node("p", `${link.source.source_text} → ${link.complement.source_text} `, "note");
+                proof.append(sourceLink(link.source.source_url), document.createTextNode(" · "), sourceLink(link.complement.source_url));
+                block.append(details(`${names.get(link.source_owner)} → ${names.get(link.target_owner)} · ${link.unit}`, proof));
+            }
+            interactions.append(details(`${mechanic} · ${collection.length} кандидатних зв’язків`, block));
+        }
+        if (!links.length) interactions.append(node("p", "Для активних Identity бракує зіставних умов і дій з джерел.", "note"));
+        interactions.append(node("p", "Зв’язки потребують того самого ворога та відповідного порядку дій.", "note"));
+        return [section, interactions];
+    }
+
+    function reservePanel(team) {
+        const section = panel("Склад після вибуття");
+        section.id = "reserve-panel";
+        section.append(node("p", "Оцініть покриття після втрати одного або двох активних. Це сценарій складу; фактичний вихід резерву залежить від режиму й порядку розгортання.", "note"));
+        const controls = node("div", "", "controls");
+        const selects = [];
+        for (const [index, role] of ["active", "support", "active", "support"].entries()) {
+            const field = node("div", "", "field");
+            const label = node("label", `${role === "active" ? "Вибуває" : "Виходить з резерву"}${index > 1 ? " · друга заміна" : ""}`);
+            const select = node("select");
+            select.id = `reserve-choice-${index}`;
+            label.htmlFor = select.id;
+            select.append(makeOption("", index < 2 ? "Виберіть Identity" : "Необов’язково"));
+            select.append(...team.roster[role].map(row => makeOption(row.id_code, row.name)));
+            field.append(label, select);
+            controls.append(field);
+            selects.push(select);
+        }
+        const compare = node("button", "Оцінити сценарій");
+        const output = node("div");
+        output.id = "reserve-result";
+        output.setAttribute("aria-live", "polite");
+        compare.type = "button";
+        compare.onclick = async () => {
+            compare.disabled = true;
+            output.replaceChildren(node("p", "Зіставляємо навички…", "note"));
+            try {
+                const result = await jsonRequest("/builder/reserve", {
+                    active_identity_ids: team.roster.active.map(row => row.id_code),
+                    support_identity_ids: team.roster.support.map(row => row.id_code),
+                    outgoing_identity_ids: [selects[0].value, selects[2].value].filter(Boolean),
+                    incoming_identity_ids: [selects[1].value, selects[3].value].filter(Boolean)
+                });
+                const columns = node("div", "", "compare-columns");
+                for (const [index, key] of ["before", "after"].entries()) {
+                    const card = comparisonCard(index ? "Заміна після вибуття" : "Початковий склад", index === 1);
+                    card.append(list((index ? result.fielded : result.departed).map(row => row.name)),
+                        node("p", `Sin · ${coverageText(result[key].sin_slots)}`, "note"),
+                        node("p", `Типи атак · ${coverageText(result[key].attack_slots)}`, "note"));
+                    columns.append(card);
+                }
+                output.replaceChildren(columns);
+                const changes = node("div", "", "stack changes-list");
+                changes.append(node("p", `Збережені дії · ${result.retained_status_sources.join(" · ") || unknown}`, "note"));
+                if (result.lost_status_sources.length) changes.append(node("p", `Втрачені спостереження · ${result.lost_status_sources.join(" · ")}`, "note"));
+                const added = result.after.status_sources.filter(item => !result.before.status_sources.includes(item));
+                if (added.length) changes.append(node("p", `Додані спостереження · ${added.join(" · ")}`, "note"));
+                for (const member of result.fielded) changes.append(node("p", `${member.sinner} · Combat Passive ${result.fielded_combat_passives[member.source_slug].join(" · ") || unknown}`, "note"));
+                output.append(changes);
+            } catch (error) {
+                output.replaceChildren(node("p", error.message, "error"));
+            } finally {
+                compare.disabled = false;
+            }
+        };
+        controls.append(compare);
+        section.append(controls, output);
+        return section;
+    }
+
+    async function loadControls() {
+        const output = document.getElementById("controls-result");
+        output.replaceChildren(node("p", "Завантажуємо склади…", "note"));
+        try {
+            const result = await jsonRequest("/builder/controls");
+            output.replaceChildren();
+            if (!result.controls.length) output.append(node("p", "Локальний знімок контрольних складів відсутній.", "note"));
+            for (const row of result.controls) {
+                const content = node("div");
+                if (row.source_archetypes?.length) content.append(node("p", row.source_archetypes.join(" · "), "note"));
+                for (const [role, members] of Object.entries(row.roles)) {
+                    content.append(node("h4", role), list(members.map(member => `${member.display_text}${member.local_id_code ? "" : " · запис відсутній"}`)));
+                }
+                content.append(node("p", `Типи атак у локальних знімках · ${coverageText(row.observed_member_coverage.attack_slots)}`, "note"));
+                content.append(node("p", `Sin у локальних знімках · ${coverageText(row.observed_member_coverage.sin_slots)}`, "note"));
+                content.append(sourceLink(row.source_url));
+                const members = row.roles["Deck Members"];
+                if (members?.length && members.length <= 7 && members.every(member => member.local_id_code)) {
+                    const scenario = node("button", "Зафіксувати цих учасників у новому сценарії", "secondary");
+                    scenario.type = "button";
+                    scenario.onclick = () => {
+                        const catalog = new Map(identities.map(item => [item.id_code, item]));
+                        const combined = new Map([...fixed.map(item => [item.id_code, item]),
+                            ...members.map(member => [member.local_id_code, catalog.get(member.local_id_code)])]);
+                        const next = [...combined.values()];
+                        if (busy || next.length > 7 || next.some(item => !item) || new Set(next.map(item => sinnerKey(item.sinner))).size !== next.length) {
+                            showStatus("Для цього сценарію потрібні доступні Identity без конфлікту з фіксаціями.", true);
+                            return;
+                        }
+                        fixed = next;
+                        const profile = row.source_archetypes?.[0]?.toLowerCase();
+                        if (profile) document.getElementById("profile").value = profile;
+                        renderFixed();
+                        resultsEl.replaceChildren();
+                        buildTeam(false);
+                    };
+                    const action = node("div");
+                    action.append(scenario);
+                    content.append(action);
+                }
+                output.append(details(`${row.position}. ${row.title} · ${row.catalog_match.matched}/${row.catalog_match.total}`, content));
+            }
+        } catch (error) {
+            output.replaceChildren(node("p", error.message, "error"));
+        }
+    }
+
+    function comparisonCard(title, after) {
+        const card = node("article", "", `card ${after ? "after-card" : "before-card"}`);
+        card.append(node("p", title, "compare-heading"));
+        return card;
+    }
+
+    function formatComparison(data, identityEvidence, output) {
+        const {before, after} = data.replacement;
+        const columns = node("div", "", "compare-columns");
+        const skills = data.sin.substituted_skill_sources;
+        for (const [i, key] of ["before", "after"].entries()) {
+            const card = comparisonCard(i ? "Змінений склад" : "Початковий склад", i === 1);
+            card.append(node("h3", (i ? after : before).name));
+            card.append(details("Активні Identity", list(data.roster[key].active.map(row => row.name))));
+            const slots = node("div", "", "chips");
+            for (const skill of skills[key].skills) {
+                slots.append(sinChip(`S${skill.slot} · ${titleCase(skill.sin)} · копії ${skill.verified_target.copies ?? "?"}`, skill.sin));
+            }
+            card.append(slots, node("h4", "Умови Combat Passive"));
+            const passives = identityEvidence[i]?.passives.filter(row => row.type === "combat") ?? [];
+            for (const passive of passives) {
+                const req = passive.requirement.value;
+                card.append(node("p", `${passive.name} · ${req ? `${requirementTypes[req.activation_type]} ${req.sin} ×${req.amount}` : "умова невідома"}`, "note"));
+            }
+            if (!passives.length) card.append(badge("unknown", "Умови пасивок невідомі"));
+            columns.append(card);
+        }
+        output.append(columns);
+        const delta = node("div", "", "stack changes-list");
+        for (const [field, label] of [["catalog_candidate", "Sin Coverage за каталогом"], ["verified_target", "Підтверджене Sin Coverage"]]) {
+            const changes = Object.entries(data.sin[field].basic_affinity_changes);
+            delta.append(node("h4", label));
+            delta.append(changes.length ? list(changes.map(([sin, change]) =>
+                `${titleCase(sin)} · ${statuses[change.before]} → ${statuses[change.after]}`)) : node("p", "Без змін у покритті.", "note"));
+        }
+        delta.append(node("h4", "Потенційні зв’язки Poise"));
+        const totals = data.poise.potential_links;
+        const marks = node("div", "", "chips");
+        marks.append(badge("potential", `Додано · ${totals.added.length}`), badge("conflict", `Втрачено · ${totals.removed.length}`),
+            badge("potential", `Залишилося у звіті · ${totals.retained.length}`));
+        delta.append(marks);
+        const changes = data.poise.pair_changes.filter(row => row.status_changed &&
+            (row.before?.status === "potential" || row.after?.status === "potential"));
+        delta.append(changes.length ? list(changes.map(row => {
+            const link = row.before?.status === "potential" ? row.before : row.after;
+            return `${link.passive_name} · ${link.recipient_identity.sinner} · ${activation[row.before?.status] ?? unknown} → ${activation[row.after?.status] ?? unknown}`;
+        })) : node("p", "Без змін у статусах зв’язків.", "note"));
+        output.append(delta);
+    }
+
+    function comparisonPanel(team) {
+        const section = panel("Порівняння заміни");
+        section.id = "identity-comparison";
+        const editable = team.roster.active.filter(member => !member.fixed);
+        if (!editable.length) {
+            section.append(node("p", "Усі 7 активних Identity зафіксовано.", "note"));
+            return section;
+        }
+        const outgoing = node("select");
+        const incoming = node("select");
+        outgoing.id = "outgoing-identity";
+        incoming.id = "incoming-identity";
+        outgoing.append(...editable.map(item => makeOption(item.id_code, item.name)));
+        const output = node("div");
+        output.id = "comparison-result";
+        output.setAttribute("aria-live", "polite");
+        const compare = node("button", "Порівняти");
+        compare.type = "button";
+        const fill = () => {
+            const current = editable.find(item => item.id_code === outgoing.value);
+            const alternatives = identities.filter(item => sinnerKey(item.sinner) === sinnerKey(current.sinner) && item.id_code !== current.id_code);
+            incoming.replaceChildren(...alternatives.map(item => makeOption(item.id_code, item.display_name)));
+            compare.disabled = !alternatives.length;
+            output.replaceChildren();
+            if (!alternatives.length) output.append(node("p", "Для цього Sinner немає іншої Identity в каталозі.", "note"));
+        };
+        outgoing.addEventListener("change", fill);
+        incoming.addEventListener("change", () => output.replaceChildren());
+        compare.addEventListener("click", async () => {
+            outgoing.disabled = incoming.disabled = compare.disabled = true;
+            output.replaceChildren(node("p", "Порівнюємо…", "note"));
+            try {
+                const request = jsonRequest("/builder/compare", {
+                    active_identity_ids: team.roster.active.map(row => row.id_code),
+                    support_identity_ids: team.roster.support.map(row => row.id_code),
+                    ego_selections: team.ego.requested_selections,
+                    fixed_identity_ids: team.fixed_identity_ids,
+                    outgoing_identity_id: outgoing.value, incoming_identity_id: incoming.value
+                });
+                const detailsRequest = Promise.all([outgoing.value, incoming.value].map(id => getIdentityDetails(id).catch(() => null)));
+                const [data, identityEvidence] = await Promise.all([request, detailsRequest]);
+                output.replaceChildren();
+                formatComparison(data, identityEvidence, output);
+            } catch (error) {
+                output.replaceChildren(node("p", error.message, "error"));
+            } finally {
+                outgoing.disabled = incoming.disabled = compare.disabled = false;
+            }
+        });
+        const controls = node("div", "", "controls");
+        for (const [select, text] of [[outgoing, "Поточна Identity"], [incoming, "Альтернатива того ж Sinner"]]) {
+            const field = node("div", "", "field");
+            const label = node("label", text);
+            label.htmlFor = select.id;
+            field.append(label, select);
+            controls.append(field);
+        }
+        controls.append(compare);
+        section.append(controls, output);
+        fill();
+        return section;
+    }
+
+    function supportSummary(team) {
+        const section = panel("Підтримка складу");
+        section.id = "ego-support-context";
+        for (const member of team.roster.support) {
+            const card = node("article", "", "card");
+            const {passive, statuses, bonuses} = supportContext(team, member);
+            card.append(node("span", member.sinner, "sinner"), node("h3", member.name));
+            if (passive) card.append(node("p", passive.passive_name, "note"));
+            if (statuses.length || bonuses.length) card.append(tagStrip([...statuses, ...bonuses]));
+            const open = node("button", "Деталі Identity", "secondary description-button");
+            open.type = "button";
+            open.onclick = () => showIdentity(member, team.identity_cards?.[member.source_slug]?.portrait_url, team);
+            card.append(open);
+            section.append(card);
+        }
+        return section;
+    }
+
+    function selectionMessage(search) {
+        if (search.reason === "component_snapshot_unavailable") return "Знімок механік недоступний. Показано базовий склад.";
+        if (search.reason === "explicit_ego_evidence_unavailable") return "Дані вибраного E.G.O. неповні. Показано базовий склад.";
+        if (search.policy === "baseline") return "Показано базовий склад за Score.";
+        if (search.selected_index > 0) return "Обрано склад із додатковими механічними взаємодіями.";
+        if (search.reason === "incomparable_or_equal_improvements") {
+            return "Збережено базовий склад. Поліпшення в перевірених варіантах рівнозначні або непорівнювані.";
+        }
+        return "Збережено базовий склад. Перевірені заміни не дали обґрунтованого приросту для архетипу.";
+    }
+
+    function renderSelection(team) {
+        const search = team.mechanical_search;
+        const body = node("div", "", "stack");
+        if (!team.team_mechanics) {
+            body.append(badge("unknown"), node("p", selectionMessage(search)));
+            return details("Чому обрано цей склад", body);
+        }
+        const original = search.comparisons[search.baseline_index];
+        const proposed = search.comparisons[search.mechanical_index];
+        const model = team.team_mechanics;
+        const score = new Intl.NumberFormat("uk", {maximumFractionDigits: 2}).format(search.legacy_score);
+        body.append(node("p", `Оцінено ${search.evaluated_candidates} складів. Базовий Score · ${score}.`),
+            node("p", `Потенційні взаємодії архетипу · ${original.linked_profile_capabilities} → ${proposed.linked_profile_capabilities}.`));
+        const profileGains = proposed.gained.filter(link => link.mechanic_id === search.profile_mechanic_id);
+        const name = id => identities.find(identity => identity.id_code === id)?.display_name ?? id;
+        if (profileGains.length) {
+            if (search.policy === "baseline") body.append(node("h3", "Варіант механічного відбору"));
+            for (const link of profileGains) {
+                const card = node("article", "", "card");
+                const output = Array.isArray(link.output) ? link.output.join(" / ") : link.output;
+                card.append(node("h3", `${name(link.supplier.identity_id)} → ${name(link.consumer.identity_id)}`),
+                    badge(link.evidence === "verified_source" ? "confirmed" : "candidate"),
+                    node("p", `${titleCase(link.unit)} → ${output.replaceAll("_", " ")} · Потенційний зв’язок`, "note"));
+                if (link.requires_same_target) card.append(node("p", "Потрібна та сама ціль.", "note"));
+                for (const endpoint of [link.supplier, link.consumer]) {
+                    card.append(node("p", endpoint.source.source_text, "note"), sourceLink(endpoint.source.source_url));
+                }
+                body.append(card);
+            }
+        }
+        body.append(node("p", "Спрацювання в бою невідоме без відповідного стану й подій.", "note"),
+            node("p", `${model.schema_version} · ${model.component_run.split("/").at(-1)}`, "note"));
+        return details("Чому обрано цей склад", body);
+    }
+
+    function renderWorkspace(team, profile) {
+        const context = tagStrip([titleCase(profile)]);
+        context.append(node("span", `${team.roster.active.length} активних · ${team.roster.support.length} підтримок`, "note"));
+        document.getElementById("build-context").replaceChildren(...context.childNodes);
+        const tabs = node("div", "", "workspace-tabs");
+        tabs.setAttribute("role", "tablist");
+        tabs.setAttribute("aria-label", "Звіт про склад");
+        const views = [
+            ["roster", "Склад", () => [renderRoster(team, "active", profile), renderRoster(team, "support", profile)]],
+            ["mechanics", "Механіки", () => {
+                const overview = node("div", "", "analysis-columns");
+                overview.id = "mechanics-overview";
+                const column = node("div");
+                column.append(renderSin(team.sin), renderAttacks(team));
+                const focus = node("div", "", "mechanic-focus");
+                focus.append(renderProfileEvidence(team, profile));
+                const poise = renderStatuses(team.statuses);
+                if (profile === "poise") focus.append(poise);
+                if (team.support_evidence) {
+                    const [supports, interactions] = renderSupportEvidence(team);
+                    focus.append(interactions, details("Чому обрано підтримку", supports));
+                }
+                if (profile !== "poise") focus.append(details("Взаємодії підтримки Poise", poise));
+                overview.append(column, focus);
+                return [overview, details("Умови Combat і Support Passive", renderPassives(team))];
+            }],
+            ["ego", "E.G.O.", () => {
+                const view = node("div", "", "ego-columns");
+                view.id = "ego-overview";
+                view.append(renderEgo(team.ego), supportSummary(team));
+                return [view];
+            }],
+            ["compare", "Порівняння", () => battleMode.value === "reserve"
+                ? [reservePanel(team), comparisonPanel(team)] : [comparisonPanel(team), reservePanel(team)]]
+        ];
+        const entries = views.map(([id, label, render]) => {
+            const tab = node("button", label);
+            const view = node("div", "", "view");
+            tab.type = "button";
+            tab.id = `tab-${id}`;
+            tab.setAttribute("role", "tab");
+            tab.setAttribute("aria-controls", `view-${id}`);
+            view.id = `view-${id}`;
+            view.setAttribute("role", "tabpanel");
+            view.setAttribute("aria-labelledby", tab.id);
+            view.tabIndex = 0;
+            tabs.append(tab);
+            return {id, tab, view, render};
+        });
+        openView = id => {
+            for (const entry of entries) {
+                const selected = id === entry.id;
+                if (selected && !entry.view.childElementCount) entry.view.append(...entry.render());
+                entry.view.hidden = !selected;
+                entry.tab.tabIndex = selected ? 0 : -1;
+                entry.tab.setAttribute("aria-selected", String(selected));
+            }
+        };
+        entries.forEach(({id, tab}, index) => {
+            tab.onclick = () => openView(id);
+            tab.onkeydown = event => {
+                const destinations = {ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: entries.length - 1};
+                if (!(event.key in destinations)) return;
+                event.preventDefault();
+                const next = entries[(destinations[event.key] + entries.length) % entries.length];
+                openView(next.id);
+                next.tab.focus();
+            };
+        });
+        const explanation = team.mechanical_search ? renderSelection(team) : null;
+        if (explanation) explanation.id = "selection-evidence";
+        resultsEl.replaceChildren(...(explanation ? [explanation] : []), tabs, ...entries.map(entry => entry.view));
+        openView(battleMode.value === "reserve" ? "compare" : "roster");
+    }
+
+    async function buildTeam(example) {
+        if (busy) return;
+        const hasReport = resultsEl.childElementCount > 0;
+        const controls = [...stockControls.querySelectorAll("input")];
+        const invalid = controls.find(input => !input.validity.valid);
+        if (invalid) {
+            invalid.reportValidity();
+            return;
+        }
+        const stock = Object.fromEntries(controls.filter(input => input.value !== "").map(input => [input.name, input.valueAsNumber]));
+        const profile = example ? "poise" : profileSelect.value;
+        busy = true;
+        updateControls();
+        showStatus("Формуємо команду й читаємо механічні дані…");
+        try {
+            const team = await jsonRequest("/builder/build", {
+                example, profile_id: profile,
+                fixed_identity_ids: fixed.map(item => item.id_code), owned_resources: stock,
+                mechanical_support: !example, mechanical_ego: true, selection_policy: example ? null : policySelect.value
+            });
+            renderWorkspace(team, profile);
+            for (const button of demoButtons) button.toggleAttribute("data-current", button.dataset.demo === profile);
+            if (hasReport && matchMedia("(max-width: 700px)").matches) {
+                document.getElementById("builder-title").scrollIntoView({block: "start"});
+            }
+            const search = team.mechanical_search;
+            if (example) {
+                showStatus("Контрольний склад Poise");
+            } else if (search) {
+                showStatus(selectionMessage(search));
+            } else {
+                showStatus("Підтримка підібрана за доступними механічними даними.");
+            }
+        } catch (error) {
+            showStatus(error.message, true);
+        } finally {
+            busy = false;
+            updateControls();
+        }
+    }
+
+    for (const sin of Object.keys(sinColors)) {
+        const field = node("div");
+        const label = node("label");
+        label.append(sinChip(titleCase(sin), sin));
+        const input = node("input");
+        input.type = "number";
+        input.min = "0";
+        input.step = "1";
+        input.name = sin;
+        input.id = `stock-${sin}`;
+        label.htmlFor = input.id;
+        field.append(label, input);
+        stockControls.append(field);
+    }
+    sinnerSelect.addEventListener("change", updateIdentityOptions);
+    addBtn.addEventListener("click", addIdentity);
+    buildBtn.addEventListener("click", () => buildTeam(false));
+    for (const button of demoButtons) {
+        button.addEventListener("click", () => {
+            profileSelect.value = button.dataset.demo;
+            buildTeam(button.dataset.demo === "poise");
+        });
+    }
+    document.getElementById("identity-dialog-close").onclick = () => dialog.close();
+    battleMode.onchange = () => {
+        const reserve = battleMode.value === "reserve";
+        document.getElementById("battle-mode-hint").hidden = !reserve;
+        openView?.(reserve ? "compare" : "roster");
+        if (reserve) document.getElementById("reserve-panel")?.scrollIntoView({block: "nearest"});
+    };
+    document.getElementById("control-builds").addEventListener("toggle", event => {
+        if (event.target.open && !document.getElementById("controls-result").childNodes.length) loadControls();
+    });
+    loadIdentities();
+</script>
+
+</body>
+</html>

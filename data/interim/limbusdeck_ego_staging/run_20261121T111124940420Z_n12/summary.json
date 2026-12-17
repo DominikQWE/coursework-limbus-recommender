@@ -1,0 +1,13 @@
+{
+  "catalog_count": 117,
+  "requested": 12,
+  "result_counts": {
+    "basic_structure_pass": 12
+  },
+  "run_dir": "C:\\Users\\feost\\OneDrive\\Документи\\CNU Education\\coursework\\LimbusDiploma\\main\\data\\interim\\limbusdeck_ego_staging\\run_20261121T111124940420Z_n12",
+  "target_threadspin": 4,
+  "threadspin_iv_verified_by_collection": false,
+  "in_game_verification_performed": false,
+  "catalog_and_seed_modified": false,
+  "critical_note": "HTML extraction and numeric consistency do not verify Threadspin IV"
+}

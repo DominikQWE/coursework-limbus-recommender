@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-meursault",
+  "identity_name": "LCB Sinner Meursault",
+  "meta_description": "LCB Sinner Meursault is a ★ Meursault identity in Limbus Company (Tremor). See skills, passives, resistances, HP 292 and speed 2–3, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Un, Deux",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 1 Tremor 2 . [On Hit] Inflict 1 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=62&aid=lcb-sinner-meursault~s1",
+      "clash_calculator_alv": 62,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Nailing Fist",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 9,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain 3 Defense Power Up next turn 1 . [On Hit] Trigger Tremor Burst",
+      "clash_calculator_href": "/en/clash-calculator?a=6,9,1&alv=62&aid=lcb-sinner-meursault~s2",
+      "clash_calculator_alv": 62,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Des Coups",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain 3 Protection next turn 1 . [Heads Hit] Inflict 1 Tremor 2 . [Heads Hit] Inflict 1 Tremor 3 . [Heads Hit] Inflict 1 Tremor 4 . [On Hit] Inflict +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=62&aid=lcb-sinner-meursault~s3",
+      "clash_calculator_alv": 62,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Sloth Guard Guard Base Power 10 Coin × 1 + 3 Max 13"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Staunchness",
+      "text": "Combat Staunchness Sloth x 2 Owned , Own 2+ Sloth sin resources [ Self ] Defense +1 At less than 50% HP, gain 1 Protection at the start of the combat phase."
+    },
+    {
+      "type": "support",
+      "name": "Backup",
+      "text": "Support Backup Sloth x 3 Owned , Own 3+ Sloth sin resources [ Ally ] Defense +10 1 ally with the highest Max HP takes -10% damage from attack skills."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-meursault",
+    "retrieved_at_utc": "2026-11-17T19:54:17.634032+00:00",
+    "sha256": "5887bb31f0c6fe292f4433655e77c154f0b7fdcebbee14c26fbff577b4eaf34f",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-meursault.html"
+  },
+  "collection_issues": []
+}

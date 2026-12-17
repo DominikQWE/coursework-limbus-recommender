@@ -1,0 +1,2 @@
+# Source snapshots, review inputs and asset manifests carry byte-level provenance.
+/data/** -text

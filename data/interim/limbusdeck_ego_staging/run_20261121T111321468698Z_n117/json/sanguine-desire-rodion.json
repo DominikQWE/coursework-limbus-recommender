@@ -1,0 +1,81 @@
+{
+  "source_slug": "sanguine-desire-rodion",
+  "index_metadata": {
+    "display_name": "Sanguine Desire Rodion",
+    "sinner": "Rodion",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:03.888104+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Sanguine Desire Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/sanguine-desire-rodion",
+    "source_html_sha256": "e23d66e406901e4cac2d2ee2b9e2823cb45dfa12feaa3f86ccd2808c5f5794f9",
+    "awakening": {
+      "name": "Sanguine Desire",
+      "description_raw": "Skills Sanguine Desire Lust Slash Base Power 21 + Coin x + 12 = Max 33 Coin Power +1 for every 2 Bleed on target (max 13) [Combat Start] The main target for this Skill does not lose Bleed Count for this turn. [Attack End] For 3 turns, Lose 10 SP at Turn End. 1 . [On Hit] Inflict Lust Affinity damage equal to ( Bleed Potency on target x 1.5) - At 4+ Lust Reson., inflict Lust Affinity damage equal to ( Bleed Potency on target x 1.8). - At 4+ Lust A-Reson., inflict Lust Affinity damage equal to ( Bleed Potency on target x 2). ( Bleed Potency up to only 99 will be used to calculate for this Skill.) [On Kill] If this Skill or its Coin effects dealt damage that exceeds the target's(In Focused Encounters, the Core's) remaining HP, deal the excess damage as fixed damage between all enemies.",
+      "numeric": {
+        "base_power": 21,
+        "coin_power": 12,
+        "coin_count": 1,
+        "max_power_displayed": 33,
+        "max_power_calculated": 33,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Sanguine Desire",
+      "description_raw": "Corrosion Skill Corrosion Sanguine Desire Lust Slash Base Power 30 + Coin x -11 = Max 19 [Indiscriminate] Targets Randomly [Before Attack] Gain (# of highest Reson. - 2) Atk Weight (max 2) 1 . [On Hit] Inflict (4 + (Lust Reson.)) Bleed (Maximum Lust Reson. taken into account : 6) [On Hit] Inflict +3 Bleed Count Bleed (Inflict)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -11,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Obsession",
+      "description_raw": "This unit's leftmost Skill on the Dashboard inflicts double the Bleed Potency (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "lust": 3,
+      "pride": 3,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Endured",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

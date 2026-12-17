@@ -1,0 +1,80 @@
+{
+  "source_slug": "ardor-blossom-star-ishmael",
+  "index_metadata": {
+    "display_name": "Ardor Blossom Star Ishmael",
+    "sinner": "Ishmael",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:29.095409+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Ardor Blossom Star Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/ardor-blossom-star-ishmael",
+    "source_html_sha256": "c47709c5478b0f76706b2d3d2b9e0e2fa6319d594bc7a76087d3303e07108250",
+    "awakening": {
+      "name": "Ardor Blossom Star",
+      "description_raw": "Skills Ardor Blossom Star Wrath Pierce Base Power 19 + Coin x + 22 = Max 41 Targets the rearmost unit (In regular encounters) 1 . [Heads Hit] Raise Stagger Threshold by 40% of damage dealt [On Hit] Inflict Burn by Wrath Reson. [Heads Attack End] Inflict 5 Burn on 3 random enemies Burn (Inflict)",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 22,
+        "coin_count": 1,
+        "max_power_displayed": 41,
+        "max_power_calculated": 41,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Ardor Blossom Star",
+      "description_raw": "Corrosion Skill Corrosion Ardor Blossom Star Wrath Blunt Base Power 41 + Coin x -22 = Max 19 [Indiscriminate] Targets randomly [On Use] Lose HP by 10% of Max HP 1 . [Attack End] Inflict Burn by (2 * Wrath Reson.) on all units [On Hit] Raise Stagger Threshold by 60% of damage dealt",
+      "numeric": {
+        "base_power": 41,
+        "coin_power": -22,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Shower of Fire",
+      "description_raw": "On hit, if the target had Burn , inflict 1 Burn on 3 random enemies.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 4,
+      "lust": 2,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Endured",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "kind": "deck_identity",
+    "source_slug": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "requested_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "html_file": "deck_identity--haute-couture-le-noir-b3f-drying-room-yi-sang.html.gz",
+    "sha256": "d65adde432f98e5ad191b90f2746e0bdd6ebc24cb89a872adf8fc4c443f90266",
+    "collected_at": "2026-12-03T21:20:54.046547+00:00"
+  },
+  {
+    "kind": "deck_identity",
+    "source_slug": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "requested_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "html_file": "deck_identity--haute-couture-le-rouge-b2f-skein-nest-gregor.html.gz",
+    "sha256": "c5262f469ff0f3c49c4b697870f011ffdd27489957d7e82f4ca938f92243466b",
+    "collected_at": "2026-12-03T21:20:53.757182+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "haute-couture-le-noir-b3f-drying-room-yi-sang",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Le_Noir_B3F_Drying_Room_Yi_Sang",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Le_Noir_B3F_Drying_Room_Yi_Sang",
+    "html_file": "wiki_identity--haute-couture-le-noir-b3f-drying-room-yi-sang.html.gz",
+    "sha256": "1148a654f01b7d69cc124a2a1c0622a62f57de3f7296d7a8736946023254f482",
+    "collected_at": "2026-12-03T21:20:52.664807+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "haute-couture-le-rouge-b2f-skein-nest-gregor",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Le_Rouge_B2F_Skein_Nest_Gregor",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Le_Rouge_B2F_Skein_Nest_Gregor",
+    "html_file": "wiki_identity--haute-couture-le-rouge-b2f-skein-nest-gregor.html.gz",
+    "sha256": "c2f0ae0984ec82294ef6a09b9b71df4e4f4859dffb8841aca1a60c9d85152180",
+    "collected_at": "2026-12-03T21:20:53.107527+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "blade-lineage-mentor-meursault",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault",
+    "html_file": "wiki_identity--blade-lineage-mentor-meursault.html.gz",
+    "sha256": "401b3607c28158def87c111bee450c10a2a4a6b30e274e7e659c73227bdaac93",
+    "collected_at": "2026-12-03T21:20:53.356013+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "blade-lineage-salsu-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust",
+    "html_file": "wiki_identity--blade-lineage-salsu-faust.html.gz",
+    "sha256": "9d80757fb807a66a4794c87edc7da15cc8a525b2395d78e3070799d523ac11d0",
+    "collected_at": "2026-12-03T21:20:53.584248+00:00"
+  },
+  {
+    "kind": "wiki_identity",
+    "source_slug": "lcb-sinner-ryoshu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ry%C5%8Dsh%C5%AB",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ry%C5%8Dsh%C5%AB",
+    "html_file": "wiki_identity--lcb-sinner-ryoshu.html.gz",
+    "sha256": "9de042ed9d9dc62238aab9fecff8ffe758e3fe68a195e380026a3fcdc5f9b669",
+    "collected_at": "2026-12-03T21:20:53.853826+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "92-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/9%3A2_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/9%3A2_Faust",
+    "html_file": "wiki_ego--92-faust.html.gz",
+    "sha256": "4d123bee4296bd967b260002c1ecd10675da9f0ca343c16b7c8ce182a25209fd",
+    "collected_at": "2026-12-03T21:20:54.879863+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "lifetime-stew-don-quixote",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Lifetime_Stew_Don_Quixote",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Lifetime_Stew_Don_Quixote",
+    "html_file": "wiki_ego--lifetime-stew-don-quixote.html.gz",
+    "sha256": "f591f3ed51dc373508df1652042b84474a0cfd92c29a613fe4b8aacc1b40aec1",
+    "collected_at": "2026-12-03T21:20:54.134694+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "soda-ryoshu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Soda_Ry%C5%8Dsh%C5%AB",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Soda_Ry%C5%8Dsh%C5%AB",
+    "html_file": "wiki_ego--soda-ryoshu.html.gz",
+    "sha256": "4d90ec132751b30829eb6912e3826e8d220785515cfecdbf84f37601d12a0500",
+    "collected_at": "2026-12-03T21:20:54.355288+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "4th-match-flame-rodion",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion",
+    "html_file": "wiki_ego--4th-match-flame-rodion.html.gz",
+    "sha256": "24b5442f475737e0abceb50117506da118eea085c31fdd5951c9d9d1351f99dd",
+    "collected_at": "2026-12-03T21:20:54.399107+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "4th-match-flame-ryoshu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Ry%C5%8Dsh%C5%AB",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Ry%C5%8Dsh%C5%AB",
+    "html_file": "wiki_ego--4th-match-flame-ryoshu.html.gz",
+    "sha256": "c08e1d71b24b27a8bc553c0dfae9dd399ca99ae93fd14d1a9a5b549496fd43e3",
+    "collected_at": "2026-12-03T21:20:54.658507+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "4th-match-flame-yi-sang",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Yi_Sang",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Yi_Sang",
+    "html_file": "wiki_ego--4th-match-flame-yi-sang.html.gz",
+    "sha256": "5adb5bae8faa07f307e296bbdf256f666d58cd3c33f78c396f3b89b9af1a8130",
+    "collected_at": "2026-12-03T21:20:54.736852+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "lifetime-stew-sinclair",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Lifetime_Stew_Sinclair",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Lifetime_Stew_Sinclair",
+    "html_file": "wiki_ego--lifetime-stew-sinclair.html.gz",
+    "sha256": "df5afe04614ec0ed7d30ea478a7ca9bb1661c00887a1eb528dd0c8c646c9cb9f",
+    "collected_at": "2026-12-03T21:20:54.918369+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "hollow-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Hollow_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Hollow_Faust",
+    "html_file": "wiki_ego--hollow-faust.html.gz",
+    "sha256": "5a973bf25cf345f8a6b648df76de6bc9927967d42b8ba90cb70554dc640e5df5",
+    "collected_at": "2026-12-03T21:20:55.040338+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "unbrilliant-glory-gregor",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Unbrilliant_Glory_Gregor",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Unbrilliant_Glory_Gregor",
+    "html_file": "wiki_ego--unbrilliant-glory-gregor.html.gz",
+    "sha256": "a2064770a3a8e6be8721a73122e56c757e430c32ce1da96e3706088f416c1b09",
+    "collected_at": "2026-12-03T21:20:55.227200+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "tears-of-the-tarnished-blood-[汚血泣淚]-hong-lu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Tears_of_the_Tarnished_Blood_%E6%B1%9A%E8%A1%80%E6%B3%A3%E6%B7%9A_Hong_Lu",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Tears_of_the_Tarnished_Blood_%E6%B1%9A%E8%A1%80%E6%B3%A3%E6%B7%9A_Hong_Lu",
+    "html_file": "wiki_ego--tears-of-the-tarnished-blood-[汚血泣淚]-hong-lu.html.gz",
+    "sha256": "c7af66989d50095231b68269cee744c9f95649f42d2b154f6f19bfc8802e12e4",
+    "collected_at": "2026-12-03T21:20:55.261504+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "representation-emitter-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Representation_Emitter_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Representation_Emitter_Faust",
+    "html_file": "wiki_ego--representation-emitter-faust.html.gz",
+    "sha256": "032a786b100f3c6d04e38e0de8c70352a35f12ce077ec309c8a21bc4002a3a5d",
+    "collected_at": "2026-12-03T21:20:55.315318+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "aedd-gregor",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/AEDD_Gregor",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/AEDD_Gregor",
+    "html_file": "wiki_ego--aedd-gregor.html.gz",
+    "sha256": "184edb50f16de7719c80c0d481bdeed164da7c88db40367830096430a3a1fce0",
+    "collected_at": "2026-12-03T21:20:55.653912+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "everlasting-faust",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Everlasting_Faust",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Everlasting_Faust",
+    "html_file": "wiki_ego--everlasting-faust.html.gz",
+    "sha256": "8f5cee26dd872f52d907b0ddc3c3ad425e5b786bd9732c4d91e0376e4c667ff7",
+    "collected_at": "2026-12-03T21:20:55.590882+00:00"
+  },
+  {
+    "kind": "wiki_ego",
+    "source_slug": "cavernous-wailing-hong-lu",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/Cavernous_Wailing_Hong_Lu",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/Cavernous_Wailing_Hong_Lu",
+    "html_file": "wiki_ego--cavernous-wailing-hong-lu.html.gz",
+    "sha256": "346ca9b6cf45e33a6b933e798302282efbefcb5819bc755ac30c1da21639a88e",
+    "collected_at": "2026-12-03T21:20:55.780390+00:00"
+  },
+  {
+    "kind": "deck_control",
+    "source_slug": "clash-calculator",
+    "requested_url": "https://limbusdeck.com/en/clash-calculator",
+    "source_url": "https://limbusdeck.com/en/clash-calculator",
+    "html_file": "deck_control--clash-calculator.html.gz",
+    "sha256": "99cdfa0f364c48195aa241f409854660ad54dd7d29bc11b65adab368197abbce",
+    "collected_at": "2026-12-03T21:20:57.099404+00:00"
+  }
+]

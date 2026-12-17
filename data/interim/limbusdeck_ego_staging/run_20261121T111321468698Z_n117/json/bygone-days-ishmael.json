@@ -1,0 +1,80 @@
+{
+  "source_slug": "bygone-days-ishmael",
+  "index_metadata": {
+    "display_name": "Bygone Days Ishmael",
+    "sinner": "Ishmael",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:31.062746+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Bygone Days Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/bygone-days-ishmael",
+    "source_html_sha256": "0485e64129a9472a556795889f7ba939e9a200519b5a449ffcad2723841f042a",
+    "awakening": {
+      "name": "Bygone Days",
+      "description_raw": "Skills Bygone Days Gloom Slash Base Power 17 + Coin x + 9 = Max 26 [Before Attack] At 4+ highest Reson., gain +1 Atk Weight - If the said Reson. was a Gloom Reson., gain +1 Atk Weight [Attack End] Heal 2 allies with the lowest HP percentages by (10 + ( Sinking on the main target + Sinking Count on the main target)/3)% HP (max 20%) - If the highest Reson. was a 4+ Gloom Reson., heal 10% more of the max HP 1 . [On Hit] Inflict +3 Sinking Count [On Hit] Inflict 2 Curse [On Hit] At 4+ Gloom Reson., inflict 1 Gloom Fragility [On Hit] Inflict 2 The Uninvited Sinking (Inflict)",
+      "numeric": {
+        "base_power": 17,
+        "coin_power": 9,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Bygone Days",
+      "description_raw": "Corrosion Skill Corrosion Bygone Days Gloom Slash Base Power 28 + Coin x -10 = Max 18 [Indiscriminate] Prioritizes targets that have the most Sinking [Before Attack] Lose HP by 10% of Max HP (does not get Staggered due to this effect) [Attack End] Heal 3 other allies with the lowest HP percentages by (10 + ( Sinking on the main target + Sinking Count on the main target)/3)% HP (max 15%) - At 4+ highest Reson., heal 1 additional ally - If the said Reson. was a Gloom Reson., heal an additional 5% HP 1 . [On Hit] Inflict +3 Sinking Count [On Hit] Inflict 2 Curse [On Hit] For every 3 Gloom Reson., inflict 1 Gloom Fragility (max 2) [On Hit] Inflict 2 The Uninvited [On Hit] Inflict 2 Echoes of the Manor next turn Sinking (Inflict)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Interloper Reception",
+      "description_raw": "If the target has The Uninvited or any of the Panic Type changing effects, Clash Power +1. On Hit against the said target, heal 1 ally with the least SP for 5 SP. (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "sloth": 1,
+      "gloom": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

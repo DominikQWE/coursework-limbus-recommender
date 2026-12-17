@@ -1,0 +1,98 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-vdcu-staff-outis",
+  "identity_name": "T Corp. Class 3 VDCU Staff Outis",
+  "meta_description": "T Corp. Class 3 VDCU Staff Outis is a ★★★ Outis identity in Limbus Company (Tremor). See skills, passives, resistances, HP 228 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Prepare To Collect",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Tremor Count [On Use] If target has 6+ Tremor , Coin Power +1 1 . [On Hit] Inflict +1 Tremor Count 2 . [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=t-corp-class-3-vdcu-staff-outis~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "T Corp. Microcavity Module",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain +4 Tremor Count [On Use] If target has 6+ Tremor , Coin Power +1 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Inflict 2 Tremor [On Hit] If target has 10+ Tremor , consume 4 Tremor on target to apply +2 Tremor Count to both the target and self 3 . If target is in either Amplitude Conversion or Amplitude Entanglement states, this Coin deals +60% damage [On Hit] If the target isn't in Amplitude Conversion or Amplitude Entanglement states, consume 3 Tremor Count on self to trigger Amplitude Conversion into Tremor - Chain [On Hit] If target has 3+ Tremor Count, trigger Tremor Burst once; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=3,5,3&alv=68&aid=t-corp-class-3-vdcu-staff-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "T-3 Collector Mace Max Activation",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "If target is in either Amplitude Conversion or Amplitude Entanglement states, deal +30% damage If target has Time Moratorium , deal +30% damage [On Use] Coin Power +1 for every 6 Tremor on target (max 2) [On Use] If target has Bind , Clash Power +1 [Attack End] Lose Borrowed Time on self [Attack End] Gain Violent Collections (once per Encounter) 1 . [On Hit] Inflict +2 Tremor Count [On Hit] Consume up to 3 Tremor on target - Gain +( Tremor consumed x 2) Tremor Count - Inflict ( Tremor consumed - 1) Bind next turn 2 . [On Hit] If target has 3+ Tremor Count, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . [Coin Start] Consume all Tremor Count on self - Coin Power +1 for every 4 Tremor Count consumed (max 5) - Deal +2% damage for every 1 Tremor Count consumed (max 100%) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If this unit has Borrowed Time , trigger Tremor Burst [On Hit] If this unit has Borrowed Time , inflict 2 Time Moratorium",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=t-corp-class-3-vdcu-staff-outis~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Borrowed Time - Microcavity",
+      "text": "Sloth Borrowed Time - Microcavity Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] If this unit is not in a Borrowed Time state, gain 4 Borrowed Time at Turn End (once per turn) [Clash Win] Apply +2 Tremor Count to both the target and self [Clash Lose] Gain +4 Tremor Count 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Golden Time - Microcavity",
+      "text": "Combat Golden Time - Microcavity Sloth x 5 Owned , Own 5+ Sloth sin resources Turn End: If this unit's HP is between 10% ~ 20%, instantly heal 80% of this unit's max HP, and recover from Stagger. (once per Encounter) If this unit has Borrowed Time , its Skills gain Final Power +1"
+    },
+    {
+      "type": "support",
+      "name": "Expeditious Execution of Official Duties",
+      "text": "Support Expeditious Execution of Official Duties Sloth x 5 Owned , Own 5+ Sloth sin resources [ Ally ] DMG +10% 1 ally with the fastest Speed deals +10% damage when attacking a Staggered target."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-vdcu-staff-outis",
+    "retrieved_at_utc": "2026-11-17T20:35:08.951381+00:00",
+    "sha256": "80c2050d7b9c554ad3c5e66a2747373d6f8c80ce18542981e837eea15af84e06",
+    "html_file": "data/external/limbusdeck/html/t-corp-class-3-vdcu-staff-outis.html"
+  },
+  "collection_issues": []
+}

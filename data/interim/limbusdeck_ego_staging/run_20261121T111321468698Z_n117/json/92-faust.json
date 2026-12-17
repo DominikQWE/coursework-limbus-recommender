@@ -1,0 +1,80 @@
+{
+  "source_slug": "92-faust",
+  "index_metadata": {
+    "display_name": "9:2 Faust",
+    "sinner": "Faust",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:24.532305+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "9:2 Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/92-faust",
+    "source_html_sha256": "77e89dd90a72f6d6bcb29cadacf19ac956f41376b64ea0993c21ae33b2f1f7b0",
+    "awakening": {
+      "name": "9:2",
+      "description_raw": "Skills 9:2 Lust Slash Base Power 18 + Coin x + 8 = Max 26 Required Gluttony E.G.O resource to use this Skill is reduced by 1 [Before Attack] At 4+ (highest Reson.), Atk Weight +1 At 6+ (highest Reson.), additional Atk Weight +1 [Before Attack] Deal +5% damage for every ( Burn on all targets + Burn on self) (max 100%) 1 . [On Hit] Inflict 3 Burn [On Hit] Inflict 5 Defense Level Down [On Hit] Convert 2 Burn on target into 1 Defense Level Down (max 5; this effect cannot lower target's Burn Potency below 1) - If target has fewer than 10 Burn Potency, this unit may use excess Burn Potency on self past 30 for the above effect Burn (Inflict)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "9:2",
+      "description_raw": "Corrosion Skill Corrosion 9:2 Lust Slash Base Power 28 + Coin x -12 = Max 16 [Indiscriminate] Targets randomly Required Gluttony E.G.O resource to use this Skill is reduced by 1 [Before Attack] At 4+ (highest Reson.), Atk Weight +1 At 6+ (highest Reson.), additional Atk Weight +1 [Before Attack] Deal +6% damage for every ( Burn on all targets + Burn on self) (max 120%) [Clash Lose] Base Power -10 1 . Unbreakable Coin [On Hit] Inflict 2 Bind next turn [On Hit] Inflict 4 Burn [On Hit] Inflict 5 Defense Level Down [On Hit] Convert 2 Burn on target into 1 Defense Level Down (max 5; this effect cannot lower target's Burn Potency below 1) - If target has fewer than 10 Burn Potency, this unit may use excess Burn Potency on self past 30 for the above effect Burn (Inflict)",
+      "numeric": {
+        "base_power": 28,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Flamebrand",
+      "description_raw": "On Heads Hit using a Wrath or a Lust Skill, inflict 1 Burn (6 times per turn)\n- If target has max Burn Potency, inflict 1 Defense Level Down instead\n\nOn Gluttony Base Skill Use, gain 1 Gluttony E.G.O resource (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 3,
+      "pride": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-one-who-grips-faust",
+  "identity_name": "The One Who Grips Faust",
+  "meta_description": "The One Who Grips Faust is a ★★★ Faust identity in Limbus Company (Bleed). See skills, passives, resistances, HP 214 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Cackle",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Clash Win] Target loses 3 SP 1 . [On Hit] Inflict 1 Nails 2 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=69&aid=the-one-who-grips-faust~s1",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "The Gripping",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=69&aid=the-one-who-grips-faust~s2",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Execution",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,3&alv=69&aid=the-one-who-grips-faust~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Such Filth",
+      "text": "Lust Such Filth Evade Base Power 4 Coin × 1 + 10 Max 14 [On Evade] Target loses 3 SP"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Whistles",
+      "text": "Combat Whistles Lust x 4 Res , 4-skill Lust Resonance [ Ally ] SP Heal +15 Combat Start: Heal 15 SP for 2 allies that have the lowest SP If the ally is an \"N Corp. Fanatic\", also apply 2 Fanatic"
+    },
+    {
+      "type": "support",
+      "name": "Whispers",
+      "text": "Support Whispers Lust x 3 Res , 3-skill Lust Resonance [ Ally ] SP Heal +15 Combat Start: Heal 15 SP for 1 ally that has the lowest SP If the ally is an \"N Corp. Fanatic\", also apply 2 Fanatic"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-one-who-grips-faust",
+    "retrieved_at_utc": "2026-11-17T20:36:10.207911+00:00",
+    "sha256": "1330b933df547a27299693f31f8abc5a9557675d00358ccef9a589f126e6975a",
+    "html_file": "data/external/limbusdeck/html/the-one-who-grips-faust.html"
+  },
+  "collection_issues": []
+}

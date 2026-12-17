@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Курсова робота — Limbus recommender</title>
+<style>
+body { font-family: "Times New Roman", Times, serif; font-size: 14pt; line-height: 1.5; color: #000; max-width: 17cm; margin: 0 auto; }
+h1 { font-size: 18pt; font-weight: bold; margin-top: 1.2em; margin-bottom: 0.6em; }
+h2 { font-size: 16pt; font-weight: bold; margin-top: 1.1em; margin-bottom: 0.5em; }
+h3 { font-size: 14pt; font-weight: bold; margin-top: 0.8em; margin-bottom: 0.4em; }
+p { text-align: justify; margin: 0.4em 0; text-indent: 1.25cm; }
+p:first-of-type, h1 + p, h2 + p, h3 + p { text-indent: 0; }
+table.data-table { width: 100%; border-collapse: collapse; margin: 0.8em 0; font-size: 13pt; }
+table.data-table th, table.data-table td { border: 1px solid #333; padding: 6px 8px; vertical-align: top; }
+table.data-table th { background: #f2f2f2; font-weight: bold; text-align: center; }
+figure { margin: 1em 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+figcaption { font-size: 12pt; font-style: italic; margin-top: 0.4em; }
+pre { background: #f8f8f8; padding: 8px; border: 1px solid #ddd; overflow-x: auto; }
+code { font-family: Consolas, monospace; font-size: 11pt; }
+</style>
+</head>
+<body>
+<h1>РОЗРОБКА РЕКОМЕНДАЦІЙНОЇ СИСТЕМИ ДЛЯ ФОРМУВАННЯ БІЛДІВ У LIMBUS COMPANY</h1>
+<br>
+<p><em>(Версія для Google Docs — coursework_limbus_report_google_docs_ready)</em></p>
+<br>
+<h1>ТИТУЛЬНА СТОРІНКА</h1>
+<br>
+<p><em>[Placeholder: оформити за вимогами кафедри.]</em></p>
+<br>
+<hr>
+<br>
+<h1>ЗАВДАННЯ ТА КАЛЕНДАРНИЙ ПЛАН</h1>
+<br>
+<p><em>[Placeholder: вставити офіційне завдання та календарний графік.]</em></p>
+<br>
+<hr>
+<br>
+<h1>АНОТАЦІЯ</h1>
+<br>
+<p>У роботі реалізовано data-centric ML MVP для задачі комбінаторної рекомендації команди під заданий профіль. Предметна область Limbus Company використовується як **контрольована область експерименту**, а не самоціль. Пайплайн охоплює збір і аудит даних, quality-aware rule-based baseline, інтеграцію E.G.O POC, комбінаторну оптимізацію команди, offline proxy evaluation і підготовку демонстраційного пакета.</p>
+<br>
+<p>Система не подається як повноцінна supervised-модель на реальному ground truth. Основний результат — відтворюваний baseline, пояснювані оцінки, і фундамент для Learning-to-Rank на наступному етапі.</p>
+<br>
+<hr>
+<br>
+<h1>ЗМІСТ</h1>
+<br>
+<p><em>[Placeholder: оновити в Word після верстки.]</em></p>
+<br>
+<hr>
+<br>
+<h1>ПЕРЕЛІК СКОРОЧЕНЬ</h1>
+<br>
+<p>- **MVP** — minimum viable product</p>
+<p>- **EDA** — exploratory data analysis</p>
+<p>- **LTR** — Learning-to-Rank</p>
+<p>- **POC** — proof of concept</p>
+<p>- **API** — application programming interface</p>
+<br>
+<hr>
+<br>
+<h1>ВСТУП</h1>
+<br>
+<p>Задача роботи — підтримка вибору оптимальної комбінації елементів у великому дискретному просторі, де між елементами існують нелінійні взаємодії, а числова цільова змінна (ground truth score) відсутня. Такий клас задач має аналогії у медицині (комбінації препаратів), esports/sports (командний драфт), HR (комплектація команди), AutoML (підбір конфігурацій), хімії матеріалів та гастрономії.</p>
+<br>
+<p>У межах курсової ці аналогії наведені як **методологічні паралелі**. Реалізований pipeline працює на контрольованій предметній області Limbus Company.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 1. БІЗНЕС-АНАЛІЗ ТА АНАЛІЗ ДАНИХ</h1>
+<br>
+<h2>1.1 Business objective -&gt; ML objective</h2>
+<table class="data-table">
+<tr>
+<th>Business objective</th>
+<th>ML objective</th>
+<th>Artifact in project</th>
+</tr>
+<tr>
+<td>Скоротити час ручного підбору команди</td>
+<td>Ранжування top-N кандидатних команд</td>
+<td>scripts/run_full_demo.py / src/recommender/</td>
+</tr>
+<tr>
+<td>Пояснити рекомендацію</td>
+<td>Score breakdown / explanation</td>
+<td>recommendation outputs (demo/evaluation CSV)</td>
+</tr>
+<tr>
+<td>Працювати без ground truth</td>
+<td>Proxy-score / pseudo-labeling</td>
+<td>simulator/scoring/evaluation</td>
+</tr>
+<tr>
+<td>Підготувати основу для ML</td>
+<td>Learning-to-Rank plan</td>
+<td>docs / feature engineering</td>
+</tr>
+</table>
+<br>
+<h2>1.2 Data sources</h2>
+<br>
+<p>- `data/interim/identities_seed.csv` — основний frozen seed (175 Identity).</p>
+<p>- `data/interim/identity_dataset_final_report.csv` — quality tiers та ризики.</p>
+<p>- `data/interim/ego_seed_auto.csv` — E.G.O POC.</p>
+<p>- Демо/Eval outputs: `build_optimization_demo_results.csv`, `recommendation_evaluation_summary.csv`.</p>
+<br>
+<h2>1.3 Data quality / EDA</h2>
+<table class="data-table">
+<tr>
+<th>Metric</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+<tr>
+<td>identity rows</td>
+<td>175</td>
+<td>identities_seed.csv</td>
+</tr>
+<tr>
+<td>columns</td>
+<td>62</td>
+<td>identities_seed.csv</td>
+</tr>
+<tr>
+<td>verified rows</td>
+<td>5</td>
+<td>coursework_dataset_metrics.csv / final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>unverified rows</td>
+<td>170</td>
+<td>coursework_dataset_metrics.csv / final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>duplicate id_code</td>
+<td>0</td>
+<td>coursework_dataset_metrics.csv</td>
+</tr>
+<tr>
+<td>audit issues</td>
+<td>1312</td>
+<td>coursework_dataset_metrics.csv</td>
+</tr>
+<tr>
+<td>high-priority issues</td>
+<td>43</td>
+<td>coursework_dataset_metrics.csv</td>
+</tr>
+<tr>
+<td>build profiles</td>
+<td>requires manual check</td>
+<td>final_demo_summary.csv / build_profiles.py</td>
+</tr>
+</table>
+<br>
+<p>Зафіксований аудит quality issues; passive uncertainty враховується у штрафах.</p>
+<br>
+<h1>РОЗДІЛ 2. ІНЖЕНЕРІЯ ДАНИХ</h1>
+<br>
+<p>1. Збір та імпорт (wiki.gg -&gt; auto CSV).</p>
+<p>2. Ручний review і freeze manual seed.</p>
+<p>3. Аудит effect/passive тегів, quality tier.</p>
+<p>4. Підготовка профілів білдів і допоміжних агрегатів.</p>
+<br>
+<p>Ключове обмеження: seed-файли не змінюються автоматично масовими merge-операціями.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 3. ІНЖЕНЕРІЯ МОДЕЛІ МАШИННОГО НАВЧАННЯ</h1>
+<br>
+<h2>3.1 Baseline-підхід</h2>
+<br>
+<p>- random/filter baseline для порівняння</p>
+<p>- rule-based quality-aware baseline (основний контур)</p>
+<p>- proxy-score як внутрішній цільовий сигнал</p>
+<p>- майбутній LTR після появи feedback labels</p>
+<br>
+<h2>3.2 Формула pseudo-score (legacy baseline)</h2>
+<br>
+<p>\[</p>
+<p>final\_score = 0.35 \cdot syn + 0.25 \cdot aff + 0.20 \cdot clh + 0.12 \cdot sta + 0.08 \cdot spd</p>
+<p>\]</p>
+<br>
+<p>Формула використовується як пояснюваний baseline-орієнтир і не є зовнішнім ground truth ефективності.</p>
+<br>
+<h2>3.3 Основний coursework pipeline</h2>
+<br>
+<p>- `quality_aware_recommender.py` — rank Identity з quality penalties.</p>
+<p>- `ego_recommender.py` — E.G.O compatibility layer (POC).</p>
+<p>- `combinatorial_optimizer.py` — heuristic beam/greedy оптимізація команди.</p>
+<br>
+<p>Важливо: система не стверджує гарантований глобальний optimum.</p>
+<br>
+<hr>
+<br>
+<h1>РОЗДІЛ 4. ОЦІНЮВАННЯ МОДЕЛІ</h1>
+<br>
+<h2>4.1 Offline proxy evaluation</h2>
+<br>
+<p>Метрики: core/secondary/unique coverage, sin coverage, ego coverage, diversity, average identity quality, quality risk, passive uncertainty, explainability, overall proxy score.</p>
+<br>
+<h2>4.2 Результати по профілях (best proxy)</h2>
+<p>Профілі з найвищим proxy-score: tremor (87.58), bleed (86.29), rupture (85.22). Найнижчий — sinking (69.76). Середній proxy-score: 79.78. Це внутрішня proxy-оцінка для порівняння команд у межах MVP, а не supervised accuracy.</p>
+<br>
+<table class="data-table">
+<tr>
+<th>Profile</th>
+<th>Proxy score</th>
+<th>Коментар</th>
+</tr>
+<tr>
+<td>tremor</td>
+<td>87.58</td>
+<td>повне core, другорядні теги</td>
+</tr>
+<tr>
+<td>bleed</td>
+<td>86.29</td>
+<td>повне core, другорядні теги</td>
+</tr>
+<tr>
+<td>rupture</td>
+<td>85.22</td>
+<td>повне core, Heishou механіки</td>
+</tr>
+<tr>
+<td>burn</td>
+<td>78.87</td>
+<td>повне core burn</td>
+</tr>
+<tr>
+<td>charge</td>
+<td>76.51</td>
+<td>sin/ego proxy</td>
+</tr>
+<tr>
+<td>poise</td>
+<td>74.24</td>
+<td>core poise</td>
+</tr>
+<tr>
+<td>sinking</td>
+<td>69.76</td>
+<td>часткове core (50%)</td>
+</tr>
+</table>
+<table class="data-table">
+<tr>
+<th>Metric</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+<tr>
+<td>demo_status</td>
+<td>passed</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>build_profiles_count</td>
+<td>7</td>
+<td>final_demo_summary.csv / recommendation_evaluation_summary.csv</td>
+</tr>
+<tr>
+<td>best profile by proxy score</td>
+<td>tremor</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>best proxy score</td>
+<td>87.58</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>weakest profile by proxy score</td>
+<td>sinking</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>weakest proxy score</td>
+<td>69.76</td>
+<td>final_demo_summary.csv</td>
+</tr>
+<tr>
+<td>average proxy score</td>
+<td>79.78</td>
+<td>final_demo_summary.csv</td>
+</tr>
+</table>
+<br>
+<h2>4.3 Machine Learning Canvas</h2>
+<table class="data-table">
+<tr>
+<th>Section</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Predictive task</td>
+<td>Оцінити релевантність комбінації Identity (та E.G.O) під build profile.</td>
+</tr>
+<tr>
+<td>Decision</td>
+<td>Яку команду показати у top-N для вибраного профілю.</td>
+</tr>
+<tr>
+<td>Value proposition</td>
+<td>Швидший і пояснюваний підбір команди за неповних даних.</td>
+</tr>
+<tr>
+<td>Data sources</td>
+<td>identities_seed.csv, audit reports, E.G.O POC, demo/evaluation outputs.</td>
+</tr>
+<tr>
+<td>Features</td>
+<td>Теги, sins, attack types, quality tiers, team-level coverage/diversity.</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>Rule-based baseline + heuristic combinatorial optimizer (beam/greedy).</td>
+</tr>
+<tr>
+<td>Metrics</td>
+<td>Proxy metrics: coverage, risk, explainability, overall_proxy_score.</td>
+</tr>
+<tr>
+<td>Deployment</td>
+<td>CLI: run_demo.py (legacy), scripts/run_full_demo.py (main pipeline), FastAPI demo.</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Seed integrity, audit issues, score drift, schema drift, re-ranking triggers.</td>
+</tr>
+</table>
+<br>
+<h2>4.4 ML approximation (proxy-score experiment)</h2>
+<br>
+<p>Додатковий експеримент наближує proxy-score за team-level features. Це не supervised-модель на реальній бойовій ефективності.</p>
+<br>
+<h1>Proxy ML experiment results</h1>
+<br>
+<p><em>This experiment approximates proxy-score, not external game-performance ground truth.</em></p>
+<br>
+<table class="data-table">
+<tr>
+<th>Model</th>
+<th>MAE</th>
+<th>RMSE</th>
+<th>R2</th>
+</tr>
+<tr>
+<td>DummyRegressor</td>
+<td>0.0475</td>
+<td>0.0637</td>
+<td>-0.0000</td>
+</tr>
+<tr>
+<td>LinearRegression</td>
+<td>0.0114</td>
+<td>0.0147</td>
+<td>0.9469</td>
+</tr>
+<tr>
+<td>RandomForestRegressor</td>
+<td>0.0007</td>
+<td>0.0021</td>
+<td>0.9989</td>
+</tr>
+</table>
+<br>
+<h1>РОЗДІЛ 5. РОЗГОРТАННЯ MVP</h1>
+<br>
+<h2>5.1 Розділення контурів</h2>
+<br>
+<p>- **Legacy demo:** `run_demo.py` + `api/main.py` + `data/raw/identities_sample.csv`.</p>
+<p>- **Main coursework pipeline:** `scripts/run_full_demo.py` + `src/recommender/` + `data/interim/identities_seed.csv`.</p>
+<br>
+<h2>5.2 Deployment commands</h2>
+<table class="data-table">
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>python run_demo.py</td>
+<td>Legacy demo (sample dataset, pseudo-score).</td>
+</tr>
+<tr>
+<td>python scripts/run_demo_summary.py</td>
+<td>Короткий підсумок legacy/main статусу для захисту.</td>
+</tr>
+<tr>
+<td>python scripts/check_project_consistency.py</td>
+<td>Перевірка структури та ключових артефактів.</td>
+</tr>
+<tr>
+<td>python scripts/run_full_demo.py</td>
+<td>Main coursework pipeline (recommend + optimize + evaluate).</td>
+</tr>
+<tr>
+<td>uvicorn api.main:app --reload</td>
+<td>Запуск legacy demo API.</td>
+</tr>
+</table>
+<br>
+<h1>РОЗДІЛ 6. МОНІТОРИНГ ТА СУПРОВІД</h1>
+<br>
+<h2>6.1 Monitoring plan</h2>
+<table class="data-table">
+<tr>
+<th>Metric</th>
+<th>Threshold/action</th>
+<th>Reason</th>
+</tr>
+<tr>
+<td>audit issues</td>
+<td>Якщо high_issues росте &gt;10% за спринт — перегляд taxonomy/parser.</td>
+<td>Контроль деградації якості тегів.</td>
+</tr>
+<tr>
+<td>verified/unverified ratio</td>
+<td>Якщо verified &lt;2% тривалий час — план ручного ревʼю.</td>
+<td>Надійність ключових записів.</td>
+</tr>
+<tr>
+<td>duplicate id_code</td>
+<td>Якщо &gt;0 — блокувати merge та виправляти seed.</td>
+<td>Порушення унікального ключа.</td>
+</tr>
+<tr>
+<td>schema drift</td>
+<td>Якщо columns != template — оновити parser або схему з changelog.</td>
+<td>Сумісність пайплайну.</td>
+</tr>
+<tr>
+<td>recommendation score drift</td>
+<td>Якщо середній top score змінюється аномально — перевірити scoring changes/data shifts.</td>
+<td>Стабільність рекомендацій.</td>
+</tr>
+<tr>
+<td>retraining / re-ranking trigger</td>
+<td>При накопиченні feedback labels — запуск LTR експерименту.</td>
+<td>Перехід від baseline до навчуваного ранжування.</td>
+</tr>
+</table>
+<br>
+<h2>6.2 Обмеження MVP</h2>
+<br>
+<p>- відсутній зовнішній ground truth;</p>
+<p>- мала частка verified rows;</p>
+<p>- proxy-score не є прямою бойовою ефективністю;</p>
+<p>- Learning-to-Rank перенесено на наступний етап/магістерську.</p>
+<br>
+<hr>
+<br>
+<h1>ВИСНОВКИ</h1>
+<br>
+<p>У роботі реалізовано data-centric ML MVP з повним циклом: data collection -&gt; data quality -&gt; recommendation -&gt; combinatorial optimization -&gt; proxy evaluation -&gt; demo packaging. Підхід є придатним baseline-рішенням для слабко розмічених задач комбінаторної рекомендації та формує основу для наступного переходу до Learning-to-Rank.</p>
+<br>
+<hr>
+<br>
+<br>
+<h2>Ілюстрації</h2>
+<br>
+<figure><img src="../defense_artifacts/figures/identity_verification_distribution.png" alt="Рисунок 1 — Розподіл verified/unverified Identity"><figcaption>Рисунок 1 — Розподіл verified/unverified Identity</figcaption></figure>
+<br>
+<p><em>Рисунок 1 — Розподіл verified/unverified Identity</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/audit_issues_summary.png" alt="Рисунок 2 — Розподіл audit issues за severity"><figcaption>Рисунок 2 — Розподіл audit issues за severity</figcaption></figure>
+<br>
+<p><em>Рисунок 2 — Розподіл audit issues за severity</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/build_profile_proxy_scores.png" alt="Рисунок 3 — Proxy score за build profile"><figcaption>Рисунок 3 — Proxy score за build profile</figcaption></figure>
+<br>
+<p><em>Рисунок 3 — Proxy score за build profile</em></p>
+<br>
+<figure><img src="../defense_artifacts/figures/proxy_ml_model_comparison.png" alt="Рисунок 4 — Порівняння ML-моделей на proxy-score"><figcaption>Рисунок 4 — Порівняння ML-моделей на proxy-score</figcaption></figure>
+<br>
+<p><em>Рисунок 4 — Порівняння ML-моделей на proxy-score</em></p>
+<br>
+<h1>СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ</h1>
+<br>
+<p><em>[Placeholder: оформити за вимогами кафедри/ДСТУ.]</em></p>
+<br>
+<hr>
+<br>
+<h1>ДОДАТКИ</h1>
+<br>
+<h2>Додаток А — структура проєкту</h2>
+<br>
+<table class="data-table">
+<tr>
+<th>Layer</th>
+<th>Scope</th>
+</tr>
+<tr>
+<td>data layer</td>
+<td>data/raw + data/interim (seed, metrics, demo/eval outputs).</td>
+</tr>
+<tr>
+<td>data acquisition layer</td>
+<td>scripts/import_* (wiki.gg/fallback, discovery, diagnostics).</td>
+</tr>
+<tr>
+<td>data quality layer</td>
+<td>audit/finalize/review queue scripts + taxonomy + passive proposals.</td>
+</tr>
+<tr>
+<td>recommender layer</td>
+<td>src/recommender/: quality-aware scorer + E.G.O + optimizer.</td>
+</tr>
+<tr>
+<td>evaluation layer</td>
+<td>src/recommender/evaluation.py + recommendation_evaluation_*.csv.</td>
+</tr>
+<tr>
+<td>demo/deployment layer</td>
+<td>run_demo.py, scripts/run_full_demo.py, api/main.py.</td>
+</tr>
+<tr>
+<td>documentation layer</td>
+<td>docs/*.md + reports/*.docx/*.pdf.</td>
+</tr>
+</table>
+<br>
+<h2>Додаток Б — proxy ML experiment</h2>
+<br>
+<h1>Proxy ML experiment results</h1>
+<br>
+<p><em>This experiment approximates proxy-score, not external game-performance ground truth.</em></p>
+<br>
+<table class="data-table">
+<tr>
+<th>Model</th>
+<th>MAE</th>
+<th>RMSE</th>
+<th>R2</th>
+</tr>
+<tr>
+<td>DummyRegressor</td>
+<td>0.0475</td>
+<td>0.0637</td>
+<td>-0.0000</td>
+</tr>
+<tr>
+<td>LinearRegression</td>
+<td>0.0114</td>
+<td>0.0147</td>
+<td>0.9469</td>
+</tr>
+<tr>
+<td>RandomForestRegressor</td>
+<td>0.0007</td>
+<td>0.0021</td>
+<td>0.9989</td>
+</tr>
+</table>
+<br>
+<p>- Додаток А: dataset quality summary.</p>
+<p>- Додаток Б: evaluation summary.</p>
+<p>- Додаток В: project structure for report.</p>
+<p>- Додаток Г: demo outputs і графіки з `defense_artifacts/`.</p>
+</body>
+</html>

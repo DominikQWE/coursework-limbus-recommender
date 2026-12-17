@@ -1,0 +1,36 @@
+{
+  "version": "v9",
+  "type": "rule_based_classifier",
+  "created_at_utc": "2026-11-14T14:45:07.560704+00:00",
+  "classifier_sha256": "e090c8abf10684f25706afa34ffe0bf7c495d745ff0a5e769793b380d0facee5",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "review_sha256": "2afe5f34eb2ee53068436243e638e7d314aac536d34efd2e89c06f095d5bf211",
+  "development_metrics": {
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "micro_f1": 1.0
+  },
+  "audit": {
+    "descriptions": 115,
+    "classified": 102,
+    "unclassified": 13,
+    "gold_labels_available": false
+  },
+  "verified_tests": 206,
+  "new_effect_classes": 0,
+  "newly_classified_identities": [
+    "the_lord_of_hongyuan_hong_lu",
+    "the_thumb_east_capo_iiii_meursault",
+    "cinq_assoc_south_section_5_director_don_quixote",
+    "dieci_assoc_south_section_4_rodion",
+    "lcb_sinner_ishmael"
+  ],
+  "limitations": [
+    "Development F1 is not independent accuracy.",
+    "The 115-description audit is not gold-labeled.",
+    "Rule-based classifier, not a trained ML model.",
+    "Activation conditions and numerical effects are not modeled.",
+    "Independent holdout has not been evaluated."
+  ]
+}

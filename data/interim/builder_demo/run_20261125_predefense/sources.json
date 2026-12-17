@@ -1,0 +1,610 @@
+{
+  "profiles": {
+    "poise": {
+      "active": [
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-faust",
+        "lcb-sinner-ryoshu",
+        "the-pequod-captain-ishmael",
+        "lcb-sinner-hong-lu",
+        "lcb-sinner-rodion",
+        "lcb-sinner-gregor"
+      ],
+      "support": [
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-salsu-yi-sang",
+        "lcb-sinner-heathcliff",
+        "lcb-sinner-sinclair",
+        "lcb-sinner-outis"
+      ],
+      "ego": [
+        "representation-emitter-faust",
+        "4th-match-flame-rodion",
+        "suddenly-one-day-gregor"
+      ]
+    },
+    "bleed": {
+      "active": [
+        "the-manager-of-la-manchaland-don-quixote",
+        "the-one-who-grips-faust",
+        "the-princess-of-la-manchaland-rodion",
+        "the-prince-of-la-manchaland-meursault",
+        "the-barber-of-la-manchaland-outis",
+        "the-priest-of-la-manchaland-gregor",
+        "n-corp-ego-contempt-awe-ryoshu"
+      ],
+      "support": [
+        "lcb-sinner-heathcliff",
+        "dieci-assoc-south-section-4-hong-lu",
+        "lcb-sinner-ishmael",
+        "the-one-who-shall-grip-sinclair",
+        "blade-lineage-salsu-yi-sang"
+      ],
+      "ego": [
+        "4th-match-flame-rodion",
+        "4th-match-flame-ryoshu",
+        "92-faust",
+        "binds-outis",
+        "capote-meursault",
+        "electric-screaming-don-quixote",
+        "lantern-gregor"
+      ]
+    },
+    "burn": {
+      "active": [
+        "the-ring-pointillist-student-outis",
+        "liu-assoc-south-section-4-director-rodion",
+        "the-middle-big-brother-heathcliff",
+        "firefist-office-survivor-gregor",
+        "liu-assoc-south-section-4-ishmael",
+        "liu-assoc-south-section-5-hong-lu",
+        "liu-assoc-south-section-6-meursault"
+      ],
+      "support": [
+        "lcb-sinner-don-quixote",
+        "blade-lineage-salsu-faust",
+        "blade-of-the-house-of-spiders-ryoshu",
+        "dawn-office-fixer-sinclair",
+        "blade-lineage-salsu-yi-sang"
+      ],
+      "ego": [
+        "4th-match-flame-rodion",
+        "aedd-gregor",
+        "aedd-heathcliff",
+        "ardor-blossom-star-ishmael",
+        "binds-outis",
+        "capote-meursault",
+        "cavernous-wailing-hong-lu"
+      ]
+    }
+  },
+  "records": {
+    "ego/4th-match-flame-rodion": {
+      "name": "4th Match Flame Rodion",
+      "page_url": "https://limbusdeck.com/en/database/egos/4th-match-flame-rodion",
+      "staging_file": "json/4th-match-flame-rodion.json",
+      "html_sha256": "ab7fc5a75a5bed4ddd327095b204e1d5b738d37ffce8838a20e0802b5982e581",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-4th-match-flame-rodion.html",
+        "sha256": "21e749040d7c690a695a92aefc304b8625f1457ae309f49f0c4f727fc2a65f4f"
+      }
+    },
+    "ego/4th-match-flame-ryoshu": {
+      "name": "4th Match Flame Ryōshū",
+      "page_url": "https://limbusdeck.com/en/database/egos/4th-match-flame-ryoshu",
+      "staging_file": "json/4th-match-flame-ryoshu.json",
+      "html_sha256": "e2ee0a844acbead02d8d12f6ca43a64f1cbcdd64ec07272ae85c9dabe91282d4",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Ry%C5%8Dsh%C5%AB",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-4th-match-flame-ryoshu.html",
+        "sha256": "1c6758b28c5337824b85dc096df46f178690335610e62a76741a58efae2dbc68"
+      }
+    },
+    "ego/92-faust": {
+      "name": "9:2 Faust",
+      "page_url": "https://limbusdeck.com/en/database/egos/92-faust",
+      "staging_file": "json/92-faust.json",
+      "html_sha256": "77e89dd90a72f6d6bcb29cadacf19ac956f41376b64ea0993c21ae33b2f1f7b0",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/9%3A2_Faust",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-92-faust.html",
+        "sha256": "198eb1df5a1920d3d856c27c5eb114e74b0ce552dcfc02d875cfccb387b090e9"
+      }
+    },
+    "ego/aedd-gregor": {
+      "name": "AEDD Gregor",
+      "page_url": "https://limbusdeck.com/en/database/egos/aedd-gregor",
+      "staging_file": "json/aedd-gregor.json",
+      "html_sha256": "338d99fb5a3c2e715b0ca94591229547797ff0cbb4d22a6a60926f5dad611ff0",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/AEDD_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-aedd-gregor.html",
+        "sha256": "32e807804ebefb8361425428c374f71b6de3071142f1abc7b97828629fdfadca"
+      }
+    },
+    "ego/aedd-heathcliff": {
+      "name": "AEDD Heathcliff",
+      "page_url": "https://limbusdeck.com/en/database/egos/aedd-heathcliff",
+      "staging_file": "json/aedd-heathcliff.json",
+      "html_sha256": "5d2eb1ffdac594a10ee9cb8547b8daa2a10699869d068073cdad493a81cff6c3",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/AEDD_Heathcliff",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-aedd-heathcliff.html",
+        "sha256": "b77bc30db8b66fce444bb461feb4de7fb0e7dabcae9ef9848b508c6189b86cad"
+      }
+    },
+    "ego/ardor-blossom-star-ishmael": {
+      "name": "Ardor Blossom Star Ishmael",
+      "page_url": "https://limbusdeck.com/en/database/egos/ardor-blossom-star-ishmael",
+      "staging_file": "json/ardor-blossom-star-ishmael.json",
+      "html_sha256": "75a28849900ca22e19b7ac8f29b1c009cd649b70783e5ec7e947d0431963f2ed",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Ardor_Blossom_Star_Ishmael",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-ardor-blossom-star-ishmael.html",
+        "sha256": "398ef93ab33f5aefbce544ef4fb0a9df02f3f6587ea650a23de1dc1354ef3e1b"
+      }
+    },
+    "ego/binds-outis": {
+      "name": "Binds Outis",
+      "page_url": "https://limbusdeck.com/en/database/egos/binds-outis",
+      "staging_file": "json/binds-outis.json",
+      "html_sha256": "9aad2d5faf177badb7de9d1de55d956a8b6cafbb67a34b60b092541ffd4d2d56",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Binds_Outis",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-binds-outis.html",
+        "sha256": "396c069b31213a2738f79b2423b1baf6ef2cd39d2f012cb8ca7c234fc79c6397"
+      }
+    },
+    "ego/capote-meursault": {
+      "name": "Capote Meursault",
+      "page_url": "https://limbusdeck.com/en/database/egos/capote-meursault",
+      "staging_file": "json/capote-meursault.json",
+      "html_sha256": "5eb514d92351dd04be2b897349e3026079cfd943c20d7379b3d98448a40638ae",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Capote_Meursault",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-capote-meursault.html",
+        "sha256": "3dfe7776f85e03381bd1b65b77a5f2877d3426ff97828e1c48a00f83726b491f"
+      }
+    },
+    "ego/cavernous-wailing-hong-lu": {
+      "name": "Cavernous Wailing Hong Lu",
+      "page_url": "https://limbusdeck.com/en/database/egos/cavernous-wailing-hong-lu",
+      "staging_file": "json/cavernous-wailing-hong-lu.json",
+      "html_sha256": "d07c4b194d6dee208b2711c49a78dc177abde36690e931f1971d7b55c9cf5cd8",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Cavernous_Wailing_Hong_Lu",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-cavernous-wailing-hong-lu.html",
+        "sha256": "9257a3dd35e4d97509440d9563cf38295edd1b3c18349fdfb77f13b68713532f"
+      }
+    },
+    "ego/electric-screaming-don-quixote": {
+      "name": "Electric Screaming Don Quixote",
+      "page_url": "https://limbusdeck.com/en/database/egos/electric-screaming-don-quixote",
+      "staging_file": "json/electric-screaming-don-quixote.json",
+      "html_sha256": "c7bd8648321c3aa3cc4b0669e9495ffdd2f216e7fbf80204a39987ad2308a669",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Electric_Screaming_Don_Quixote",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-electric-screaming-don-quixote.html",
+        "sha256": "2a03c65ae1c8d5fee80ff06cca22d4ca3d33ee54c055949c458464caafa9103c"
+      }
+    },
+    "ego/lantern-gregor": {
+      "name": "Lantern Gregor",
+      "page_url": "https://limbusdeck.com/en/database/egos/lantern-gregor",
+      "staging_file": "json/lantern-gregor.json",
+      "html_sha256": "eb318b227d19c7eaf217b0dc79d72531f05bc09e8c9dca3be87a888c59fa5327",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Lantern_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-lantern-gregor.html",
+        "sha256": "453c831b117b7b29461278155ae7acf3bbea4980008bfbcbe5a631a0c5d95eea"
+      }
+    },
+    "ego/representation-emitter-faust": {
+      "name": "Representation Emitter Faust",
+      "page_url": "https://limbusdeck.com/en/database/egos/representation-emitter-faust",
+      "staging_file": "json/representation-emitter-faust.json",
+      "html_sha256": "8bcc4d0c697f3901988e93c57761fecbdee00cca482fda46df9f5c7636798825",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Representation_Emitter_Faust",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-representation-emitter-faust.html",
+        "sha256": "b5acbd3b9e8f7174099a927aa16523fa22387188afe4b3aed3d0d7482ce2dc02"
+      }
+    },
+    "ego/suddenly-one-day-gregor": {
+      "name": "Suddenly, One Day Gregor",
+      "page_url": "https://limbusdeck.com/en/database/egos/suddenly-one-day-gregor",
+      "staging_file": "json/suddenly-one-day-gregor.json",
+      "html_sha256": "c7e3cc71a1dcd5d86231eb6f26ad48a8aa667c951f3522a362f0adac8457471f",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Suddenly%2C_One_Day_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/ego-suddenly-one-day-gregor.html",
+        "sha256": "0847e13a885e03f68acd3045795016f4b89ce1d5698b33c9c476bf1205e63f76"
+      }
+    },
+    "identity/blade-lineage-mentor-meursault": {
+      "name": "Blade Lineage Mentor Meursault",
+      "page_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+      "staging_file": "data/interim/limbusdeck_batch/blade-lineage-mentor-meursault.json",
+      "staging_sha256": "f1a249c1ef06fb2f0019ec6786b1831681ccd540de4ba128f19b305a00dbd111",
+      "html_sha256": "29f6c29f4dacb0d2cb9a572e2defc077a629c3ff689a711cc86eeb1d07f5efe1",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-blade-lineage-mentor-meursault.html",
+        "sha256": "4a812bbc851de7e1c3bfb6e604ff2eb636ecf5d1c992135805831515f1e7b56f"
+      }
+    },
+    "identity/blade-lineage-salsu-don-quixote": {
+      "name": "Blade Lineage Salsu Don Quixote",
+      "page_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-don-quixote",
+      "staging_file": "data/interim/limbusdeck_batch/blade-lineage-salsu-don-quixote.json",
+      "staging_sha256": "61cb0eb6b47cbf882a2aad4df46f9a8b4c0004a4901b1907301bc74e1a190820",
+      "html_sha256": "0aac33a6d745f15065ca52e3ea64a8f0af6e3cf56c0266583622f7228a9762a7",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-blade-lineage-salsu-don-quixote.html",
+        "sha256": "d4f14dc9d08dd2cbe7708d39a26a18e262bf4c32ef294d8714b8f179410d8e93"
+      }
+    },
+    "identity/blade-lineage-salsu-faust": {
+      "name": "Blade Lineage Salsu Faust",
+      "page_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+      "staging_file": "data/interim/limbusdeck_batch/blade-lineage-salsu-faust.json",
+      "staging_sha256": "13fd4744946fca3baef8b9d32818e567abca4132fbef54e8217f0667a197ef5b",
+      "html_sha256": "a6aa57f8c7bdb3edfabe396ff01decb9d63bc64ab62b02f2d12660fb6654c63f",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-blade-lineage-salsu-faust.html",
+        "sha256": "8ce7063ba985c9605c3cf18c83704c40e1441240df5977a5bbea077408267507"
+      }
+    },
+    "identity/blade-lineage-salsu-yi-sang": {
+      "name": "Blade Lineage Salsu Yi Sang",
+      "page_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-yi-sang",
+      "staging_file": "data/interim/limbusdeck_batch/blade-lineage-salsu-yi-sang.json",
+      "staging_sha256": "0e41b364f9186dcbceef51f4dc569908ab23e10cb40cf4d6e31eba882356e893",
+      "html_sha256": "fe12d8a18b6f9b0c40059e6dd7e5e181efe79cc6e457bf4835028e21ace4c9b0",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Yi_Sang",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-blade-lineage-salsu-yi-sang.html",
+        "sha256": "bb36891b41894f4243b9e024526d02d0f73271a5c0ebe367b4ad220e799ae41e"
+      }
+    },
+    "identity/blade-of-the-house-of-spiders-ryoshu": {
+      "name": "Blade of the House of Spiders Ryōshū",
+      "page_url": "https://limbusdeck.com/en/database/identities/blade-of-the-house-of-spiders-ryoshu",
+      "staging_file": "data/interim/limbusdeck_batch/blade-of-the-house-of-spiders-ryoshu.json",
+      "staging_sha256": "b7a9ea9b776893cd12765e0f0f56162cb19338ed4720941b42b7a7bd6263fd53",
+      "html_sha256": "b72d4653fd749e02efa3eee9f4a67607f9121db43e933650da35b4a130865b4b",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Blade_of_the_House_of_Spiders_Ry%C5%8Dsh%C5%AB",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-blade-of-the-house-of-spiders-ryoshu.html",
+        "sha256": "bfa4b2853822f0b7768da921da75b6addeb1940fdc57073c2e8de3230fd89e61"
+      }
+    },
+    "identity/dawn-office-fixer-sinclair": {
+      "name": "Dawn Office Fixer Sinclair",
+      "page_url": "https://limbusdeck.com/en/database/identities/dawn-office-fixer-sinclair",
+      "staging_file": "data/interim/limbusdeck_batch/dawn-office-fixer-sinclair.json",
+      "staging_sha256": "edf643ad9ed5e0b56e57f2ab526894c43de461bb991528d4c0890722701ddbdd",
+      "html_sha256": "4e4245ca207fa750454646658073f3ea08c42f43e8cb1d244f69c0c39e873067",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-dawn-office-fixer-sinclair.html",
+        "sha256": "b7e0356bb3e0b1b02bce912aedbfaf39a9611794817d9723115c9429a1445809"
+      }
+    },
+    "identity/dieci-assoc-south-section-4-hong-lu": {
+      "name": "Dieci Assoc. South Section 4 Hong Lu",
+      "page_url": "https://limbusdeck.com/en/database/identities/dieci-assoc-south-section-4-hong-lu",
+      "staging_file": "data/interim/limbusdeck_batch/dieci-assoc-south-section-4-hong-lu.json",
+      "staging_sha256": "3babac0b08604067fc0934e1760bfab26c07b6c599ef48ef1f3c4099ee95240b",
+      "html_sha256": "3301301574fb2e84de5fb7949a649613a9d6e52b2c014e82e789a7dbc8cfc44d",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-dieci-assoc-south-section-4-hong-lu.html",
+        "sha256": "1cec19abe416b54103a2acec10d0caf5bec85888bfdb834469adb51788a5f10d"
+      }
+    },
+    "identity/firefist-office-survivor-gregor": {
+      "name": "Firefist Office Survivor Gregor",
+      "page_url": "https://limbusdeck.com/en/database/identities/firefist-office-survivor-gregor",
+      "staging_file": "data/interim/limbusdeck_batch/firefist-office-survivor-gregor.json",
+      "staging_sha256": "c9c0fbb81b9d9120b0032983b00820c92da1d3e1dace80f6b85b8e4a1ec9ebc1",
+      "html_sha256": "b4411ccb498a201392fd9c3bbe0e5bfb76911a86ae834fb5d4548324c28e98e8",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-firefist-office-survivor-gregor.html",
+        "sha256": "4822545ed11c1638704fdf53973bee16a255e54988cbe092d317794ddbaef887"
+      }
+    },
+    "identity/lcb-sinner-don-quixote": {
+      "name": "LCB Sinner Don Quixote",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-don-quixote",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-don-quixote.json",
+      "staging_sha256": "a3bf862c8dc7e7405017f36b9e8d4799c676da6ef73f3435321dd07c51581eb8",
+      "html_sha256": "e7a7e72344805aa2ab96e71d2179f069159031a3facbecfc20451d9a31db1c26",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Don_Quixote",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-don-quixote.html",
+        "sha256": "f0795dccfb4f5ece50e5cf881839d56a607b8b89591fbcea8240e99a0ac95b86"
+      }
+    },
+    "identity/lcb-sinner-gregor": {
+      "name": "LCB Sinner Gregor",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-gregor",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-gregor.json",
+      "staging_sha256": "99ddaf9ef7da8fd01d99a9e02d779a8941d88d3a5ce033864226117c0bf62a94",
+      "html_sha256": "96dafaec33ac7981e3d03a4b0fc5a7797e158f5f3bf4e4152344e225dacd5ee6",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-gregor.html",
+        "sha256": "404c0e0df276de1cb423816f68a96d7bd692c40839134de0f4653bac0bd7d811"
+      }
+    },
+    "identity/lcb-sinner-heathcliff": {
+      "name": "LCB Sinner Heathcliff",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-heathcliff",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-heathcliff.json",
+      "staging_sha256": "a946dfcc8435b1a6f00ab514915f01f0c4a965720b3fff33516fc159e4abd711",
+      "html_sha256": "3020bc40d998671a8a29f4c8040e1f06e6cd202cea2ec855813d52859052f320",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Heathcliff",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-heathcliff.html",
+        "sha256": "1df940a3ecab9532ffcdd697d34b88b2c5035b792556801d1db3ad418e8dbdff"
+      }
+    },
+    "identity/lcb-sinner-hong-lu": {
+      "name": "LCB Sinner Hong Lu",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-hong-lu",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-hong-lu.json",
+      "staging_sha256": "f95a6fc290da21af416051d9aa461e2af5f499b801153de802a073030f6be263",
+      "html_sha256": "921f5ec7a5d84af72c272775eb6ed6c7897de6a58d0a16e96b9d2d291fe3db5e",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Hong_Lu",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-hong-lu.html",
+        "sha256": "d0a6aa71398b9eed2e271d9fbbb8c7f020454e2079c312abe6f7227975487c3d"
+      }
+    },
+    "identity/lcb-sinner-ishmael": {
+      "name": "LCB Sinner Ishmael",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ishmael",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-ishmael.json",
+      "staging_sha256": "738955dc8dfcb52f108d8d195e9f2d68ce6da5dc72006637e34427729270f24b",
+      "html_sha256": "2e9b2f716748d16eeef2dd2eb3c2eeb7f58274692b6aefe40440d1ac4d2aed41",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ishmael",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-ishmael.html",
+        "sha256": "8238f6c82d80246acaf23902140587e81231cc48700e16d9f413ba450a541fbc"
+      }
+    },
+    "identity/lcb-sinner-outis": {
+      "name": "LCB Sinner Outis",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-outis",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-outis.json",
+      "staging_sha256": "7570e2d90329369933c440cde18764d23d0e8caa1e4b6e3645e00d2ea1871116",
+      "html_sha256": "012047b75113a7ba792296748c367062827892eabd5a8c55b6ddfbeb176a33be",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Outis",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-outis.html",
+        "sha256": "a35cf17385aaa58c9e037892b8992b9be1fa79483e21b7fe2782e285ce2f7636"
+      }
+    },
+    "identity/lcb-sinner-rodion": {
+      "name": "LCB Sinner Rodion",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-rodion",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-rodion.json",
+      "staging_sha256": "7553fc41bb2ee625f78adf3da24289bac78073a72ac0b6ce00b52b9e6e2decea",
+      "html_sha256": "a08e6f938396f5570016f9ab2a24e2e4d20183b3a9bdb08111bba5c7da4d9899",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Rodion",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-rodion.html",
+        "sha256": "d7578921c565c793f427a8d062308674f41bb0b4762a01b555865615e2cfc722"
+      }
+    },
+    "identity/lcb-sinner-ryoshu": {
+      "name": "LCB Sinner Ryōshū",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ryoshu",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-ryoshu.json",
+      "staging_sha256": "cc29c657a8deb52a676e65ce55009964a9825813d8607309291247b4f2e14bde",
+      "html_sha256": "35bc6f852be515dbbfe6c2d3c58619c4f20c782abbf7e793b969e437102b32cc",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Ry%C5%8Dsh%C5%AB",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-ryoshu.html",
+        "sha256": "62aec096f62a14a664a9374f47ce3c6f25e1cd60a819374e65e50b28142397c6"
+      }
+    },
+    "identity/lcb-sinner-sinclair": {
+      "name": "LCB Sinner Sinclair",
+      "page_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-sinclair",
+      "staging_file": "data/interim/limbusdeck_batch/lcb-sinner-sinclair.json",
+      "staging_sha256": "23de1575c4d12422941cea1ca9b1359b6cc8094ed0d2999f71d382b14e45016b",
+      "html_sha256": "1b9ca82e941ff370fa3d393f86385cf668e5fd1af707adfe92004ba79af69adb",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/LCB_Sinner_Sinclair",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-lcb-sinner-sinclair.html",
+        "sha256": "4d7be8bd90b52d23fe84023cb86801a463fe0feee99612de696dd3e633f7af27"
+      }
+    },
+    "identity/liu-assoc-south-section-4-director-rodion": {
+      "name": "Liu Assoc. South Section 4 Director Rodion",
+      "page_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-director-rodion",
+      "staging_file": "data/interim/limbusdeck_batch/liu-assoc-south-section-4-director-rodion.json",
+      "staging_sha256": "d88d215b6e830ecf8e47b44ce88c1861475f1c92ffdf5004317dafcdc161c836",
+      "html_sha256": "8b586c461563bd76f87b18dfcfaebc6d07d78d3a734872c5371936ece151e2db",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Director_Rodion",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-liu-assoc-south-section-4-director-rodion.html",
+        "sha256": "f992e3000a15d40e9174992ed7b4e89ed6aee50400a178dba42265159397de80"
+      }
+    },
+    "identity/liu-assoc-south-section-4-ishmael": {
+      "name": "Liu Assoc. South Section 4 Ishmael",
+      "page_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-ishmael",
+      "staging_file": "data/interim/limbusdeck_batch/liu-assoc-south-section-4-ishmael.json",
+      "staging_sha256": "b140b5b60d2b1a25620f7cce7246b437a579b68190b8c72d70f374aab93510e2",
+      "html_sha256": "18d5c7fe01f24889cf84dccb06f776363cd45539ac9af6fbea10e45de4067e7c",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ishmael",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-liu-assoc-south-section-4-ishmael.html",
+        "sha256": "eeefd8219e1691c0aeee9b098a9b39b3a5e10a9fdf073cb9c780982bc521dfa9"
+      }
+    },
+    "identity/liu-assoc-south-section-5-hong-lu": {
+      "name": "Liu Assoc. South Section 5 Hong Lu",
+      "page_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-5-hong-lu",
+      "staging_file": "data/interim/limbusdeck_batch/liu-assoc-south-section-5-hong-lu.json",
+      "staging_sha256": "591aa360a592b86d9d144ad0056a8980c6d393fdf5f13acdaf513e1e8528d5ae",
+      "html_sha256": "6b986ba7c0169c4dedc31c7e3796bc9f4a6fb3604dc3b7d142206c30b5ce5394",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_5_Hong_Lu",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-liu-assoc-south-section-5-hong-lu.html",
+        "sha256": "afa63ed20461989695173a186099ec8f909d06f706099e717c73c0ddcf491cc6"
+      }
+    },
+    "identity/liu-assoc-south-section-6-meursault": {
+      "name": "Liu Assoc. South Section 6 Meursault",
+      "page_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-6-meursault",
+      "staging_file": "data/interim/limbusdeck_batch/liu-assoc-south-section-6-meursault.json",
+      "staging_sha256": "20a4d4dafa99c806302069f7a010379b6056e7701fef383fea1dc9f97dde9e21",
+      "html_sha256": "64cf72a7ed10ffa804f300e79c1e2178b8e43c5e1cf0ce8e6c15c4c0d875e092",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Meursault",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-liu-assoc-south-section-6-meursault.html",
+        "sha256": "0a7fd9e80b13cd27ea2fd5178c92c93ddb6df325d1b8f5d4433fc51915ef62c4"
+      }
+    },
+    "identity/n-corp-ego-contempt-awe-ryoshu": {
+      "name": "N Corp. E.G.O::Contempt, Awe Ryōshū",
+      "page_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-contempt-awe-ryoshu",
+      "staging_file": "data/interim/limbusdeck_batch/n-corp-ego-contempt-awe-ryoshu.json",
+      "staging_sha256": "b58f707cb6e267855ab58b619137ad90ac2e2cae689ad21e15cb946cae4d6bcb",
+      "html_sha256": "18f818129ec93bc6c465d02a8f7badc64be47141abf4885ae55dc9e846e3406e",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O%3A%3AContempt%2C_Awe_Ry%C5%8Dsh%C5%AB",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-n-corp-ego-contempt-awe-ryoshu.html",
+        "sha256": "11f204f36afeda4b9317450b4e11201226719c704366ebf275cf8a89b29c7def"
+      }
+    },
+    "identity/the-barber-of-la-manchaland-outis": {
+      "name": "The Barber of La Manchaland Outis",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-barber-of-la-manchaland-outis",
+      "staging_file": "data/interim/limbusdeck_batch/the-barber-of-la-manchaland-outis.json",
+      "staging_sha256": "e810730ab2121d40bfd51fe8d6445ed9f2256559ae67e875ebf0dc3c86ad2bcf",
+      "html_sha256": "2a4d8f76f679b70354ebef46d888a2917d3a8eb69c6511f4062fe5e7af279065",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-barber-of-la-manchaland-outis.html",
+        "sha256": "316c89aca74ab9633832becb174c28e3a9695c34f87dbb9a22317f8143394cc2"
+      }
+    },
+    "identity/the-manager-of-la-manchaland-don-quixote": {
+      "name": "The Manager of La Manchaland Don Quixote",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-manager-of-la-manchaland-don-quixote",
+      "staging_file": "data/interim/limbusdeck_batch/the-manager-of-la-manchaland-don-quixote.json",
+      "staging_sha256": "1259c368d87b06c1469c099e6b6a50a799ce59ba3dda1a2eff2a95f1e651dde2",
+      "html_sha256": "88bc5bc428ccfdc2152884fe0629c832eb360a4261804914bf8fb297bd723abd",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-manager-of-la-manchaland-don-quixote.html",
+        "sha256": "a2b62d75ac9e2f5e53b1ca91693a3fe49a90042936eba98481ea0cca620cb1dc"
+      }
+    },
+    "identity/the-middle-big-brother-heathcliff": {
+      "name": "The Middle Big Brother Heathcliff",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-middle-big-brother-heathcliff",
+      "staging_file": "data/interim/limbusdeck_batch/the-middle-big-brother-heathcliff.json",
+      "staging_sha256": "b3ae041440edaa24da989fa61a9650ffcf2829758c472af52f2fa2ce389e72d1",
+      "html_sha256": "701d62b06541defa0a24d5f2735fcd070cbcfe522fb599304f7742ad57f73a45",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Middle_Big_Brother_Heathcliff",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-middle-big-brother-heathcliff.html",
+        "sha256": "9ffffc72e51de5acf67d2fe910db2037beb73da277c7e25de1490511116ff478"
+      }
+    },
+    "identity/the-one-who-grips-faust": {
+      "name": "The One Who Grips Faust",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-one-who-grips-faust",
+      "staging_file": "data/interim/limbusdeck_batch/the-one-who-grips-faust.json",
+      "staging_sha256": "c01d40caa2aef2abcffad75850037d1abb1e164eeff92ed91770bcd12675b68b",
+      "html_sha256": "1330b933df547a27299693f31f8abc5a9557675d00358ccef9a589f126e6975a",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-one-who-grips-faust.html",
+        "sha256": "7de9e3ad87ca8990b18e590b54df9efcb6449d2d7a381cbd2e037e561c0b92eb"
+      }
+    },
+    "identity/the-one-who-shall-grip-sinclair": {
+      "name": "The One Who Shall Grip Sinclair",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-one-who-shall-grip-sinclair",
+      "staging_file": "data/interim/limbusdeck_batch/the-one-who-shall-grip-sinclair.json",
+      "staging_sha256": "9d6e7f8ce3b4994d62409631a3cbd92c1107390c715f28a0db2165eb61f8ac8e",
+      "html_sha256": "5cff344a3c1cc9009a7e57ce50878dfba0aae121744de6b01002487c6a867668",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-one-who-shall-grip-sinclair.html",
+        "sha256": "e56b0d259a347878148c7e554ccbfd8b979c916a6011e2790cbbedf9bd5fc3ad"
+      }
+    },
+    "identity/the-pequod-captain-ishmael": {
+      "name": "The Pequod Captain Ishmael",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-pequod-captain-ishmael",
+      "staging_file": "data/interim/limbusdeck_batch/the-pequod-captain-ishmael.json",
+      "staging_sha256": "5c53bfe51c6f3bd54477c9be53a826a943ebbeb25f4001bea2265b0b904f4ebc",
+      "html_sha256": "4404979305ec566ab0f7128bf6326c08e4e359f338fb3e418cef0964bdb37e12",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-pequod-captain-ishmael.html",
+        "sha256": "496741f7749aa957d89dcbae386711d77036573d9e12fe4f2302d8a2aa980b66"
+      }
+    },
+    "identity/the-priest-of-la-manchaland-gregor": {
+      "name": "The Priest of La Manchaland Gregor",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-priest-of-la-manchaland-gregor",
+      "staging_file": "data/interim/limbusdeck_batch/the-priest-of-la-manchaland-gregor.json",
+      "staging_sha256": "6706c0ec1f097f589afd3b1bad300569745eb7d0f998e84425625736b1c19058",
+      "html_sha256": "861ba5b53c79ba5da2780ad8d879d5bf001c37a47d1826c5ca8126f4f35ad2c0",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-priest-of-la-manchaland-gregor.html",
+        "sha256": "96b5e22ea3699db6d7913cce65c5eaf7183f6724ba0d8ab8cefd7f4cbafb04b0"
+      }
+    },
+    "identity/the-prince-of-la-manchaland-meursault": {
+      "name": "The Prince of La Manchaland Meursault",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-prince-of-la-manchaland-meursault",
+      "staging_file": "data/interim/limbusdeck_batch/the-prince-of-la-manchaland-meursault.json",
+      "staging_sha256": "f749f88d875f7e5bed63c13f508d8de230d7f9935b77f95ba9b542b1fa272a0e",
+      "html_sha256": "6f96873bee9796ffc57afd40660ac24fe03c68b0b42043934fde99669e130fe9",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-prince-of-la-manchaland-meursault.html",
+        "sha256": "4a6109b5a58d44d953fe764fe25031d642b963e4fe59d92203b26251cb7705c1"
+      }
+    },
+    "identity/the-princess-of-la-manchaland-rodion": {
+      "name": "The Princess of La Manchaland Rodion",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+      "staging_file": "data/interim/limbusdeck_batch/the-princess-of-la-manchaland-rodion.json",
+      "staging_sha256": "2fb9dc3b96b1254bfa57e50eaf7f45ce5c765e68ed19e2c81859f0dc6ec1fafd",
+      "html_sha256": "63e166980cb9f9fd3faa44e08a80f470ff5a86ad3a6dd1a07e2fe05fc6f095f0",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-princess-of-la-manchaland-rodion.html",
+        "sha256": "77e9cd9ac625040c0b5100f62f13ed26db44cb0108cfc61c1703de0018a563f2"
+      }
+    },
+    "identity/the-ring-pointillist-student-outis": {
+      "name": "The Ring Pointillist Student Outis",
+      "page_url": "https://limbusdeck.com/en/database/identities/the-ring-pointillist-student-outis",
+      "staging_file": "data/interim/limbusdeck_batch/the-ring-pointillist-student-outis.json",
+      "staging_sha256": "2fa18ba7659dcbd22f020db6e0e526d6ec77cd16b6022ca4e8478e8f10a21eb2",
+      "html_sha256": "a666e84e37626b6fd4374c9e2fda603b79084db395ca496c2996ce4cf7bdfc00",
+      "wiki": {
+        "url": "https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis",
+        "path": "data/interim/builder_demo/run_20261125_predefense/cache/wiki/identity-the-ring-pointillist-student-outis.html",
+        "sha256": "ce01b033ce7e38bc8ca90d45208d8b2753025320d3ffaf110022fbd9d16ff37c"
+      }
+    }
+  }
+}

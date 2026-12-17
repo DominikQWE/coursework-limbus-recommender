@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/rb-sous-chef-gregor",
+  "identity_name": "R.B. Sous-chef Gregor",
+  "meta_description": "R.B. Sous-chef Gregor is a ★★ Gregor identity in Limbus Company (Bleed). See skills, passives, resistances, HP 252 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Keep It Fresh",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 8,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 4+ Bind , deal +30% damage 1 . [On Hit] Inflict 1 Paralyze ; if target has Bleed , inflict 1 Paralyze next turn 2 . [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,2&alv=66&aid=rb-sous-chef-gregor~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "You Fresh Enough?",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 8,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If user's Speed is faster than target's by 3+, Coin Power +3 1 . [On Hit] Inflict +2 Bleed Count; Inflict 2 Bind next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=6,8,1&alv=65&aid=rb-sous-chef-gregor~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Butcher Viand",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 4,
+      "coin_power": 1,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 10+ Bleed Count, Coin Power +1 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Paralyze 3 . [On Hit] Inflict 1 Paralyze 4 . [On Hit] Heal HP based on target’s Bleed (Max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,1,4&alv=68&aid=rb-sous-chef-gregor~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Lust Guard Guard Base Power 8 Coin × 1 + 8 Max 16"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Packed Pies",
+      "text": "Combat Packed Pies Lust x 4 Owned , Own 4+ Lust sin resources Heal 8 HP at the start of the combat phase."
+    },
+    {
+      "type": "support",
+      "name": "Culinary Aid",
+      "text": "Support Culinary Aid Lust x 5 Owned , Own 5+ Lust sin resources At the start of the combat phase, the ally with the least HP heals 5 HP. Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ by 5."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/rb-sous-chef-gregor",
+    "retrieved_at_utc": "2026-11-17T20:31:35.359370+00:00",
+    "sha256": "86bde6146a594199ea737ff05fe04ef0fafdd49b6e39fa3207234b2f53d893e3",
+    "html_file": "data/external/limbusdeck/html/rb-sous-chef-gregor.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,31 @@
+﻿sample_number,id_code,display_name,gold_tags,predicted_tags,classifier_status,true_positive_tags,false_positive_tags,false_negative_tags
+1,n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,damage_up_buff;haste_gain,damage_up_buff;haste_gain,classified,damage_up_buff;haste_gain,,
+2,g_corp_head_manager_outis,G Corp. Head Manager Outis,attack_power_up;defense_power_up;protection_gain,attack_power_up;defense_power_up;protection_gain,classified,attack_power_up;defense_power_up;protection_gain,,
+3,shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,damage_bonus;damage_taken_increase,damage_bonus;damage_taken_increase,classified,damage_bonus;damage_taken_increase,,
+4,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,damage_up_buff,damage_up_buff,classified,damage_up_buff,,
+5,lobotomy_e_g_o_sunshower_heathcliff,Lobotomy E.G.O::Sunshower Heathcliff,damage_up_buff;sp_loss,damage_up_buff;sp_loss,classified,damage_up_buff;sp_loss,,
+6,the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,clash_power_bonus;damage_bonus,clash_power_bonus;damage_bonus,classified,clash_power_bonus;damage_bonus,,
+7,district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,tremor_burst_bonus,,unclassified,,,tremor_burst_bonus
+8,the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,ammo_restore,ammo_restore,classified,ammo_restore,,
+9,the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,bleed_application;bleed_count_application,bleed_application,classified,bleed_application,,bleed_count_application
+10,heishou_pack_si_branch_gregor,Heishou Pack - Si Branch Gregor,poise_gain,poise_gain,classified,poise_gain,,
+11,blade_lineage_salsu_faust,Blade Lineage Salsu Faust,defense_level_down,defense_level_down,classified,defense_level_down,,
+12,n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,damage_up_buff,damage_up_buff,classified,damage_up_buff,,
+13,full_stop_office_rep_hong_lu,Full-Stop Office Rep Hong Lu,damage_bonus,damage_bonus,classified,damage_bonus,,
+14,zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,damage_reduction,damage_reduction,classified,damage_reduction,,
+15,lcb_sinner_rodion,LCB Sinner Rodion,damage_bonus,damage_bonus,classified,damage_bonus,,
+16,lcb_sinner_ry_sh,LCB Sinner Ryōshū,damage_bonus;damage_taken_increase,damage_bonus;damage_taken_increase,classified,damage_bonus;damage_taken_increase,,
+17,tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,damage_bonus,damage_bonus,classified,damage_bonus,,
+18,family_hierarch_candidate_ishmael,Family Hierarch Candidate Ishmael,assist_application;battlefield_retreat;stagger_recovery,,unclassified,,,assist_application;battlefield_retreat;stagger_recovery
+19,dieci_assoc_south_section_4_director_meursault,Dieci Assoc. South Section 4 Director Meursault,shield_gain,shield_gain,classified,shield_gain,,
+20,the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,damage_bonus,damage_bonus,classified,damage_bonus,,
+21,the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,bloodfeast_multiplier,,unclassified,,,bloodfeast_multiplier
+22,k_corp_class_3_excision_staff_hong_lu,K Corp. Class 3 Excision Staff Hong Lu,k_corp_ampule_application,,unclassified,,,k_corp_ampule_application
+23,cinq_assoc_west_section_3_meursault,Cinq Assoc. West Section 3 Meursault,haste_gain,haste_gain,classified,haste_gain,,
+24,district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,tremor_count_bonus,,unclassified,,,tremor_count_bonus
+25,ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,clash_power_bonus,clash_power_bonus,classified,clash_power_bonus,,
+26,lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,charge_gain;hp_heal;sp_heal,charge_gain;hp_heal;sp_heal,classified,charge_gain;hp_heal;sp_heal,,
+27,r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,damage_bonus,damage_bonus,classified,damage_bonus,,
+28,the_one_who_grips_faust,The One Who Grips Faust,fanatic_application;sp_heal,sp_heal,classified,sp_heal,,fanatic_application
+29,w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,damage_bonus,damage_bonus,classified,damage_bonus,,
+30,the_middle_little_brother_meursault,The Middle Little Brother Meursault,sp_heal,sp_heal,classified,sp_heal,,

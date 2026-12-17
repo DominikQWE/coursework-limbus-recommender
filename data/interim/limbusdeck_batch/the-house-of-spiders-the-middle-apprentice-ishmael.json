@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-middle-apprentice-ishmael",
+  "identity_name": "The House of Spiders: The Middle Apprentice Ishmael",
+  "meta_description": "The House of Spiders: The Middle Apprentice Ishmael is a ★★★ Ishmael identity in Limbus Company (Burn, Bleed). See skills, passives, resistances, HP 290 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Totally Badass Ass-kicking",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 6+ ( Burn + Bleed ), Coin Power +1 [On Use] Heal 5 SP 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Deal 5 Blunt bonus damage [On Hit] If this unit has The Middle Styled Augmentation Tattoos (Ishmael), inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-house-of-spiders-the-middle-apprentice-ishmael~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Crossing Dervish",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 6+ ( Burn + Bleed ), Coin Power +1 [Combat Start] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down) - If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect [On Use] Gain +5 Aggro to this Slot next turn [On Use] If this unit has Thermal Blades , On Hit with 1st and 2nd Coins, inflict Burn by the base amount of Bleed this Skill inflicts 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict +1 Bleed Count 3 . [On Hit] Deal 5 Blunt bonus damage [On Hit] If this unit has The Middle Styled Augmentation Tattoos (Ishmael), inflict 1 Paralyze and 1 Bind next turn (2 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-house-of-spiders-the-middle-apprentice-ishmael~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Violet~ Breaking Slam",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If target has 6+ ( Burn + Bleed ), Coin Power +1 [Combat Start] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down) - If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect [On Use] If this unit has Thermal Blades , On Hit with 1st, 2nd, and 4th Coins, inflict Burn by the base amount of Bleed this Skill inflicts [On Use] Final Power +1 for every 5 The Middle - Grudge (Ishmael) on self (max 3) [Attack End] Consume all The Middle - Grudge (Ishmael) on self [Attack End] If this Skill was activated as a Counter Skill, gain 1 Blunt DMG Up next turn (once per turn) 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict +2 Bleed Count 4 . [On Hit] Deal (Envy Reson. x 5)% of this Coin's final damage as Slash bonus damage (max 30%) [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=the-house-of-spiders-the-middle-apprentice-ishmael~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "I'll Get You Back for This, Man",
+      "text": "Envy I'll Get You Back for This, Man Counter Base Power 4 Coin × 2 + 5 Max 14 Bleed (Inflict) [Combat Start] At 6+ sum of Envy A-Reson., use 'Violet~ Breaking Slam' as Counter (Activates from the leftmost Skill Slot. Activates 2 times per turn) [Combat Start] Gain 25% of missing HP as Shield (once per turn) 1 . [On Hit] Lower user's Stagger Threshold by 6 2 . [On Hit] Inflict 1 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Thermal Weapon",
+      "text": "Combat Thermal Weapon This unit is considered as an \"Identity that inflicts Burn and Bleed \" If this unit has Thermal Blades , Skills that inflict Bleed are considered as Skills that inflict both Burn and Bleed"
+    },
+    {
+      "type": "combat",
+      "name": "The Middle Never Forgets, Y'know?",
+      "text": "Combat The Middle Never Forgets, Y'know? Envy x 3 Owned , Own 3+ Envy sin resources Turn End: Inflict Vengeance Mark to the enemy that dealt the most Skill damage to an ally this turn Every time this unit is hit by an enemy, gain 2 The Middle - Grudge (Ishmael) (2 times per turn) When another The Middle-faction ally is hit by an enemy, gain 1 The Middle - Grudge (Ishmael) (once per turn per Identity) - If target that attacked this unit or an ally has Vengeance Mark , gain 1 more The Middle - Grudge (Ishmael) - Combat Start: If the Dashboard has Envy A-Reson., double the amount of The Middle - Grudge (Ishmael) gained this turn Gain 1 The Middle Styled Augmentation Tattoos (Ishmael) every time this unit consumes 5 The Middle - Grudge (Ishmael) (2 times per turn) Combat Start: If this unit does not have Thermal Blades , and at 3+ Envy Reson., gain 2 Thermal Blades next turn Combat Start: If this unit has Thermal Blades , gain (Envy Reson. / 3) Thermal Blades at Turn End (max 2)"
+    },
+    {
+      "type": "support",
+      "name": "Hey, Are Ya Into Fixers, Too?",
+      "text": "Support Hey, Are Ya Into Fixers, Too? Envy x 3 Res , 3-skill Envy Resonance [ Self ] DMG +10% Clash Power +1 for #1 Deployed Identity's Base Attack Skills (once per turn) If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with Base Skills"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-middle-apprentice-ishmael",
+    "retrieved_at_utc": "2026-11-17T20:35:19.113243+00:00",
+    "sha256": "55a07e248fbd507291b066457eba7410e6710cc28a72dfc7743f22fd32837b42",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-middle-apprentice-ishmael.html"
+  },
+  "collection_issues": []
+}

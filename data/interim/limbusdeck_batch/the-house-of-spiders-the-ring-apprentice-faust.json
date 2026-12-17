@@ -1,0 +1,114 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+  "identity_name": "The House of Spiders: The Ring Apprentice Faust",
+  "meta_description": "The House of Spiders: The Ring Apprentice Faust is a ★★★ Faust identity in Limbus Company (Bleed, Charge). See skills, passives, resistances, HP 299 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Butcher - Ribs",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Iron Maiden exclusive Skill [On Use] Clash Power +1 for every type of negative effect on target (max 2) [On Use] Final Power +1 for every 4 Bleed on target (max 3) 1 . [On Hit] Inflict +1 Bleed Count 2 . [On Hit] Inflict 2 Defense Level Down next turn (once per turn) [On Hit] Gain 2 Defense Level Up next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=the-house-of-spiders-the-ring-apprentice-faust~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Fascia Hungers",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Iron Maiden exclusive Skill [On Use] Clash Power +1 for every type of negative effect on target (max 2) [On Use] Final Power +1 for every 4 Bleed on target (max 4) [On Use] At 10+ Corpus Ingredient (Ally) Count, consume 5 Corpus Ingredient (Ally) Count to gain the following effects: - Clash Power +1 - Convert the final Coin on this Skill to Unbreakable Coin 1 . [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Inflict 1 Bind next turn (once per turn) 3 . [On Hit] Gain +4 Corpus Ingredient (Ally) Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=the-house-of-spiders-the-ring-apprentice-faust~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Repressed Flesh",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Iron Maiden exclusive Skill [On Use] Final Power +1 for every 4 Bleed on target (max 3) [On Use] At 10+ Corpus Ingredient (Ally) Count, consume up to 20 Corpus Ingredient (Ally) Count to gain the following effects: - Final Power +2 - Deal +3% damage for every Corpus Ingredient (Ally) Count consumed 1 . [On Hit] Inflict 4 Bleed 2 . [On Hit] Inflict 1 Bind next turn (once per turn) 3 . [On Hit] Inflict 1 Damage Down next turn (once per turn) 4 . Deal +5% damage for every type of negative effect on target (max 30%) [On Hit] Inflict +1 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=the-house-of-spiders-the-ring-apprentice-faust~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Exhibition Arrangements",
+      "text": "Lust Exhibition Arrangements Guard Base Power 4 Coin × 1 + 10 Max 14 Bleed (Inflict) Clashable Guard Iron Maiden exclusive Skill [Clash Win] Inflict +2 Bleed Count on the attacker (2 times per turn) [Clash Win] Deal Pierce damage equal to ( Bleed Potency on the attacker x 2) (max damage: 30) 1 . Unbreakable Coin"
+    },
+    {
+      "name": "The Exhibition Begins",
+      "text": "Lust The Exhibition Begins Evade Base Power 4 Coin × 1 + 10 Max 14 The Self Unbound - Flow State exclusive Skill [Combat Start] Gain 1 Assist Defense (once per turn) [On Evade] Inflict 1 Bind next turn against the attacker (once per turn) [On Evade] Gain 1 Haste next turn (once per turn)"
+    },
+    {
+      "name": "No Acts of Vandalism Allowed.",
+      "text": "Lust No Acts of Vandalism Allowed. Counter Base Power 4 Coin × 2 + 4 Max 12 Bleed (Inflict) [Clashable Counter] The Self Unbound - Flow State exclusive Skill Assist Defense exclusive Skill Deal +10% damage for every type of negative effect on target (max 30%) [On Use] Coin Power +1 for every 6 Bleed on target (max 2) [On Use] At 10+ Corpus Ingredient (Ally) Count, consume 5 Corpus Ingredient (Ally) Count to gain the following effects: - Clash Power +1 - Convert the final Coin on this Skill to Unbreakable Coin 1 . [On Hit] Inflict +1 Bleed Count 2 . [On Hit] Inflict 2 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Fascia, My Precious Artwork",
+      "text": "Combat Fascia, My Precious Artwork Upon entering the Encounter for the first time, gain +(# of The Ring-faction allies on the field x 2) Corpus Ingredient (Ally) Count (max 10) Skill End: If the Skill dealt HP or Shield damage, gain +5 Corpus Ingredient (Ally) Count - If target is killed, gain +3 additional Corpus Ingredient (Ally) Count Gain 1 Corpus Ingredient (Ally) every time this unit consumes 10 cumulative Corpus Ingredient (Ally) Count in this Encounter - If the above effect brings this unit's Corpus Ingredient (Ally) Potency to 2 or higher, gain Artwork - Fascia (Faust) Base Attack Skills and Clashable Counter Skill count as Skills that gain Charge Count"
+    },
+    {
+      "type": "combat",
+      "name": "Armor of Protection and Repression",
+      "text": "Combat Armor of Protection and Repression Upon entering the Encounter for the first time, gain Iron Maiden Turn End: If this unit has Artwork - Fascia (Faust), this unit loses Iron Maiden and gains The Self Unbound - Flow State (once per Encounter) - When Staggered, recover from Stagger (excluding forced Staggers)"
+    },
+    {
+      "type": "combat",
+      "name": "Inspired by Critique",
+      "text": "Combat Inspired by Critique Lust x 4 Owned , Own 4+ Lust sin resources [ Self ] SP Heal +4 Double the amount of Speed, Clash Power, damage buff gained from Somatic Frisson-inspiring Melody On Hit, if the Attack Skill inflicted a negative effect, heal 4 SP at Attack End (2 times per turn) - If this unit's SP is at max, gain 1 Slash DMG Up next turn when this unit heals SP with this effect (once per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Iron Maiden - Spikes",
+      "text": "Support Iron Maiden - Spikes Lust x 1 Owned , Own 1+ Lust sin resources Envy x 2 Owned , Own 2+ Envy sin resources [ Enemy ] Bleed Count +2 When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 Bleed on the attacker (2 times per turn) - If the attacker already has Bleed , inflict +2 Bleed Count instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+    "retrieved_at_utc": "2026-11-17T20:35:29.348240+00:00",
+    "sha256": "a1e164e80d0907d9da45d07b111fab37534c6ca143a87822ef535a05a90e0e6d",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-ring-apprentice-faust.html"
+  },
+  "collection_issues": []
+}

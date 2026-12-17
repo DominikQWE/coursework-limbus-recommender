@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/cinq-assoc-south-section-4-director-sinclair",
+  "identity_name": "Cinq Assoc. South Section 4 Director Sinclair | Limbus Company",
+  "meta_description": "Cinq Assoc. South Section 4 Director Sinclair is a ★★★ Sinclair identity in Limbus Company (Poise). See skills, passives, resistances, HP 256 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Remise",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1 [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 1 Haste next turn 2 . [On Hit] Gain 1 Haste next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=cinq-assoc-south-section-4-director-sinclair~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Engagement",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's, Coin Power +1 for every 2 Speed difference (Max 2) [Clash Win] Gain +2 Poise Count 1 . [On Hit] Gain +1 Poise Count 2 . [On Hit] Gain +1 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=cinq-assoc-south-section-4-director-sinclair~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Contre Attaque",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=67&aid=cinq-assoc-south-section-4-director-sinclair~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Défensive",
+      "text": "Gluttony Défensive Evade Base Power 4 Coin × 1 + 10 Max 14"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Slumbering Bloodthirst",
+      "text": "Combat Slumbering Bloodthirst Pride x 5 Owned , Own 5+ Pride sin resources Turn End: Gain +2 Max Speed next turn for every 5 Poise Count (Max 6) Combat Start: If Speed of all allies is higher than Speed of all enemies, gain 1 Pierce DMG Up"
+    },
+    {
+      "type": "support",
+      "name": "Too Slow",
+      "text": "Support Too Slow Pride x 3 Res , 3-skill Pride Resonance [ Self ] Haste The fastest ally, On Evade, gains 1 Haste next turn (Max 5)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/cinq-assoc-south-section-4-director-sinclair",
+    "retrieved_at_utc": "2026-11-17T19:25:13.778033+00:00",
+    "sha256": "0650a40f7067a26e4c97392a8ab518b90b29dece0d771c87ed2325ff59a00e5d",
+    "html_file": "data/external/limbusdeck/html/cinq-assoc-south-section-4-director-sinclair.html"
+  },
+  "collection_issues": []
+}

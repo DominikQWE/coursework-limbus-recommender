@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-west-section-3-ishmael",
+  "identity_name": "Zwei Assoc. West Section 3 Ishmael",
+  "meta_description": "Zwei Assoc. West Section 3 Ishmael is a ★★★ Ishmael identity in Limbus Company (Tremor). See skills, passives, resistances, HP 302 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Zwei Knight's Greatsword Form",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn [On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 3) [On Use] Base Power +1 for every 4 Defense Level Up (max 2) 1 . [On Hit] Inflict +1 Tremor Count [On Hit] Gain 2 Defense Level Up next turn 2 . [On Hit] Inflict +1 Tremor Count [On Hit] Gain 2 Defense Level Up next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=zwei-assoc-west-section-3-ishmael~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Can't Let You Through.",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +5 Aggro to this Skill Slot next turn [On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 5) [On Use] At 4+ Defense Level Up , Coin Power +1 [Clash Win] Gain +3 Tremor Count 1 . [On Hit] Inflict 4 Tremor 2 . [On Hit] Gain 4 Defense Level Up next turn 3 . [On Hit] Inflict Tremor equal to (( Tremor Count on self)/2) (max 4) [On Hit] At 8+ Defense Level Up , inflict 1 Attack Power Down",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=66&aid=zwei-assoc-west-section-3-ishmael~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Ward",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 5) [On Use] If this unit is in Defensive Stance , deal +70% damage [On Use] Coin Power +1 for every 4 Defense Level Up on self (max 4) [On Use] Gain +10 Aggro to this Skill Slot next turn [Clash Win] Gain +3 Tremor Count 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Inflict 2 Tremor 3 . [On Hit] Consume all Tremor Count on self, and inflict the value of Count consumed as Tremor on target. (max 20) - Deal +(excess Tremor x 5)% damage (max 50%) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] If this unit is in Defensive Stance , trigger Tremor Burst ; then, reduce the target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=67&aid=zwei-assoc-west-section-3-ishmael~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Your Shield",
+      "text": "Pride Your Shield Guard Base Power 3 Coin × 1 + 12 Max 15 Tremor (Consume) Clashable Guard [Combat Start] Gain 2 Defensive Stance . (once per turn) [On Use] Gain +10 Tremor Count (once per turn) [Clash Win] Trigger Tremor Burst 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Shock-nullifying Greatsword",
+      "text": "Combat Shock-nullifying Greatsword Pride x 5 Owned , Own 5+ Pride sin resources At Combat Start, gain Defense Level Up equal to Tremor Count on self (max 5) - If this unit is in Defensive Stance , double the amount of Defense Level Up gained from the above effect."
+    },
+    {
+      "type": "support",
+      "name": "Emergency Protection",
+      "text": "Support Emergency Protection Pride x 3 Owned , Own 3+ Pride sin resources [ Self ] Defense +2 At Combat Start, compare each Identity's current HP to their HP at the start of the previous turn. Then, apply 2 Defense Level Up to the Identity that has the greatest disparity of HP values between turns."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-west-section-3-ishmael",
+    "retrieved_at_utc": "2026-11-17T20:39:45.679743+00:00",
+    "sha256": "94fbc76e5998da236add3a080a737595b2961e48d584ac7946a202bc897624c9",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-west-section-3-ishmael.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,108 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-you-branch-adept-heathcliff",
+  "identity_name": "Heishou Pack",
+  "meta_description": "Heishou Pack - You Branch Adept Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Burn, Rupture). See skills, passives, resistances, HP 255 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Peck 'em",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 6+ ( Burn + Rupture ), Coin Power +1 [On Use] Clash Power +1 for every 10 Burn on self (max 2) [Clash Start] Apply 1 Burn and +1 Burn Count to target and self 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Burn [Heads Hit] Inflict +1 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=66&aid=heishou-pack-you-branch-adept-heathcliff~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Mutilating Talons",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 6+ ( Burn + Rupture ), Coin Power +1 [On Use] Clash Power +1 for every 10 Burn on self (max 2) [Clash Start] Apply 1 Burn and +1 Burn Count to target and self 1 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict +1 Burn Count 2 . [On Hit] Inflict 1 Burn [Heads Hit] Inflict +1 Rupture Count 3 . [On Hit] Gain 3 Burn and +1 Burn Count [On Hit] Deal (( Burn on self x 2)% of this Coin's final damage) Wrath damage (max 20%) [Heads Hit] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, Reuse this Coin (once per Skill)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=heishou-pack-you-branch-adept-heathcliff~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Bloodflame Massacre [血炎亂舞]",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Unfocused Volley Deal +1.5% damage for every Burn on self (max 30%) [Combat Start] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, convert all Coins to Unbreakable Coins [Before Use] At 20 Battleblood Instinct , activate 'Rooster's Rampaging Blades Under the Ensanguined Heaven' instead [On Use] Gain 3 Bloodflame -血炎- [On Use] Coin Power +1 for every 6 ( Burn + Rupture ) on the main target (max 2) [On Use] Clash Power +1 for every 20% missing HP on self (max 3) [Attack End] Gain +2 Burn Count 1 . [On Hit] Apply 2 Burn to target and self [Heads Hit] At 50%+ HP, take Burn damage by Burn Potency on self 2 . [On Hit] Apply 2 Burn to target and self [Heads Hit] At 50%+ HP, take Burn damage by Burn Potency on self 3 . [On Hit] Apply 2 Burn to target and self [Heads Hit] At 50%+ HP, take Burn damage by Burn Potency on self 4 . [On Hit] Inflict +3 Rupture Count [On Hit] Deal (( Burn on self + Burn on the main target)% of this Coin's final damage) Gluttony damage against all targets (max 20%)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=heishou-pack-you-branch-adept-heathcliff~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "More Grub for Us",
+      "text": "Gluttony More Grub for Us Counter Base Power 5 Coin × 2 + 4 Max 13 Rupture (Inflict) Burn (Inflict) [Clashable Counter] [On Use] Gain 3 Bloodflame -血炎- next turn [On Use] If target has 10+ ( Burn + Rupture ), Base Power +1 [On Use] If this unit has Bloodflame -血炎-, Coin Power +1 [On Use] This Skill deals +1% damage for every 3% HP this unit cumulatively lost in this Encounter (max 30%) [Clash Start] Gain +3 Burn Count (once per turn) 1 . [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 1 Burn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Gamefowl",
+      "text": "Combat Gamefowl When activating Exalted Command , The Lord of Hongyuan Hong Lu gains the following effect as the Heishou Bolus Contamination -黑獸丸染- effect: - On Hit with this unit's Base Attack Skill: Deal 5% of Gluttony damage dealt as Wrath damage Cannot be Staggered or fall below 1 HP due to Burn damage. Gain 3 Bloodflame -血炎- and +3 Burn Count in the same turn it Substitutes or Returns in."
+    },
+    {
+      "type": "combat",
+      "name": "Flame Rooster's Death Defiance [炎鳥不死戰]",
+      "text": "Combat Flame Rooster's Death Defiance [炎鳥不死戰] In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn. Then, at the next Turn Start, heal (20 + Burn on self)% HP, and remove all Burn on self (max 49%; once per Encounter)"
+    },
+    {
+      "type": "combat",
+      "name": "Bloody Storm of Blades",
+      "text": "Combat Bloody Storm of Blades Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Self ] Defense +1 Combat Start: gain 1 Offense Level Up and 1 Defense Level Up for every 20% missing HP on self (max 3) Gain Battleblood Instinct when meeting one of the following conditions: (10 per turn) - Gain 3 at Clash Start - Gain 1 when this unit hits with a Base Attack Skill or when this unit takes Burn damage At less than 50% HP, gain 1 more Battleblood Instinct - Gain 5 On Kill"
+    },
+    {
+      "type": "support",
+      "name": "Backed Against a River",
+      "text": "Support Backed Against a River Wrath x 3 Owned , Own 3+ Wrath sin resources Gluttony x 3 Owned , Own 3+ Gluttony sin resources [ Self ] Clash Power +1 Turn End: if an ally with the lowest current HP percentage has less than 50% HP, that unit gains 1 Clash Power Up next turn"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/heishou-pack-you-branch-adept-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:53:13.639719+00:00",
+    "sha256": "b0434c36a2237f6591781e9bfe7b6048dd629948229c80af7fdb85a39e575af4",
+    "html_file": "data/external/limbusdeck/html/heishou-pack-you-branch-adept-heathcliff.html"
+  },
+  "collection_issues": []
+}

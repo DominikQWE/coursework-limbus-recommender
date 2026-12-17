@@ -1,0 +1,73 @@
+{
+  "source_slug": "chains-of-others-meursault",
+  "index_metadata": {
+    "display_name": "Chains of Others Meursault",
+    "sinner": "Meursault",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:33.993397+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Chains of Others Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/chains-of-others-meursault",
+    "source_html_sha256": "92f13b765596d335503a986be31914a670163e162fd76a048c99a4aa630c0ef6",
+    "awakening": {
+      "name": "Chains of Others",
+      "description_raw": "Skills Chains of Others Pride Blunt Base Power 19 + Coin x + 3 = Max 22 1 . [On Hit] Inflict 5 Bind next turn [On Hit] Gain 3 Bind next turn [On Hit] Inflict 4 Attack Power Down next turn [On Hit] Gain 3 Attack Power Down next turn [On Hit] Gain 2 Protection next turn",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 3,
+        "coin_count": 1,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Refusal to Judge",
+      "description_raw": "At the start of the combat phase, gain 3 Protection if the unit is targeted by 3 or more skills.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-prince-of-la-manchaland-meursault",
+  "identity_name": "The Prince of La Manchaland Meursault",
+  "meta_description": "The Prince of La Manchaland Meursault is a ★★★ Meursault identity in Limbus Company (Bleed, Rupture). See skills, passives, resistances, HP 286 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "March Conductor",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] On self and 1 ally that has the lowest max HP: Consume up to 10 Bloodfeast and apply 1 Hardblood Armor for every 5 Bloodfeast this unit consumed (once per turn; excludes allies that have max Stack) - Prioritizes and (Higher Kindred) allies - If the affected ally is from , this unit applies 1 additional Hardblood Armor - If this unit failed to consume Bloodfeast , gain 10 Bleed [On Use] If target has 4+ Bleed , Coin Power +1 [On Use] If target has 3+ Bleed Count, Final Power +1 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict +1 Bleed Count 3 . [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=67&aid=the-prince-of-la-manchaland-meursault~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Responsibility to Rebuild",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] On self and 1 ally that has the highest max HP: Consume up to 10 Bloodfeast and apply 1 Hardblood Armor for every 5 Bloodfeast this unit consumed (once per turn; excludes allies that have max Stack) - Prioritizes and (Higher Kindred) allies - If the affected ally is from , this unit applies 1 additional Hardblood Armor - If this unit failed to consume Bloodfeast , gain 10 Bleed [On Use] Coin Power +1 for every 4 Bleed on target (max 2) [On Use] Final Power +1 for every 3 Bleed Count on target (max 2) [On Use] Deal +10% damage for every Hardblood Armor on self (max 30%) 1 . [On Hit] Inflict +2 Bleed Count [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 2 Rupture [On Hit] Inflict 1 Lust Fragility next turn (2 times per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=the-prince-of-la-manchaland-meursault~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Let us wear the coagulated mantle of blood.",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: Heal 40% of the HP damage dealt (max 80 per Skill) [Before Use] At 5 Hardblood Armor , activate \"Ouvertüre\" instead [On Use] Coin Power +1 for every 6 Bleed on target (max 2) [On Use] Deal +10% damage for every 2 Bleed Count on target (max 40%) [On Use] Apply 1 Hardblood Armor to self and (highest Reson.) allies (2 times per turn; up to 4 allies; prioritizes first, and (Higher Kindreds) second; excludes allies that have max Stack) - If it was a Lust Reson., apply 2 Hardblood Armor to 2 allies that have the lowest max HP as well [Attack End] If the target is defeated, increase Bloodfeast by additional 20 (once per turn) 1 . [On Hit] Inflict +1 Bleed Count [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict +1 Bleed Count 3 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 1 Rupture 4 . Unbreakable Coin [On Hit] Inflict 2 Bleed [On Hit] Inflict 1 La Mancha Parade [On Hit without Cracking] Inflict 1 La Mancha Parade next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=the-prince-of-la-manchaland-meursault~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Coagulation",
+      "text": "Lust Coagulation Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) [Clashable Counter] [On Use] To 2 allies, including this unit, apply 5 Bleed and activate it once; then, reduce their Bleed Count by 1 (once per turn; prioritizes allies that have the most Hardblood Armor ; does not activate for higher Kindreds; this damage does not reduce the allies' HP below 1) [Clash Win] Gain 1 Hardblood Armor (2 times per turn) 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bloodfeast",
+      "text": "Combat Bloodfeast If this unit is on field, or is one of the units that can appear on this Stage, increase Bloodfeast value by the amount of Bleed damage collectively received by every unit. When this unit enters the field, the sleeping blood drenching the battlefield will rise above the surface."
+    },
+    {
+      "type": "combat",
+      "name": "Responsibility of a Former Prince",
+      "text": "Combat Responsibility of a Former Prince [ Self ] DMG +15% Turn Start: The following effects activate for La Manchaland Identities that have max Hardblood Armor Stack · Gain 1 Focused Performance · When Staggered due to damage, recover from Stagger; then, consume all Hardblood Armor on self (once per Stage per Identity; excluding forced Staggers) If The Princess of La Manchaland Rodion is on the field, she and The Prince of La Manchaland Meursault both deal +15% damage using their Skill 3 (including Empowered versions)"
+    },
+    {
+      "type": "combat",
+      "name": "'Bloodied, Masked, and as Blood Commands'",
+      "text": "Combat 'Bloodied, Masked, and as Blood Commands' Lust x 3 Owned , Own 3+ Lust sin resources Pride x 3 Owned , Own 3+ Pride sin resources [ Self ] Haste [ Self ] Defense +2 Combat Start: if this unit has Hardblood Armor , gain the following effects based on Stack: - At 3+ Stack: gain 2 Offense Level Up and 2 Defense Level Up - At 4+ Stack: gain 2 Haste next turn Combat Start: If this unit has Focused Performance , inflict 1 La Mancha Parade On Hit against enemies (2 times per turn; including E.G.O Skills) On Hit against enemies that have Bleed : if this unit has less than 30% HP, heal 30% HP (once per Encounter; rounded down)"
+    },
+    {
+      "type": "support",
+      "name": "Flood the Chalice",
+      "text": "Support Flood the Chalice Lust x 5 Res , 5-skill Lust Resonance For the turn, the amount of Bloodfeast is multiplied by 1.5 (2 times per Encounter; rounded down)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-prince-of-la-manchaland-meursault",
+    "retrieved_at_utc": "2026-11-17T20:36:38.047271+00:00",
+    "sha256": "6f96873bee9796ffc57afd40660ac24fe03c68b0b42043934fde99669e130fe9",
+    "html_file": "data/external/limbusdeck/html/the-prince-of-la-manchaland-meursault.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,79 @@
+{
+  "source_slug": "bygone-days-yi-sang",
+  "index_metadata": {
+    "display_name": "Bygone Days Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:31.542607+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Bygone Days Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/bygone-days-yi-sang",
+    "source_html_sha256": "50152f0cd9bb9c2e4c6697661156705b969e9bbc4280ed02f09784a26b491994",
+    "awakening": {
+      "name": "Bygone Days",
+      "description_raw": "Skills Bygone Days Gloom Pierce Base Power 15 + Coin x + 8 = Max 23 [Attack End] Randomly inflict (6 + (Gloom Reson. x1.5)) Sinking between targets 1 . [On Hit] If target has 6+ Sinking , inflict 2 Bind next turn",
+      "numeric": {
+        "base_power": 15,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Bygone Days",
+      "description_raw": "Corrosion Skill Corrosion Bygone Days Gloom Blunt Base Power 22 + Coin x -6 = Max 16 [Indiscriminate] Targets Randomly [Before Attack] At 3+ (Gloom Reson.), Atk Weight +1 [Before Attack] At 5+ (Gloom Reson.), additional Atk Weight +1 1 . [On Hit] Inflict 2 Sinking . Inflict 2 Bind next turn [On Hit] If target has 6+ Sinking , inflict 2 Bind next turn Sinking (Inflict)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": -6,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Fractured Yesterday",
+      "description_raw": "If the target has 6+ Sinking Potency, Clash Power +1 If the target has 4+ Sinking Count, Clash Power +1",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 3,
+      "gloom": 3
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Endured",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

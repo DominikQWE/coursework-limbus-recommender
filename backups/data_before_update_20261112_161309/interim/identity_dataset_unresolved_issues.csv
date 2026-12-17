@@ -1,0 +1,8 @@
+issue_area,issue_summary,affected_count,severity,suggested_future_milestone,notes
+passive_tags quality,Пасивні теги UNKNOWN_FROM_SOURCE або неповний опис у source_note,43,mixed,MVP E.G.O layer або окремий passive parser batch,Частина high audit_priority через passive_tags; не блокує структурну повноту 175 id_code.
+missing_expected_tag audit noise,Розбіжність між стислим текстом ефекту та наборами тегів (taxonomy-aware audit),989,low_to_medium,Точкове узгодження імпортера / audit_strength у taxonomy,"Агрегована кількість рядків audit report, не унікальні ідентичності."
+tag_without_text_support audit noise,"Тег у полі є, підтримка в короткому тексті/корпусі не знайдена автоматично",186,low,Розширення waiver patterns / corpus (як у MVP 0.6.14.2+),
+unique mechanics requiring parser support,optional_unique_mechanic_tag_missing та складні wiki-механіки,14,low,unique_mechanic_parser_review,
+unverified auto-imported rows,is_verified=False після bulk/auto шляху; потребують людського рев’ю за бажанням,170,informational,merge_reviewed_identities за явним id_code,Очікувано для coursework MVP з прапорцями якості.
+E.G.O dataset layer,Окремий шар даних E.G.O не входить у цей freeze; рекомендер має враховувати обмеження identity-полів,,planned,Наступний етап після identity freeze,Не є дефектом identity seed.
+manual vs auto id_code alignment,Розбіжність одного id_code між identities_seed.csv та identities_seed_auto.csv (placeholder unknown_from_source vs конкретний slug),1,informational,Окремий реімпорт/auto refresh без зміни manual seed у межах MVP,manual_only=['liu_assoc_south_section_4_ry_sh']; auto_only=['unknown_from_source']; merge не виконувався у цьому майлстоуні.

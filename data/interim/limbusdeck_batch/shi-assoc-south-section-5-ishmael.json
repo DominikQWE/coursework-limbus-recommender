@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/shi-assoc-south-section-5-ishmael",
+  "identity_name": "Shi Assoc. South Section 5 Ishmael",
+  "meta_description": "Shi Assoc. South Section 5 Ishmael is a ★★ Ishmael identity in Limbus Company (Poise). See skills, passives, resistances, HP 265 and speed 2–5, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Flying Sword",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At less than 50% HP, this skill gives 3 additional Poise 1 . [On Hit] Gain 2 Poise",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=shi-assoc-south-section-5-ishmael~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Flashing Strike",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At less than 50% HP, use Coin 1 and 2 an additional time 1 . [On Hit] Gain +2 Poise Count 2 . [On Hit] Gain +2 Poise Count",
+      "clash_calculator_href": "/en/clash-calculator?alv=66&aid=shi-assoc-south-section-5-ishmael~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Catch Breath",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At 5+ Poise Count, +50% Critical Damage 1 . [Heads Hit] Gain 2 Poise 2 . [On Crit] At less than 25% HP, heal 100% of damage dealt",
+      "clash_calculator_href": "/en/clash-calculator?a=6,6,2&alv=66&aid=shi-assoc-south-section-5-ishmael~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Envy Counter Counter Base Power 8 Coin × 1 + 8 Max 16 Poise (Boost) At 5+ Poise Count, +50% Critical Damage 1 . [On Hit] Gain +1 Poise Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Walking the Line of Death",
+      "text": "Combat Walking the Line of Death Envy x 2 Owned , Own 2+ Envy sin resources At less than 50% HP, gain 1 additional Poise from skills."
+    },
+    {
+      "type": "support",
+      "name": "Strife",
+      "text": "Support Strife Envy x 2 Res , 2-skill Envy Resonance 1 ally with the least HP gains +2 counter skill final Power."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/shi-assoc-south-section-5-ishmael",
+    "retrieved_at_utc": "2026-11-17T20:34:58.696347+00:00",
+    "sha256": "087cccb7bd4d9d3db2a658abedc7a76054cf0c36e5ac3157636adb675544b30d",
+    "html_file": "data/external/limbusdeck/html/shi-assoc-south-section-5-ishmael.html"
+  },
+  "collection_issues": []
+}

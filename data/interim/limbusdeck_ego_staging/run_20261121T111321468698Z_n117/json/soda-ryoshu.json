@@ -1,0 +1,80 @@
+{
+  "source_slug": "soda-ryoshu",
+  "index_metadata": {
+    "display_name": "Soda Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:06.309750+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Soda Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/soda-ryoshu",
+    "source_html_sha256": "9ef0fbaf37f77ba6bec5a9e531244a88bb3bc78f132d7336d5d4695928a73fab",
+    "awakening": {
+      "name": "Soda",
+      "description_raw": "Skills Soda Gloom Pierce Base Power 15 + Coin x + 10 = Max 25 If target has less than 25% HP, deal +40% damage [Before Attack] At 4+ highest Reson., gain +1 Atk Weight [Attack End] Apply 1 E.G.O Resource Amp next turn to (2 + highest Reson.) random allies, including this unit (max 7) [Attack End] If there are Staggered or Panicked units among targets, gain 1 E.G.O resource for the least-owned Affinity; heal 3 SP 1 . [On Hit] Inflict 4 Tremor [On Hit] Inflict 6 Sinking [On Kill] Gain 3 E.G.O resources of a random Affinity currently owned; All allies heal 3 SP Sinking (Inflict)",
+      "numeric": {
+        "base_power": 15,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 25,
+        "max_power_calculated": 25,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Soda",
+      "description_raw": "Corrosion Skill Corrosion Soda Gloom Pierce Base Power 26 + Coin x -12 = Max 14 [Indiscriminate] Targets randomly If target has less than 25% HP, deal +40% damage [Clash Lose] Base Power -12 [Before Attack] At 4+ highest Reson., gain +1 Atk Weight [Attack End] If there are Staggered or Panicked units among targets, gain 1 E.G.O resource for the least-owned Affinity; heal 3 SP 1 . Unbreakable Coin [On Hit] Inflict 4 Tremor [On Hit] Inflict 6 Sinking [Attack End] All allies gain 1 E.G.O Resource Amp , apply 1 Haste next turn [Tails Attack End] All allies gain 1 E.G.O Resource Amp next turn (once per turn) Sinking (Inflict)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Opened Can",
+      "description_raw": "On Hit, if target has 5+ Sinking , inflict 1 Defense Power Down (5 times per turn)\n\nOn Hit against an enemy in Staggered or Panic states, gain 1 Offense Level Up next turn (3 times per turn; in Focused Encounters, the Core)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gluttony": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 15,
+      "second_value": 30,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Endured",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "source_url": "https://limbusdeck.com/en/recommended-parties",
+  "collected_at": "2026-12-02T00:42:19+00:00",
+  "index_sha256": "949a18c76ffba1c2119e93a465f19af502a894db21464440d7ffef305d2da83c",
+  "index_parties": 188,
+  "details": {
+    "alteration-shop-rodion-charge-tremor": {
+      "path": "html/alteration-shop-rodion-charge-tremor.html.gz",
+      "sha256": "1f132576e92c14d59c696b2f298df5405786627010b9cc19c5aadaf2ba0fff1f",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-guide": {
+      "path": "html/blade-lineage-guide.html.gz",
+      "sha256": "d0535bfba3f9ce6416af265eb93d2b0f8297e28ca99c5abcdd5e3cc07447f7b6",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-kurokumo-chief-butler": {
+      "path": "html/blade-lineage-kurokumo-chief-butler.html.gz",
+      "sha256": "25a94c2d52cf86119242678abb8cf4648ee6f0eb9904b5f7edb556a3e2a3fcd4",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-kurokumo-poise-bleed": {
+      "path": "html/blade-lineage-kurokumo-poise-bleed.html.gz",
+      "sha256": "1faf8b9bc7132a3f5a0f5f59591fa2ce3f5085a9cd88064b60cff004d01655ec",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-poise-bleed": {
+      "path": "html/blade-lineage-poise-bleed.html.gz",
+      "sha256": "cd2d7f2133c12bcaf8b8dda8c9b1546ca7a6336ebdf7170c8a87f9d904e37fb2",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-poise-bleed-slash-7": {
+      "path": "html/blade-lineage-poise-bleed-slash-7.html.gz",
+      "sha256": "f800b897dca9b653b0fe8e2f85b7812c02b959df0a01b2a41d3b13dd3e8bf3af",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-spider-goldan": {
+      "path": "html/blade-lineage-spider-goldan.html.gz",
+      "sha256": "244d74a692f94e13581ab11650777f8d19ee1fb8ecda111a2aa89ef57b445edd",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "blade-lineage-spiders-poise-bleed-slash": {
+      "path": "html/blade-lineage-spiders-poise-bleed-slash.html.gz",
+      "sha256": "7870fa556e2b2f09e8a855c2838eb66b712187bc20027c3ea7f8dedbe25f041b",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "boutique-du-rouge-ishmael-charge-bleed": {
+      "path": "html/boutique-du-rouge-ishmael-charge-bleed.html.gz",
+      "sha256": "c7e28bf9509c15d7f4dd96726bfb3aa36d9f293f88c8de5dbb95267780e5a80d",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "breathing-sinking-hard": {
+      "path": "html/breathing-sinking-hard.html.gz",
+      "sha256": "3d4e047fc4481b4839b12c2e002ba58783e1309e5af52b209fcbaed703ac2432",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "budget-sinking-tremor": {
+      "path": "html/budget-sinking-tremor.html.gz",
+      "sha256": "1b750d5d9d2da2a52bf4b6f5327c153aa12c3f9c7765c15957a15744c5fd1d24",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "burn-bleed-7-season": {
+      "path": "html/burn-bleed-7-season.html.gz",
+      "sha256": "10ad2139644241fd3237b587ebd550158f74fdc82fd45699146e8b5ff218dc63",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "burn-bleed-desperado": {
+      "path": "html/burn-bleed-desperado.html.gz",
+      "sha256": "e8372d1f4fc89c047ec1ae265a3aca1562718a921752588a48a6d7fde87f6322",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "burn-tremor-dawn-thumb": {
+      "path": "html/burn-tremor-dawn-thumb.html.gz",
+      "sha256": "3a047edd593d66e8ac95b29e830ef8a82e11d11d1eedcf4cc94afe2152c78d6e",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "burn-tremor-dawn-thumb-liu": {
+      "path": "html/burn-tremor-dawn-thumb-liu.html.gz",
+      "sha256": "67dfc36d0c333ae96e329fcda5100cf51fa05007b4431152cdcb78799b55e55e",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "charge-rupture-7-season": {
+      "path": "html/charge-rupture-7-season.html.gz",
+      "sha256": "7cfe39fd9b114abee5190c99f020963b61fb9e11ed25e7ee1e50ffaa45324f97",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "charge-sinking-7-season": {
+      "path": "html/charge-sinking-7-season.html.gz",
+      "sha256": "35eb91699fec65181f2c6c05b0e875ac66ff11693d18341517123e4cc2197cc7",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "cinq-pierce-poise": {
+      "path": "html/cinq-pierce-poise.html.gz",
+      "sha256": "54c1350be5373d655ce1b8adf4bbd08056115d326ca4669a3975fe02d1aaad44",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "classic-burn-no-thumb": {
+      "path": "html/classic-burn-no-thumb.html.gz",
+      "sha256": "a7aa1849c7e520a31c5d038700a903978a160213ce139b51938873ba476ee611",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "classic-sinking-no-key": {
+      "path": "html/classic-sinking-no-key.html.gz",
+      "sha256": "3b72f791f2d2f20bc6a70ac916bd6166b5d9e9a4cc6bbae4a8fc9bab8f961131",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "crimson-god-ring-bleed-charge-alteration-fauvist": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/crimson-god-ring-bleed-charge-alteration-fauvist.html.gz",
+      "sha256": "8e32663866fd1f144a3cef5c57b71555f77b64d3f8a9e6db406fe8d1e728e8af",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "crimson-god-ring-bleed-charge-docent": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/crimson-god-ring-bleed-charge-docent.html.gz",
+      "sha256": "4c94e9cc617242da48c984ecf61fdf4ab9daef902d4f50c8835d33f16e985792",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "crimson-god-ring-lust-bleed-charge": {
+      "path": "html/crimson-god-ring-lust-bleed-charge.html.gz",
+      "sha256": "22d343ceb03987aec75ef3bdec1ed7eaab0d533362502916e106e7040b9a1bbd",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "dieci-sinking-discard": {
+      "path": "html/dieci-sinking-discard.html.gz",
+      "sha256": "551576af636b0293b0b948a5e5310ad16c386bbb88452f901417fa8aadf22129",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "dieci-wuthering-heights-sinking": {
+      "path": "html/dieci-wuthering-heights-sinking.html.gz",
+      "sha256": "8c944b6a6a77d0055679877dcc1bfc9b648906ab515efbd821edce5ca038ea83",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ego-multicrack-charge": {
+      "path": "html/ego-multicrack-charge.html.gz",
+      "sha256": "c207c0d42519f73ece6f39629b1e613be3478118cc7e98e3830bb062fe7c0d47",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "envy-charge-rupture-love-hate": {
+      "path": "html/envy-charge-rupture-love-hate.html.gz",
+      "sha256": "2b8f978626fda346316cf8cf9864d344e6a5d61a08af2fd88b70c8b1739b67f7",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "fullstop-cinq-hongyuan-pierce-poise": {
+      "path": "html/fullstop-cinq-hongyuan-pierce-poise.html.gz",
+      "sha256": "a9788578773afdd5232e447b1a5a12a0f626144f367195e74beebcd3b598e0a9",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "fullstop-cinq-pierce-poise-cinq-don": {
+      "path": "html/fullstop-cinq-pierce-poise-cinq-don.html.gz",
+      "sha256": "88951aa2d0a8e72d72c37bd4fe180877062a4ebf866864e5412c1c7a14f331c2",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "haute-couture-rcorp-bleed-charge": {
+      "path": "html/haute-couture-rcorp-bleed-charge.html.gz",
+      "sha256": "49a98ae9c71bceb67f1d446f1ed581eb44ce2277ae1efebb98739b18ddda42ef",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "heishou-mao-you-rupture-kcorp": {
+      "path": "html/heishou-mao-you-rupture-kcorp.html.gz",
+      "sha256": "1f4da0c8444c133f8ce29e28186ce37288f4b56be39c892f4f5428aa371734a5",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "heishou-rupture-chapter10": {
+      "path": "html/heishou-rupture-chapter10.html.gz",
+      "sha256": "29f1e6147e32c5595ab007fe1536f996f32ca02c990acd31ca894a8b73db30c7",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "hongyuan-heishou-cinq-poise-rupture": {
+      "path": "html/hongyuan-heishou-cinq-poise-rupture.html.gz",
+      "sha256": "ad912887066f9452d8e50d93f5bb815e444f1207d87f42ec8d61d8afdf934f7d",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "hongyuan-heishou-rupture-poise": {
+      "path": "html/hongyuan-heishou-rupture-poise.html.gz",
+      "sha256": "52a8a0f0229a2505950e87e11748cfd0f5dc96c6b74953f760a45b3dadac594a",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "index-edgar-sinking-poise": {
+      "path": "html/index-edgar-sinking-poise.html.gz",
+      "sha256": "b77c88e817c5140c594c27a5ae0fc1f13ee36fa595b4a223ae8145af06be2416",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "index-edgar-sinking-poise-outis": {
+      "path": "html/index-edgar-sinking-poise-outis.html.gz",
+      "sha256": "ab01015f83d6b9a309f2f81bedda21f4d9c3c0e95223861be513022ff5f46b2c",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "kurokumo-bleed-slash-blade-outis": {
+      "path": "html/kurokumo-bleed-slash-blade-outis.html.gz",
+      "sha256": "47f568095bb7af680368c2eaf4cab2ae09ab95740834290330f6d3bde9f334dd",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "kurokumo-lust-bleed": {
+      "path": "html/kurokumo-lust-bleed.html.gz",
+      "sha256": "39e9451325d56e51e01c36258712f357715c5a328258cd60e27e7668e7f706e7",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "la-manchaland-bleed-hook": {
+      "path": "html/la-manchaland-bleed-hook.html.gz",
+      "sha256": "8a1661cd40c70dc9624f9f0a98e72f198dc03e6496a1c6cf90c4588a7379e0fc",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-charge-tremor-shredder-dawn": {
+      "path": "html/le-noir-charge-tremor-shredder-dawn.html.gz",
+      "sha256": "e004ce7311deff2960e253ebca5794739724dfe0e03d4cb8c833fd8db079adb0",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-le-rouge-tremor-charge": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/le-noir-le-rouge-tremor-charge.html.gz",
+      "sha256": "ec82db1e0854a757b42a60111a418d6ae45221217f9fa7a3e5eebf1ee9ff7751",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "le-noir-reindeer-charge-sinking-blunt": {
+      "path": "html/le-noir-reindeer-charge-sinking-blunt.html.gz",
+      "sha256": "fba79f0fd9a56dfa6560ea804fcc6893e8668a530e649e7c5ecd62aaa93ccc0d",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-sloth-tremor-charge-molar": {
+      "path": "html/le-noir-sloth-tremor-charge-molar.html.gz",
+      "sha256": "87a36a7a8b772d714789373a3c2335e00ce61a6105700ca4ab2a0e8646903044",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-sloth-tremor-charge-tcorp": {
+      "path": "html/le-noir-sloth-tremor-charge-tcorp.html.gz",
+      "sha256": "19021eacfba26f1a7afa4e4f76349662d7a35e50e8e9ab4c2e728bf129999b19",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-tremor-charge": {
+      "path": "html/le-noir-tremor-charge.html.gz",
+      "sha256": "404de279768e6560c408bd097c92ee83bda36b10ba0d665659f3d82c179b2318",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-tremor-charge-jeong": {
+      "path": "html/le-noir-tremor-charge-jeong.html.gz",
+      "sha256": "970272b1c886cf671912575c5b9eee43e9f240a0ab05d6b65fa6d7eef30278f6",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-tremor-charge-wu-lamp": {
+      "path": "html/le-noir-tremor-charge-wu-lamp.html.gz",
+      "sha256": "9755dd4374ffa03663aafce6d060c994e4a15c7e9b38008612dba370fc157e26",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-noir-tremor-pa-room-regret": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/le-noir-tremor-pa-room-regret.html.gz",
+      "sha256": "811f193706209ad60a94617c5c62a6ffcff7056e95e8568baa67b743382e4b94",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "le-rouge-bleed-charge-crimson-boutique": {
+      "path": "html/le-rouge-bleed-charge-crimson-boutique.html.gz",
+      "sha256": "2d5c2ff883d187f2292c80c7b5022d9da87724369f90ee3dd5d8fd775043ee7a",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "le-rouge-bleed-charge-no-season7": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/le-rouge-bleed-charge-no-season7.html.gz",
+      "sha256": "85c3cb40c27a56ae568fe565d1131b84f6d8a9d1be50cf0d71a87ddad6b6c927",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "le-rouge-ncorp-ego-pierce-bleed": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/le-rouge-ncorp-ego-pierce-bleed.html.gz",
+      "sha256": "56bb84be3cc4bca3ea3765ba6fd006905fd1cde7064dae96b59898110715a511",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "le-rouge-ncorp-ego-pierce-bleed-hornet": {
+      "path": "html/le-rouge-ncorp-ego-pierce-bleed-hornet.html.gz",
+      "sha256": "3f96ffe6f989daf67bd4ce10d17688ce60f1b41d4aab40135f164c36b0a36f41",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "liu-assoc-burn-7": {
+      "path": "html/liu-assoc-burn-7.html.gz",
+      "sha256": "0bf2d0c7f62342f8f58bbab43ccdbe86c7c4cc204e28e17e7fd0bb3636e61d67",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "lobotomy-ego-rupture-lantern": {
+      "path": "html/lobotomy-ego-rupture-lantern.html.gz",
+      "sha256": "5e1d4eb9f573abecf85419695db8fba06060334c8b34f6703d2d3cce2641a603",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "middle-bleed-6": {
+      "path": "html/middle-bleed-6.html.gz",
+      "sha256": "1b49926d4d287baeeb961b49842d8c16e518225b0fbd2d0d8adf368f763b6f83",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "middle-bleed-burn-firefist": {
+      "path": "html/middle-bleed-burn-firefist.html.gz",
+      "sha256": "c1559e8c2bbddf02ad8a01e5410915d86626f04d3aa35711c5f6814d75b42571",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "middle-bleed-lamp-7": {
+      "path": "html/middle-bleed-lamp-7.html.gz",
+      "sha256": "6c9772be0706ec3db854e661d8b0f8d2467ba0d7811daa555969922d1fa2b4d3",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "molar-rosespanner-tremor": {
+      "path": "html/molar-rosespanner-tremor.html.gz",
+      "sha256": "3eb8543ca05e873a7188231dae06f43e6240832e91d7118436396079e2803879",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "n-corp-zealots-bleed": {
+      "path": "html/n-corp-zealots-bleed.html.gz",
+      "sha256": "daabada5ac3f8369b9a17b4a50b7d7a4fe657f25cbe6c34752f185f48537b1e9",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ncorp-ego-cinq-pierce-bleed": {
+      "path": "html/ncorp-ego-cinq-pierce-bleed.html.gz",
+      "sha256": "dc9fa6a211e2162ca9a76ad7b4ffcfb5ee16fe2bf3a1ecfa6d7c4da2ace13ec0",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ncorp-hammer-grip-bleed": {
+      "path": "html/ncorp-hammer-grip-bleed.html.gz",
+      "sha256": "bb7c8b0598a36b102ac87665960328cdd3336ad4c815a3b7d97b762f67c8983c",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "new-blade-lineage": {
+      "path": "html/new-blade-lineage.html.gz",
+      "sha256": "50cd720a6816de361dd63452a801b5a550ca93056bdf0babb6e03d958dd8ae84",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "normal-burn-speedrun": {
+      "path": "html/normal-burn-speedrun.html.gz",
+      "sha256": "c3b7bc330b4407c99b6412cf80d5da41369234c479968437f4e786af459ecbc8",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "normal-poise-kimsang": {
+      "path": "html/normal-poise-kimsang.html.gz",
+      "sha256": "9bdcb3794e2ecc96e58ff67e12c60004278610483cc6b0b62ab7fcd5349d93b5",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "normal-rupture-heuksuyu": {
+      "path": "html/normal-rupture-heuksuyu.html.gz",
+      "sha256": "fb0a73855b1fac79fb2377bd1162fbd0acbb72d5f62ccb0f72ca01ed7dd2bb94",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "pequod-pierce-poise-bleed-hornet-cinq": {
+      "path": "html/pequod-pierce-poise-bleed-hornet-cinq.html.gz",
+      "sha256": "b2281f35f577ce449c586fa840ab0e76c419673667761cd1ee5ecfe76a476d88",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "railway-line6-manchaland-spiders": {
+      "path": "html/railway-line6-manchaland-spiders.html.gz",
+      "sha256": "da213155916e8292c35cd9cc3a0866d2e12cc3af343bbfafd6832f6b84b07da0",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "rcorp-packs-charge-sinking": {
+      "path": "html/rcorp-packs-charge-sinking.html.gz",
+      "sha256": "cf31aa987895281872fe7e14c732f9d5497c1b814a8ab60cfaab289d6fda3c3a",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ring-charge-bleed": {
+      "path": "html/ring-charge-bleed.html.gz",
+      "sha256": "8bb19e079e410dbf11005a329a0b31e703a15de66e10d48d833eb441c0a1e3bd",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ring-fauvist-spiders-charge": {
+      "path": "html/ring-fauvist-spiders-charge.html.gz",
+      "sha256": "1f0247dcf8fa5a413b4c565befbc1049e2fdbb64c94eb3d8595f4866b5d6a929",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ring-le-rouge-bleed-charge-red-eyes": {
+      "archive_path": "data/interim/limbusdeck_control_evidence/run_20261124_catalog_integration/html/ring-le-rouge-bleed-charge-red-eyes.html.gz",
+      "sha256": "6495a5331027a54420621b0c5ea261c31c94a0b238efaaf9b2603fd6498193f6",
+      "collected_at": "2026-11-24T14:31:22.917347+00:00"
+    },
+    "ring-le-rouge-bleed-charge-rhino": {
+      "path": "html/ring-le-rouge-bleed-charge-rhino.html.gz",
+      "sha256": "5b57b202f6daa49f1946cfddaa389b5351819ac9e15c665fcaf6a6870d12cf0b",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "ring-le-rouge-bleed-charge-shredder-docent": {
+      "path": "html/ring-le-rouge-bleed-charge-shredder-docent.html.gz",
+      "sha256": "bbe6a896c02471aec2bc915d9955149fc58b28694d498044f3d4874aad3df07f",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "seven-devyat-rupture": {
+      "path": "html/seven-devyat-rupture.html.gz",
+      "sha256": "86d548aa274910e1596cd49b1fb33d0abd54a1c119ea97ca3b7b5306d00b1dcf",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "shi-slash-poise": {
+      "path": "html/shi-slash-poise.html.gz",
+      "sha256": "fb90dc5e8441e858f115518bf59b047392390cc2dee96d22d28abc1173a7b5be",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "sinking-tremor-ammo-guide": {
+      "path": "html/sinking-tremor-ammo-guide.html.gz",
+      "sha256": "adab9a4561e7edc9747acc9b5f5dfd19e148e6111e54c9f510ab8850311c9ec7",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "sinking-tremor-ammo-hot": {
+      "path": "html/sinking-tremor-ammo-hot.html.gz",
+      "sha256": "c588f7010ce514a671cd2a9e685a8588a8129b8c8c12df216c91d74eb4e049b8",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "sinking-tremor-ammo-revised": {
+      "path": "html/sinking-tremor-ammo-revised.html.gz",
+      "sha256": "c5c5fcdfb490cd661f8b00f70ba427f1b5d90bf2c4b41e7768ef202f7b408fd6",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "sinking-tremor-ammo-tears-oufi": {
+      "path": "html/sinking-tremor-ammo-tears-oufi.html.gz",
+      "sha256": "7949c018f40d5f5350d1edc1e625aef6635869019a4c60f6b8c3e78d52bf6107",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "sinking-tremor-ammo-thumb-soldato": {
+      "path": "html/sinking-tremor-ammo-thumb-soldato.html.gz",
+      "sha256": "870d65883984d70b74d65e1ae01cc8e24610bb8e7d860bcb98bde86cf9e7fa23",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "spider-blade-ryoshu-burn": {
+      "path": "html/spider-blade-ryoshu-burn.html.gz",
+      "sha256": "69ceeb7914df963f2caf4790281309a47e7eb3e0dcd6e7cebc68ad46c96d0a31",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "spider-blade-ryoshu-solo": {
+      "path": "html/spider-blade-ryoshu-solo.html.gz",
+      "sha256": "9e9a8759d0ab3740e5afd8803a79dd45c2e895ec85d81890503750591b8910f8",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "spider-middle-burn-bleed": {
+      "path": "html/spider-middle-burn-bleed.html.gz",
+      "sha256": "d3f70794b5ef971466f758d24e08727e5a21f300ce1cd83c8462cc66d5473611",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "tcorp-sloth-tremor": {
+      "path": "html/tcorp-sloth-tremor.html.gz",
+      "sha256": "b0e1e6971692b244b56a355b0c92e506c529da38d387be396e2c1bc605cc8c45",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "tcorp-yurodivy-tremor": {
+      "path": "html/tcorp-yurodivy-tremor.html.gz",
+      "sha256": "f75dca6f57f8d5a5a811172d55df2b2b568bc55dabfb6eacc9203965b85b398a",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "thumb-burn-tremor": {
+      "path": "html/thumb-burn-tremor.html.gz",
+      "sha256": "8c22ef5dc39b91ce7a038a3410b9060e04bb9cff8e5bcc59e9842174401ca888",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "thumb-heishou-you-liu-burn": {
+      "path": "html/thumb-heishou-you-liu-burn.html.gz",
+      "sha256": "67852faedb7f02bee00d5e593caa94edb11d471cbf21a1b43f3163ec56cda058",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "tremor-rupture-ammo": {
+      "path": "html/tremor-rupture-ammo.html.gz",
+      "sha256": "c7feacda2045edebd761df753898130e5fdc38defe4bbee8aac4adc666f9052e",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "wcorp-charge-rupture-7": {
+      "path": "html/wcorp-charge-rupture-7.html.gz",
+      "sha256": "d0db36322300859f906a094bb247ebef7afe4134f50cfeca881c822e985aa351",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "wcorp-multicrack-charge-rupture": {
+      "path": "html/wcorp-multicrack-charge-rupture.html.gz",
+      "sha256": "b1b2a75eb0b0d36ebb60d0b8493462f56332864a68ef40ca04b1d0e7616c1851",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "wild-hunt-dieci-sinking-blunt": {
+      "path": "html/wild-hunt-dieci-sinking-blunt.html.gz",
+      "sha256": "96438997aa126667744a0a1ca1231d26a6baa390be9be7d671d3fe4509f677dc",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    },
+    "wuthering-index-poise-sinking": {
+      "path": "html/wuthering-index-poise-sinking.html.gz",
+      "sha256": "3958963f0dbefebb617f1a3b2798564e5b937b2fc2fc490131f02ba8a9983743",
+      "collected_at": "2026-12-02T00:42:19+00:00"
+    }
+  }
+}

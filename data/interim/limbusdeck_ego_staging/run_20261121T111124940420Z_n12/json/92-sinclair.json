@@ -1,0 +1,80 @@
+{
+  "source_slug": "92-sinclair",
+  "index_metadata": {
+    "display_name": "9:2 Sinclair",
+    "sinner": "Sinclair",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:27.228214+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "9:2 Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/92-sinclair",
+    "source_html_sha256": "ab8990e2d1e660dbee6f5c1b13fb78513d4161005326c8ea9acce027bedc4b09",
+    "awakening": {
+      "name": "9:2",
+      "description_raw": "Skills 9:2 Lust Blunt Base Power 26 + Coin x -10 = Max 16 [Before Attack] At 4+ (Lust Reson.), Atk Weight +1 [Before Attack] At 4+ (Highest Lust A-Reson.), additional Atk Weight +1 1 . [On Hit] If target has no Burn , inflict 4 Burn [On Hit] Inflict 4 Burn [Tails Hit] If target has 10+ Burn , inflict 1 Attack Power Down and 1 Defense Power Down next turn Burn (Inflict)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "9:2",
+      "description_raw": "Corrosion Skill Corrosion 9:2 Lust Blunt Base Power 33 + Coin x -16 = Max 17 [Indiscriminate] Targets Randomly [Before Attack] At 4+ (Lust Reson.), Atk Weight +1 [Before Attack] At 4+ (Highest Lust A-Reson.), additional Atk Weight +1 1 . [On Hit] If target has no Burn , inflict 6 Burn [On Hit] Inflict 4 Burn [Tails Hit] If target has 10+ Burn , inflict 2 Lust Fragility next turn Burn (Inflict)",
+      "numeric": {
+        "base_power": 33,
+        "coin_power": -16,
+        "coin_count": 1,
+        "max_power_displayed": 17,
+        "max_power_calculated": 17,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Prophecy of Ruin",
+      "description_raw": "On Heads Hit with a Lust affinity Skill, lower this unit and the target's SP by 4. (Does not work against targets without Sanity) Gain 5 Lust E.G.O resources On Kill with a Lust affinity Skill",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 5,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

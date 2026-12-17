@@ -1,0 +1,79 @@
+{
+  "source_slug": "lantern-gregor",
+  "index_metadata": {
+    "display_name": "Lantern Gregor",
+    "sinner": "Gregor",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:53.613239+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lantern Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/lantern-gregor",
+    "source_html_sha256": "eb318b227d19c7eaf217b0dc79d72531f05bc09e8c9dca3be87a888c59fa5327",
+    "awakening": {
+      "name": "Lantern",
+      "description_raw": "Skills Lantern Gluttony Pierce Base Power 16 + Coin x + 8 = Max 24 1 . [On Hit] Heal 60% of damage dealt",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lantern",
+      "description_raw": "Corrosion Skill Corrosion Lantern Gluttony Pierce Base Power 19 + Coin x + 4 = Max 23 [Indiscriminate] Targets the unit with most HP 1 . [On Hit] Heal 30% of damage dealt [Heads Hit] Inflict 5 Rupture Rupture (Inflict)",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Nutrient Absorption",
+      "description_raw": "After defeating an enemy that has Rupture , heal HP by (Gluttony A-Reson.)% of Max HP.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gluttony": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

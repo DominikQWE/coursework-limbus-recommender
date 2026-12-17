@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-middle-little-brother-meursault",
+  "identity_name": "The Middle Little Brother Meursault",
+  "meta_description": "The Middle Little Brother Meursault is a ★★ Meursault identity in Limbus Company (Bleed). See skills, passives, resistances, HP 265 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "We Remember",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Clash Lose] Gain 1 Envy DMG Up next turn 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=the-middle-little-brother-meursault~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Chains of Loyalty",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Combat Start] Apply 1 Envy Power Up to 2 allies adjacent to this unit on the Dashboard Apply 1 Envy DMG Up as well when selecting Envy affinity Skills from the affected Skill Slots 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=66&aid=the-middle-little-brother-meursault~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Recording",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=68&aid=the-middle-little-brother-meursault~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Multifold Retribution",
+      "text": "Envy Multifold Retribution Counter Base Power 4 Coin × 2 + 4 Max 12 Bleed (Inflict) At 4+ Envy Reson., Coin Power +1 1 . [On Hit] Inflict 1 Bleed 2 . [On Hit] Inflict 1 Bleed"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Loyalty",
+      "text": "Combat Loyalty Envy x 3 Owned , Own 3+ Envy sin resources [ Self ] SP Heal +6 - Apply Vengeance Mark to the unit that dealt the most Skill damage to an ally. - If the main target has Vengeance Mark , Final Power +1 - If there is another surviving ally from the Middle other than this unit, this unit and the surviving ally from the Middle with the least SP both heal 6 SP at every Turn End"
+    },
+    {
+      "type": "support",
+      "name": "One Family",
+      "text": "Support One Family Envy x 3 Owned , Own 3+ Envy sin resources [ Ally ] SP Heal +10 The 1 ally with the least SP heals 10 SP at Turn End if there is another ally from the same Faction"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-middle-little-brother-meursault",
+    "retrieved_at_utc": "2026-11-17T20:36:00.309030+00:00",
+    "sha256": "acf15b645b2613c97bb50e674e67dd1147f505269633235554425f3a90a86a90",
+    "html_file": "data/external/limbusdeck/html/the-middle-little-brother-meursault.html"
+  },
+  "collection_issues": []
+}

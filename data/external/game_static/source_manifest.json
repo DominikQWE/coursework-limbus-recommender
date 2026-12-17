@@ -1,0 +1,21 @@
+{
+  "source_repository": "https://github.com/PGGB/limbus-company-data",
+  "source_commit": "b0f287a930a9db24c036d438347dd5e353d24563",
+  "retrieved_at_utc": "2026-11-17T16:00:08.671497+00:00",
+  "source_type": "community_mirror_of_game_static_data",
+  "verification_status": "raw_snapshot_not_yet_game_verified",
+  "files": [
+    {
+      "path": "skill/personality-skill-03.json",
+      "source_url": "https://raw.githubusercontent.com/PGGB/limbus-company-data/b0f287a930a9db24c036d438347dd5e353d24563/Assets/Resources_moved/StaticData/static-data/skill/personality-skill-03.json",
+      "record_count": 16,
+      "sha256": "ee77cd480e9f4e472ce756ffd3aaca31aba4bfd937fe1502ca1cbdb6910bd813"
+    },
+    {
+      "path": "personality/personality-03.json",
+      "source_url": "https://raw.githubusercontent.com/PGGB/limbus-company-data/b0f287a930a9db24c036d438347dd5e353d24563/Assets/Resources_moved/StaticData/static-data/personality/personality-03.json",
+      "record_count": 4,
+      "sha256": "ecb6c6e524e91e5cdcea973fce5ffff3a34a63679ab3b15d4f72b63a0ee08b95"
+    }
+  ]
+}

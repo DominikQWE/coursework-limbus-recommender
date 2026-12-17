@@ -1,0 +1,80 @@
+{
+  "source_slug": "telepole-heathcliff",
+  "index_metadata": {
+    "display_name": "Telepole Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:11.019897+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Telepole Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/telepole-heathcliff",
+    "source_html_sha256": "ce38ec6d3ee46c24b71a1685510a0f76a16e7767c0a72e555a87528a1bbdd6e9",
+    "awakening": {
+      "name": "Telepole",
+      "description_raw": "Skills Telepole Envy Pierce Base Power 33 + Coin x -12 = Max 21 [On Use] Gain Charge Count by Envy Reson. Spend 5 Charge Count to gain +3 Skill Power (Max 12) 1 . [Tails Hit] Gain +5 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 33,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Telepole",
+      "description_raw": "Corrosion Skill Corrosion Telepole Envy Pierce Base Power 39 + Coin x -21 = Max 18 [Indiscriminate] Targets randomly [On Use] Gain Charge Count by Envy Reson. Spend all Charge Count to gain +15 Skill Power 1 . [Heads Hit] Gain 3 Fragile next turn",
+      "numeric": {
+        "base_power": 39,
+        "coin_power": -21,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Roar",
+      "description_raw": "After defeating an enemy, gain Charge Count by half that turn’s Envy A-Reson. (Envy A-Reson. / 2)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "lust": 2,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

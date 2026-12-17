@@ -1,0 +1,668 @@
+[
+  {
+    "kind": "current_stat_table",
+    "source_slug": "meta",
+    "requested_url": "https://limbus-assets.eldritchtools.com/meta.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/meta.json",
+    "html_file": "current_stat_table--meta.json.gz",
+    "sha256": "b8fcf833375b079b4c1314f367adbf212b329fc065854fdb20e2785d5c4724c4",
+    "collected_at": "2026-12-04T11:25:40.488047+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "egos-20407",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/egos/20407.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/egos/20407.json",
+    "html_file": "current_stat_card--egos-20407.json.gz",
+    "sha256": "c47654579ec019ef770cd28637800666141f5aad467859c8fb85cccdcaeac4e8",
+    "collected_at": "2026-12-04T11:25:40.472782+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "egos-20609",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/egos/20609.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/egos/20609.json",
+    "html_file": "current_stat_card--egos-20609.json.gz",
+    "sha256": "27104915b8db246010388176c61a2efb403d196381b3720aa7b3b4055f65d668",
+    "collected_at": "2026-12-04T11:25:40.481181+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "egos-20809",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/egos/20809.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/egos/20809.json",
+    "html_file": "current_stat_card--egos-20809.json.gz",
+    "sha256": "9e3825e0e8cff753af71c87f33abe99ef7ca3b22c85e858bc95bd6a37f186f06",
+    "collected_at": "2026-12-04T11:25:40.988169+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "egos-20908",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/egos/20908.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/egos/20908.json",
+    "html_file": "current_stat_card--egos-20908.json.gz",
+    "sha256": "a14063d39350a166528d9123e28dcd84ca92e6fb51b0926939d28452bc6ba367",
+    "collected_at": "2026-12-04T11:25:41.012654+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "egos-21206",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/egos/21206.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/egos/21206.json",
+    "html_file": "current_stat_card--egos-21206.json.gz",
+    "sha256": "6ea745ac9f4388939d953b7c57fb36f35bb4e82744628782321d619039821ebe",
+    "collected_at": "2026-12-04T11:25:41.007080+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10102",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10102.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10102.json",
+    "html_file": "current_stat_card--identities-10102.json.gz",
+    "sha256": "6bbdd1940893d91ddcd880673f300c539d86d080596d82509ecdec4a37a4afd7",
+    "collected_at": "2026-12-04T11:25:41.498915+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10106",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10106.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10106.json",
+    "html_file": "current_stat_card--identities-10106.json.gz",
+    "sha256": "cb7a165cb4364c7df91128def9fa2f65298b0ef533e757b8e9121121165d3234",
+    "collected_at": "2026-12-04T11:25:41.534590+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10107",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10107.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10107.json",
+    "html_file": "current_stat_card--identities-10107.json.gz",
+    "sha256": "702abc67c5354ae61ed778e6183b025f69a39a816393e9fb95db7d005b790269",
+    "collected_at": "2026-12-04T11:25:41.542926+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10110",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10110.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10110.json",
+    "html_file": "current_stat_card--identities-10110.json.gz",
+    "sha256": "ba7dc07c172599dc7522d9c4b8680ff43e0db84f3ab489ebefc21ef79d36cc7e",
+    "collected_at": "2026-12-04T11:25:41.998671+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10116",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10116.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10116.json",
+    "html_file": "current_stat_card--identities-10116.json.gz",
+    "sha256": "c87ed81490ffb643fe2c187c986a7b2b1acebb4822f8778e0e4eeb9dd2550bee",
+    "collected_at": "2026-12-04T11:25:42.066373+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10203",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10203.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10203.json",
+    "html_file": "current_stat_card--identities-10203.json.gz",
+    "sha256": "67e66806b298fff240651832eb0564d6fa06db62e0a5bb22c7d88a1cb9740253",
+    "collected_at": "2026-12-04T11:25:42.031431+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10204",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10204.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10204.json",
+    "html_file": "current_stat_card--identities-10204.json.gz",
+    "sha256": "5fef468af3a0738e615e3a1ae6233962ac4582307da3243c2628d6e8f67591ab",
+    "collected_at": "2026-12-04T11:25:42.488472+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10213",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10213.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10213.json",
+    "html_file": "current_stat_card--identities-10213.json.gz",
+    "sha256": "6f060a996fc12c6b3697da68c1d70bb35b37b4d1aea5741ad8d11d26bb3ca29d",
+    "collected_at": "2026-12-04T11:25:42.553921+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10303",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10303.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10303.json",
+    "html_file": "current_stat_card--identities-10303.json.gz",
+    "sha256": "25c061294b841e73f49f121d46f888c1c00f8492938d64c5c9972ec533d6973d",
+    "collected_at": "2026-12-04T11:25:42.579244+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10304",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10304.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10304.json",
+    "html_file": "current_stat_card--identities-10304.json.gz",
+    "sha256": "fd68457c362545509fb04233ccee9d2e4c2b372d473d46e26136df87676d8b7d",
+    "collected_at": "2026-12-04T11:25:43.005846+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10306",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10306.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10306.json",
+    "html_file": "current_stat_card--identities-10306.json.gz",
+    "sha256": "1e92eab82bd36ae86f62d2372424cf918ef4a5e22e79ad3d12b6d904f335d0af",
+    "collected_at": "2026-12-04T11:25:43.075632+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10308",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10308.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10308.json",
+    "html_file": "current_stat_card--identities-10308.json.gz",
+    "sha256": "864fdb556736a0da6cd2d66afddf01526dfcff2d9bc0b0324a4c7e3557f6ad70",
+    "collected_at": "2026-12-04T11:25:43.090992+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10402",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10402.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10402.json",
+    "html_file": "current_stat_card--identities-10402.json.gz",
+    "sha256": "aa1baaef3511630866b5a19e71d5df644eaf2408e69bfcf3b7042602c569947f",
+    "collected_at": "2026-12-04T11:25:43.481915+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10403",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10403.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10403.json",
+    "html_file": "current_stat_card--identities-10403.json.gz",
+    "sha256": "b81c7c72c84817353e898b17129aad768f5e0929376c8ec2eeccab268198b88b",
+    "collected_at": "2026-12-04T11:25:43.599837+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10406",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10406.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10406.json",
+    "html_file": "current_stat_card--identities-10406.json.gz",
+    "sha256": "0f18410168f420dab747e91a257c7ea951797afbef081784b7de14c8d947958a",
+    "collected_at": "2026-12-04T11:25:43.590407+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10407",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10407.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10407.json",
+    "html_file": "current_stat_card--identities-10407.json.gz",
+    "sha256": "c5b1851a585b53d2313a89f0cf70b6ece9c4d84a15580d6dbbe13d54224b4726",
+    "collected_at": "2026-12-04T11:25:43.919254+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10408",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10408.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10408.json",
+    "html_file": "current_stat_card--identities-10408.json.gz",
+    "sha256": "54135cf341ad8ef4d030d1902cbf1d7f4ea872af3a63df404696b910efef60e6",
+    "collected_at": "2026-12-04T11:25:44.094384+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10412",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10412.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10412.json",
+    "html_file": "current_stat_card--identities-10412.json.gz",
+    "sha256": "9ca1351eea1f9531c18da1e0c52013a0be6e751d1ebdc60a97592c7592de9d78",
+    "collected_at": "2026-12-04T11:25:44.108301+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10415",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10415.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10415.json",
+    "html_file": "current_stat_card--identities-10415.json.gz",
+    "sha256": "6a1d14edb0f5b3364ccc5c29dc495431014209c2fa86398bb1904d5cfdc6a8d1",
+    "collected_at": "2026-12-04T11:25:44.352177+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10501",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10501.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10501.json",
+    "html_file": "current_stat_card--identities-10501.json.gz",
+    "sha256": "edd6d482bec874323146c55e2a703a33d28618fcef8f5aafade37854ed17a93a",
+    "collected_at": "2026-12-04T11:25:44.601376+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10503",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10503.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10503.json",
+    "html_file": "current_stat_card--identities-10503.json.gz",
+    "sha256": "d6747cbfc823a1b8c5a5d848c37220d6b2176851acda88934b627995c9c58a22",
+    "collected_at": "2026-12-04T11:25:44.599343+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10504",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10504.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10504.json",
+    "html_file": "current_stat_card--identities-10504.json.gz",
+    "sha256": "0ed5e50fc0bddbacc2bbf30cf56ab4b72629e0a7d7180e2f64ef2fad5c2019eb",
+    "collected_at": "2026-12-04T11:25:44.788458+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10505",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10505.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10505.json",
+    "html_file": "current_stat_card--identities-10505.json.gz",
+    "sha256": "97c6ea3153ce30b7f5e055b2b9c69e800a4d30d1ad62202d4ca6969b221e8d6d",
+    "collected_at": "2026-12-04T11:25:45.118092+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10507",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10507.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10507.json",
+    "html_file": "current_stat_card--identities-10507.json.gz",
+    "sha256": "06bad3077dea5bd4ac10f49bb852be6cd9d67aafa718b360735bd9bda969dad7",
+    "collected_at": "2026-12-04T11:25:45.110427+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10514",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10514.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10514.json",
+    "html_file": "current_stat_card--identities-10514.json.gz",
+    "sha256": "95dd05805c621c894c1431220f3cde2da3272f5b3dc224411dd8c9caefea05aa",
+    "collected_at": "2026-12-04T11:25:45.243602+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10602",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10602.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10602.json",
+    "html_file": "current_stat_card--identities-10602.json.gz",
+    "sha256": "34aa1ede07938de5049203f43621b2899ac93f4cffa5331b0aba7aa3064139e4",
+    "collected_at": "2026-12-04T11:25:45.595898+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10603",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10603.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10603.json",
+    "html_file": "current_stat_card--identities-10603.json.gz",
+    "sha256": "d217ca669ce94277abd44799963f260c79ca165aa71a364fdae2e232576cccc9",
+    "collected_at": "2026-12-04T11:25:45.639745+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10605",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10605.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10605.json",
+    "html_file": "current_stat_card--identities-10605.json.gz",
+    "sha256": "9e5f4563b5c41c42126d48337d05c35430db1bb8664fccb6319885a9495074ef",
+    "collected_at": "2026-12-04T11:25:45.757413+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10609",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10609.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10609.json",
+    "html_file": "current_stat_card--identities-10609.json.gz",
+    "sha256": "3bb9d9f67b545b3878ccb34de0c43d2e1bc03f8079107c3712f0b2beb3bf5d83",
+    "collected_at": "2026-12-04T11:25:46.068578+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10610",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10610.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10610.json",
+    "html_file": "current_stat_card--identities-10610.json.gz",
+    "sha256": "1b8593538dc77d59253f5cec7426679f00c07b17f90f3fd5245b3eefb21bfd7e",
+    "collected_at": "2026-12-04T11:25:46.134794+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10611",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10611.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10611.json",
+    "html_file": "current_stat_card--identities-10611.json.gz",
+    "sha256": "c3419d6197467e6e4e34e91d259aedebb6beb3f353c0711a5b5cfd9d000b2244",
+    "collected_at": "2026-12-04T11:25:46.256665+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10614",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10614.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10614.json",
+    "html_file": "current_stat_card--identities-10614.json.gz",
+    "sha256": "b529862d0a129e2fcfa89eee01831fbf3630ddb5f9f8bbf30e39b2c22448f647",
+    "collected_at": "2026-12-04T11:25:46.543204+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10702",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10702.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10702.json",
+    "html_file": "current_stat_card--identities-10702.json.gz",
+    "sha256": "337526e4562a6df03d83985aa00175f21b06a6a06877ef87d506c7dcd7c1b572",
+    "collected_at": "2026-12-04T11:25:46.634032+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10704",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10704.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10704.json",
+    "html_file": "current_stat_card--identities-10704.json.gz",
+    "sha256": "c70af137cbe29b43e4eecaf02ade26361d3eba894aa24dd036d6554d8443b5b9",
+    "collected_at": "2026-12-04T11:25:46.704537+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10706",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10706.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10706.json",
+    "html_file": "current_stat_card--identities-10706.json.gz",
+    "sha256": "be9ee00033bc7459af54010169210cb62b8ab889a1171916ca68423cd20ce6d0",
+    "collected_at": "2026-12-04T11:25:47.022391+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10711",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10711.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10711.json",
+    "html_file": "current_stat_card--identities-10711.json.gz",
+    "sha256": "60a4ce182f3dc68c8c746c92f1d25872b0d72a0f9be94259355feee429209dfe",
+    "collected_at": "2026-12-04T11:25:47.115007+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10802",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10802.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10802.json",
+    "html_file": "current_stat_card--identities-10802.json.gz",
+    "sha256": "04694fb5620170cb0af1b8a9b20809b1dbbf6f34c826e15b77c2f47330a8df2f",
+    "collected_at": "2026-12-04T11:25:47.168989+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10803",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10803.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10803.json",
+    "html_file": "current_stat_card--identities-10803.json.gz",
+    "sha256": "bfa860d8da3759ff406d53c971c5b911dcda01f4dbf0e54ad0f767a94680d259",
+    "collected_at": "2026-12-04T11:25:47.472905+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10804",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10804.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10804.json",
+    "html_file": "current_stat_card--identities-10804.json.gz",
+    "sha256": "2c1414c9f83c3b5067483d2d1e42889cfb8baa428a0b78398ef92d42c3da304a",
+    "collected_at": "2026-12-04T11:25:47.633870+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10807",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10807.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10807.json",
+    "html_file": "current_stat_card--identities-10807.json.gz",
+    "sha256": "751dfc3d19b1bac3f3facb76cebed032252b2beaacc4425138b692263ccc9c23",
+    "collected_at": "2026-12-04T11:25:47.664946+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10809",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10809.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10809.json",
+    "html_file": "current_stat_card--identities-10809.json.gz",
+    "sha256": "9cdc3c8f89b3a86210cefd5ca09b5103516f7756ce7cd9fa49d85d70333b38bd",
+    "collected_at": "2026-12-04T11:25:47.879434+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10812",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10812.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10812.json",
+    "html_file": "current_stat_card--identities-10812.json.gz",
+    "sha256": "8ed1bbd3d130364bf5a4cca304ec72e079f388a9f141b9779c6360d3d6252faa",
+    "collected_at": "2026-12-04T11:25:48.120054+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10901",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10901.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10901.json",
+    "html_file": "current_stat_card--identities-10901.json.gz",
+    "sha256": "4fb53e1834dd16262756a8f714e10bb1295d0f4447630682a1fe08332bcef41f",
+    "collected_at": "2026-12-04T11:25:48.140568+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10903",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10903.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10903.json",
+    "html_file": "current_stat_card--identities-10903.json.gz",
+    "sha256": "336def844239f23b43c8902a5a7d51d6dbeb00b088d152f945531955d933053d",
+    "collected_at": "2026-12-04T11:25:48.308902+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10905",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10905.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10905.json",
+    "html_file": "current_stat_card--identities-10905.json.gz",
+    "sha256": "70a50a71e0499092928726cb98ff83cbd4525593c8a49847b1827bd06466d8df",
+    "collected_at": "2026-12-04T11:25:48.644649+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-10909",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/10909.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/10909.json",
+    "html_file": "current_stat_card--identities-10909.json.gz",
+    "sha256": "401610808bede6266ffa37efd4c5c6c5cf961fd21a705692150833ba90f4d099",
+    "collected_at": "2026-12-04T11:25:48.656093+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11002",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11002.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11002.json",
+    "html_file": "current_stat_card--identities-11002.json.gz",
+    "sha256": "2817868bc235b6e1549e5bd80616d34aca7553ac8fad3dde25b588bdad70f04e",
+    "collected_at": "2026-12-04T11:25:48.729523+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11003",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11003.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11003.json",
+    "html_file": "current_stat_card--identities-11003.json.gz",
+    "sha256": "215d0aeb99c651cd96d587e2a4c7f2d02a35b508fc286da7f28ddc0d1d227654",
+    "collected_at": "2026-12-04T11:25:49.179543+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11004",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11004.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11004.json",
+    "html_file": "current_stat_card--identities-11004.json.gz",
+    "sha256": "8cdce12899b0e9d6f6f5b5d98f1d00be765ca40bfb82798a85a76b59a3d44527",
+    "collected_at": "2026-12-04T11:25:49.210747+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11006",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11006.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11006.json",
+    "html_file": "current_stat_card--identities-11006.json.gz",
+    "sha256": "c672312c18beb907e63942df9826a7569d2cca2405569a8a6d329600686eb582",
+    "collected_at": "2026-12-04T11:25:49.246001+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11009",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11009.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11009.json",
+    "html_file": "current_stat_card--identities-11009.json.gz",
+    "sha256": "44b9f40aa7bc31c28a9d104f0c651caf9310eb0ff37e058cf882c6725d259492",
+    "collected_at": "2026-12-04T11:25:49.708262+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11010",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11010.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11010.json",
+    "html_file": "current_stat_card--identities-11010.json.gz",
+    "sha256": "bdfe4893bfb00aedca8a465bfff0bb5155ca9998624c1f1e95d8e917559f941a",
+    "collected_at": "2026-12-04T11:25:49.731651+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11011",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11011.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11011.json",
+    "html_file": "current_stat_card--identities-11011.json.gz",
+    "sha256": "dd453acdcca228173ba529c787b7805869d72f3e5cc296cd3358bf310f029d53",
+    "collected_at": "2026-12-04T11:25:49.741400+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11013",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11013.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11013.json",
+    "html_file": "current_stat_card--identities-11013.json.gz",
+    "sha256": "f098e013d1bc516baaa15ee40bcf1f36e84d57b6eee803d6b2b7d6341b93c7d6",
+    "collected_at": "2026-12-04T11:25:50.238133+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11015",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11015.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11015.json",
+    "html_file": "current_stat_card--identities-11015.json.gz",
+    "sha256": "57de44de7f58a4cc5097a4d762839e459aef3246aa89caf2fc28fd2a75fd1efa",
+    "collected_at": "2026-12-04T11:25:50.268635+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11103",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11103.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11103.json",
+    "html_file": "current_stat_card--identities-11103.json.gz",
+    "sha256": "c9fa06e59ff7269e0476f36d3c06c66acd001453b4fc5224ba275d5c6e41fe67",
+    "collected_at": "2026-12-04T11:25:50.254071+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11106",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11106.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11106.json",
+    "html_file": "current_stat_card--identities-11106.json.gz",
+    "sha256": "6dec7146ea569ecc602a2a7ca829de2f8c0224adf1b7203bdb6582a464a75066",
+    "collected_at": "2026-12-04T11:25:50.755626+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11107",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11107.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11107.json",
+    "html_file": "current_stat_card--identities-11107.json.gz",
+    "sha256": "ae4b4188b1ed5d4908ded1868e69d946000702314bb54c44d42c568fefb6bd5e",
+    "collected_at": "2026-12-04T11:25:50.781570+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11110",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11110.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11110.json",
+    "html_file": "current_stat_card--identities-11110.json.gz",
+    "sha256": "7c0425f7c6d8a92bd1ca688fb9bff001458e33d37c0fd715a1a23c260e9eebdc",
+    "collected_at": "2026-12-04T11:25:50.795382+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11114",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11114.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11114.json",
+    "html_file": "current_stat_card--identities-11114.json.gz",
+    "sha256": "9e5c2783e57b1ce5c25311dd290c995ef2e01f6e495588d56cb823ad093bd47e",
+    "collected_at": "2026-12-04T11:25:51.302641+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11202",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11202.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11202.json",
+    "html_file": "current_stat_card--identities-11202.json.gz",
+    "sha256": "b03091d5651f8d0ab1446bb4882422b8cc35b5c811bf23637b56323a53fbd9ab",
+    "collected_at": "2026-12-04T11:25:51.380354+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11203",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11203.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11203.json",
+    "html_file": "current_stat_card--identities-11203.json.gz",
+    "sha256": "71e0d6b7d9a5682a02b51979e6752f8513eddff1f8cf9b47773c42a1c9684ab6",
+    "collected_at": "2026-12-04T11:25:51.366004+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11204",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11204.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11204.json",
+    "html_file": "current_stat_card--identities-11204.json.gz",
+    "sha256": "1b5c2298587ffcd73f78e388c094a9e5a1a86943e7866e391b705a2ed23eeb69",
+    "collected_at": "2026-12-04T11:25:51.815976+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11205",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11205.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11205.json",
+    "html_file": "current_stat_card--identities-11205.json.gz",
+    "sha256": "d59509e63a8447282e7398a4e36c31d25689be25141054fc77d5e4130251d25f",
+    "collected_at": "2026-12-04T11:25:51.897788+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11207",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11207.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11207.json",
+    "html_file": "current_stat_card--identities-11207.json.gz",
+    "sha256": "bcf2c3d6cc46446a1e0a7c72faf3abeea5b41df9cc226122b7c9f6794d6e9b08",
+    "collected_at": "2026-12-04T11:25:51.902174+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11208",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11208.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11208.json",
+    "html_file": "current_stat_card--identities-11208.json.gz",
+    "sha256": "5d1dd4581294c1298a6c70907bcc3d5b504031ae759d1f32cde7a90eef3f2334",
+    "collected_at": "2026-12-04T11:25:52.269966+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11209",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11209.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11209.json",
+    "html_file": "current_stat_card--identities-11209.json.gz",
+    "sha256": "be3812052664205a5666dd28e5ccb5434fd505ed9777033c03653593f54227a9",
+    "collected_at": "2026-12-04T11:25:52.436848+00:00"
+  },
+  {
+    "kind": "current_stat_card",
+    "source_slug": "identities-11210",
+    "requested_url": "https://limbus-assets.eldritchtools.com/data/identities/11210.json",
+    "source_url": "https://limbus-assets.eldritchtools.com/data/identities/11210.json",
+    "html_file": "current_stat_card--identities-11210.json.gz",
+    "sha256": "4fb867218095530802b2817791e919c5a723655471a90221a91e47581e323b08",
+    "collected_at": "2026-12-04T11:25:52.431507+00:00"
+  }
+]

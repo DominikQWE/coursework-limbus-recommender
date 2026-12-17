@@ -1,0 +1,80 @@
+{
+  "source_slug": "fluid-sac-faust",
+  "index_metadata": {
+    "display_name": "Fluid Sac Faust",
+    "sinner": "Faust",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:43.346280+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Fluid Sac Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/fluid-sac-faust",
+    "source_html_sha256": "fce2183b277cb3cee2d83ab676c934eb97729c9f2ffc8ed25c3cfa14dc227750",
+    "awakening": {
+      "name": "Fluid Sac",
+      "description_raw": "Skills Fluid Sac Gloom Blunt Base Power 16 + Coin x + 8 = Max 24 1 . [Attack End] Heal 15 SP for all allies [Attack End] Heal all allies for 15% of Max HP [Heads Attack End] Heal 10 SP for all allies",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Fluid Sac",
+      "description_raw": "Corrosion Skill Corrosion Fluid Sac Gloom Blunt Base Power 29 + Coin x -14 = Max 15 [Indiscriminate] Targets randomly 1 . [On Hit] Deal 20 SP damage [Tails Hit] Deal 10 SP damage [On Hit] Inflict 2 Attack Power Down next turn",
+      "numeric": {
+        "base_power": 29,
+        "coin_power": -14,
+        "coin_count": 1,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Liquid Veil",
+      "description_raw": "At the start of the turn, apply 2 Protection to the ally with the least HP. (Including self.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "gloom": 4,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Fatal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

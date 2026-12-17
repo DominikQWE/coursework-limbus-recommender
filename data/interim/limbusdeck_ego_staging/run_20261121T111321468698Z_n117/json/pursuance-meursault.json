@@ -1,0 +1,80 @@
+{
+  "source_slug": "pursuance-meursault",
+  "index_metadata": {
+    "display_name": "Pursuance Meursault",
+    "sinner": "Meursault",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:58.781451+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Pursuance Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/pursuance-meursault",
+    "source_html_sha256": "32a4508559235467aac346986453869a245aaaf56b894414be35631abf7d0b84",
+    "awakening": {
+      "name": "Pursuance",
+      "description_raw": "Skills Pursuance Sloth Blunt Base Power 26 + Coin x + 8 = Max 34 [Attack End] Heal 2 other allies with the least HP for 30% of Max HP; Apply 2 Protection next turn 1 . [On Hit] Trigger Tremor Burst Tremor (Consume)",
+      "numeric": {
+        "base_power": 26,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 34,
+        "max_power_calculated": 34,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Pursuance",
+      "description_raw": "Corrosion Skill Corrosion Pursuance Sloth Blunt Base Power 34 + Coin x -8 = Max 26 [Indiscriminate] Targets randomly [Attack End] Apply 2 Fragile and 3 Damage Up next turn to 2 other allies with the least HP 1 . [On Hit] Trigger Tremor Burst Tremor (Consume)",
+      "numeric": {
+        "base_power": 34,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Revelation from Above",
+      "description_raw": "After winning a clash with the leftmost skill on the Dashboard, apply 1 Attack Power Up or Defense Power Up to a random ally next turn.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 4,
+      "gloom": 1,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Ineffective",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "4th-match-flame-yi-sang",
+  "index_metadata": {
+    "display_name": "4th Match Flame Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:26.339820+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "4th Match Flame Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/4th-match-flame-yi-sang",
+    "source_html_sha256": "f7a5c76e30f91ee325301f5056afe1e9248aed8c23f58faf7bd74ec35f02f154",
+    "awakening": {
+      "name": "4th Match Flame",
+      "description_raw": "Skills 4th Match Flame Wrath Slash Base Power 12 + Coin x + 8 = Max 20 [Before Attack] Apply the following effects: - Final Power +1 for every 6 Burn on all targets (max 4) - Deal +1% damage for every 1 Burn on all targets (max 30%) 1 . [On Hit] Inflict 4 Burn [Heads Hit] Inflict 6 Burn Burn (Inflict)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "4th Match Flame",
+      "description_raw": "Corrosion Skill Corrosion 4th Match Flame Wrath Slash Base Power 24 + Coin x -12 = Max 12 [Indiscriminate] Targets randomly [Before Attack] Apply the following effects: - Final Power +1 for every 6 Burn on all targets (max 6) - Deal +1.5% damage for every 1 Burn on all targets (max 45%) [Clash Lose] Base Power -12 [Attack End] Gain Blazing next turn (once per turn) 1 . Unbreakable Coin [On Hit] Inflict 4 Burn [On Hit without Cracking] Inflict 6 Burn Burn (Inflict)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 12,
+        "max_power_calculated": 12,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Ember",
+      "description_raw": "On Use of a Wrath Skill or a Skill that inflicts Burn Potency or Count: At 6+ total sum of Burn on all targets, Clash Power +1\n\nOn Clash Win, inflict (Wrath Reson. x 2) Burn on the main target (max 8 per Skill)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 5,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

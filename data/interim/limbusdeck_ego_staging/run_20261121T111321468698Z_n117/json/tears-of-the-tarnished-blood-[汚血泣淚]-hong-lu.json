@@ -1,0 +1,89 @@
+{
+  "source_slug": "tears-of-the-tarnished-blood-[汚血泣淚]-hong-lu",
+  "index_metadata": {
+    "display_name": "Tears of the Tarnished Blood [汚血泣淚] Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:09.126429+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Tears of the Tarnished Blood [汚血泣淚] Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/tears-of-the-tarnished-blood-[汚血泣淚]-hong-lu",
+    "source_html_sha256": "c1b2ac61b4c549098011674ee455e6a6bb2b637c5732e445d3f807e22ea1ce9f",
+    "awakening": {
+      "name": "Tears of the Tarnished Blood - Inception [始]",
+      "description_raw": "Tears of the Tarnished Blood - Inception [始] Gluttony Pierce Base Power 20 + Coin x -10 = Max 10 [Unclashable] Ignores the target's Defense Skill This Skill does not hit an enemy [Attack End] Gain Flower-burying Wedge [埋花櫼] 1 . This unit takes fixed damage by this Skill's Final Power - This damage does not Stagger or reduce this unit's HP below 1",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 10,
+        "max_power_calculated": 10,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [
+      {
+        "name": "Tears of the Tarnished Blood - The End [終]",
+        "description_raw": null,
+        "numeric": null,
+        "extraction_status": "pending_review"
+      }
+    ],
+    "corrosion": {
+      "name": "Tears of the Tarnished Blood - Inception [始]",
+      "description_raw": "Corrosion Skill Corrosion Tears of the Tarnished Blood - Inception [始] Gluttony Pierce Base Power 12 + Coin x -2 = Max 4 [Indiscriminate] Targets Randomly [Before Attack] At 4+ highest Reson., Atk Weight +1 - At 6+ highest Reson., Atk Weight +2 instead [Before Attack] -2 Base Power for every Cracked Coin (max -8) [Attack End] Gain Flower-burying Wedge -埋花櫼- 1 . Unbreakable Coin [On Hit] Inflict +2 Rupture Count 2 . Unbreakable Coin [On Hit] Inflict 1 Rupture 3 . Unbreakable Coin [On Hit] Inflict 1 Rupture 4 . Unbreakable Coin [On Hit] Inflict 1 Rupture Rupture (Inflict) Rupture (Inflict)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": -2,
+        "coin_count": 4,
+        "max_power_displayed": 4,
+        "max_power_calculated": 4,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Crying Tears",
+      "description_raw": "If the target is defeated after this unit's Attack or Counter Skills: - Gain 2 Haste next turn (once per turn) - To all allies, including this unit: next turn, apply 1 DMG Up to the Damage Type & Affinity of the Skill used to activate this effect (once per turn) - Inflict 1 Attack Power Down to all enemies next turn (once per turn) When this unit dies: - Apply 1 Gluttony DMG Up and Pierce DMG Up to all alies next turn (once per turn) - Inflict 1 Attack Power Down to all enemies next turn (once per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gluttony": 5,
+      "gloom": 1,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Ineffective",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "alternative_skill_not_rendered:Tears of the Tarnished Blood - The End [終]"
+    ]
+  }
+}

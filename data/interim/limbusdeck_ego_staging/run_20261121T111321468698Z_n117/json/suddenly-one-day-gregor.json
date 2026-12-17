@@ -1,0 +1,72 @@
+{
+  "source_slug": "suddenly-one-day-gregor",
+  "index_metadata": {
+    "display_name": "Suddenly, One Day Gregor",
+    "sinner": "Gregor",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:07.728061+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Suddenly, One Day Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/suddenly-one-day-gregor",
+    "source_html_sha256": "c7e3cc71a1dcd5d86231eb6f26ad48a8aa667c951f3522a362f0adac8457471f",
+    "awakening": {
+      "name": "Suddenly, One Day",
+      "description_raw": "Skills Suddenly, One Day Sloth Blunt Base Power 14 + Coin x + 14 = Max 28 1 . [On Hit] Inflict 10 of a random status, chosen from Burn , Bleed , Tremor , Rupture , and Sinking",
+      "numeric": {
+        "base_power": 14,
+        "coin_power": 14,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Uncontrolled Morph",
+      "description_raw": "At the start of the turn, if below 25% HP, heal 15 HP and gain 2 Protection . When this effect activates, inflict 1 random other ally & 1 random enemy with +2 SP Loss Efficiency.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 3,
+      "gloom": 1
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Endured",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

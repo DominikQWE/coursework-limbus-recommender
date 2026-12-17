@@ -1,0 +1,79 @@
+{
+  "source_slug": "into-the-sunset-rodion",
+  "index_metadata": {
+    "display_name": "Into the Sunset Rodion",
+    "sinner": "Rodion",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:52.261147+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Into the Sunset Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/into-the-sunset-rodion",
+    "source_html_sha256": "d855a76422d63919135b44851b226e63bc19c30010ad6c583be46547436906b0",
+    "awakening": {
+      "name": "Into the Sunset",
+      "description_raw": "Skills Into the Sunset Lust Blunt Base Power 16 + Coin x + 8 = Max 24 [On Use] Clash Power +1 for every 6 ( Burn + Bleed ) on all targets (max 2) [Attack End] Heal 10% HP for 2 allies that have the lowest current HP percentages and apply 2 Scarlet Moth to the said allies (minimum HP healed: 1) - Heal additional allies equal to (Lust Reson. - 1) (max 2 allies) - If the healed ally has equipped a Lust Skill, heal 6 SP on the said ally as well 1 . [On Hit] Inflict 3 Burn [On Hit] Inflict 3 Bleed [Current Coin Attack End] Inflict 1 Wrath Fragility and 1 Lust Fragility next turn on target hit Burn (Inflict) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 8,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Into the Sunset",
+      "description_raw": "Corrosion Skill Corrosion Into the Sunset Lust Blunt Base Power 24 + Coin x -5 = Max 14 [Indiscriminate] Targets randomly [Before Attack] Deal +10% damage for every 4 ( Burn + Bleed ) on all targets (max 30%) - If there is a Wrath A-Reson. or a Lust A-Reson., deal an additional +20%damage [Before Attack] Base Power -5 for every Cracked Coin (max -10) [Attack End] Apply 1 Scarlet Moth 5 times between random allies 1 . Unbreakable Coin [On Hit] Inflict 2 Burn [On Hit] Inflict +2 Burn Count [Current Coin Attack End] Inflict 1 Wrath Fragility next turn on target hit (once per turn) 2 . Unbreakable Coin [On Hit] Inflict 2 Bleed [On Hit] Inflict +2 Bleed Count [Current Coin Attack End] Inflict 1 Lust Fragility next turn on target hit (once per turn) Burn (Inflict) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": -5,
+        "coin_count": 2,
+        "max_power_displayed": 14,
+        "max_power_calculated": 14,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "What Distinguishes Moths from Butterflies",
+      "description_raw": "If this unit's leftmost Base Attack Skill on the Dashboard is a Wrath or a Lust Skill, at Attack End, deal 30% of the damage dealt against the main target with that Skill as its corresponding Affinity damage to a random enemy (max 30 damage; for Focused Encounters, a Part) If this unit dealt the maximum possible damage with the above effect, gain 1 Affinity DMG Up for the corresponding Affinity next turn, and disable the above effect from triggering for 2 turns",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

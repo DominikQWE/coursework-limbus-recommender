@@ -24,6 +24,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from src.recommender.skill_header_parser import parse_skill_header
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE_PATH = PROJECT_ROOT / "data" / "interim" / "identities_seed_template.csv"
@@ -35,7 +36,7 @@ BACKUPS_DIR = PROJECT_ROOT / "data" / "interim" / "backups"
 UNKNOWN = "UNKNOWN_FROM_SOURCE"
 
 PARSER_VERSION_TEST = "0.6.5.3"
-PARSER_VERSION_BULK = "0.6.6_bulk"
+PARSER_VERSION_BULK = "0.6.9_bulk"
 
 WIKI_GG_CATEGORY_IDENTITIES = "https://limbuscompany.wiki.gg/wiki/Category:Identities"
 FANDOM_CATEGORY_IDENTITIES = "https://limbuscompany.fandom.com/wiki/Category:Identities"
@@ -112,51 +113,80 @@ ROMAN_UPTIE = {
 }
 
 _EFFECT_TAG_PHRASES: list[tuple[str, str]] = [
+    # Long / specific phrases first (extract_effect_tags sorts by length descending).
     ("Attack Power Up", "attack_power_up"),
+    ("Offense Level Up", "offense_level_up"),
+    ("Defense Level Up", "defense_level_up"),
+    ("Slash Damage Up", "slash_dmg_up"),
+    ("Slash DMG Up", "slash_dmg_up"),
     ("Pierce Damage Up", "pierce_dmg_up"),
     ("Pierce DMG Up", "pierce_dmg_up"),
     ("Blunt Damage Up", "blunt_dmg_up"),
     ("Blunt DMG Up", "blunt_dmg_up"),
+    ("Final Power", "final_power"),
+    ("Base Power", "base_power"),
+    ("Mark of Decay", "mark_of_decay"),
+    ("Tremor Reverb", "tremor_reverb"),
+    ("Sinking Count", "sinking_count"),
+    ("Charge Count", "charge_count"),
+    ("Bleed Count", "bleed_count"),
+    ("Rupture Count", "rupture_count"),
+    ("Tremor Count", "tremor_count"),
+    ("Poise Count", "poise_count"),
+    ("Poise Potency", "poise_count"),
     ("Damage Bonus", "damage_bonus"),
+    ("Damage Down", "damage_down"),
+    ("Damage Up", "damage_up"),
     ("Speed Scaling", "speed_scaling_damage"),
+    ("Speed difference", "speed_scaling_damage"),
     ("Self Heal on Hit", "self_heal_on_hit"),
     ("Heal on Hit", "self_heal_on_hit"),
     ("Assist Defense", "assist_defense"),
+    ("Unbreakable Coin", "unbreakable_coin"),
+    ("Reuse Coin", "coin_reuse"),
+    ("Attack Weight", "atk_weight_scaling"),
+    ("Hardblood", "hardblood"),
+    ("Bloodfeast", "bloodfeast"),
+    ("Bloodfiend", "bloodfiend"),
+    ("Deathrite", "deathrite"),
+    ("Concussion", "concussion"),
+    ("Linebreaker", "linebreaker"),
+    ("Shimmering", "shimmering"),
+    ("Responsibility", "responsibility"),
+    ("Fanatic", "fanatic"),
     ("Tremor Burst", "tremor_burst"),
-    ("Tremor Count", "tremor_count"),
-    ("Rupture Count", "rupture_count"),
-    ("Bleed Count", "bleed_count"),
-    ("Poise Potency", "poise_count"),
-    ("Poise Count", "poise_count"),
-    ("Poise", "poise"),
+    ("Clash Power", "clash_power"),
+    ("Coin Power", "coin_power"),
+    ("Heal SP", "sp_heal"),
+    ("heal SP", "sp_heal"),
+    ("SP Heal", "sp_heal"),
+    ("heals SP", "sp_heal"),
+    ("Heals SP", "sp_heal"),
+    ("HP heal", "hp_heal"),
+    ("heal HP", "hp_heal"),
+    ("Heals HP", "hp_heal"),
+    ("heals HP", "hp_heal"),
     ("Shield HP", "shield"),
-    ("Shield", "shield"),
     ("SP damage", "sp_loss"),
     ("lose SP", "sp_loss"),
     ("loses SP", "sp_loss"),
     ("Loss SP", "sp_loss"),
-    ("Heal SP", "sp_heal"),
-    ("heal SP", "sp_heal"),
-    ("SP Heal", "sp_heal"),
-    ("Bloodfeast", "bloodfeast"),
-    ("Hardblood", "hardblood"),
-    ("Deathrite", "deathrite"),
-    ("Unbreakable Coin", "unbreakable_coin"),
-    ("Reuse Coin", "coin_reuse"),
-    ("Clash Power", "clash_power"),
-    ("Coin Power", "coin_power"),
-    ("Damage Up", "damage_up"),
+    ("SP loss", "sp_loss"),
+    ("SP Loss", "sp_loss"),
     ("Bleed", "bleed"),
     ("Rupture", "rupture"),
     ("Tremor", "tremor"),
-    ("Burn", "burn"),
     ("Sinking", "sinking"),
-    ("Nails", "nails"),
     ("Paralyze", "paralyze"),
+    ("Protection", "protection"),
+    ("Poise", "poise"),
+    ("Shield", "shield"),
+    ("Nails", "nails"),
     ("Gaze", "gaze"),
     ("Haste", "haste"),
     ("Bind", "bind"),
-    ("Protection", "protection"),
+    ("Burn", "burn"),
+    ("Speed", "speed"),
 ]
 
 EFFECT_TAG_RULES: tuple[tuple[str, str], ...] = tuple(
@@ -164,19 +194,44 @@ EFFECT_TAG_RULES: tuple[tuple[str, str], ...] = tuple(
 )
 
 _EFFECT_TAG_REGEX: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\bslash\s+(?:dmg|damage)\s+up\b", re.I), "slash_dmg_up"),
     (re.compile(r"\bpierce\s+dmg\s+up\b", re.I), "pierce_dmg_up"),
     (re.compile(r"\bblunt\s+dmg\s+up\b", re.I), "blunt_dmg_up"),
     (re.compile(r"\bspeed\s+difference\b", re.I), "speed_scaling_damage"),
     (re.compile(r"\bspeed\s+faster\b", re.I), "speed_scaling_damage"),
+    (re.compile(r"\bfaster\s+than\b[^\n]{0,80}\bspeed\b", re.I), "speed_scaling_damage"),
     (re.compile(r"\bdamage\s+bonus\b", re.I), "damage_bonus"),
+    (re.compile(r"\bdeal\s+\+\d+%\s+damage\b", re.I), "damage_bonus"),
+    (re.compile(r"\bdeal\s+(?:\+\s*)?\d+%\s+more\s+damage\b", re.I), "damage_bonus"),
     (re.compile(r"\battack\s+power\s+up\b", re.I), "attack_power_up"),
+    (re.compile(r"\boffense\s+level\s+up\b", re.I), "offense_level_up"),
+    (re.compile(r"\bdefense\s+level\s+up\b", re.I), "defense_level_up"),
+    (re.compile(r"\bfinal\s+power\b", re.I), "final_power"),
+    (re.compile(r"\bbase\s+power\b", re.I), "base_power"),
     (re.compile(r"\bself[\s-]?heal\s+on\s+hit\b", re.I), "self_heal_on_hit"),
+    (re.compile(r"\bheal[s]?\s+[\d.]+%[^\n]{0,40}\bhp\b", re.I), "hp_heal"),
+    (re.compile(r"\bheal[s]?\s+\d+\s+hp\b", re.I), "hp_heal"),
+    (re.compile(r"\b(?:recover|restore)s?\s+\d+\s+hp\b", re.I), "hp_heal"),
     (re.compile(r"\bteam(?:mates)?\s+heal\s+\d+\s+sp\b", re.I), "sp_heal"),
     (re.compile(r"\bheal\s+all\s+allies\s+for\s+\d+\s+sp\b", re.I), "sp_heal"),
-    (re.compile(r"\bheal\s+\d+\s+sp\b", re.I), "sp_heal"),
+    (re.compile(r"\bheal[s]?\s+\d+\s+sp\b", re.I), "sp_heal"),
     (re.compile(r"\b(?:target\s+)?lose[s]?\s+\d+\s+sp\b", re.I), "sp_loss"),
+    (re.compile(r"\bcharge\s+count\b", re.I), "charge_count"),
+    (re.compile(r"(?<![a-z])charge(?![a-z])", re.I), "charge"),
+    (re.compile(r"\bsinking\s+count\b", re.I), "sinking_count"),
+    (re.compile(r"\btremor\s+reverb\b", re.I), "tremor_reverb"),
+    (re.compile(r"\bmark\s+of\s+decay\b", re.I), "mark_of_decay"),
+    (re.compile(r"\bbloodfiend\b", re.I), "bloodfiend"),
+    (re.compile(r"\bshimmering\b", re.I), "shimmering"),
+    (re.compile(r"\bresponsibility\b", re.I), "responsibility"),
+    (re.compile(r"\bfanatic\b", re.I), "fanatic"),
+    (re.compile(r"\blinebreaker\b", re.I), "linebreaker"),
+    (re.compile(r"\bconcussion\b", re.I), "concussion"),
+    (re.compile(r"\bstrider\b", re.I), "strider"),
     (re.compile(r"(?i)before\s+attack[^\n]{0,120}atk\s+weight\s*\+"), "atk_weight_scaling"),
     (re.compile(r"(?i)atk\s+weight\s*\+\s*\d"), "atk_weight_scaling"),
+    (re.compile(r"(?i)\battack\s+weight\b[^\n]{0,40}\+"), "atk_weight_scaling"),
+    (re.compile(r"\breuse\s+coin\b", re.I), "coin_reuse"),
 )
 
 
@@ -355,6 +410,21 @@ def count_skill_coin_images(html: str, skill_marker_idx: int, gap: int = 450) ->
 
 def extract_attack_weight_numeric(html: str, plain: str, skill_marker_idx: int) -> str:
     """Numeric attack weight only; excludes deck copy counts (Amt. xN) and unrelated digits."""
+    
+    # wiki.gg can represent Attack Weight using
+    # yellow diamond symbols instead of digits.
+    symbol_match = re.search(
+        r"Atk\s*Weight\s*([⯀\s]+)",
+        plain,
+        flags=re.I,
+    )
+
+    if symbol_match:
+        symbol_count = symbol_match.group(1).count("⯀")
+        if symbol_count > 0:
+            return str(symbol_count)
+
+
     lowp = plain.lower()
     if "atk weight" in lowp:
         idx_aw = lowp.index("atk weight")
@@ -414,17 +484,38 @@ def normalize_attack_type(value: str) -> str:
     return mapping.get(key, v[:1].upper() + v[1:] if v else "")
 
 
+
 def normalize_defense_skill_type(panel_html: str, plain_text: str) -> str:
-    m = re.search(r"(?i)Clashable\s+(Guard|Counter|Evade)", plain_text)
-    if m:
-        return f"Clashable {m.group(1).capitalize()}"
-    if re.search(r"(?i)Counter(?:attack)?\.png", panel_html):
+    # Prefer an explicit Clashable defense type.
+    match = re.search(
+        r"\bClashable\s+(Guard|Counter|Evade)\b",
+        plain_text,
+        flags=re.I,
+    )
+    if match:
+        return f"Clashable {match.group(1).capitalize()}"
+
+    # Recognize defense types from their visible skill headers.
+    match = re.search(
+        r"\b(Guard|Counter|Evade)\b",
+        plain_text,
+        flags=re.I,
+    )
+    if match:
+        return match.group(1).capitalize()
+
+    # Fall back to the wiki's image identifiers.
+    if re.search(r"Counter(?:attack)?\.png", panel_html, flags=re.I):
         return "Counter"
-    if re.search(r"(?i)Evade\.png", panel_html):
+
+    if re.search(r"Evade\.png", panel_html, flags=re.I):
         return "Evade"
-    if re.search(r"(?i)Guard\.png", panel_html):
+
+    if re.search(r"Guard\.png", panel_html, flags=re.I):
         return "Guard"
+
     return UNKNOWN
+
 
 
 def extract_effect_tags(text: str) -> str:
@@ -442,11 +533,26 @@ def extract_effect_tags(text: str) -> str:
     return ";".join(sorted(tags, key=str.casefold))
 
 
+
 def _infer_sinner(display_name: str) -> str:
+    import unicodedata
+
+    def normalize_name(value: str) -> str:
+        value = unicodedata.normalize("NFKD", value)
+        value = "".join(
+            char for char in value
+            if not unicodedata.combining(char)
+        )
+        return value.casefold().strip()
+
+    normalized_title = normalize_name(display_name)
+
     for candidate in sorted(KNOWN_SINNERS, key=len, reverse=True):
-        if display_name.rstrip().endswith(candidate):
+        if normalized_title.endswith(normalize_name(candidate)):
             return candidate
+
     return UNKNOWN
+
 
 
 def _site_priority_label(netloc: str) -> str:
@@ -575,19 +681,22 @@ def discover_identities_from_category_url(category_url: str, *, browser_headers:
     return pairs, None
 
 
+
 def _valid_discovery_title(display_name: str) -> bool:
-    """Exclude placeholder / junk listing titles that collapse to UNKNOWN_FROM_SOURCE slugs."""
+    """Exclude invalid listing titles, but keep playable LCB Sinner identities."""
     n = (display_name or "").strip()
+
     if not n:
         return False
+
     slug = slugify_identity_name(n)
+
     if slug == slugify_identity_name(UNKNOWN):
         return False
-    # Category occasionally lists generic hubs — not playable Identities.
-    if slug.startswith("lcb_sinner_"):
-        return False
+
     if slug == "identities":
         return False
+
     return True
 
 
@@ -901,8 +1010,23 @@ def _parse_sin_ring_alt(panel: Any) -> str:
     return ""
 
 
+def _select_uptie4_panel(
+    soup: BeautifulSoup,
+    article_id: str,
+) -> Any | None:
+    """
+    Select only the Uptie IV version of a skill panel.
+    Never mix data from different Uptie tiers.
+    """
+    article = soup.select_one(f"article[id='{article_id}']")
+    if article is None:
+        return None
+
+    return article.select_one("#mw-customcollapsible-ut4")
+
+
 def _parse_attack_skill_panel(article_id: str, soup: BeautifulSoup) -> dict[str, Any]:
-    panel = soup.select_one(f"article#{article_id}")
+    panel = _select_uptie4_panel(soup, article_id)
     out: dict[str, Any] = {
         "name": "",
         "attack_type": "",
@@ -951,15 +1075,25 @@ def _parse_attack_skill_panel(article_id: str, soup: BeautifulSoup) -> dict[str,
 
     if idx != -1:
         out["coin_count"] = str(count_skill_coin_images(html, idx))
+        
         m_off = re.search(
-            r"SkillAttack\.png.{0,500}?(\d+)\s*\(\s*(\d+)\s*\+\s*(\d+)\s*\)",
+            r"SkillAttack\.png.{0,500}?(\d+)\s*"
+            r"\(\s*(\d+)\s*([+-])\s*(\d+)\s*\)",
             html[idx : idx + 1200],
             re.S | re.I,
         )
+
         if m_off:
             out["offense_level"] = m_off.group(1)
             out["identity_frag"] = m_off.group(2)
-            out["skill_bonus"] = m_off.group(3)
+
+            sign = m_off.group(3)
+            modifier = int(m_off.group(4))
+
+            out["skill_bonus"] = str(
+                modifier if sign == "+" else -modifier
+            )
+
 
     aw = extract_attack_weight_numeric(html, plain, idx)
     if aw:
@@ -971,16 +1105,33 @@ def _parse_attack_skill_panel(article_id: str, soup: BeautifulSoup) -> dict[str,
 
     out["unbreakable_coin_count"] = str(count_unbreakable_coin_images(html))
 
+    
     fx = compact_effect_text(plain)
     out["effect_text_short"] = fx if fx else UNKNOWN
 
     out["effect_tags"] = extract_effect_tags(plain) or UNKNOWN
 
+    # Fallback for missing skill name and Base Power
+    header = parse_skill_header(plain.replace("\n", " "))
+
+    if header is not None:
+        if not out["name"]:
+            out["name"] = header["name"]
+
+        if out["base_power"] in ("", UNKNOWN):
+            out["base_power"] = str(header["base_power"])
+
+        if not out["coin_power"]:
+            out["coin_power"] = str(header["coin_power"])
+
+        if not out["offense_level"]:
+            out["offense_level"] = str(header["offense_level"])
+
     return out
 
 
 def _parse_defense_skill_panel(soup: BeautifulSoup) -> dict[str, Any]:
-    panel = soup.select_one("article#Defense-0")
+    panel = _select_uptie4_panel(soup, "Defense-0")
     out: dict[str, Any] = {
         "name": "",
         "type": "",
@@ -1007,6 +1158,22 @@ def _parse_defense_skill_panel(soup: BeautifulSoup) -> dict[str, Any]:
         out["name"] = span.get_text(strip=True)
 
     out["type"] = normalize_defense_skill_type(html, plain)
+        # Fallback: defense skill name and defense level
+    # from the selected Uptie IV panel.
+    defense_header = re.search(
+        r"(\d+)\s*\+\s*(\d+)\s+"
+        r"(Clashable\s+Guard|Clashable\s+Counter|Clashable\s+Evade|Guard|Counter|Evade)"
+        r"\s+(\d+)\s*\(\s*\d+\s*[+-]\s*\d+\s*\)",
+        plain.replace("\n", " "),
+        flags=re.I,
+    )
+
+    if defense_header:
+        if not out["name"]:
+            out["name"] = defense_header.group(3).strip()
+
+        if not out["level"]:
+            out["level"] = defense_header.group(4)
 
     bp_m = re.search(
         r'<b>(\d+)</b>\s*<img[^>]+alt="(?:Guard|Counter|Evade|Pierce|Slash|Blunt)\.png"',
@@ -1141,7 +1308,28 @@ def parse_identity_page(url: str) -> dict[str, Any]:
     categories = _extract_categories(soup)
     parsed["archetype"] = _guess_archetype(skill_plain, passive_blob, categories)
 
-    parsed["uptie_tier"] = normalize_uptie_tier_value(_uptie_tier_from_lines(lines))
+    
+    # Confirm Uptie IV from the actual HTML skill panels.
+    required_panels = [
+        "Skill_1-0",
+        "Skill_2-0",
+        "Skill_3-0",
+        "Defense-0",
+    ]
+
+    has_complete_uptie4 = all(
+        soup.select_one(
+            f"article[id='{panel_id}'] #mw-customcollapsible-ut4"
+        ) is not None
+        for panel_id in required_panels
+    )
+
+    if has_complete_uptie4:
+        parsed["uptie_tier"] = "4"
+    else:
+        parsed["uptie_tier"] = UNKNOWN
+        parsed["_limitations"].append("uptie4_panels_missing")
+
 
     for idx, aid in enumerate(["Skill_1-0", "Skill_2-0", "Skill_3-0"], start=1):
         parsed["skills"][idx - 1] = _parse_attack_skill_panel(aid, soup)

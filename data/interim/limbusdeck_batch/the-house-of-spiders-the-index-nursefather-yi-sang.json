@@ -1,0 +1,119 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-index-nursefather-yi-sang",
+  "identity_name": "The House of Spiders: The Index Nursefather Yi Sang",
+  "meta_description": "The House of Spiders: The Index Nursefather Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Poise, Sinking). See skills, passives, resistances, HP 263 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "\"Enwrap 330 Times in Long Swaths of Frozen Blood\"",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "(75 - ( Karmic Consequence / 2))% chance to produce a Blunt weapon - Coins using Blunt weapons deal +15% damage If this Skill is marked with Mark of the Prescript , Clash Power +1 and deal +20% damage Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Convert Coins equal to ( Unlock stage - 1) into Unbreakable Coins, beginning with the final Coin [On Use] Gain + 2 Poise Count 2 . [On Hit] Gain 2 Poise [On Hit without Cracking] Inflict 2 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-house-of-spiders-the-index-nursefather-yi-sang~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "\"Revel with Soundless Applause, Impale in Voiceless Sorrow\"",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "(75 - ( Karmic Consequence / 2))% chance to produce a Pierce weapon - Coins using Pierce weapons deal +15% damage If this Skill is marked with Mark of the Prescript , Final Power +1 Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Convert Coins equal to ( Unlock stage) into Unbreakable Coins, beginning with the final Coin [On Use] Gain 3 Poise 2 . [On Hit] Inflict 3 Sinking 3 . [On Hit] Gain +2 Poise Count [On Hit without Cracking] Inflict +1 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=the-house-of-spiders-the-index-nursefather-yi-sang~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "\"Raise and Laugh the Blade, Cry the Waterfall Like the Scent of Fallen Leaves\"",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "Turn Start: At 9 Procuration -Hermes-, replace this Skill with \"Furioso-Replica\" (once per turn) - Prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard - [Before Use] At less than 9 Procuration -Hermes-, use as Skill 3 (75 - ( Karmic Consequence / 2))% chance to produce a Slash weapon - Coins using Slash weapons deal +25% damage If this Skill is marked with Mark of the Prescript , deal +20% damage Coin Power +1 for every 6 ( Poise on self + Sinking on target) (max 2) [On Use] Convert Coins equal to ( Unlock stage + 1) into Unbreakable Coins, beginning with the final Coin [On Use] Gain +3 Poise Count - Gain additional Poise equal to ( Unlock stage) 2 . [On Hit] Gain 3 Poise 3 . [On Hit] Inflict 3 Sinking 4 . Deal +20% damage for every Unlock stage (max 60%) [On Crit] Gain +1 Poise Count [On Hit without Cracking] Inflict +3 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=the-house-of-spiders-the-index-nursefather-yi-sang~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "By Unpredictable Whim",
+      "text": "Gloom By Unpredictable Whim Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) At Unlock - III , Coin Power +2 [Combat Start] Gain +2 Poise Count (once per turn) [On Evade] Gain 2 Poise (2 times per turn) [Turn End] At below Unlock - II , activate the following effects (once per Encounter): - Gain Unlock - II - If Grace of the Prescript Stack is less than 6, raise the Stack to 6 - Gain 5 Karmic Consequence at the start of the next turn for every Grace of the Prescript gained via the effect above"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Prescript Delivered on a Device",
+      "text": "Combat Prescript Delivered on a Device Turn Start: - Gain Prescript : -Device- I (Yi Sang) / Prescript : -Device- II (Yi Sang) / Prescript : -Device- III (Yi Sang) / Prescript : -Device- IV (Yi Sang) based on Unlock stage on self - Inflict The Prescript's Target to a random enemy (in Focused Encounters, a Part) - Apply Mark of the Prescript to Base Attack Skills on this unit's Dashboard (1 per Slot, max 2 Skills) &nbsp;· At Unlock - II +, the effect above prioritizes Skill 3 (prioritizes empowered Skill) - All of the effects above and Prescript (Device) execution checks do not trigger when this unit is Staggered, immobilized, in Panic, or in E.G.O Corrosion"
+    },
+    {
+      "type": "combat",
+      "name": "The Oracle's Proxy / Unlock",
+      "text": "Combat The Oracle's Proxy / Unlock [ Self ] SP Heal +4 Turn End: If Prescript (Device) was executed this turn at below Unlock - II , heal 4 SP and gain 1 Grace of the Prescript (once per turn) - When executing Prescript (Device), if the main target has The Prescript's Target , heal 8 SP and gain 3 Grace of the Prescript instead Turn End: If this unit is at Unlock - II and Prescript (Device) was executed this turn, heal 4 SP - When executing Prescript (Device), if Procuration -Hermes- has reached 9 Stacks, heal 8 SP and gain 3 Grace of the Prescript instead Turn End: If Prescript (Device) was not executed this turn, gain 5 Karmic Consequence - At Unlock - III , does not gain Karmic Consequence - If this unit attempted to execute Prescript (Device) at Combat Start, but could not target the enemy during the combat phase, does not gain Karmic Consequence at Turn End (applies below Unlock - II ) Turn End: At 3/6/9 Grace of the Prescript , gain Unlock - I / Unlock - II / Unlock - III Turn Start: At Unlock - III , gain Shin (心) - Fate"
+    },
+    {
+      "type": "combat",
+      "name": "The Index Nursefather",
+      "text": "Combat The Index Nursefather Upon entering the Encounter for the first time, gain Wound-casing Mask - Turn End: If this unit was Staggered for the first time in this Encounter while under this effect, recover from Stagger (excluding forced Stagger) and convert Wound-casing Mask to Sizzling Wound Apply Desire for Acknowledgement Sated to The Index Proxy - Effloresced E.G.O::Procuration Don Quixote when both units are on the field"
+    },
+    {
+      "type": "combat",
+      "name": "Oracle Device [Caduceus]",
+      "text": "Combat Oracle Device [Caduceus] A random weapon is assigned to every Coin for Base Attack Skills. Each weapon has a unique effect. - When hacking through the ribs with a hatchet... (Yi Sang) - When penetrating the lungs with a stiletto... (Yi Sang) - When cleaving through the shoulder and the skull with a bastard sword... (Yi Sang) - When punching 10 or more holes in the torso with a rapier... (Yi Sang) - When caving in the back of the skull with a hammer... (Yi Sang) - When rending the body with a great sword... (Yi Sang) - When boring a 20-inch hole with a lance... (Yi Sang) - When ripping the flesh to ten thousand strips with a whip... (Yi Sang) - When lacerating through space itself with a scythe, like a certain someone... (Yi Sang) Gain 1 Procuration -Hermes- when using Skills with Mark of the Prescript Convert Wound-casing Mask to Sizzling Wound at the end of the turn this unit used \"Furioso-Replica\" for the first time in this Encounter Turn Start: If this unit has Sizzling Wound and has \"Furioso-Replica\" on the Dashboard, gain Indulgence in Prescripts"
+    },
+    {
+      "type": "combat",
+      "name": "Imitation of a Life",
+      "text": "Combat Imitation of a Life Gluttony x 1 Owned , Own 1+ Gluttony sin resources Gloom x 1 Owned , Own 1+ Gloom sin resources Pride x 1 Owned , Own 1+ Pride sin resources [ Self ] DMG +2% [ Self ] DMG +20% Deal +2% damage with Skills marked with Mark of the Prescript for every Grace of the Prescript on self (max 16%) - At 9 Grace of the Prescript , deal +20% damage with Base Skills instead On Hit with Base Attack Skill's Unbreakable Coins, gain 1 Procuration -Hermes- - Attack End: Gain Procuration -Hermes- equal to (# of remaining Unbreakable Coins) - \"Furioso-Replica\" Attack End: Gain Procuration -Hermes- next turn equal to (# of this Skill's remaining Unbreakable Coins / 2) (rounded down) If Procuration -Hermes- reached 9 Stacks this turn at Turn End, and if this unit does not have a Skill 3 on the Dashboard at the start of the next turn, convert a Base Skill to Skill 3 (prioritizes the Skill on the leftmost Slot's bottom row)"
+    },
+    {
+      "type": "support",
+      "name": "Grace of God",
+      "text": "Support Grace of God Gluttony x 1 Owned , Own 1+ Gluttony sin resources Gloom x 1 Owned , Own 1+ Gloom sin resources Pride x 1 Owned , Own 1+ Pride sin resources [ Ally ] DMG +5% [ Ally ] DMG +10% Deal +5% damage with Slash, Pierce, and Blunt Base Attack Skills that are used for the first time by any ally each turn (once per type across all allies) - The Index Identities deal +10% damage instead - This effect's application is determined Before Attack"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-index-nursefather-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:35:15.773715+00:00",
+    "sha256": "dacbba3f07ecdba63dc3c8e7776cc427a220caffc7a625e166711185e022a343",
+    "html_file": "data/external/limbusdeck/html/the-house-of-spiders-the-index-nursefather-yi-sang.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,449 @@
+{
+  "environment": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "python": "3.14.3",
+    "scikit_learn": "1.9.1"
+  },
+  "evaluation": {
+    "reason": "both_independent_sessions_must_be_complete",
+    "status": "blocked"
+  },
+  "features": {
+    "changed_ego_snapshot_slugs": [],
+    "changed_identity_snapshot_slugs": [],
+    "component_manifest_sha256": "2099dfd12eb6d9d4f55d6afcc4b0eb195d4e08ff464a4655230c12d064e16b6a",
+    "component_run": "data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1",
+    "context_sha256": [
+      "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    ],
+    "distinct_values_by_feature": {
+      "ego_requirements_with_attack_affinity": 5,
+      "ego_requirements_without_attack_affinity": 3,
+      "observed_count_paths": 3,
+      "observed_ego_paths": 2,
+      "observed_potency_paths": 3,
+      "observed_same_target_paths": 3,
+      "observed_support_paths": 1
+    },
+    "matrix_sha256": "bf695eaa43781ecf7216eed0338b875cf97e7ee718f964675472eb8789bdc140",
+    "missing_entity_sources": [],
+    "names": [
+      "observed_count_paths",
+      "observed_potency_paths",
+      "observed_same_target_paths",
+      "observed_support_paths",
+      "observed_ego_paths",
+      "ego_requirements_with_attack_affinity",
+      "ego_requirements_without_attack_affinity"
+    ],
+    "review_card_ego_tier_exceptions": {
+      "4th-match-flame-rodion": {
+        "exception": {
+          "anchor": "докази-за-записами",
+          "observed_threadspin": 5,
+          "source": "docs/ego_threadspin_catalog_audit_657.md",
+          "status": "mixed_or_conflicting"
+        },
+        "teams": [
+          "t-1597d3ecdf513854fc70",
+          "t-488be436e3a7d773ebf1",
+          "t-70c248bd93797916f409"
+        ],
+        "threadspin_iv_source": {
+          "html_file": "data/interim/limbusdeck_control_evidence/run_20261203_critical_components/wiki_ego--4th-match-flame-rodion.html.gz",
+          "retrieved_at_utc": "2026-12-03T21:20:54.399107+00:00",
+          "sha256": "24b5442f475737e0abceb50117506da118eea085c31fdd5951c9d9d1351f99dd",
+          "url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Rodion"
+        }
+      },
+      "4th-match-flame-yi-sang": {
+        "exception": {
+          "anchor": "докази-за-записами",
+          "observed_threadspin": 5,
+          "source": "docs/ego_threadspin_catalog_audit_657.md",
+          "status": "mixed_or_conflicting"
+        },
+        "teams": [
+          "t-2ba7af79bf09cf3b7ce7",
+          "t-37f5f3003054cde3cb33",
+          "t-5288cc2d10bf1c7c608a",
+          "t-6b5664cb6dab337e0fb2",
+          "t-e04e4af84d61c9f55029",
+          "t-ec89ce92c43b3d39ed9d"
+        ],
+        "threadspin_iv_source": {
+          "html_file": "data/interim/limbusdeck_control_evidence/run_20261203_critical_components/wiki_ego--4th-match-flame-yi-sang.html.gz",
+          "retrieved_at_utc": "2026-12-03T21:20:54.736852+00:00",
+          "sha256": "5adb5bae8faa07f307e296bbdf256f666d58cd3c33f78c396f3b89b9af1a8130",
+          "url": "https://limbuscompany.wiki.gg/wiki/4th_Match_Flame_Yi_Sang"
+        }
+      },
+      "92-faust": {
+        "exception": {
+          "anchor": "докази-за-записами",
+          "observed_threadspin": 5,
+          "source": "docs/ego_threadspin_catalog_audit_657.md",
+          "status": "other_tier_evidence"
+        },
+        "teams": [
+          "t-08bf898110f06b0b57a4",
+          "t-d7ef103e34a64573a074",
+          "t-d87ff2bc022453795f5f"
+        ],
+        "threadspin_iv_source": {
+          "html_file": "data/interim/limbusdeck_control_evidence/run_20261203_critical_components/wiki_ego--92-faust.html.gz",
+          "retrieved_at_utc": "2026-12-03T21:20:54.879863+00:00",
+          "sha256": "4d123bee4296bd967b260002c1ecd10675da9f0ca343c16b7c8ce182a25209fd",
+          "url": "https://limbuscompany.wiki.gg/wiki/9%3A2_Faust"
+        }
+      }
+    },
+    "schema": "team_mechanics_v1",
+    "sources": [
+      {
+        "path": "data/interim/identities_seed.csv",
+        "sha256": "53329cf4cfce1009d51679e85929eda840feaa0615e0f0b1d47d4254701e54b2"
+      },
+      {
+        "path": "data/interim/limbusdeck_identity_mapping_registry.csv",
+        "sha256": "29b191f59cf5c2929a002d4a490e07b30aed92411fb46f226c3f6d79634829fa"
+      },
+      {
+        "path": "data/interim/identity_playability_audit_v2.csv",
+        "sha256": "1715a17234515d55ba73f49cc8d5e53d5cc35e355e7b31b45f403db552cf2523"
+      },
+      {
+        "path": "data/interim/identity_target_evidence/pilot_660.json",
+        "sha256": "1bfc12738a0840473454c618a7e46055157502ad3ad9fe81b1fde87b70ca7944"
+      },
+      {
+        "path": "data/interim/ego_threadspin_evidence/pilot_658.json",
+        "sha256": "14e7ca7b811cb4c9ac6e591a8a866b5c9a1669645ccec859afb620a0f9261eae"
+      },
+      {
+        "path": "data/interim/limbusdeck_ego_catalog_current.csv",
+        "sha256": "8692b94c44bbad824b7dbdc4b47ef9e9f9457e431cbed3f75821c6851818f364"
+      },
+      {
+        "path": "data/interim/support_requirements_merged.csv",
+        "sha256": "6fb8f73f8ce69d2b77f81e9b037be453a58a3072c79e6e045f555a3e8891acf9"
+      },
+      {
+        "path": "data/interim/limbusdeck_control_evidence/run_20261125_mechanical_demo/status_definitions.json",
+        "sha256": "5474fbd068b7f4fc3a6e76944753904337b0c15eea9ba8667c9da2ed35d121e6"
+      }
+    ],
+    "unknown_by_feature": {
+      "ego_requirements_with_attack_affinity": 12,
+      "ego_requirements_without_attack_affinity": 12,
+      "observed_count_paths": 0,
+      "observed_ego_paths": 0,
+      "observed_potency_paths": 0,
+      "observed_same_target_paths": 0,
+      "observed_support_paths": 0
+    }
+  },
+  "folds": [
+    {
+      "test": [
+        "t-1597d3ecdf513854fc70",
+        "t-488be436e3a7d773ebf1",
+        "t-70c248bd93797916f409",
+        "t-73cb0397f82a90b80761",
+        "t-ae7f2121834315330081",
+        "t-b25d2f4398803f87155b"
+      ],
+      "test_families": [
+        "f-1597d3ecdf513854fc70",
+        "f-73cb0397f82a90b80761"
+      ],
+      "train": [
+        "t-009aa27e78427e01336b",
+        "t-03b13d9cba357759cf63",
+        "t-08bf898110f06b0b57a4",
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480",
+        "t-291ccf57f39a4ea60817",
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-32ebd9420bd33754f7c4",
+        "t-37f5f3003054cde3cb33",
+        "t-3fd80227ba272dcb796c",
+        "t-5288cc2d10bf1c7c608a",
+        "t-67ac67e3d1853ddfaa42",
+        "t-6b5664cb6dab337e0fb2",
+        "t-75543147fd5885a055ac",
+        "t-9c56773f393389a2f61f",
+        "t-b0ffbc132cb903818c51",
+        "t-bd03212205ae71f6a75b",
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f",
+        "t-df7382eb7887087cc82e",
+        "t-e04e4af84d61c9f55029",
+        "t-ec89ce92c43b3d39ed9d",
+        "t-f64968e65d9f02b2862d",
+        "t-fcab443aaaa640189e3c"
+      ]
+    },
+    {
+      "test": [
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480",
+        "t-5288cc2d10bf1c7c608a",
+        "t-67ac67e3d1853ddfaa42",
+        "t-6b5664cb6dab337e0fb2",
+        "t-e04e4af84d61c9f55029"
+      ],
+      "test_families": [
+        "f-09648c512783832d34ed",
+        "f-5288cc2d10bf1c7c608a"
+      ],
+      "train": [
+        "t-009aa27e78427e01336b",
+        "t-03b13d9cba357759cf63",
+        "t-08bf898110f06b0b57a4",
+        "t-1597d3ecdf513854fc70",
+        "t-291ccf57f39a4ea60817",
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-32ebd9420bd33754f7c4",
+        "t-37f5f3003054cde3cb33",
+        "t-3fd80227ba272dcb796c",
+        "t-488be436e3a7d773ebf1",
+        "t-70c248bd93797916f409",
+        "t-73cb0397f82a90b80761",
+        "t-75543147fd5885a055ac",
+        "t-9c56773f393389a2f61f",
+        "t-ae7f2121834315330081",
+        "t-b0ffbc132cb903818c51",
+        "t-b25d2f4398803f87155b",
+        "t-bd03212205ae71f6a75b",
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f",
+        "t-df7382eb7887087cc82e",
+        "t-ec89ce92c43b3d39ed9d",
+        "t-f64968e65d9f02b2862d",
+        "t-fcab443aaaa640189e3c"
+      ]
+    },
+    {
+      "test": [
+        "t-08bf898110f06b0b57a4",
+        "t-32ebd9420bd33754f7c4",
+        "t-9c56773f393389a2f61f",
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f",
+        "t-f64968e65d9f02b2862d"
+      ],
+      "test_families": [
+        "f-08bf898110f06b0b57a4",
+        "f-32ebd9420bd33754f7c4"
+      ],
+      "train": [
+        "t-009aa27e78427e01336b",
+        "t-03b13d9cba357759cf63",
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480",
+        "t-1597d3ecdf513854fc70",
+        "t-291ccf57f39a4ea60817",
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-37f5f3003054cde3cb33",
+        "t-3fd80227ba272dcb796c",
+        "t-488be436e3a7d773ebf1",
+        "t-5288cc2d10bf1c7c608a",
+        "t-67ac67e3d1853ddfaa42",
+        "t-6b5664cb6dab337e0fb2",
+        "t-70c248bd93797916f409",
+        "t-73cb0397f82a90b80761",
+        "t-75543147fd5885a055ac",
+        "t-ae7f2121834315330081",
+        "t-b0ffbc132cb903818c51",
+        "t-b25d2f4398803f87155b",
+        "t-bd03212205ae71f6a75b",
+        "t-df7382eb7887087cc82e",
+        "t-e04e4af84d61c9f55029",
+        "t-ec89ce92c43b3d39ed9d",
+        "t-fcab443aaaa640189e3c"
+      ]
+    },
+    {
+      "test": [
+        "t-03b13d9cba357759cf63",
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-37f5f3003054cde3cb33",
+        "t-df7382eb7887087cc82e",
+        "t-ec89ce92c43b3d39ed9d",
+        "t-fcab443aaaa640189e3c"
+      ],
+      "test_families": [
+        "f-03b13d9cba357759cf63",
+        "f-2ba7af79bf09cf3b7ce7"
+      ],
+      "train": [
+        "t-009aa27e78427e01336b",
+        "t-08bf898110f06b0b57a4",
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480",
+        "t-1597d3ecdf513854fc70",
+        "t-291ccf57f39a4ea60817",
+        "t-32ebd9420bd33754f7c4",
+        "t-3fd80227ba272dcb796c",
+        "t-488be436e3a7d773ebf1",
+        "t-5288cc2d10bf1c7c608a",
+        "t-67ac67e3d1853ddfaa42",
+        "t-6b5664cb6dab337e0fb2",
+        "t-70c248bd93797916f409",
+        "t-73cb0397f82a90b80761",
+        "t-75543147fd5885a055ac",
+        "t-9c56773f393389a2f61f",
+        "t-ae7f2121834315330081",
+        "t-b0ffbc132cb903818c51",
+        "t-b25d2f4398803f87155b",
+        "t-bd03212205ae71f6a75b",
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f",
+        "t-e04e4af84d61c9f55029",
+        "t-f64968e65d9f02b2862d"
+      ]
+    },
+    {
+      "test": [
+        "t-009aa27e78427e01336b",
+        "t-291ccf57f39a4ea60817",
+        "t-3fd80227ba272dcb796c",
+        "t-75543147fd5885a055ac",
+        "t-b0ffbc132cb903818c51",
+        "t-bd03212205ae71f6a75b"
+      ],
+      "test_families": [
+        "f-009aa27e78427e01336b",
+        "f-291ccf57f39a4ea60817"
+      ],
+      "train": [
+        "t-03b13d9cba357759cf63",
+        "t-08bf898110f06b0b57a4",
+        "t-09648c512783832d34ed",
+        "t-12109f5ffd5a8a4dd480",
+        "t-1597d3ecdf513854fc70",
+        "t-2ba7af79bf09cf3b7ce7",
+        "t-32ebd9420bd33754f7c4",
+        "t-37f5f3003054cde3cb33",
+        "t-488be436e3a7d773ebf1",
+        "t-5288cc2d10bf1c7c608a",
+        "t-67ac67e3d1853ddfaa42",
+        "t-6b5664cb6dab337e0fb2",
+        "t-70c248bd93797916f409",
+        "t-73cb0397f82a90b80761",
+        "t-9c56773f393389a2f61f",
+        "t-ae7f2121834315330081",
+        "t-b25d2f4398803f87155b",
+        "t-d7ef103e34a64573a074",
+        "t-d87ff2bc022453795f5f",
+        "t-df7382eb7887087cc82e",
+        "t-e04e4af84d61c9f55029",
+        "t-ec89ce92c43b3d39ed9d",
+        "t-f64968e65d9f02b2862d",
+        "t-fcab443aaaa640189e3c"
+      ]
+    }
+  ],
+  "kt5": {
+    "changed_active_picks": 4,
+    "coverage_status": "no_exact_policy_pairs_in_frozen_review",
+    "matching_candidate_team_ids": [],
+    "matching_policy_choices": [
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "bleed",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "burn",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "charge",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "poise",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "rupture",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "sinking",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "tremor",
+        "published_control": null
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "charge",
+        "published_control": "charge-rupture-7-season"
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "tremor",
+        "published_control": "alteration-shop-rodion-charge-tremor"
+      },
+      {
+        "baseline_team_id": null,
+        "mechanical_team_id": null,
+        "profile": "sinking",
+        "published_control": "classic-sinking-no-key"
+      }
+    ],
+    "paired_choices_in_review_packet": 0,
+    "runs": 10,
+    "source": {
+      "path": "defense_artifacts/tables/kt5_comparison_2026-12-14.json",
+      "sha256": "fcce69ced464be4ee8944ac7e2fa2e0012af405f946d5519f09731ececf3208a"
+    },
+    "valid_policy_picks": 20
+  },
+  "packet": {
+    "cards_sha256": "0282e8c887aabdd964afda51d66aee06d16158e785ac2594a24466aab2040bba",
+    "cross_family_near_pairs": 0,
+    "families": 10,
+    "manifest_sha256": "e1f176ab4bd557e0683309c2be30e9632671d25cd3aeeb12c90d8ebe6ac3acdf",
+    "packet_id": "limbus-team-review-667-v1",
+    "teams": 30
+  },
+  "sessions": {
+    "A": {
+      "draft": 0,
+      "insufficient_evidence": 0,
+      "numeric": 0,
+      "pending": 30,
+      "reviewer_id": "reviewer_a",
+      "sha256": "e4e25904a42742b5d058ef34a0d997bf998da82638665a65d9417974c5228950"
+    },
+    "B": {
+      "draft": 0,
+      "insufficient_evidence": 0,
+      "numeric": 0,
+      "pending": 30,
+      "reviewer_id": "reviewer_b",
+      "sha256": "e8cd975809f0ebd21323a3cb75aae20c4f8520c4d6009a42c7fa85ae6dcec0e9"
+    }
+  }
+}

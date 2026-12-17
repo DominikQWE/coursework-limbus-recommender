@@ -1,0 +1,72 @@
+{
+  "target_standard": {"identity_level": 65, "identity_uptie": 4},
+  "reviewed_on": "2026-12-01",
+  "scope_note": "Звірено текстові параметри Sparking Spear. Максимум лишається відкритим через розбіжність між описом навички та таблицею Uptie IV. Порядок зчитування обох величин, Level 65 та ігрове спрацювання не встановлено.",
+  "sources": {
+    "outis_uptie": {
+      "type": "independent",
+      "url": "https://gll-fun.com/limbus/en/identities/id_193/",
+      "date": "2026-12-01"
+    },
+    "outis_wiki": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Wedge_Office_Rep_Outis",
+      "date": "2026-12-01"
+    }
+  },
+  "records": {
+    "wedge-office-rep-outis": {
+      "source_snapshot_sha256": "6d768f054359c41b4feeac3bbc509b314da486bdc62c210a6075a77a9f2baccd",
+      "fields": {
+        "wedge-office-rep-outis:skills:1:clause:2": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {
+            "path": "skills.1.effects_text",
+            "excerpt": "Coin Power +1 for every 6 ( Poise Potency on self + Tremor Potency on target) (max 2)"
+          },
+          "target_value": {
+            "operands": [
+              {"mechanic": "Poise", "unit": "potency", "recipient": "self"},
+              {"mechanic": "Tremor", "unit": "potency", "recipient": "target"}
+            ],
+            "step": 6,
+            "bonus_per_step": 1,
+            "trigger": "on_use",
+            "trigger_scope": "skill"
+          },
+          "evidence": [
+            {
+              "source_id": "outis_uptie",
+              "locator": "Uptie IV / Sparking Spear / skill effects",
+              "identity_uptie": 4,
+              "identity_level": null,
+              "value": {
+                "operands": [
+                  {"mechanic": "Poise", "unit": "potency", "recipient": "self"},
+                  {"mechanic": "Tremor", "unit": "potency", "recipient": "target"}
+                ],
+                "step": 6,
+                "bonus_per_step": 1,
+                "trigger": "on_use",
+                "trigger_scope": "skill"
+              }
+            }
+          ],
+          "conflicts": {
+            "max_bonus": {
+              "status": "conflict",
+              "target_value": null,
+              "reported": [
+                {"source_id": "outis_uptie", "locator": "Uptie IV / Sparking Spear", "value": 2},
+                {"source_id": "outis_wiki", "locator": "Skills / Sparking Spear", "value": 2},
+                {"source_id": "outis_wiki", "locator": "Uptie Changes / Sparking Spear / Tier IV", "value": 5}
+              ],
+              "note": "Рядок таблиці Uptie IV також містить повторений фрагмент із Tremor Potency. Основні описи навички та локальний HTML узгоджуються щодо обох операндів і межі +2."
+            }
+          }
+        }
+      }
+    }
+  }
+}

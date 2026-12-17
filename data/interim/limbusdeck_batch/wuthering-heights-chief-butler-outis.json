@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/wuthering-heights-chief-butler-outis",
+  "identity_name": "Wuthering Heights Chief Butler Outis",
+  "meta_description": "Wuthering Heights Chief Butler Outis is a ★★★ Outis identity in Limbus Company (Sinking). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Knocking",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 5+ Sinking , Coin Power +1 2 . [On Hit] Inflict 2 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=wuthering-heights-chief-butler-outis~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Dusting",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 5+ Sinking , Coin Power +1 [Clash Win] Inflict +2 Sinking Count 2 . [On Hit] Inflict 3 Sinking 3 . [On Hit] Inflict 2 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=wuthering-heights-chief-butler-outis~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "As Mistress Commands",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 7+ Sinking , Coin Power +1 [Clash Win] Inflict +3 Sinking Count 4 . [On Hit] Inflict 3 Echoes of the Manor next turn [On Hit] If target has Echoes of the Manor , inflict Gloom Affinity damage equal to Sinking Potency on target (max 30)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=wuthering-heights-chief-butler-outis~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Insolent Fool...!",
+      "text": "Gloom Insolent Fool...! Evade Base Power 4 Coin × 1 + 10 Max 14 Sinking (Inflict) [On Evade] Inflict 1 Sinking (6 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Mistress's Voice...!",
+      "text": "Combat The Mistress's Voice...! Gloom x 3 Res , 3-skill Gloom Resonance [ Self ] DMG +20% [ Self ] DMG +30% [ Self ] SP Heal +10 - When Clashing against targets that have less than 0 SP, Clash Power +1 and deal +20% damage - Deal +30% damage against targets that have Echoes of the Manor - When winning a Clash without losing a single Coin, heal 10 SP. If this unit is already at max SP, gain 3 Offense Level Up next turn (2 times per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Butler Training",
+      "text": "Support Butler Training Gloom x 4 Owned , Own 4+ Gloom sin resources Clash Power +1 to 1 ally that has the most SP when clashing against targets that have less than -25 SP"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/wuthering-heights-chief-butler-outis",
+    "retrieved_at_utc": "2026-11-17T20:39:29.038747+00:00",
+    "sha256": "348e916a21c853165e2dd6163f548619d92fc02a74755a3572a1c1fcc361c82c",
+    "html_file": "data/external/limbusdeck/html/wuthering-heights-chief-butler-outis.html"
+  },
+  "collection_issues": []
+}

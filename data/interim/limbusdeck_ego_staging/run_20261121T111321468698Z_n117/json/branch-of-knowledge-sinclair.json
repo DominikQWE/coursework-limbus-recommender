@@ -1,0 +1,72 @@
+{
+  "source_slug": "branch-of-knowledge-sinclair",
+  "index_metadata": {
+    "display_name": "Branch of Knowledge Sinclair",
+    "sinner": "Sinclair",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:30.006284+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Branch of Knowledge Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/branch-of-knowledge-sinclair",
+    "source_html_sha256": "c6760a7dca301ab5ea901434ec7cbc6816c009feecb2f760485f3186040da0ed",
+    "awakening": {
+      "name": "Branch of Knowledge",
+      "description_raw": "Skills Branch of Knowledge Gluttony Slash Base Power 14 + Coin x + 15 = Max 29 1 . [Heads Hit] Inflict 12 Rupture [Heads Hit] Lose 10 SP. Gain 1 Attack Power Up next turn [Tails Hit] Gain 10 SP. Gain 1 Protection next turn Rupture (Inflict)",
+      "numeric": {
+        "base_power": 14,
+        "coin_power": 15,
+        "coin_count": 1,
+        "max_power_displayed": 29,
+        "max_power_calculated": 29,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Unstable",
+      "description_raw": "If a skill's Coin hits with a different side from the previous Coin in the same skill, lose 5 SP and gain 1 Damage Up this turn. (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "gluttony": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Endured",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

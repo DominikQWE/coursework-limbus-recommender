@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/district-20-yurodivy-hong-lu",
+  "identity_name": "District 20 Yurodivy Hong Lu",
+  "meta_description": "District 20 Yurodivy Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Tremor). See skills, passives, resistances, HP 226 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Deduction Start",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +2 Tremor Count At 6+ Tremor Count, Coin Power +1 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Gain +2 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=district-20-yurodivy-hong-lu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Morph Cane Technique",
+      "sin": "Sloth",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] If target has 6+ Tremor , Clash Power +1 [On Use] Gain +3 Tremor Count At 5+ Tremor Count, Coin Power +1 1 . [On Hit] Gain +3 Tremor Count 2 . [On Hit] Inflict 3 Tremor 3 . [On Hit] If target has 6+ Tremor , trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=district-20-yurodivy-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "You're the Culprit!",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Clash Power +1 for every 6 Tremor on target (max 2) [On Use] At less than 15 Tremor Count on self, consume 10 Tremor Count to gain Coin Power +2 [On Use] Consume 15 Tremor Count on self to gain Coin Power +3 1 . [On Hit] If this Skill consumed Tremor Count on use, trigger Amplitude Entanglement into Tremor - Reverb 2 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . [On Hit] If this Skill consumed 10+ Tremor Count on Skill Use, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 4 . [On Hit] If this Skill consumed 10+ Tremor Count on Skill Use, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 - If this unit consumed less than 15 Tremor Count, trigger Tremor Burst on self after activating the above effect",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=69&aid=district-20-yurodivy-hong-lu~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Wait?!",
+      "text": "Sloth Wait?! Guard Base Power 10 Coin × 1 + 4 Max 14 [On Use] Gain 2 x ( Tremor Count on target) as Shield HP (max 13)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Vibroweld Morph-combat Cane (Unauthorized Invention)",
+      "text": "Combat Vibroweld Morph-combat Cane (Unauthorized Invention) Sloth x 6 Owned , Own 6+ Sloth sin resources Turn End: gain Damage Up next turn equal to the number of times this unit triggered Tremor Burst this turn (max 3)"
+    },
+    {
+      "type": "support",
+      "name": "In the Culprit's Shoes",
+      "text": "Support In the Culprit's Shoes Sloth x 3 Res , 3-skill Sloth Resonance When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% chance to trigger an additional Tremor Burst (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/district-20-yurodivy-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:50:17.954723+00:00",
+    "sha256": "b2840a9d98fe79f7df863b4ca11c899aead95e219ac3bbac14d24cb17dc8a9d3",
+    "html_file": "data/external/limbusdeck/html/district-20-yurodivy-hong-lu.html"
+  },
+  "collection_issues": []
+}

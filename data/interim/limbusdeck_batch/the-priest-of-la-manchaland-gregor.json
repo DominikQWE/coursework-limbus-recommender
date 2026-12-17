@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-priest-of-la-manchaland-gregor",
+  "identity_name": "The Priest of La Manchaland Gregor",
+  "meta_description": "The Priest of La Manchaland Gregor is a ★★★ Gregor identity in Limbus Company (Bleed, Rupture). See skills, passives, resistances, HP 330 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Sacrifice for the Family",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn [On Use] Coin Power +1 for every 6 Bleed on target (max 2) [On Use] Gain 10 Bleed - At 50%+ HP, gain 15 additional Bleed 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 1 Rupture [On Hit] Gain 3 Bloodied Hand (Ally)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=the-priest-of-la-manchaland-gregor~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Suffocating Guilt",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn [On Use] Coin Power +1 for every 6 Bleed on target (max 2) [On Use] Gain 10 Bleed [On Use] At 5+ Ailing Heart (Ally), consume up to 60 Bloodfeast ; then, gain 1 Bloodied Hand (Ally) for every 6 Bloodfeast consumed - At less than 5 Ailing Heart (Ally), gain 10 Bleed and 3 Bloodied Hand (Ally) 1 . [On Hit] Inflict +2 Bleed Count 2 . [On Hit] Inflict 1 Rupture [On Hit] Gain 3 Bloodied Hand (Ally)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=66&aid=the-priest-of-la-manchaland-gregor~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "The Unforgivable Sin",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "On Hit with this Skill: heal 50% of the HP damage dealt (max 100 per Skill) [On Use] Deal +1.5% damage for every 1% missing HP on self (max 90%) [On Use] If target has 6+ Bleed , Coin Power +1 [On Use] Consume every excess Stack of Bloodied Hand (Ally) past 10 Stack to gain the following effects: - Heal (Stacks consumed x 3) HP on self - If this unit consumed 10+ Stack, Coin Power +1 - If this unit consumed 20+ Stack, Reuse the final Coin [On Use] Gain 10 Bleed [Attack End] Heal 10% HP on self 1 . [On Hit] Gain 3 Bloodied Hand (Ally) 2 . [On Hit] Inflict +2 Bleed Count [On Hit] Inflict +2 Rupture Count 3 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=the-priest-of-la-manchaland-gregor~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Faded Patience",
+      "text": "Lust Faded Patience Guard Base Power 15 Coin × 1 + 5 Max 20 [Combat Start] At 40%+ HP, gain 5 Bleed and activate Bleed up to 3 times on self (once per turn; lose Bleed Count equal to the number of times it was activated) [Combat Start] At less than 40% HP, consume up to 20 Bloodfeast and heal the same value as HP (once per turn) [Combat Start] Gain 3 Ailing Heart (Ally) (once per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Bloodfeast",
+      "text": "Combat Bloodfeast If this unit is on field, or is one of the units that can appear on this Stage, increase Bloodfeast value by the amount of Bleed damage collectively received by every unit. When this unit enters the field, the sleeping blood drenching the battlefield will surface."
+    },
+    {
+      "type": "combat",
+      "name": "Self-destructive Dedication",
+      "text": "Combat Self-destructive Dedication Lust x 5 Owned , Own 5+ Lust sin resources Turn End: heal (10 - Ailing Heart (Ally)) SP for the ally with the least SP (excluding: self or allies that are Panicked or Corroded) In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn. (once per Encounter)"
+    },
+    {
+      "type": "support",
+      "name": "Don Quixote Hardblood Arts 6: Whip",
+      "text": "Support Don Quixote Hardblood Arts 6: Whip Lust x 3 Res , 3-skill Lust Resonance 1 ally with the lowest HP percentage heals 3 HP On Hit (3 times per turn) - If the target hit by the said ally had Bleed , heal 3 additional HP"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-priest-of-la-manchaland-gregor",
+    "retrieved_at_utc": "2026-11-17T20:36:32.169427+00:00",
+    "sha256": "861ba5b53c79ba5da2780ad8d879d5bf001c37a47d1826c5ca8126f4f35ad2c0",
+    "html_file": "data/external/limbusdeck/html/the-priest-of-la-manchaland-gregor.html"
+  },
+  "collection_issues": []
+}

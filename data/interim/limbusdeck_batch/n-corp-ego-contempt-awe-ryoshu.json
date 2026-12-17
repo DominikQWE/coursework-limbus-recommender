@@ -1,0 +1,111 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-contempt-awe-ryoshu",
+  "identity_name": "N Corp. E.G.O::Contempt, Awe Ryōshū",
+  "meta_description": "N Corp. E.G.O::Contempt, Awe Ryoshu (N Corp. E.G.O::Contempt, Awe Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Bleed, Tremor). See skills, passives, resistances, HP 224 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Contemptuous Thing",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has Gaze (Ryoshu) or Contempt (Ryoshu), Clash Power +1 [On Use] Coin Power +1 for every 6 ( Bleed + Tremor ) on target (max 2) 1 . [On Hit] Inflict +1 Tremor Count [On Hit] Inflict +1 Bleed Count 2 . [On Hit] Inflict 1 Gaze (Ryoshu)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=n-corp-ego-contempt-awe-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Be Awed",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Bleed (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] If target has Gaze (Ryoshu) or Contempt (Ryoshu), Clash Power +1 [On Use] Coin Power +1 for every 6 ( Bleed + Tremor ) on target (max 2) 1 . [On Hit] Inflict 2 Tremor [On Hit] Inflict 2 Bleed 2 . Unbreakable Coin [On Hit] Inflict +1 Tremor Count [On Hit] Inflict +1 Bleed Count [On Hit] Inflict 2 Gaze (Ryoshu) [On Hit] If target has 3+ Tremor Count, trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=n-corp-ego-contempt-awe-ryoshu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Awe, Contempt",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Bleed (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "If target has Gaze (Ryoshu), this Skill inflicts +2 more Bleed and Tremor potency [Before Use] At 7+ (sum of Gaze (Ryoshu) on all enemies), or at 1+ (sum of Contempt (Ryoshu) on all enemies), activates 'Cascading Gaze of Awe Underneath Contempt ' instead [On Use] Coin Power +1 for every 8 ( Bleed + Tremor ) on target (max 2) [On Use] Deal +1% damage for every ( Bleed + Tremor ) on target (max 40%) 1 . [On Hit] Inflict 2 Tremor [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict +1 Tremor Count [On Hit] Inflict +1 Bleed Count 3 . Unbreakable Coin Deal +10% damage for every 1 Gaze (Ryoshu) on target (max 70%) [On Hit] Inflict 3 Gaze (Ryoshu) [On Hit without Cracking] Trigger Amplitude Conversion into Tremor - Hemorrhage [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=n-corp-ego-contempt-awe-ryoshu~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "To Grasp",
+      "text": "Sloth To Grasp Guard Base Power 10 Coin × 1 + 5 Max 15 Bleed (Inflict) [Combat Start] If this unit does not have Contempt of the Gaze , and at 7+ (sum of Gaze (Ryoshu) on all enemies) or 1+ (sum of Contempt (Ryoshu) on all enemies), gain Contempt of the Gaze (once per turn) [On Use] If this unit has Contempt of the Gaze , Final Power +10 [On Use] When hit while using this Skill, inflict +1 Bleed Count against the attacker (3 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Grasp that Forbids Falling",
+      "text": "Combat Grasp that Forbids Falling [ Enemy ] Bleed Potency +2 [ Enemy ] Tremor Potency +2 [ Self ] Defense +4 When Staggered, gain 4 Protection and gain Contempt of the Gaze next turn (once per Encounter) On death, apply the following effects against 3 enemies that have the most Gaze (Ryoshu) or Contempt (Ryoshu) (in descending order; in Focused Encounters, Parts) - Inflict 2 Bind next turn - Inflict 2 Bleed and +1 Bleed Count - Inflict 2 Tremor and +1 Tremor Count"
+    },
+    {
+      "type": "combat",
+      "name": "Let me show everyone something very interesting",
+      "text": "Combat Let me show everyone something very interesting Combat Start: N Corp. E.G.O::Fell Bullet Yi Sang's 'Target Readjustment Fire' Skill gains the following effects: - Before using the Skill, if N Corp. E.G.O:: Contempt , Awe Ryōshū has Contempt of the Gaze and can use her base Skills, use \"I Shall Fire / Anytime\" against Ryōshū (once per turn; 'I Shall Fire / Anytime' reflects Yi Sang's Uptie Tier) - Before using the Skill, if the Skill's main target isn't N Corp. E.G.O:: Contempt , Awe Ryōshū, and if she can use her base Skills, Ryōshū uses her Skill 1 as an unopposed Attack against the main target (once per turn; [Indiscriminate]; Skill 1 deals -50% damage; the Skill does not kill the main target)"
+    },
+    {
+      "type": "combat",
+      "name": "@#$'s Hand I Let Slip",
+      "text": "Combat @#$'s Hand I Let Slip Lust x 2 Res , 2-skill Lust Resonance On Hit against enemies, inflict 2 Gaze (Ryoshu) (once per turn per enemy) - If this unit has Gaze of Contempt , inflict +1 more Gaze (Ryoshu) When hit by an enemy, inflict 1 Gaze (Ryoshu) against the attacker (once per Skill; 3 times per turn) - If this unit has Contempt of the Gaze : when hit by the attacker's final Coin, inflict (20% of the damage dealt by that final Coin) Sloth damage (max 20 per Skill; max 60 per turn) If this unit used its Base Attack Skills to consume Gaze (Ryoshu) or Contempt (Ryoshu) on an enemy: Next turn, gain ((enemy's Gaze (Ryoshu) consumed/2) + (enemy's Contempt (Ryoshu) consumed x 3)) Gaze of Contempt (6 per turn; rounded down)"
+    },
+    {
+      "type": "support",
+      "name": "It flows and cries",
+      "text": "Support It flows and cries Lust x 3 Res , 3-skill Lust Resonance [ Enemy ] Bleed Count +1 [ Enemy ] Tremor Count +1 [ Enemy ] Bleed Potency +1 [ Enemy ] Tremor Potency +1 If the ally with the earliest Deployment order hits an enemy using its attack, inflict 1 Bleed (once per enemy per turn) - If target has Bleed , inflict +1 Bleed Count as well If the ally with the earliest Deployment order is hit by an enemy, inflict 1 Tremor against the attacker (3 times per turn) - If the attacker has Tremor , inflict +1 Tremor Count as well"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/n-corp-ego-contempt-awe-ryoshu",
+    "retrieved_at_utc": "2026-11-17T20:30:46.628707+00:00",
+    "sha256": "18f818129ec93bc6c465d02a8f7badc64be47141abf4885ae55dc9e846e3406e",
+    "html_file": "data/external/limbusdeck/html/n-corp-ego-contempt-awe-ryoshu.html"
+  },
+  "collection_issues": []
+}

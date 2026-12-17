@@ -1,0 +1,688 @@
+mechanic_tag,display_name_or_alias,id_code,identity_name,sinner,passive_or_support,evidence_text,source_url,taxonomy_category,taxonomy_scope,confidence,notes
+commanding_cry,Commanding Cry,heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,Yi Sang,combat_or_support,"This passive has no visible sin owned cost. It is an inherent/built-in passive effect. || Requires 5 Gluttony owned, shown under the passive name. || Requires 4 Gluttony owned, shown under the support passive name. || Apply the following effect to 1 ally with the highest max HP. Combat Start: gain affected unit's Speed difference between this turn and last turn x 2 Defense Level, max 5. If the affected unit was not an active participant last turn, use its minimum base Speed value to calculate. Combat Start: if the affected unit is at less than 50% HP, and if the Speed difference between this t",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang,unique_mechanic,combat,high,mechanic_from_combined_corpus
+heishou_bolus_contamination,Heishou Bolus Contamination,heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,Yi Sang,combat_or_support,"This passive has no visible sin owned cost. It is an inherent/built-in passive effect. || Requires 5 Gluttony owned, shown under the passive name. || Requires 4 Gluttony owned, shown under the support passive name. || Apply the following effect to 1 ally with the highest max HP. Combat Start: gain affected unit's Speed difference between this turn and last turn x 2 Defense Level, max 5. If the affected unit was not an active participant last turn, use its minimum base Speed value to calculate. Combat Start: if the affected unit is at less than 50% HP, and if the Speed difference between this t",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang,unique_mechanic,combat,high,mechanic_from_combined_corpus
+linebreaker,Linebreaker,heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,Yi Sang,combat_or_support,"This passive has no visible sin owned cost. It is an inherent/built-in passive effect. || Requires 5 Gluttony owned, shown under the passive name. || Requires 4 Gluttony owned, shown under the support passive name. || Apply the following effect to 1 ally with the highest max HP. Combat Start: gain affected unit's Speed difference between this turn and last turn x 2 Defense Level, max 5. If the affected unit was not an active participant last turn, use its minimum base Speed value to calculate. Combat Start: if the affected unit is at less than 50% HP, and if the Speed difference between this t",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang,unique_mechanic,combat,high,mechanic_from_combined_corpus
+strider,Strider,heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,Yi Sang,combat_or_support,"This passive has no visible sin owned cost. It is an inherent/built-in passive effect. || Requires 5 Gluttony owned, shown under the passive name. || Requires 4 Gluttony owned, shown under the support passive name. || Apply the following effect to 1 ally with the highest max HP. Combat Start: gain affected unit's Speed difference between this turn and last turn x 2 Defense Level, max 5. If the affected unit was not an active participant last turn, use its minimum base Speed value to calculate. Combat Start: if the affected unit is at less than 50% HP, and if the Speed difference between this t",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang,unique_mechanic,combat,high,mechanic_from_combined_corpus
+deathrite,Deathrite,heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,Faust,combat,"When Deathrite [Fissure] Stack drops to 0 and expires, gain Mark of Decay. || If this unit's Speed is faster than the target's, deal +2% more damage for every 1 Speed difference, max 10%. Gain 1 Tianjiu Star's Blade every time an ally triggers a Deathrite effect, 5 times per turn. If this unit triggered a Deathrite effect, gain 1 additional Tianjiu Star's Blade. When activating the Assist Defense effect, gain 5 Tianjiu Star's Blade. || When 1 ally with the fastest Speed inflicts Rupture damage, gain 1 Offense Level Up next turn, 3 times per turn.",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust,unique_mechanic,combat,high,
+mark_of_decay,Mark of Decay,heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,Faust,combat,"When Deathrite [Fissure] Stack drops to 0 and expires, gain Mark of Decay. || If this unit's Speed is faster than the target's, deal +2% more damage for every 1 Speed difference, max 10%. Gain 1 Tianjiu Star's Blade every time an ally triggers a Deathrite effect, 5 times per turn. If this unit triggered a Deathrite effect, gain 1 additional Tianjiu Star's Blade. When activating the Assist Defense effect, gain 5 Tianjiu Star's Blade. || When 1 ally with the fastest Speed inflicts Rupture damage, gain 1 Offense Level Up next turn, 3 times per turn.",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust,unique_mechanic,combat,high,
+tianjiu_stars_blade,Tianjiu Stars Blade,heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,Faust,combat_or_support,"When Deathrite [Fissure] Stack drops to 0 and expires, gain Mark of Decay. || If this unit's Speed is faster than the target's, deal +2% more damage for every 1 Speed difference, max 10%. Gain 1 Tianjiu Star's Blade every time an ally triggers a Deathrite effect, 5 times per turn. If this unit triggered a Deathrite effect, gain 1 additional Tianjiu Star's Blade. When activating the Assist Defense effect, gain 5 Tianjiu Star's Blade. || When 1 ally with the fastest Speed inflicts Rupture damage, gain 1 Offense Level Up next turn, 3 times per turn.
+When 1 ally with the fastest Speed inflicts Rup",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust,unique_mechanic,combat,high,mechanic_from_combined_corpus
+fanatic,Fanatic,the_one_who_grips_faust,The One Who Grips Faust,Faust,combat,"At the start of the combat phase, heal 2 allies with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic. || At the start of the combat phase, heal 1 ally with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic.",https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust,unique_mechanic,combat,high,
+n_corp_fanatic,N Corp Fanatic,the_one_who_grips_faust,The One Who Grips Faust,Faust,combat_or_support,"At the start of the combat phase, heal 2 allies with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic. || At the start of the combat phase, heal 1 ally with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic.
+At the start of the combat phase, heal 1 ally with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic.
+Whistles;Whispers
+Whispers",https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust,unknown,combat,high,mechanic_from_combined_corpus
+nails,Nails,the_one_who_grips_faust,The One Who Grips Faust,Faust,combat_or_support,"At the start of the combat phase, heal 2 allies with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic. || At the start of the combat phase, heal 1 ally with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic.
+At the start of the combat phase, heal 1 ally with the least SP for 15 SP. If the ally is an N Corp. Fanatic, also apply 2 Fanatic.
+Whistles;Whispers
+Whispers",https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust,unique_mechanic,combat,high,mechanic_from_combined_corpus
+bloodfeast,Bloodfeast,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,Don Quixote,combat,"(same as mechanic_1_effects above) || Turn Start: At 15+ Hardblood, if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot: The Priest of La Manchaland Gregor empowers Skill 1; The Barber of La Manchaland Outis empowers Skill 2; This Unit empowers Skill 3; The Princess of La Manchaland Rodion empowers Defense Skill. When other units among allies take Bleed damage or consume Bloodfeast, gain 2 Hardblood on self, 3 times per turn. || In an Encounter, if another allied <La Manchaland> unit is defeated: Gain 1 more Hardblood when gaining Hard",https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote,unique_mechanic,combat,high,
+bloodfiend,Bloodfiend,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,Don Quixote,combat,"(same as mechanic_1_effects above) || Turn Start: At 15+ Hardblood, if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot: The Priest of La Manchaland Gregor empowers Skill 1; The Barber of La Manchaland Outis empowers Skill 2; This Unit empowers Skill 3; The Princess of La Manchaland Rodion empowers Defense Skill. When other units among allies take Bleed damage or consume Bloodfeast, gain 2 Hardblood on self, 3 times per turn. || In an Encounter, if another allied <La Manchaland> unit is defeated: Gain 1 more Hardblood when gaining Hard",https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote,unique_mechanic,combat,high,
+hardblood,Hardblood,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,Don Quixote,combat,"(same as mechanic_1_effects above) || Turn Start: At 15+ Hardblood, if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot: The Priest of La Manchaland Gregor empowers Skill 1; The Barber of La Manchaland Outis empowers Skill 2; This Unit empowers Skill 3; The Princess of La Manchaland Rodion empowers Defense Skill. When other units among allies take Bleed damage or consume Bloodfeast, gain 2 Hardblood on self, 3 times per turn. || In an Encounter, if another allied <La Manchaland> unit is defeated: Gain 1 more Hardblood when gaining Hard",https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote,unique_mechanic,combat,high,
+la_manchaland,La Manchaland,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,Don Quixote,combat_or_support,"(same as mechanic_1_effects above) || Turn Start: At 15+ Hardblood, if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot: The Priest of La Manchaland Gregor empowers Skill 1; The Barber of La Manchaland Outis empowers Skill 2; This Unit empowers Skill 3; The Princess of La Manchaland Rodion empowers Defense Skill. When other units among allies take Bleed damage or consume Bloodfeast, gain 2 Hardblood on self, 3 times per turn. || In an Encounter, if another allied <La Manchaland> unit is defeated: Gain 1 more Hardblood when gaining Hard",https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote,unknown,combat,high,mechanic_from_combined_corpus
+responsibility,Responsibility,the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,Don Quixote,combat,"(same as mechanic_1_effects above) || Turn Start: At 15+ Hardblood, if each following unit is either defeated or participating in the Encounter, empower this unit's leftmost Slot: The Priest of La Manchaland Gregor empowers Skill 1; The Barber of La Manchaland Outis empowers Skill 2; This Unit empowers Skill 3; The Princess of La Manchaland Rodion empowers Defense Skill. When other units among allies take Bleed damage or consume Bloodfeast, gain 2 Hardblood on self, 3 times per turn. || In an Encounter, if another allied <La Manchaland> unit is defeated: Gain 1 more Hardblood when gaining Hard",https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote,unique_mechanic,combat,high,
+heishou_bolus_contamination,Heishou Bolus Contamination,heishou_pack_wei_branch_don_quixote,Heishou Pack - Wei Branch Don Quixote,Don Quixote,combat_or_support,"Lament of the Lost Sheep [
+亡羊之嘆
+]
+When activating
+Exalted Command
+Exalted Command
+- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)
+- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.
+- Does not activate if affected ally's Skill 3 is not unlocked.
+,
+The Lord of Hongyuan Hong Lu
+gains the following effect as the
+Heishou Bolus Contamination [黑獸丸染]
+Heishou Bolus Contamination [
+黑獸丸",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wei_Branch_Don_Quixote,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+love_hate,Love/Hate,lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,Don Quixote,combat_or_support,"In the Name of Love and Hate - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED!
+Gain 1
+Love/Hate
+Love/Hate
+- Max Count: 20
+- Unique Charge
+- Resouce used by certain Skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.
+(Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency/Count)
+every time this unit consumes 10 cumulative
+Love/Hate
+Love/Hate
+- Max Count: 20
+- Unique Charge
+- Resouce used by certain Skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.
+(Interacts the s",https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+magical_arcana,Magical Arcana,lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,Don Quixote,combat_or_support,"In the Name of Love and Hate - !ALERT: E.G.O GEAR SYNC THRESHOLD EXCEEDED!
+Gain 1
+Love/Hate
+Love/Hate
+- Max Count: 20
+- Unique Charge
+- Resouce used by certain Skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.
+(Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency/Count)
+every time this unit consumes 10 cumulative
+Love/Hate
+Love/Hate
+- Max Count: 20
+- Unique Charge
+- Resouce used by certain Skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.
+(Interacts the s",https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+fanatic,Fanatic,n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,Don Quixote,combat,"Thou Shalt Hammer!
+×
+3 Owned
+If the target has
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+, inflict +1
+Tremor
+Tremor
+When hit by attacks that trigger Tremor Burst, raise the Stagger Threshold by X. Lasts Y turn(s).
+Count.
+If this unit is
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+, inflict +1
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+.",https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote,unique_mechanic,combat,medium,
+nails,Nails,n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,Don Quixote,combat,"Thou Shalt Hammer!
+×
+3 Owned
+If the target has
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+, inflict +1
+Tremor
+Tremor
+When hit by attacks that trigger Tremor Burst, raise the Stagger Threshold by X. Lasts Y turn(s).
+Count.
+If this unit is
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+, inflict +1
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+.",https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote,unique_mechanic,combat,medium,
+bloodfiend,Bloodfiend,firefist_office_survivor_gregor,Firefist Office Survivor Gregor,Gregor,combat,"District 12 Special Workshop Fuel
+Begin Encounters with 100
+District 12 Fuel
+District 12 Fuel
+Max Stack: 100
+Consumed by certain Skills.
+At 50- Stack, become Overheated Fuel
+- At over 50 Stack, become
+District 12 Fuel
+District 12 Fuel
+Max Stack: 100
+Consumed by certain Skills.
+At 50- Stack, become Overheated Fuel
+- At 50 or less Stack, any
+District 12 Fuel
+District 12 Fuel
+Max Stack: 100
+Consumed by certain Skills.
+At 50- Stack, become Overheated Fuel
+becomes
+Overheated Fuel
+Overheated Fuel
+Max Stack: 100
+Consuming District 12 Fuel in Overheated Fuel State consumes Overheated Fuel instead
+Cons",https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor,unique_mechanic,combat,medium,
+deathrite,Deathrite,heishou_pack_si_branch_gregor,Heishou Pack - Si Branch Gregor,Gregor,combat,"Heishou Mutation [Si]
+×
+5 Owned
+If target has
+Deathrite【Venom】
+Deathrite【Venom】
+Base Stack: 5
+- Deathrite
+- When getting Rupture triggered by a Critical Hit from the target, lose 1 Stack
+- When losing Stacks due to this effect, gain 1 Offense Level Down or 1 Defense Level Down (3 times per turn)
+- When losing Stacks due to this effect, if the Stack drops to 0, take Gluttony damage equal to Rupture Potency on self
+-※ Cannot gain additional Stacks of this effect while it is already active
+, deal +5% damage for every
+Serpent Arm
+Serpent Arm
+Max Stack: 3
+Turn End: gain 3 Poise and +2 Poise Count n",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Gregor,unique_mechanic,combat,medium,
+bloodfeast,Bloodfeast,the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,Gregor,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor,unique_mechanic,combat,medium,
+hardblood,Hardblood,the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,Gregor,support,"Don Quixote Hardblood Arts 6: Whip
+×
+3 Res
+1 ally with the lowest HP percentage heals 3 HP On Hit (3 times per turn)
+- If the target hit by the said ally had
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+, heal 3 additional HP",https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor,unique_mechanic,combat,medium,
+heishou_bolus_contamination,Heishou Bolus Contamination,heishou_pack_you_branch_adept_heathcliff,Heishou Pack - You Branch Adept Heathcliff,Heathcliff,combat_or_support,"Gamefowl
+When activating
+Exalted Command
+Exalted Command
+- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)
+- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.
+- Does not activate if affected ally's Skill 3 is not unlocked.
+,
+The Lord of Hongyuan Hong Lu
+gains the following effect as the
+Heishou Bolus Contamination [黑獸丸染]
+Heishou Bolus Contamination [
+黑獸丸染
+]
+- Max Stack: 11
+- Emp",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Adept_Heathcliff,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+fanatic,Fanatic,n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,Heathcliff,combat,"Bugger…
+×
+2 Owned
+When an ally is defeated, lose 10 SP and gain 1
+Blunt Power Up
+Blunt Power Up
+Blunt Skill Final Power +X for this turn.
+next turn.
+If 4 or more surviving units in the team, including this unit, are '
+N Corp. Fanatics
+', Coin Power +1.",https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff,unique_mechanic,combat,medium,
+n_corp_fanatic,N Corp Fanatic,n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,Heathcliff,combat_or_support,"Bugger…
+×
+2 Owned
+When an ally is defeated, lose 10 SP and gain 1
+Blunt Power Up
+Blunt Power Up
+Blunt Skill Final Power +X for this turn.
+next turn.
+If 4 or more surviving units in the team, including this unit, are '
+N Corp. Fanatics
+', Coin Power +1.
+Cantillation
+×
+4 Owned
+1 ally with the fastest Speed inflicts +1
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+.
+Bugger…;×;Blunt Power Up;Blunt Skill Final Power +X for this turn.;next turn.
+Cantillation",https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff,unknown,combat,medium,mechanic_from_combined_corpus
+nails,Nails,n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,Heathcliff,support,"Cantillation
+×
+4 Owned
+1 ally with the fastest Speed inflicts +1
+Nails
+Nails
+Unique Bleed
+Turn Start: Gain 1 Bleed and increase the Bleed Count by X.
+Turn End: Halve this effect’s Count. (Rounded down)
+.",https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff,unique_mechanic,combat,medium,
+bloodfiend,Bloodfiend,fanghunt_office_fixer_hong_lu,Fanghunt Office Fixer Hong Lu,Hong Lu,combat,"How to Hunt Cheerfully
+×
+4 Owned
+If the target is a <
+Bloodfiend
+>, <
+Bloodbag
+>, or if the target has 10+
+Rupture
+Rupture
+The next Y time(s) the unit is hit, take X fixed damage.
+, deal +10% damage
+On Skill Use, if this unit has
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+, inflict 3
+Rupture
+Rupture
+The next Y time(s) the unit is hit, take X fixed damage.
+On Hit (2 times per turn)",https://limbuscompany.wiki.gg/wiki/Fanghunt_Office_Fixer_Hong_Lu,unique_mechanic,combat,medium,
+deathrite,Deathrite,the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,Hong Lu,support,"Please be traceless in your deeds.
+×
+6 Owned
+Identity that has the least current HP percentage: Deal +(types of Deathrites on target x 3)% damage against the enemy (max 15%)",https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu,unique_mechanic,combat,medium,
+heishou_bolus_contamination,Heishou Bolus Contamination,the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,Hong Lu,combat_or_support,"The Heishou Lord
+When other ally units Substitute in or Return to the battlefield, they heal 10 SP; then, at Combat Start, command them to use Skill 1 as an Unopposed Attack against a random enemy
+- If the said ally is a
+Heishou Pack
+or a
+Jia Family
+unit, activate the following instead: heal 20 SP; then, at Combat Start, command them to use their base Skill 3 as an Unopposed Attack against a random enemy (2 times per Encounter per Identity)
+Encounter Start: gain 1
+Leash-holder of All Heishou
+Leash-holder of All Heishou
+- Max Stack: 11
+- Gain the following effects based on Stack:
+· For every 1 ",https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+responsibility,Responsibility,dead_rabbits_boss_meursault,Dead Rabbits Boss Meursault,Meursault,support,"My Responsibility
+×
+3 Res
+When 1 ally with the fastest Speed hits an enemy that has 3+
+Rupture
+Rupture
+The next Y time(s) the unit is hit, take X fixed damage.
+, inflict 1
+Offense Level Down
+Offense Level Down
+Offense Level -X for this turn.
+(3 times per enemy per turn)",https://limbuscompany.wiki.gg/wiki/Dead_Rabbits_Boss_Meursault,unique_mechanic,combat,medium,
+fanatic,Fanatic,n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,Meursault,combat,"Obsessive Hammer
+×
+4 Res
+When below 50% HP, remove 1 negative status effect and gain 1
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+, 1
+Attack Power Up
+Attack Power Up
+Attack Skill Final Power +X for this turn.
+, and 3
+Protection
+Protection
+Take -(X*10)% damage this turn. (Max 100%)
+at the start of the combat phase.",https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault,unique_mechanic,combat,medium,
+n_corp_fanatic,N Corp Fanatic,n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,Meursault,combat_or_support,"Obsessive Hammer
+×
+4 Res
+When below 50% HP, remove 1 negative status effect and gain 1
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+, 1
+Attack Power Up
+Attack Power Up
+Attack Skill Final Power +X for this turn.
+, and 3
+Protection
+Protection
+Take -(X*10)% damage this turn. (Max 100%)
+at the start of the combat phase.
+Highest Honor
+×
+3 Res
+Apply 1
+Attack Power Up
+Attack Power Up
+Attack Skill Final Power +X for this turn.
+and 1
+Protection
+Protection
+Take -(X*10)% damage this turn. (Max 100%)
+to the ally with the least HP below 50%.",https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault,unknown,combat,medium,mechanic_from_combined_corpus
+nails,Nails,n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,Meursault,combat,"Obsessive Hammer
+×
+4 Res
+When below 50% HP, remove 1 negative status effect and gain 1
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+, 1
+Attack Power Up
+Attack Power Up
+Attack Skill Final Power +X for this turn.
+, and 3
+Protection
+Protection
+Take -(X*10)% damage this turn. (Max 100%)
+at the start of the combat phase.",https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault,unique_mechanic,combat,medium,
+bloodfeast,Bloodfeast,the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,Meursault,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault,unique_mechanic,combat,medium,
+hardblood,Hardblood,the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,Meursault,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault,unique_mechanic,combat,medium,
+la_manchaland,La Manchaland,the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,Meursault,combat_or_support,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault,unknown,combat,medium,mechanic_from_combined_corpus
+responsibility,Responsibility,the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,Meursault,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault,unique_mechanic,combat,medium,
+deathrite,Deathrite,heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,Outis,combat,"Heishou Mutation [Mao]
+×
+3 Owned
+If this unit has
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Turn End: gain 5 Haste next turn
+- Reduced by 1 at Turn End
+and the target has
+Deathrite【Haste】
+Deathrite【Haste】
+- Base Stack: 3
+- When getting Rupture triggered by getting hit by an Attack Skill from a target with 10+ Speed, lose 1 Stack and gain +1 Rupture Count
+- At 0 Stack, take Gluttony damage equal to Rupture Potency on self; then, this effect expires
+※ Cannot gain additional Stacks of this effect while it is already active
+, deal +5% damage for every
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Tu",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis,unique_mechanic,combat,medium,
+strider,Strider,heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,Outis,combat,"Heishou Mutation [Mao]
+×
+3 Owned
+If this unit has
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Turn End: gain 5 Haste next turn
+- Reduced by 1 at Turn End
+and the target has
+Deathrite【Haste】
+Deathrite【Haste】
+- Base Stack: 3
+- When getting Rupture triggered by getting hit by an Attack Skill from a target with 10+ Speed, lose 1 Stack and gain +1 Rupture Count
+- At 0 Stack, take Gluttony damage equal to Rupture Potency on self; then, this effect expires
+※ Cannot gain additional Stacks of this effect while it is already active
+, deal +5% damage for every
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Tu",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis,unique_mechanic,combat,medium,
+borrowed_time,Borrowed Time,t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,Outis,combat_or_support,"Golden Time - Microcavity
+×
+5 Owned
+Turn End: If this unit's HP is between 10% ~ 20%, instantly heal 80% of this unit's max HP, and recover from Stagger. (once per Encounter)
+If this unit has
+Borrowed Time
+Borrowed Time
+Turn End at 2+ Count:
+- Gain (Borrowed Time Count - 1) Haste, Clash Power Up, and Fragile next turn
+- If this unit is set to gain more Bind than Haste next turn, the Borrowed Time effect expires at the next Turn Start, and this unit gets Staggered
+Turn End: At 1 Count, gain 2(Borrowed Time Stack - 1) Bind next turn
+Turn End: Gain 1 Stack, lose 1 Count
+, its Skills gain Final Po",https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+bloodfeast,Bloodfeast,the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,Outis,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis,unique_mechanic,combat,medium,
+hardblood,Hardblood,the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,Outis,support,"Don Quixote Hardblood Arts 8: Scissors
+×
+5 Owned
+1 ally with the fastest Speed: If the enemy is killed at Attack End, heal 10 HP (2 times per turn)
+1 ally with the fastest Speed: If the enemy is killed at Attack End, inflict +1
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+Count when inflicting
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+Potency with Skill or Coin effects for the next turn (3 times per turn)",https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis,unique_mechanic,combat,medium,
+deathrite,Deathrite,heishou_pack_si_branch_rodion,Heishou Pack - Si Branch Rodion,Rodion,combat,"Heishou Mutation [Si]
+×
+5 Owned
+If this unit has
+Serpent Arm
+Serpent Arm
+Max Stack: 3
+Turn End: gain 3 Poise and +2 Poise Count next turn
+On Base Attack Skill use, if target has Rupture, gain 5 Poise
+Turn End: lose 1 Stack
+, deal +5% damage
+If target has
+Deathrite【Venom】
+Deathrite【Venom】
+Base Stack: 5
+- Deathrite
+- When getting Rupture triggered by a Critical Hit from the target, lose 1 Stack
+- When losing Stacks due to this effect, gain 1 Offense Level Down or 1 Defense Level Down (3 times per turn)
+- When losing Stacks due to this effect, if the Stack drops to 0, take Gluttony damage equal t",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Rodion,unique_mechanic,combat,medium,
+fanatic,Fanatic,n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,Rodion,combat,"Joy of Execution
+×
+5 Owned
+After an enemy is defeated, gain 1
+Haste
+Haste
+Speed +X for this turn.
+and 1
+Damage Up
+Damage Up
+Deal +(X*10)% damage with skills this turn. (Max 100%)
+next turn.
+If this unit defeated an enemy, also gain 1
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+. (Once per turn.)",https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion,unique_mechanic,combat,medium,
+nails,Nails,n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,Rodion,combat,"Joy of Execution
+×
+5 Owned
+After an enemy is defeated, gain 1
+Haste
+Haste
+Speed +X for this turn.
+and 1
+Damage Up
+Damage Up
+Deal +(X*10)% damage with skills this turn. (Max 100%)
+next turn.
+If this unit defeated an enemy, also gain 1
+Fanatic
+Fanatic
+Skill Final Power +X against units that have Nails for this turn. (Applies to clashes as well)
+. (Once per turn.)",https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion,unique_mechanic,combat,medium,
+bloodfeast,Bloodfeast,the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,Rodion,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion,unique_mechanic,combat,medium,
+hardblood,Hardblood,the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,Rodion,combat,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion,unique_mechanic,combat,medium,
+la_manchaland,La Manchaland,the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,Rodion,combat_or_support,"Bloodfeast
+If this unit is on field, or is one of the units that can appear on this Stage, increase
+Bloodfeast
+Bloodfeast
+- Max Value: 999
+- Stores all Bleed damage dealt in this zone
+- Resets when moving to a different zone
+- This value is shared by all characters
+- Among allies, if there is a higher Kindred who also consumes Bloodfeast in the same turn, this unit cannot consume Bloodfeast until that ally consumes it first.
+value by the amount of
+Bleed
+Bleed
+The next Y time(s) this unit tosses an attack skill Coin, take X fixed damage.
+damage collectively received by every unit.
+When this uni",https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion,unknown,combat,medium,mechanic_from_combined_corpus
+heishou_bolus_contamination,Heishou Bolus Contamination,heishou_pack_you_branch_sinclair,Heishou Pack - You Branch Sinclair,Sinclair,combat_or_support,"Gamefowl
+When activating
+Exalted Command
+Exalted Command
+- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)
+- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.
+- Does not activate if affected ally's Skill 3 is not unlocked.
+,
+The Lord of Hongyuan Hong Lu
+gains the following effect as the
+Heishou Bolus Contamination [黑獸丸染]
+Heishou Bolus Contamination [
+黑獸丸染
+]
+- Max Stack: 11
+- Emp",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Sinclair,unique_mechanic,combat,medium,mechanic_from_combined_corpus
+fanatic,Fanatic,the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,Sinclair,combat,"Mad Flame
+×
+2 Owned
+Heal 50% less SP from winning a clash or defeating an enemy.
+If 5 or more surviving units, including this unit, are '
+N Corp. Fanatics
+', they deal +10% damage.",https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair,unique_mechanic,combat,medium,
+n_corp_fanatic,N Corp Fanatic,the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,Sinclair,combat_or_support,"Mad Flame
+×
+2 Owned
+Heal 50% less SP from winning a clash or defeating an enemy.
+If 5 or more surviving units, including this unit, are '
+N Corp. Fanatics
+', they deal +10% damage.
+Cornering
+×
+6 Owned
+1 ally with the least SP deals +10% Blunt damage.
+If said ally is below 0 SP, further boost their Blunt damage the lower their SP is. (Max 10%)
+Mad Flame;×;N Corp. Fanatics;', they deal +10% damage.
+Cornering",https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair,unknown,combat,medium,mechanic_from_combined_corpus
+deathrite,Deathrite,heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryōshū,UNKNOWN_FROM_SOURCE,combat,"Heishou Mutation [Mao]
+×
+3 Owned
+If this unit has
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Turn End: gain 5 Haste next turn
+- Reduced by 1 at Turn End
+, deal +5% damage
+If the target has
+Deathrite【Haste】
+Deathrite【Haste】
+- Base Stack: 3
+- When getting Rupture triggered by getting hit by an Attack Skill from a target with 10+ Speed, lose 1 Stack and gain +1 Rupture Count
+- At 0 Stack, take Gluttony damage equal to Rupture Potency on self; then, this effect expires
+※ Cannot gain additional Stacks of this effect while it is already active
+, deal +5% damage",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB,unique_mechanic,combat,medium,
+strider,Strider,heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryōshū,UNKNOWN_FROM_SOURCE,combat,"Heishou Mutation [Mao]
+×
+3 Owned
+If this unit has
+Strider【Mao】
+Strider【Mao】
+- Max Stack: 3
+- Turn End: gain 5 Haste next turn
+- Reduced by 1 at Turn End
+, deal +5% damage
+If the target has
+Deathrite【Haste】
+Deathrite【Haste】
+- Base Stack: 3
+- When getting Rupture triggered by getting hit by an Attack Skill from a target with 10+ Speed, lose 1 Stack and gain +1 Rupture Count
+- At 0 Stack, take Gluttony damage equal to Rupture Potency on self; then, this effect expires
+※ Cannot gain additional Stacks of this effect while it is already active
+, deal +5% damage",https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB,unique_mechanic,combat,medium,
+gaze,Gaze,n_corp_e_g_o_contempt_awe_ry_sh,"N Corp. E.G.O::Contempt, Awe Ryōshū",UNKNOWN_FROM_SOURCE,combat,"Grasp that Forbids Falling
+When Staggered, gain 4
+Protection
+Protection
+Take -(X*10)% damage this turn. (Max 100%)
+and gain
+Contempt of the Gaze
+Contempt of the Gaze
+- Gain 7 Protection
+- Gain 7 Damage Down
+- One of this unit's Skill Slots gain +20 Aggro
+- Cannot gain Gaze of Contempt as long as Contempt of the Gaze is active
+- Turn End: this effect expires
+next turn (once per Encounter)
+On death, apply the following effects against 3 enemies that have the most
+Gaze
+Gaze
+- Max Stack: 7
+- Take and deal +10% damage from and against Ryōshū for every 1 Stack of Gaze
+- On death, transfers to this u","https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Contempt,_Awe_Ry%C5%8Dsh%C5%AB",unique_mechanic,combat,medium,

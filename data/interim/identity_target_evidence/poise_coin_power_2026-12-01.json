@@ -1,0 +1,91 @@
+{
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "reviewed_on": "2026-12-01",
+  "scope_note": "Підтверджено відповідність опису в таблиці Uptie IV. Точний момент перевірки порога, Level 65 і спрацювання в клієнті залишаються поза цією звіркою.",
+  "sources": {
+    "meursault_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault#Uptie_Changes",
+      "date": "2026-12-01"
+    },
+    "don_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote#Uptie_Changes",
+      "date": "2026-12-01"
+    },
+    "faust_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust#Uptie_Changes",
+      "date": "2026-12-01"
+    }
+  },
+  "records": {
+    "blade-lineage-mentor-meursault": {
+      "source_snapshot_sha256": "29f6c29f4dacb0d2cb9a572e2defc077a629c3ff689a711cc86eeb1d07f5efe1",
+      "fields": {
+        "blade-lineage-mentor-meursault:skills:0:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.0.effects_text","excerpt":"At 5+ Poise , Coin Power +1"},
+          "target_value": {"amount":5,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"meursault_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":5,"unit":"potency","coin_power":1},"locator":"Draw of the Sword / Uptie Changes / Tier IV / Skill Effect"}]
+        },
+        "blade-lineage-mentor-meursault:skills:1:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.1.effects_text","excerpt":"At 7+ Poise , Coin Power +1"},
+          "target_value": {"amount":7,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"meursault_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":7,"unit":"potency","coin_power":1},"locator":"Acupuncture / Uptie Changes / Tier IV / Skill Effect"}]
+        }
+      }
+    },
+    "blade-lineage-salsu-don-quixote": {
+      "source_snapshot_sha256": "0aac33a6d745f15065ca52e3ea64a8f0af6e3cf56c0266583622f7228a9762a7",
+      "fields": {
+        "blade-lineage-salsu-don-quixote:skills:0:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.0.effects_text","excerpt":"At 5+ Poise on self, Coin Power +1"},
+          "target_value": {"amount":5,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"don_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":5,"unit":"potency","coin_power":1},"locator":"Draw of the Sword / Uptie Changes / Tier IV / Skill Effect"}]
+        },
+        "blade-lineage-salsu-don-quixote:skills:1:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.1.effects_text","excerpt":"At 7+ Poise on self, Coin Power +1"},
+          "target_value": {"amount":7,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"don_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":7,"unit":"potency","coin_power":1},"locator":"Blade Arc / Uptie Changes / Tier IV / Skill Effect"}]
+        },
+        "blade-lineage-salsu-don-quixote:skills:2:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.2.effects_text","excerpt":"At 10+ Poise on self, Coin Power +1"},
+          "target_value": {"amount":10,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"don_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":10,"unit":"potency","coin_power":1},"locator":"Fare Thee Well! / Uptie Changes / Tier IV / Skill Effect"}]
+        }
+      }
+    },
+    "blade-lineage-salsu-faust": {
+      "source_snapshot_sha256": "a6aa57f8c7bdb3edfabe396ff01decb9d63bc64ab62b02f2d12660fb6654c63f",
+      "fields": {
+        "blade-lineage-salsu-faust:skills:0:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.0.effects_text","excerpt":"At 5+ Poise , Coin Power +1"},
+          "target_value": {"amount":5,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"faust_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":5,"unit":"potency","coin_power":1},"locator":"Moonlit Blade Dance / Uptie Changes / Tier IV / Skill Effect"}]
+        },
+        "blade-lineage-salsu-faust:skills:1:clause:0": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.1.effects_text","excerpt":"At 7+ Poise , Coin Power +1"},
+          "target_value": {"amount":7,"unit":"potency","coin_power":1},
+          "evidence": [{"source_id":"faust_uptie","identity_level":null,"identity_uptie":4,"value":{"amount":7,"unit":"potency","coin_power":1},"locator":"Acupuncture / Uptie Changes / Tier IV / Skill Effect"}]
+        }
+      }
+    }
+  }
+}

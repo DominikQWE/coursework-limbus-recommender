@@ -1,0 +1,14 @@
+{
+  "input_files": 195,
+  "processed_identity_files": 195,
+  "total_components": 1317,
+  "component_counts": {
+    "main_skill": 585,
+    "defense_or_alternative_skill": 222,
+    "passive": 510
+  },
+  "issue_count": 0,
+  "issues": [],
+  "target_standard_verified_by_this_script": false,
+  "seed_modified": false
+}

@@ -1,0 +1,103 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+  "identity_name": "Haute Couture::Alteration Shop Rodion",
+  "meta_description": "Haute Couture::Alteration Shop Rodion is a ★★★ Rodion identity in Limbus Company (Tremor, Charge). See skills, passives, resistances, HP 269 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Retouche",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "Enhanced Patterning Sloth Slash Clash calc Condition : Activates against the target of another ally with Second is Welcome-snipping at that ally's Attack End (once per turn) Base Power : 6 Coin : 1 x + 3 Max : 9 [Unclashable] [On Use] Gain +3 Inertia of Drifting Count 1 . [On Hit] At 3+ Inertia of Drifting Potency, Reuse this Coin (once per Skill) [On Hit] Inflict +1 Tremor Count [On Hit] Inflict 1 Mark of Shearing Tremor (Inflict) Charge (Boost)",
+      "clash_calculator_href": "/en/clash-calculator?a=6,6,1&alv=63&aid=haute-couture-alteration-shop-rodion~s1",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Pin and Trim Along the Patterns",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Combat Start] Apply the following effects to this unit, 1 other ally with the earliest Deployment Order (prioritizes Charge Identity ), and 1 ally with the lowest current HP percentage (once per turn): - Apply 2 Offense Level Up - Apply Shield equal to 5% of this unit's max HP (min 1) - If the said ally is Charge Identity , apply an additional 1 Offense Level Up and Shield equal to 5% of this unit's max HP [On Use] Coin Power +1 for every 6 Tremor Potency on target (max 2) [On Use] Consume 5 Inertia of Drifting Count to gain Final Power +2 1 . [On Hit] Gain +6 Inertia of Drifting Count 2 . [On Hit] Inflict +2 Tremor Count 3 . [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] Inflict 1 Sloth Resist Down (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=haute-couture-alteration-shop-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Coupez dans le Biais",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "Deal +30% damage for every Blossom Scissors on self (max 60%) [Combat Start] Apply the following effects to this unit, 1 other ally with the earliest Deployment Order (prioritizes Charge Identity ), and 1 ally with the lowest HP percentage (once per turn): - Apply 1 Second is Welcome-snipping - Apply Shield equal to 10% of this unit's max HP (min 1) [On Use] Coin Power +1 for every 6 Tremor Potency on target (max 2) [On Use] Final Power +1 for every 3 Inertia of Drifting Potency (max 2) [On Use] Consume 5 Inertia of Drifting Count to gain Final Power +2 [Attack End] Gain +5 Inertia of Drifting Count 1 . [On Hit] Inflict +3 Tremor Count [On Hit] Inflict 1 Mark of Shearing 2 . [On Hit] Inflict 3 Tremor 3 . [On Hit] Inflict 1 Mark of Shearing [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] At 5+ Inertia of Drifting Count, consume 5 Inertia of Drifting Count to trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=haute-couture-alteration-shop-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Trimming",
+      "text": "Sloth Trimming Counter Base Power 7 Coin × 1 + 4 Max 11 Tremor (Inflict) Charge (Boost) [Clashable Counter] [Combat Start] Gain +5 Inertia of Drifting Count (2 times per turn) [Combat Start] Apply Shield equal to 10% of this unit's max HP to this unit and 2 other allies with the lowest current HP percentage (min 1, once per turn) [On Use] Clash Power +1 for every 5 Inertia of Drifting Count (max 4) 1 . [On Hit] Inflict 2 Tremor"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Inertia of Drifting",
+      "text": "Combat Inertia of Drifting Gain 1 Inertia of Drifting Potency for every 10 cumulative Inertia of Drifting Count this unit consumes in this Encounter At Attack End of another ally that has Second is Welcome-snipping , activate \"Patterning\" against the said ally's target (once per turn) - [Before Use] If the said target has 2+ Mark of Shearing , activate as \"Cutout\" instead (once per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Snipping in the Alteration Shop are Blossom Scissors",
+      "text": "Combat Snipping in the Alteration Shop are Blossom Scissors Sloth x 2 Owned , Own 2+ Sloth sin resources Envy x 1 Owned , Own 1+ Envy sin resources Turn End: Gain Shield next turn equal to Inertia of Drifting Count At 2+/3+/5+ Inertia of Drifting Potency, Base Skill Final Power +1/+2/+3"
+    },
+    {
+      "type": "support",
+      "name": "First is Thanks-snipping",
+      "text": "Support First is Thanks-snipping Sloth x 4 Owned , Own 4+ Sloth sin resources [ Ally ] DMG +10% 1 ally with the fastest Speed deals +10% damage using Slash Base Skills"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+    "retrieved_at_utc": "2026-11-17T19:52:24.896005+00:00",
+    "sha256": "c87c9d1f8bdf09b7f2d973502edab4be09477402a66b65e97e212375d480e878",
+    "html_file": "data/external/limbusdeck/html/haute-couture-alteration-shop-rodion.html"
+  },
+  "collection_issues": []
+}

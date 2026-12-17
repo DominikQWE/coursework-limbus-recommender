@@ -1,0 +1,9 @@
+{
+  "collected_at": "2026-05-28T18:28:01Z",
+  "recommended_comps": 21,
+  "identities": 177,
+  "egos": 105,
+  "warnings": [
+    "manual_teams_check_failed: name 'pd' is not defined"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "to-remain-oneself-[宁作吾]-hong-lu",
+  "index_metadata": {
+    "display_name": "To Remain Oneself [宁作吾] Hong Lu",
+    "sinner": "Hong Lu",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:13.840932+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "To Remain Oneself [宁作吾] Hong Lu",
+    "source_url": "https://limbusdeck.com/en/database/egos/to-remain-oneself-[宁作吾]-hong-lu",
+    "source_html_sha256": "f65bcfde82752e5d13862a2b58f7aaa950cbbe87106b6405e6cbbf27f54989c4",
+    "awakening": {
+      "name": "To Remain Oneself [宁作吾]",
+      "description_raw": "Skills To Remain Oneself [宁作吾] Pride Slash Base Power 10 + Coin x + 6 = Max 22 [On Use] Gain 4 Poise [Before Attack] Final Power +1 for every 5 ( Poise Potency + Poise Count) (max 3) [Before Attack] If this unit does not have Thunderer or Higher Thunderer , recuperate half of E.G.O resources and SP consumed by this Skill (rounded down; this effect applies to Corrosion Skill as well if it activated due to the \"To Corrode\" probability when using the Awakening Skill) [Before Attack] If this unit has Thunderer , gain +1 Atk Weight and deal +25% damage [Before Attack] If this unit has Higher Thunderer , gain +2 Atk Weight and deal +45% damage [Attack End] Gain 5 Thunderer - If this unit has Thunderer or Higher Thunderer , consume all of it and gain 5 Higher Thunderer 2 . If this unit has Thunderer , deal +( Poise Potency)% damage on Critical Hit (max 20%) If this unit has Higher Thunderer , deal +( Poise Potency + Poise Count)% damage on Critical Hit (max 40%) [On Hit] Inflict 3 Sinking Sinking (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 10,
+        "coin_power": 6,
+        "coin_count": 2,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "To Remain Oneself [宁作吾]",
+      "description_raw": "Corrosion Skill Corrosion To Remain Oneself [宁作吾] Pride Pierce Base Power 4 + Coin x + 4 = Max 16 [Indiscriminate] Targets randomly [On Use] Gain 4 Poise and +4 Poise Count [Before Attack] If this unit has Thunderer or Higher Thunderer , gain +2 Atk Weight, Base Power +2, and Coin Power +2 [Attack End] Gain 5 Thunderer - If this unit has Thunderer or Higher Thunderer , consume all of it and gain 5 Higher Thunderer 1 . Unbreakable Coin [On Hit] Deal Pride damage by 10% of the damage dealt (max 10) 2 . Unbreakable Coin [On Hit] Deal Pride damage by 15% of the damage dealt (max 15) 3 . Unbreakable Coin If this unit has Thunderer , deal +( Poise Potency)% damage on Critical Hit (max 30%) If this unit has Higher Thunderer , deal +( Poise Potency + Poise Count)% damage on Critical Hit (max 60%) [On Hit] Inflict 2 Sinking and +2 Sinking Count [On Hit] Deal Pride damage by 25% of the damage dealt (max 25) Sinking (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 4,
+        "coin_power": 4,
+        "coin_count": 3,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "So is Writ, an Ode to Wine",
+      "description_raw": "Turn End: among the E.G.O resources consumed to use To Remain Oneself Hong Lu (Sloth, Gloom, Pride), gain 1 E.G.O resource of the least-owned Affinity. Deal +1% damage for every Thunderer or Higher Thunderer Stack lost or consumed in this Encounter (max 15%)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 1,
+      "gloom": 2,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Endured",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

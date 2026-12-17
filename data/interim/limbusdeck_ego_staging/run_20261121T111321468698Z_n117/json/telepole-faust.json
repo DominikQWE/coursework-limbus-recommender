@@ -1,0 +1,80 @@
+{
+  "source_slug": "telepole-faust",
+  "index_metadata": {
+    "display_name": "Telepole Faust",
+    "sinner": "Faust",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:10.532305+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Telepole Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/telepole-faust",
+    "source_html_sha256": "a3f16d295a3cf1ff4d0aedf2b1298e5a9ed6d88af72a52fdce34eeb8f73a6614",
+    "awakening": {
+      "name": "Telepole",
+      "description_raw": "Skills Telepole Envy Pierce Base Power 22 + Coin x + 6 = Max 28 1 . [On Hit] Inflict 3 Paralyze [Attack End] Gain +7 Charge Count [Heads Attack End] Apply 1 Envy Power Up and 1 Haste to 2 random allies next turn, and this unit gains +3 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 6,
+        "coin_count": 1,
+        "max_power_displayed": 28,
+        "max_power_calculated": 28,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Telepole",
+      "description_raw": "Corrosion Skill Corrosion Telepole Envy Pierce Base Power 24 + Coin x + 10 = Max 34 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 5 Paralyze [Attack End] Gain +10 Charge Count [Tails Attack End] Inflict 2 Paralyze and 2 Bind on 2 random units next turn, gain +3 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 34,
+        "max_power_calculated": 34,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Adaptive Release",
+      "description_raw": "While this unit has Charge , deal +2% damage per Charge Count. Skills spend -2 Charge Count.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "lust": 3,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

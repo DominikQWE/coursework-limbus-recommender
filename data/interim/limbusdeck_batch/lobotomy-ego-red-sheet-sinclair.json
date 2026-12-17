@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-red-sheet-sinclair",
+  "identity_name": "Lobotomy E.G.O::Red Sheet Sinclair",
+  "meta_description": "Lobotomy E.G.O::Red Sheet Sinclair is a ★★ Sinclair identity in Limbus Company (Rupture). See skills, passives, resistances, HP 252 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Magnify Wound",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 5,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Rupture [On Hit] If target has 5+ Rupture , gain 1 Talisman",
+      "clash_calculator_href": "/en/clash-calculator?a=5,5,1&alv=65&aid=lobotomy-ego-red-sheet-sinclair~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Proliferating Talismans",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=65&aid=lobotomy-ego-red-sheet-sinclair~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rupturing Talisman",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Spend 5 Talisman on self; Give 5 Talisman 2 . [On Hit] If target has Talisman , inflict +3 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=65&aid=lobotomy-ego-red-sheet-sinclair~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gluttony Guard Guard Base Power 8 Coin × 1 + 8 Max 16 [On Use] Gain 1 Talisman"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Unfixing Talismans",
+      "text": "Combat Unfixing Talismans Gluttony x 3 Res , 3-skill Gluttony Resonance [ Enemy ] Rupture Potency +1 On hit, if the target had Rupture , gain 1 Talisman ."
+    },
+    {
+      "type": "support",
+      "name": "Wishing Talisman",
+      "text": "Support Wishing Talisman Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Enemy ] Rupture Potency +1 1 ally with the highest current HP inflicts +1 more Rupture Potency with Attack and Counter Skills"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-red-sheet-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:30:03.173877+00:00",
+    "sha256": "2c58f863184a915f18462355e32facf8d95b69f2c2921e701d1bb81b7109df39",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-red-sheet-sinclair.html"
+  },
+  "collection_issues": []
+}

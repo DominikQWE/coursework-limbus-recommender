@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-director-rodion",
+  "identity_name": "Liu Assoc. South Section 4 Director Rodion",
+  "meta_description": "Liu Assoc. South Section 4 Director Rodion is a ★★★ Rodion identity in Limbus Company (Burn). See skills, passives, resistances, HP 257 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Flaming Fists",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 3 Burn on target (Max 2) 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=liu-assoc-south-section-4-director-rodion~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Fiery Knifehand-Combust",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 6 Burn on target (Max 2) 1 . [On Hit] Inflict +1 Burn Count 2 . [On Hit] Inflict +1 Burn Count 3 . [Heads Hit] Inflict +1 Burn Count [On Hit] If target has 6+ Burn Count, apply 3 Burn to 2 targets that have no Burn or have the least Burn Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=liu-assoc-south-section-4-director-rodion~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Pinpoint Blitz",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Burn , Coin Power +1 If target has 6+ Burn and Burn Count, deal +30% damage 1 . [On Hit] Inflict 1 Burn 2 . [On Hit] Inflict 1 Burn 3 . [On Hit] Inflict 2 Burn 4 . [On Hit] Inflict Wrath Affinity damage equal to Burn Potency on target. (Max 30) Reduce Target's Burn Count by 2",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=67&aid=liu-assoc-south-section-4-director-rodion~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Wrath Counter Counter Base Power 9 Coin × 1 + 7 Max 16 Burn (Inflict) 1 . [On Hit] Inflict 1 Burn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Burning Passion",
+      "text": "Combat Burning Passion Wrath x 3 Res , 3-skill Wrath Resonance [ Ally ] DMG +10% Deal +10% damage for every 6 Burn Potency on target (Max 30%) Combat Start: If all enemies have 6+ Burn Potency, apply 1 Wrath DMG Up to (highest Wrath A-Reson.) allies in Deployment order - In Focused Encounters, the above activates when all enemy Parts have 6+ Burn Potency - If the ally is a Liu Association Fixer, apply 1 Attack Power Up"
+    },
+    {
+      "type": "support",
+      "name": "Passionate Cheer",
+      "text": "Support Passionate Cheer Wrath x 6 Owned , Own 6+ Wrath sin resources [ Ally ] DMG +5% 1 ally with the least SP deals +5% Pierce damage for every 6 Burn Potency on target On Hit (Max 15%)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-director-rodion",
+    "retrieved_at_utc": "2026-11-17T20:29:13.461381+00:00",
+    "sha256": "8b586c461563bd76f87b18dfcfaebc6d07d78d3a734872c5371936ece151e2db",
+    "html_file": "data/external/limbusdeck/html/liu-assoc-south-section-4-director-rodion.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,41 @@
+{
+  "version": "v10",
+  "type": "rule_based_classifier",
+  "created_at_utc": "2026-11-14T14:59:59.597739+00:00",
+  "previous_version": "v9",
+  "classifier_sha256": "efce80608ebf7a9c00cd95278eb3a27fac1fe3d5b9f2904cf077186625bf5c16",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "review_sha256": "2afe5f34eb2ee53068436243e638e7d314aac536d34efd2e89c06f095d5bf211",
+  "development_metrics": {
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "micro_f1": 1.0
+  },
+  "audit": {
+    "descriptions": 115,
+    "classified": 104,
+    "unclassified": 11,
+    "coverage": 0.9043478260869565,
+    "gold_labels_available": false
+  },
+  "verified_tests": 216,
+  "new_effect_classes": 0,
+  "newly_classified_identities": [
+    "multicrack_office_fixer_heathcliff",
+    "lccb_assistant_manager_ishmael"
+  ],
+  "changes": [
+    "Wiki tooltip support for Max Charge",
+    "Max Charge condition guard",
+    "Guard Skill Final Power recognition"
+  ],
+  "limitations": [
+    "Development F1 is not independent accuracy.",
+    "Audit coverage is not precision or recall.",
+    "Classifier is rule-based, not ML-trained.",
+    "Numerical effect values are not extracted.",
+    "Activation conditions are not modeled.",
+    "Independent holdout has not been evaluated."
+  ]
+}

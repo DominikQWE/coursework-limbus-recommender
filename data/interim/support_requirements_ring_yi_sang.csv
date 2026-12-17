@@ -1,0 +1,2 @@
+﻿id_code,display_name,support_passive_name,source_url,sin,amount,activation_type,requirements_json,logical_operator,parse_status,proposed_requirement,http_status,collection_status,review_status
+the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,Practices on Aesthetics,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang,Lust,4,owned,"[{""sin"": ""Lust"", ""amount"": 4}]",single,simple,4 Lust owned,200,recovered_from_wiki,needs_manual_review

@@ -1,0 +1,28 @@
+metric,value,source_file,notes
+identity_rows,175,identities_seed.csv,manual seed — джерело істини MVP
+identity_columns,62,identities_seed_template.csv,еталон схеми CSV
+identity_verified_true,5,identities_seed.csv,is_verified=True
+identity_verified_false,170,identities_seed.csv,is_verified=False
+duplicate_id_code_count,0,identities_seed.csv,дублікати id_code у manual seed
+identity_auto_rows,175,identities_seed_auto.csv,авто-кандидати bulk import
+identity_manual_only_count,1,identity_dataset_quality_summary.csv,id_code лише в manual
+identity_auto_only_count,1,identity_dataset_quality_summary.csv,id_code лише в auto
+taxonomy_manual_rows,67,effect_tag_taxonomy.csv,перевірена manual taxonomy
+taxonomy_auto_rows,54,effect_tag_taxonomy_auto.csv,авто taxonomy
+audit_total_issues,1312,identity_effects_audit_report.csv,рядки-порушення в детальному аудиті
+audit_high_issues,43,identity_effects_audit_report.csv,severity=high
+audit_medium_issues,190,identity_effects_audit_report.csv,severity=medium
+audit_low_issues,1079,identity_effects_audit_report.csv,severity=low
+high_review_queue_count,43,identity_review_queue_high.csv,ідентичності з high пріоритетом рев’ю
+passive_tags_unknown_count,43,identity_passives_audit_summary.csv,passive_tags=UNKNOWN_FROM_SOURCE
+passive_text_extracted_count,170,identity_passives_audit_summary.csv,ідентичності з витягнутим passive текстом
+passive_proposal_rows,172,identity_passive_tag_proposals.csv,рядки пропозицій passive_tags
+passive_proposals_high_confidence,2,identity_passive_tag_proposals.csv,confidence=high
+passive_proposals_medium_confidence,105,identity_passive_tag_proposals.csv,confidence=medium
+passive_proposals_low_confidence,65,identity_passive_tag_proposals.csv,confidence=low
+passive_unique_mechanics_count,56,identity_passive_unique_mechanics.csv,рядки звіту унікальних механік
+ego_seed_rows,0,ego_seed.csv,дані E.G.O (порожній шар — лише заголовок)
+ego_template_columns,15,ego_seed_template.csv,колонки схеми E.G.O
+current_identity_layer_status,frozen_for_mvp_with_known_limitations,coursework_dataset_metrics.csv,заморозка identity шару для coursework MVP
+current_ego_layer_status,schema_created_but_not_populated,ego_seed_template.csv / ego_seed.csv,шаблон створено; рядки даних не заповнені
+current_recommender_status,data_pipeline_ready_for_quality_aware_scoring,coursework_dataset_metrics.csv,pipeline даних готовий до quality-aware scoring

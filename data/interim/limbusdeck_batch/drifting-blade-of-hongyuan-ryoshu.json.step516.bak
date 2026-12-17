@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/drifting-blade-of-hongyuan-ryoshu",
+  "identity_name": "Drifting Blade of Hongyuan Ryoshu",
+  "meta_description": "Drifting Blade of Hongyuan Ryoshu (Drifting Blade of Hongyuan Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Poise, Rupture). See skills, passives, resistances, HP 265 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Hey, Back Off",
+      "sin": "Gloom",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Poise on self + Rupture on target) (max 2) [On Use] Gain +1 Poise Count [On Unopposed Attack] Inflict +1 Rupture Count 1 . +20% Damage on Critical Hit [On Hit] Inflict 2 Rupture [On Crit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=6,7,1&alv=66&aid=drifting-blade-of-hongyuan-ryoshu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Engraved in Flesh and Bone [銘肌鏤骨]",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 6 ( Poise on self + Rupture on target) (max 2) [On Use] Gain +2 Poise Count 1 . [On Hit] Inflict +2 Rupture Count 2 . [On Hit] Gain Poise equal to (( Rupture on target / 5) + 2) (max 6; rounded down) 3 . +20% Damage on Critical Hit [On Hit] Inflict 2 Rupture [On Crit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=drifting-blade-of-hongyuan-ryoshu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Aiding Strike [加斥我援]",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain 2 Protector's Stance [On Use] If target has 3+ types of negative effects, Final Power +1 [On Use] Coin Power +1 for every 6 ( Poise on self + Rupture on target) (max 2) [On Use] Gain +3 Poise Count [On Use] Gain 3 Poise 1 . [On Hit] Inflict +2 Rupture Count 2 . [On Hit] Inflict 1 Rupture [On Crit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Rupture [On Crit] Inflict 1 Rupture 4 . [Coin Start] Deal +2% damage on Critical Hit for every ( Poise on self + Rupture on target) (max 120%) [On Hit] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=70&aid=drifting-blade-of-hongyuan-ryoshu~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Sentinel",
+      "text": "Pride Sentinel Guard Base Power 3 Coin × 1 + 10 Max 13 Clashable Guard [Combat Start] Gain 2 Protector's Stance [On Use] This Skill gains +1 Defense Level for every 10% HP this unit cumulatively lost in this Encounter (max 6; based on max HP at the time of activation) [Clash Win] Gain Poise by Rupture on target (max 5; once per turn) 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "I.L.T.L.T. (I would've Liked to walk The Lord's path Together)",
+      "text": "Combat I.L.T.L.T. (I would've Liked to walk The Lord's path Together) When another ally's Skill hits an enemy: After that Attack, use \"Hey, Back Off\" as an Unopposed Attack against the enemy (once per turn) In the same turn this unit Substituted in or Returned to the battlefield, gain 2 Protector's Stance When this unit activates Unopposed Attack due to The Lord of Hongyuan Hong Lu's \"The Heishou Lord\" Passive, treat this unit as if it has \"Heishou Pack\" or \"Jia Family\" Trait Keywords"
+    },
+    {
+      "type": "combat",
+      "name": "Loyal Warrior",
+      "text": "Combat Loyal Warrior Pride x 3 Owned , Own 3+ Pride sin resources [ Ally ] DMG +30% If an ally is killed by enemy attack, or if the attacked ally's HP is at less than 25% after the attack: After that Attack, Drifting Blade of Hongyuan Ryōshū uses \"Aiding Strike\" as an Unopposed Attack against that enemy (once per Encounter) - The Lord of Hongyuan Hong Lu may activate this effect 1 more time past its usage limit If \"Hey, Back Off\" is activated via the Passive 'I.L.T.L.T.', the Skill deals +30% damage on Critical Hit and heals 2~4 SP for 1 other ally with the lowest SP (once per turn; excluding allies at -40 or lower SP)"
+    },
+    {
+      "type": "support",
+      "name": "Drifter",
+      "text": "Support Drifter Gluttony x 3 Owned , Own 3+ Gluttony sin resources Pride x 3 Owned , Own 3+ Pride sin resources Combat Start: The ally with the earliest Deployment order gains 1 Shield for every Poise on self (max 10)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/drifting-blade-of-hongyuan-ryoshu",
+    "retrieved_at_utc": "2026-11-17T19:50:25.134832+00:00",
+    "sha256": "1a300b52de396e25022475c750898cdb852c74c9fcc3779e276edb6b800db538",
+    "html_file": "data/external/limbusdeck/html/drifting-blade-of-hongyuan-ryoshu.html"
+  },
+  "collection_issues": []
+}

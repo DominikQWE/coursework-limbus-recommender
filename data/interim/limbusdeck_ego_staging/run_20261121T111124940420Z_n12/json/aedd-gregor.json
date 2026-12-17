@@ -1,0 +1,79 @@
+{
+  "source_slug": "aedd-gregor",
+  "index_metadata": {
+    "display_name": "AEDD Gregor",
+    "sinner": "Gregor",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:27.644555+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "AEDD Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/aedd-gregor",
+    "source_html_sha256": "9cbac78ab854e40f03d8beca61e0e76cb06b7702486e86c2c1ac4f16b5d80613",
+    "awakening": {
+      "name": "AEDD",
+      "description_raw": "Skills AEDD Gloom Blunt Base Power 22 + Coin x + 5 = Max 27 [Before Attack] Gain +10 Charge Count 1 . [On Hit] Inflict 15 Spark Discharge Charge (Boost)",
+      "numeric": {
+        "base_power": 22,
+        "coin_power": 5,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "AEDD",
+      "description_raw": "Corrosion Skill Corrosion AEDD Gloom Blunt Base Power 24 + Coin x + 7 = Max 31 [Indiscriminate] Prioritizes units with Charge [Before Attack] Gain +10 Charge Count 1 . [On Hit] Inflict 15 Spark Discharge and +7 Charge Count Charge (Boost)",
+      "numeric": {
+        "base_power": 24,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 31,
+        "max_power_calculated": 31,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Alternating Discharge",
+      "description_raw": "On hit with a Heads coin, spend 2 Charge Count to give +1 Charge Count to the Charge -possessing ally with the lowest Charge Count",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gloom": 3,
+      "envy": 3
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -2,6 +2,117 @@
 
 Формат: майлстоуни курсового проєкту та зміни на рівні даних / документації. Детальний статус — у `docs/project_status.md`.
 
+## 15.12.2026 — складені ресурсні дії після КТ‑8.1
+
+- `team_mechanics_v1` передає фактичний дебет залежній дії за точним джерельним ID і контекстом виконання. Підтримано сумісні форми `up_to`, власну витрату та захист від повторного списання.
+- Перевірено Repudiation Hong Lu, Rosespanner Gregor, Rosespanner Meursault і наявний сценарій Dimension Shredder Yi Sang. Зафіксований знімок і комплект подання збережено. [Технічний звіт](docs/mechanics/compound_action_projection_2026-12-15.md)
+
+## КТ‑8.1 · комплект програмного продукту
+
+- Власник прийняв КТ‑7 у погодженому механічному обсязі.
+- Сформовано окремий ZIP з українською інструкцією, точними версіями залежностей, контрольними складами й маніфестами SHA-256. Джерельні дані відновлюються з дозволеної копії. [Комплект і запуск](docs/submission.md)
+- У чистому віртуальному середовищі встановлено залежності з включених wheels офлайн і відтворено 20 HTTP-контролів на розпакованій копії. [Результати чистого запуску](defense_artifacts/submission_2026_12_14/clean_verification.json) · [Матеріали для диплома](docs/project_status.md)
+
+## 14.12.2026 — КТ‑7 · інтеграція механічного відбору
+
+- Власник прийняв інженерну частину КТ‑6 і погодив механічну інтеграцію КТ‑7. Незалежний ML-експеримент залишається відкритим.
+- Builder показує джерельне пояснення рішення та дає вибрати базовий Score. API повертає `team_mechanics_v1` для фактичного складу. Чинний CLI приймає той самий запит у JSON.
+- У браузері перевірено сім основних архетипів, базовий режим Charge, фіксацію Identity та відповідність API й CLI. [Результати й знімки](docs/project_status.md) · [Запуск і вимоги до комплекту](docs/predefense.md)
+
+## 14.12.2026 — КТ‑6 · підготовка незалежного оцінювання
+
+- Власник прийняв КТ‑5 з обмеженнями локального пошуку й погодив КТ‑6.
+- Для 30 складів №667/668 повторно перевірено допустимість, відтворювані механічні ознаки та груповане розбиття. В історичному Expert ranker виправлено схему ознак і прямий витік оцінок до матриці.
+- У двох бланках числових оцінок 0. Повне незалежне порівняння політик КТ‑5 потребує джерельних оцінок спільних складів. [Звіт КТ‑6](defense_artifacts/tables/kt6_readiness_2026-12-14.json) · [Розмітка](docs/team_review_readiness_668_v1.md#розмітка-кт-6)
+
+## 14.12.2026 — КТ‑5: механічний відбір повної команди
+
+- Власник прийняв КТ‑4 з обмеженнями та погодив КТ‑5.
+- Чинний Beam Search формує baseline. Пул доповнюють локальні заміни активних Identity, підтримок і E.G.O. у відповідному слоті. Оцінювання з `team_mechanics_v1` може змінити кінцевий склад за наявності механічного приросту зі збереженням необхідних можливостей та обмежень.
+- Builder використовує механічний режим для генерації. Чинна відповідь залишається доступною для запитів без нової політики. Режим `baseline` у парній перевірці повертає старий активний вибір після оцінювання того самого пулу.
+- Зафіксовано парні запуски семи архетипів і трьох контрольних складів. [Вихідні дані експерименту](defense_artifacts/tables/kt5_comparison_2026-12-14.json) · [Стан і підсумки](docs/project_status.md).
+
+## 14.12.2026 — КТ‑4: проєкція механічних взаємодій команди
+
+- Власник прийняв КТ‑2/КТ‑3 із задокументованими обмеженнями та погодив КТ‑4.
+- `analyze_team()` отримав опційний результат `team_mechanics_v1` із джерелами ефектів, характеристиками навичок, умовами, проєкціями подій, запасів, життєвого циклу статусів і спільного бюджету Sin для явно вибраних E.G.O.
+- `compare_team_mechanics()` повертає додані, втрачені та змінені можливості й результати для двох складів зі спільним знімком і контекстом. [Контракт і відтворення](docs/data_pipeline.md#командні-розрахунки-кт-4) · [Поточний стан](docs/project_status.md).
+
+## 14.12.2026 — перевірка КТ‑2/КТ‑3 і виправлення подвійного обліку Charge
+
+- У навичці LCE E.G.O::Dimension Shredder Yi Sang поєднано джерельний заголовок `On Use` із дією витрати Charge Count. Аналізатор використовує один ефект із порогом 7–14, а ID дубліката зберігається з посиланням на канонічний запис.
+- За явно невиконаної умови аналізатор повертає `ineligible` і не пропонує залежні зв’язки для цього ефекту в заданому контексті. За відсутності достатніх бойових фактів фактичне спрацювання залишається `unknown`.
+- Побудовано відтворюваний компонентний знімок і перевірено контрольні склади Charge, Tremor та Sinking. [Аудит знімка](data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1/audit.json) · [Результати й умови переходу до КТ‑4](docs/project_status.md).
+
+## MVP 0.8.2 — coursework draft updated (recommender pipeline 0.7.3–0.7.5)
+
+- **`docs/coursework_full_draft.md`:** вступ (комбінаторна рекомендація, аналогії доменів), розділ 3 (E.G.O, optimizer, beam search), розділ 4 (proxy metrics, таблиця evaluation), розділ 5 (`run_full_demo.py`), висновки (повний цикл).
+- Таблиці: фінальні майлстоуни, evaluation by profile, demo output files.
+- Placeholders: Рис. 3.3 (combinatorial optimizer), Рис. 4.1 (proxy evaluation).
+- **`coursework_source_map.md`**, **`coursework_report_checklist.md`**, **`coursework_word_export_notes.md`** оновлено.
+
+## MVP 0.7.5 — demo readiness package
+
+- **`scripts/run_full_demo.py`:** повний прогон `demo_recommend_build` → `demo_optimize_build` → `evaluate_recommendations`; SHA256 перевірка seed; **`final_demo_summary.csv`**, **`final_demo_profile_results.csv`**.
+- **`docs/demo_scenario.md`**, **`docs/demo_commands.md`**, **`docs/demo_explanation_for_supervisor.md`** — сценарій захисту українською.
+- Без змін scoring logic і seed; лише demo packaging.
+
+## MVP 0.7.4 — recommendation evaluation metrics
+
+- **`src/recommender/evaluation.py`:** proxy metrics (core/secondary/unique/sin/ego coverage, diversity, identity quality, quality risk, passive uncertainty, explainability); `overall_proxy_score` 0–100; `evaluate_team_recommendation`, `evaluate_profile_results`.
+- **`scripts/evaluate_recommendations.py`:** CLI with `--regenerate`, `--profile`; reads optimization CSVs.
+- Outputs: **`recommendation_evaluation_summary.csv`**, **`recommendation_evaluation_profile_details.csv`**.
+- Not supervised accuracy — suitable for explainable recommender without labeled target teams; **no** seed patching.
+
+## MVP 0.7.3 — combinatorial build optimizer
+
+- **`src/recommender/combinatorial_optimizer.py`:** `optimize_build`, `score_team_combination`, beam/greedy search over candidate pool; team score components (identity sum, tag coverage, unique mechanics, sin proxy, optional E.G.O, diversity, quality/passive penalties); Ukrainian `explanation_uk`.
+- **`scripts/demo_optimize_build.py`:** CLI `--profile`, `--team-size`, `--candidate-pool-size`, `--include-ego`, `--top-teams`, `--strategy`, `--all-profiles`.
+- Outputs: **`build_optimization_demo_results.csv`**, **`build_optimization_team_details.csv`**.
+- Heuristic optimizer for nonlinear combination problems without ground-truth team scores; **no** seed patching.
+
+## MVP 0.7.2 — E.G.O integration in quality-aware recommender
+
+- **`src/recommender/ego_recommender.py`:** завантаження E.G.O (verified ∪ auto), `parse_sin_resource_cost`, `score_ego_for_profile`, `recommend_ego_for_identity`, `recommend_ego_for_team`, `estimate_team_sin_generation` (проксі за `skill_*_sin`).
+- **`quality_aware_recommender.py`:** параметр **`include_ego`** у `recommend_team`; поля `ego_recommendations`, `team_sin_generation`, `ego_resource_coverage`, `ego_synergy_summary`.
+- **`build_profiles.py`:** оновлені евристичні **`useful_sins`** за профілями.
+- **`demo_recommend_build.py`:** `--include-ego`, `--ego-top-n`, `--ego-only`; **`ego_recommendation_demo_results.csv`**.
+- Документація: **`docs/recommender_mvp_0_7.md`**, **`docs/ego_data_layer.md`**, **`docs/project_status.md`**, **`docs/data_pipeline.md`**.
+- **`identities_seed.csv`**, **`ego_seed.csv`**, **`ego_seed_auto.csv` не змінюються**; merge E.G.O **не** виконується.
+
+---
+
+## MVP 0.7.1 — E.G.O dataset import POC
+
+- **`scripts/import_ego_from_web.py`:** імпорт E.G.O з wiki.gg (fallback Fandom); режими **`--mode test`** (5 curated), **`--mode discover`** (Category:E.G.O → **`ego_import_discovered_sources.csv`**, без перезапису auto seed), **`--mode bulk-lite`** (до N кандидатів).
+- Схема **`ego_seed_template.csv`** розширена до **24 колонок** (awakening/corrosion/passive, tag buckets, `ego_slot`, …); **`ego_seed.csv`** — лише заголовок (verified шар порожній); **`ego_seed_auto.csv`** — auto-рядки з **`is_verified=False`**, **`importer_parser_version: 0.7.1_ego_poc`**.
+- Діагностика: **`ego_import_sources.csv`**, **`ego_import_discovered_sources.csv`** (~112 listing у discover).
+- Теги: **`audit_identity_effects.collect_expected_tags_from_text`** + таксономія; Love/Hate **не** зводиться до charge.
+- **`docs/ego_data_layer.md`** (українською); оновлено **`docs/data_pipeline.md`**, **`docs/project_status.md`**.
+- **`identities_seed.csv` / `identities_seed_auto.csv` не змінюються**; merge auto → **`ego_seed.csv` не виконується**; recommender / API / frontend **не** змінювались.
+
+---
+
+## MVP 0.8.2 — Word-ready coursework draft export
+
+- **`scripts/export_coursework_docx.py`:** читає **`docs/coursework_full_draft.md`**, генерує **`reports/coursework_limbus_recommender_draft.docx`** (A4, Times New Roman 14, інтервал 1,5, поля 25/15/20/20 мм, відступ 1,25 см, вирівнювання по ширині); титульна сторінка ЧНУ; розриви сторінок перед основними розділами; таблиці Markdown → Word; placeholder-и рисунків; код — Courier New 10 pt.
+- **`docs/coursework_docx_generation_report.md`:** статистика генерації, placeholder-и, застосоване форматування.
+- Залежність експорту: **`python-docx`** (`pip install python-docx`).
+- **`identities_seed.csv`**, recommender, API, frontend, interim CSV **не змінювались**.
+
+---
+
+## MVP 0.8.1 — coursework full draft preparation
+
+- **`docs/coursework_full_draft.md`:** повна українська чернетка пояснювальної записки (розділи 1–6, висновки, джерела, додатки) за методологією ML lifecycle; таблиці з фактичними метриками; placeholder-и рисунків 1.1–6.1; акцент на **гібридному quality-aware recommender** (не нейромережа).
+- **`docs/coursework_source_map.md`:** карта джерел по розділах (файли, CSV, рисунки/таблиці, статус редагування).
+- **`docs/coursework_report_checklist.md`:** чекліст структури, форматування, повноти, демо та передачі керівнику.
+- **`docs/coursework_terminology.md`:** глосарій доменних термінів українською.
+- Оновлено **`docs/project_status.md`**, **`CHANGELOG.md`**.
+- **`identities_seed.csv` не змінюється**; **`identities_seed_auto.csv` не змінюється**; recommender / API / frontend / demo dataset **не** змінювались; згенеровані CSV **не** перезаписувались.
+
+---
+
 ## MVP 0.7.0 — quality-aware recommendation engine
 
 - **`src/recommender/build_profiles.py`:** профілі збірок (bleed, rupture, tremor, sinking, burn, poise, charge) з core/secondary/passive/unique tags; Love/Hate **не** зводиться до charge.

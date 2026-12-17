@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-6-sinclair",
+  "identity_name": "Zwei Assoc. South Section 6 Sinclair",
+  "meta_description": "Zwei Assoc. South Section 6 Sinclair is a ★★ Sinclair identity in Limbus Company (Tremor). See skills, passives, resistances, HP 286 and speed 2–4, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Baton",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[Clash Lose] Gain 2 Protection 1 . [On Hit] Inflict 2 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,1&alv=63&aid=zwei-assoc-south-section-6-sinclair~s1",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Suppress",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +4 Aggro to this Skill Slot next turn [Clash Lose] Inflict 6 Tremor 2 . [On Hit] Inflict 6 Tremor [On Hit] Inflict 2 Damage Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,2&alv=63&aid=zwei-assoc-south-section-6-sinclair~s2",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Strong Strike",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 7,
+      "coin_count": 1,
+      "coin_power": 13,
+      "shown_max": 20,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] Give 1 Protection to the ally with the least HP next turn [On Use] Gain +10 Aggro to this Skill Slot next turn 1 . [On Hit] Trigger Tremor Burst [On Hit] If target has 5+ Tremor upon Tremor Burst , gain 2 Protection next turn [On Hit] Inflict 2 Blunt Fragility",
+      "clash_calculator_href": "/en/clash-calculator?a=7,13,1&alv=63&aid=zwei-assoc-south-section-6-sinclair~s3",
+      "clash_calculator_alv": 63,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gloom Guard Guard Base Power 12 Coin × 1 + 6 Max 18 [On Use] Gain +4 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Your Shield",
+      "text": "Combat Your Shield Gloom x 2 Res , 2-skill Gloom Resonance At the start of the combat phase, give 2 Defense Power Up and 1 Protection to allies adjacent to this unit on the Dashboard."
+    },
+    {
+      "type": "support",
+      "name": "Stubbornness",
+      "text": "Support Stubbornness Gloom x 4 Owned , Own 4+ Gloom sin resources [ Ally ] Defense +10 1 ally with the least HP takes -10% damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-6-sinclair",
+    "retrieved_at_utc": "2026-11-17T20:39:42.303600+00:00",
+    "sha256": "e127026d220ed7bc22531e1c9e8adc6dd85139922c6ddff9988e53f87bc8b33d",
+    "html_file": "data/external/limbusdeck/html/zwei-assoc-south-section-6-sinclair.html"
+  },
+  "collection_issues": []
+}

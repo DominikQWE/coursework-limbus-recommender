@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "numeric_table",
+    "source_slug": "meta",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/meta.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/meta.json",
+    "html_file": "numeric_table--meta.json.gz",
+    "sha256": "f9ec8268ade6a66503edd103b20ac441b1113513aac942e7ee768021a723c1ba",
+    "collected_at": "2026-12-03T21:51:02.574852+00:00"
+  },
+  {
+    "kind": "numeric_table",
+    "source_slug": "identities",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/identities.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/identities.json",
+    "html_file": "numeric_table--identities.json.gz",
+    "sha256": "d7fd4c42fb41c2e41db5fa47367d59777617a2a41f4024dea4df9243e66ce1b0",
+    "collected_at": "2026-12-03T21:51:02.621656+00:00"
+  },
+  {
+    "kind": "numeric_table",
+    "source_slug": "egos",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/egos.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/egos.json",
+    "html_file": "numeric_table--egos.json.gz",
+    "sha256": "9da5441b2d9d511e038a8f84ea4bd966bf4bed79b9ba1e538e3fd06e7cdd5ad3",
+    "collected_at": "2026-12-03T21:51:02.765168+00:00"
+  },
+  {
+    "kind": "numeric_table",
+    "source_slug": "skills",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/skills.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/skills.json",
+    "html_file": "numeric_table--skills.json.gz",
+    "sha256": "a6c9f1a7c9b638f8df9475b442130d6afe4b0989b408359a6b6389982b16cc7f",
+    "collected_at": "2026-12-03T21:51:03.282735+00:00"
+  }
+]

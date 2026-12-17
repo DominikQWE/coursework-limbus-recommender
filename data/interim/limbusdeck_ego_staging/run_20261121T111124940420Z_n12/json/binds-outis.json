@@ -1,0 +1,81 @@
+{
+  "source_slug": "binds-outis",
+  "index_metadata": {
+    "display_name": "Binds Outis",
+    "sinner": "Outis",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:30.577349+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Binds Outis",
+    "source_url": "https://limbusdeck.com/en/database/egos/binds-outis",
+    "source_html_sha256": "e2600dd027375d20e51b5b8e745629a2a510a170af2bc78b235d550b5d0066a7",
+    "awakening": {
+      "name": "Binds",
+      "description_raw": "Skills Binds Pride Blunt Base Power 20 + Coin x + 10 = Max 30 [Before Attack] Gain (highest Pride or Sloth Reson. - 2) Atk Weight (max 2) Amount of Stagger Threshold raised by Tremor Burst increases by 100% [Attack End] For 3 turns, lose 8 SP at Turn End 1 . [On Hit] Inflict 6 Tremor [On Hit] Trigger Amplitude Conversion into Tremor - Fracture [On Hit] Trigger Tremor Burst Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 10,
+        "coin_count": 1,
+        "max_power_displayed": 30,
+        "max_power_calculated": 30,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Binds",
+      "description_raw": "Corrosion Skill Corrosion Binds Pride Blunt Base Power 34 + Coin x -14 = Max 20 [Indiscriminate] Targets Randomly [Before Attack] Gain (highest Pride or Sloth Reson. - 2) Atk Weight (max 2) Amount of Stagger Threshold raised by Tremor Burst increases by 50% 1 . [On Hit] Inflict 6 Tremor [On Hit] Inflict +3 Tremor Count [On Hit] Trigger Amplitude Conversion into Tremor - Fracture [Tails Hit] Trigger Tremor Burst [Tails Hit] Trigger Tremor Burst [On Hit] Trigger Tremor Burst Tremor (Inflict) Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 34,
+        "coin_power": -14,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Grand Welcome",
+      "description_raw": "Attack End: If the target this unit attacked is Staggered or defeated, gain +1 Pride E.G.O resource and +1 E.G.O resource for 1 other random Affinity (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 4,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Ineffective",
+      "pride": "Ineffective",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

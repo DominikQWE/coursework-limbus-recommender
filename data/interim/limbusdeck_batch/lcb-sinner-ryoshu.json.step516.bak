@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ryoshu",
+  "identity_name": "LCB Sinner Ryoshu",
+  "meta_description": "LCB Sinner Ryoshu (LCB Sinner Ryōshū) is a ★ Ryoshu identity in Limbus Company (Poise). See skills, passives, resistances, HP 214 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Paint",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "1 . [On Hit] Gain 2 Poise next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=67&aid=lcb-sinner-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Splatter",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=67&aid=lcb-sinner-ryoshu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Brushstroke",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Combat Start] Gain 2 Slash DMG Up 2 . [On Hit] Gain 2 Poise next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=67&aid=lcb-sinner-ryoshu~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Gluttony Evade Evade Base Power 2 Coin × 1 + 10 Max 12"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Indiscriminate Art",
+      "text": "Combat Indiscriminate Art Gluttony x 3 Res , 3-skill Gluttony Resonance Deal and take +25% damage."
+    },
+    {
+      "type": "support",
+      "name": "Hustle",
+      "text": "Support Hustle Gluttony x 3 Res , 3-skill Gluttony Resonance 1 ally with the lowest Max HP deals and takes +20% damage."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ryoshu",
+    "retrieved_at_utc": "2026-11-17T19:54:28.059526+00:00",
+    "sha256": "35bc6f852be515dbbfe6c2d3c58619c4f20c782abbf7e793b969e437102b32cc",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-ryoshu.html"
+  },
+  "collection_issues": []
+}

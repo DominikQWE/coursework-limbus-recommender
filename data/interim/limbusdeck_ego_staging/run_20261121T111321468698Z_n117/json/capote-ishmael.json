@@ -1,0 +1,80 @@
+{
+  "source_slug": "capote-ishmael",
+  "index_metadata": {
+    "display_name": "Capote Ishmael",
+    "sinner": "Ishmael",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:32.025066+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Capote Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/capote-ishmael",
+    "source_html_sha256": "551af8ea00ff1a2bfc48253d8b9344e7654980fd486be3017a0b4497e039e6fb",
+    "awakening": {
+      "name": "Capote",
+      "description_raw": "Skills Capote Wrath Blunt Base Power 20 + Coin x + 7 = Max 27 [Attack End] Apply 1 Wrath DMG Up to all allies next turn 1 . [On Hit] Inflict 4 Burn [On Hit] Deal 15 SP damage Burn (Inflict)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 7,
+        "coin_count": 1,
+        "max_power_displayed": 27,
+        "max_power_calculated": 27,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Capote",
+      "description_raw": "Corrosion Skill Corrosion Capote Wrath Blunt Base Power 27 + Coin x -7 = Max 20 [Indiscriminate] Targets randomly [Attack End] Give 1 Wrath Fragility , and 1 Wrath DMG Up to all units next turn 1 . [On Hit] Inflict 5 Burn [On Hit] Deal 15 SP damage [On Hit] Trigger Tremor Burst , then reduce Tremor Count by 2; if the Tremor Burst Staggered the target, inflict +2 Burn Count on 3 random units Burn (Inflict) Burn (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 27,
+        "coin_power": -7,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Slaying Amid Cheers",
+      "description_raw": "When attacking a target with less than 30% HP, Wrath skills deal +20% damage.",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

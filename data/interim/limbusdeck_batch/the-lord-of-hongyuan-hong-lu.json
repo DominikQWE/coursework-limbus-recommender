@@ -1,0 +1,107 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-lord-of-hongyuan-hong-lu",
+  "identity_name": "The Lord of Hongyuan Hong Lu",
+  "meta_description": "The Lord of Hongyuan Hong Lu is a ★★★ Hong Lu identity in Limbus Company (Poise, Rupture). See skills, passives, resistances, HP 203 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "I Wish to Open the Path",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Combat Start] Apply 1 Defense Power Up to 1 + (highest Reson. / 3) other allies. (once per turn; max 3; prioritizes targets that have Assist Defense ; includes Unique Assist Defenses) [On Use] At 6+ ( Rupture on target + Poise on self), Coin Power +1 [On Use] If target has 3+ types of negative effects, Clash Power +1 1 . [On Hit] Gain +3 Poise Count 2 . [On Hit] Inflict +2 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=66&aid=the-lord-of-hongyuan-hong-lu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Tarnished Blood's Absolute Cleaver of Ambitions [汚血絕志竟成]",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Combat Start] Apply 1 Gluttony DMG Up to all other allies that have Gluttony Skills equipped this turn (once per turn) [On Use] Coin Power +1 for every 6 ( Rupture on target + Poise on self) (max 2) [On Use] Gain 3 Poise 1 . [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Gain +2 Poise Count 3 . Unbreakable Coin [On Hit] Inflict 1 Rupture 4 . Unbreakable Coin Deal +50% damage +50% Damage on Critical Hit [On Hit] Inflict 2 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=67&aid=the-lord-of-hongyuan-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Answer Me, Heishou Packs",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 10,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "This Skill does not trigger Defense Skills [On Use] Coin Power +1 for every 4 ( Rupture on target + Poise on self) (max 3) [On Use] Gain 5 Poise and +3 Poise Count [Attack End] Among ally Heishou Pack units that can act, choose 1 unit that has the least Unrelenting Storm Stack and apply Unrelenting Storm ; then, bestow Exalted Command . (once per turn) - After Exalted Command is complete, The Lord of Hongyuan Hong Lu activates 'I Carve the Path of a Lord' - If Exalted Command did not activate, or if the combo Identity is Staggered or defeated before Exalted Command is complete, use 'Lonesome Stand: Sacrifice to Claim The Garden' instead 1 . Unbreakable Coin [On Hit] Inflict 1 Offense Level Down for every 2 types of negative effect on target (max 3) [On Hit] Inflict 1 Defense Level Down for every type of Deathrite on target (max 3)",
+      "clash_calculator_href": "/en/clash-calculator?a=10,12,1&alv=68&aid=the-lord-of-hongyuan-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Heishou Keenclaw [黑獣利爪]",
+      "text": "Gluttony Heishou Keenclaw [黑獣利爪] Counter Base Power 6 Coin × 1 + 7 Max 13 [Clashable Counter] [Combat Start] Apply 1 Slash Power Up to (highest Reson.) Heishou Pack Identity allies (once per turn) [Combat Start] If there are Backup Units, select 1 ally Heishou that has the least HP percentage. - Upon using this Skill, apply Your Will Guides My Blade. to the selected ally, command Battlefield Retreat , and heal 10% of their HP upon Retreating (once per turn) - The Heishou Pack Identity who Retreated due to this effect will be placed earlier in the Return line than non-Heishou Identities [Combat Start] If there are no Backup Units, apply 2 Attack Power Up to 1 ally Heishou that has the least HP percentage (once per turn) 1 . Unbreakable Coin"
+    },
+    {
+      "name": "Lordsguard",
+      "text": "Gluttony Lordsguard Guard Base Power 2 Coin × 1 + 8 Max 10 Clashable Guard This Skill counts as Assist Defense only for the unit that uses the Skill, and does not trigger the effects of other characters that have conditionals that check for Assist Defense activation. [On Use] If target has 3+ types of negative effects, Clash Power +1 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The Heishou Lord",
+      "text": "Combat The Heishou Lord [ Self ] DMG +5% [ Self ] SP Heal +10 When other ally units Substitute in or Return to the battlefield, they heal 10 SP; then, at Combat Start, command them to use Skill 1 as an Unopposed Attack against a random enemy - If the said ally is a Heishou Pack or a Jia Family unit, activate the following instead: heal 20 SP; then, at Combat Start, command them to use their base Skill 3 as an Unopposed Attack against a random enemy (2 times per Encounter per Identity) Encounter Start: gain 1 Leash-holder of All Heishou for every Heishou Pack Identity in the Team, including Backup Units When Heishou Units are killed in an Encounter, heal 20 SP and gain 1 Life from Death -死中求活- (activates even when this unit has Retreated) Deal +5% damage for every 1 Heishou Bolus Contamination -黑獸丸染- (max 55%)"
+    },
+    {
+      "type": "combat",
+      "name": "Embrace the Tarnished Blood and Exsanguinate Others For the Cause.",
+      "text": "Combat Embrace the Tarnished Blood and Exsanguinate Others For the Cause. Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Ally ] DMG +3% Combat Start: If this unit did not equip a Defense Skill and is about to take an Unopposed Attack, apply 1 Lordsguard to (highest Reson. / 3) random Heishou Pack allies that have the least Assist Defense Stacks (max 2 allies; once per Identity; excludes Identities that have Skills that gain Assist Defense ) In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn, and it gains 1 Tarnished Blood (once per Encounter) This unit's Skills deal +3% damage for every Tarnished Blood on self When activating the E.G.O Skill 'Tears of the Tarnished Blood - The End', nullify the death effect in its Attack End effects; instead, heal 60% HP. Starting next turn, gain 1 Damage Up at every Turn Start (once per Encounter)"
+    },
+    {
+      "type": "support",
+      "name": "Please be traceless in your deeds.",
+      "text": "Support Please be traceless in your deeds. Gluttony x 6 Owned , Own 6+ Gluttony sin resources Identity that has the least current HP percentage: Deal +(types of Deathrites on target x 3)% damage against the enemy (max 15%)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-lord-of-hongyuan-hong-lu",
+    "retrieved_at_utc": "2026-11-17T20:35:50.386057+00:00",
+    "sha256": "0f14c712a00c93352f03f7eb862b63b75521dff5cc960b0729185e0c4abf2ca3",
+    "html_file": "data/external/limbusdeck/html/the-lord-of-hongyuan-hong-lu.html"
+  },
+  "collection_issues": []
+}

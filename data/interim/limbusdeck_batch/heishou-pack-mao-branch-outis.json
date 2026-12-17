@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-mao-branch-outis",
+  "identity_name": "Heishou Pack - Mao Branch Outis",
+  "meta_description": "Heishou Pack - Mao Branch Outis is a ★★★ Outis identity in Limbus Company (Rupture). See skills, passives, resistances, HP 221 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Blinkstep",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 3,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 [On Use] If target has 4+ Rupture , Coin Power +1 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture [On Hit] At 10+ Speed, Reuse Coin once (once per Skill)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,2&alv=67&aid=heishou-pack-mao-branch-outis~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Perforating Kill",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 [On Use] If target has 4+ Rupture , Coin Power +1 [On Unopposed Attack] Inflict +1 Rupture Count 1 . [On Hit] Inflict +1 Rupture Count [On Hit] Gain 1 Haste next turn (2 times per turn) 2 . At 10+ Speed, deal +30% damage [On Hit] Inflict +1 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=heishou-pack-mao-branch-outis~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Cursewrit Butcherblade",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If this unit's Speed is faster than the target's, deal +(Speed difference x Rupture Potency on target)% damage (max 50%) If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) [On Use] If target has 15+ Rupture , Coin Power +1 [On Use] Gain 3 Strider -Mao- [On Unopposed Attack] Inflict +2 Rupture Count 1 . [On Hit] Inflict 1 Rupture [On Hit] Inflict Deathrite - Haste - 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Rupture [On Hit] At 10+ Speed, Reuse Coin once (once per Skill) [Reuse - On Hit] Inflict Deathrite - Haste -",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=heishou-pack-mao-branch-outis~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Partial Heishou Mutation",
+      "text": "Gluttony Partial Heishou Mutation Counter Base Power 5 Coin × 1 + 7 Max 12 Rupture (Inflict) [Clashable Counter] [On Use] Gain 3 Strider -Mao- [On Use] If this unit's Speed is faster than the target's, gain Base Power based on Speed difference (Base Power +1 for every 2 Speed difference; max 2) 1 . [On Hit] Inflict +1 Rupture Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Heishou Mutation [Mao]",
+      "text": "Combat Heishou Mutation [Mao] Gluttony x 3 Owned , Own 3+ Gluttony sin resources [ Self ] DMG +5% If this unit has Strider -Mao- and the target has Deathrite - Haste -, deal +5% damage for every Strider -Mao- (max 15%)"
+    },
+    {
+      "type": "support",
+      "name": "A Husk of Hares",
+      "text": "Support A Husk of Hares Gluttony x 3 Res , 3-skill Gluttony Resonance [ Ally ] DMG +10% [ Ally ] Haste 1 ally with the fastest Speed: when attacking targets with Rupture , deal +10% damage Gain 1 Haste next turn (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/heishou-pack-mao-branch-outis",
+    "retrieved_at_utc": "2026-11-17T19:52:52.095261+00:00",
+    "sha256": "da7aeb24d799560ec78eea2dd271b1ee4445edf6cfc3ea36c76ffdde80e8f2b0",
+    "html_file": "data/external/limbusdeck/html/heishou-pack-mao-branch-outis.html"
+  },
+  "collection_issues": []
+}

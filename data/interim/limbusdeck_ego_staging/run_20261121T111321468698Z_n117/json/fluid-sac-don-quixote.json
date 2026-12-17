@@ -1,0 +1,80 @@
+{
+  "source_slug": "fluid-sac-don-quixote",
+  "index_metadata": {
+    "display_name": "Fluid Sac Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:42.833879+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Fluid Sac Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/fluid-sac-don-quixote",
+    "source_html_sha256": "14fd7563388f91d937dc3d2717b66a587a013c2a4ad1de17a2952684275d588c",
+    "awakening": {
+      "name": "Fluid Sac",
+      "description_raw": "Skills Fluid Sac Gloom Blunt Base Power 20 + Coin x + 18 = Max 38 1 . [On Hit] Trigger Tremor Burst [On Hit] Deal 25 SP damage If target is Staggered, in Low Morale, or in Panic, deal 30% of damage dealt as bonus damage [On Hit] Inflict 2 Sinking Sinking (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 18,
+        "coin_count": 1,
+        "max_power_displayed": 38,
+        "max_power_calculated": 38,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Fluid Sac",
+      "description_raw": "Corrosion Skill Corrosion Fluid Sac Gloom Blunt Base Power 42 + Coin x -25 = Max 17 [Indiscriminate] Targets randomly 1 . [On Hit] Inflict 10 Tremor [On Hit] Inflict 10 Sinking If target is NOT Staggered, in Low Morale, nor in Panic, deal 50% of damage dealt as bonus damage Tremor (Inflict) Sinking (Inflict)",
+      "numeric": {
+        "base_power": 42,
+        "coin_power": -25,
+        "coin_count": 1,
+        "max_power_displayed": 17,
+        "max_power_calculated": 17,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Wave of Depression",
+      "description_raw": "The target of the rightmost skill on the Dashboard loses SP by (2x Gloom A-Reson.) after the attack. (Targets without SP values take Gloom damage instead.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gloom": 4,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Fatal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

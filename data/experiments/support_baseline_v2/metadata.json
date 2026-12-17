@@ -1,0 +1,25 @@
+{
+  "experiment": "support_effect_rule_based_baseline_v2",
+  "created_at_utc": "2026-11-14T13:14:37.246791+00:00",
+  "classifier_source": "src\\recommender\\support_effect_classifier.py",
+  "classifier_sha256": "be46f8fe60212c68eef37c17c1b570b2add8d97d214ae430edb806371a4c05ba",
+  "annotation_source": "data\\interim\\support_effect_annotation_sample.csv",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "sample_size": 30,
+  "sample_method": "15 initially classified + 15 initially unclassified; diagnostic sample, not representative of full corpus",
+  "metrics": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 29,
+    "micro_precision": 0.9333333333333333,
+    "micro_recall": 0.32558139534883723,
+    "micro_f1": 0.4827586206896553
+  },
+  "limitations": [
+    "Gold annotations are preliminary and require semantic review.",
+    "Some gold labels are absent from classifier vocabulary.",
+    "Texts contain embedded wiki status descriptions.",
+    "This is a rule-based baseline, not a trained ML model.",
+    "Sample was stratified by classifier output."
+  ]
+}

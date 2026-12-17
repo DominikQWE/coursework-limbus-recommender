@@ -1,0 +1,80 @@
+{
+  "source_slug": "effervescent-corrosion-rodion",
+  "index_metadata": {
+    "display_name": "Effervescent Corrosion Rodion",
+    "sinner": "Rodion",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:39.971436+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Effervescent Corrosion Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/effervescent-corrosion-rodion",
+    "source_html_sha256": "bb18075eb22e1963f63b6217cbcc99fb34440831c218c3d54b37e799ef55326a",
+    "awakening": {
+      "name": "Effervescent Corrosion",
+      "description_raw": "Skills Effervescent Corrosion Gluttony Blunt Base Power 20 + Coin x + 5 = Max 25 [Before Attack] If main target has 50%+ HP, Atk Weight +1; If main target has 75%+ HP, additional Atk Weight +1 1 . [On Hit] Inflict 3 Tremor and +7 Tremor Count [Heads Hit] Inflict 2 Bind next turn [On Hit] Trigger Tremor Burst Tremor (Inflict) Tremor (Consume)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 5,
+        "coin_count": 1,
+        "max_power_displayed": 25,
+        "max_power_calculated": 25,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Effervescent Corrosion",
+      "description_raw": "Corrosion Skill Corrosion Effervescent Corrosion Gluttony Pierce Base Power 27 + Coin x -10 = Max 17 [Indiscriminate] Targets Randomly [Before Attack] If main target has 50%+ HP, Atk Weight +1; If main target has 75%+ HP, additional Atk Weight +1 1 . [On Hit] Heal 30% of damage dealt [On Hit] Inflict 5 Defense Level Down [On Hit] Trigger Tremor Burst Tremor (Consume)",
+      "numeric": {
+        "base_power": 27,
+        "coin_power": -10,
+        "coin_count": 1,
+        "max_power_displayed": 17,
+        "max_power_calculated": 17,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Sticky Filth",
+      "description_raw": "On Heads Hit with a Pierce Skill, inflict 1 Bind (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

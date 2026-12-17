@@ -1,0 +1,80 @@
+{
+  "source_slug": "4th-match-flame-rodion",
+  "index_metadata": {
+    "display_name": "4th Match Flame Rodion",
+    "sinner": "Rodion",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:11:25.384826+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "4th Match Flame Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/4th-match-flame-rodion",
+    "source_html_sha256": "f9ba73480c51e05f8a785778c445771db8d0b54e9509d0ab3c4f257377818b3b",
+    "awakening": {
+      "name": "4th Match Flame",
+      "description_raw": "Skills 4th Match Flame Wrath Slash Base Power 38 + Coin x -18 = Max 20 Deal +5% damage for every highest Reson. (max 30%) [Attack End] Gain 1 Wrath Power Up and 1 Wrath DMG Up next turn 1 . Unbreakable Coin [On Hit without Cracking] Inflict 6 Burn [On Hit] Inflict 3 Wrath Fragility next turn Burn (Inflict)",
+      "numeric": {
+        "base_power": 38,
+        "coin_power": -18,
+        "coin_count": 1,
+        "max_power_displayed": 20,
+        "max_power_calculated": 20,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "4th Match Flame",
+      "description_raw": "Corrosion Skill Corrosion 4th Match Flame Wrath Slash Base Power 33 + Coin x -18 = Max 15 [Indiscriminate] Targets randomly Deal +5% damage for every highest Reson. (max 30%) [Clash Lose] Base Power -18 [Attack End] Gain 2 Wrath Power Up and 1 Wrath DMG Up next turn 1 . Unbreakable Coin [On Hit] Inflict 10 Burn [On Hit] Inflict 3 Wrath Fragility next turn Burn (Inflict)",
+      "numeric": {
+        "base_power": 33,
+        "coin_power": -18,
+        "coin_count": 1,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Spark of Flame",
+      "description_raw": "Combat Start: If Wrath A-Reson. was activated, inflict 1 Wrath Fragility on the main target on Clash Win (once per turn)\n\nAfter defeating an enemy that has Burn , heal (Wrath Reson.)% HP (max 12%)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 3,
+      "pride": 2,
+      "envy": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Normal",
+      "sloth": "Fatal",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

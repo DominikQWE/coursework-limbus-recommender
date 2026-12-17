@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "numeric_table",
+    "source_slug": "identities_detail",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/identities_detail.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/identities_detail.json",
+    "html_file": "numeric_table--identities_detail.json.gz",
+    "sha256": "6486820aa5eee1f5e3375e93f1ec59ef64e8a2f0832bf3a8b945cba339ba1887",
+    "collected_at": "2026-12-03T21:52:06.150975+00:00"
+  },
+  {
+    "kind": "numeric_table",
+    "source_slug": "egos_detail",
+    "requested_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/egos_detail.json",
+    "source_url": "https://raw.githubusercontent.com/monthofjune/limbus_data/c4d31114c77f4f2223e8abe5e806be07f1e04d37/egos_detail.json",
+    "html_file": "numeric_table--egos_detail.json.gz",
+    "sha256": "f7f52af2841864551d8844aefd1e49b95e46993d277ee1426f14c74723b23224",
+    "collected_at": "2026-12-03T21:52:06.113927+00:00"
+  }
+]

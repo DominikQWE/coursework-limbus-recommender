@@ -1,0 +1,81 @@
+{
+  "source_slug": "mirror-touch-rodion",
+  "index_metadata": {
+    "display_name": "Mirror-touch Rodion",
+    "sinner": "Rodion",
+    "grade": "TETH",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:57.376327+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Mirror-touch Rodion",
+    "source_url": "https://limbusdeck.com/en/database/egos/mirror-touch-rodion",
+    "source_html_sha256": "e5922fed2cd6a06588e2022669bdf22f960223d57be56f9956b36e77b5a36978",
+    "awakening": {
+      "name": "Mirror-touch",
+      "description_raw": "Skills Mirror-touch Sloth Blunt Base Power 11 + Coin x + 4 = Max 23 Clash Power +1 for every 6 ( Poise Potency on self + Tremor Potency on the main target) (max 4) [Before Attack] Gain (4 + highest Reson.) Poise (max 8) [Before Attack] Gain +4 Poise Count [Attack End] Randomly inflict (1 + highest Reson.) Fracturing of the Senses between targets, 1 Stack at a time (max 5) 1 . [On Hit] Inflict 4 Tremor 2 . [On Hit] Inflict +3 Tremor Count 3 . [On Hit] Inflict 2 Offense Level Down [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Tremor (Inflict) Poise (Boost) Tremor (Consume)",
+      "numeric": {
+        "base_power": 11,
+        "coin_power": 4,
+        "coin_count": 3,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Mirror-touch",
+      "description_raw": "Corrosion Skill Corrosion Mirror-touch Sloth Blunt Base Power 23 + Coin x -4 = Max 11 [Indiscriminate] Targets randomly Clash Power +1 for every 6 ( Poise Potency on self + Tremor Potency on the main target) (max 4) [Before Attack] Gain (4 + highest Reson.) Poise (max 10) [Before Attack] Gain +4 Poise Count [Before Attack] Base Power -4 for every Cracked Coin (max -12) [Before Attack] At 10+ Poise Count, consume 4 Poise Count on self and deal +40% damage on Critical Hit against the main target [Attack End] Randomly inflict (1 + highest Reson.) Fracturing of the Senses between targets, 1 Stack at a time (max 5) 1 . Unbreakable Coin [On Hit] Inflict 5 Tremor [On Hit] Inflict +1 Tremor Count [On Hit] If target has 4+ Tremor Count, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 2 . Unbreakable Coin [On Hit] Inflict +1 Tremor Count [On Hit] If target has 4+ Tremor Count, trigger Tremor Burst ; then, reduce target's Tremor Count by 1 3 . Unbreakable Coin [On Hit] Inflict +2 Tremor Count [On Hit] Inflict 3 Offense Level Down [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 Tremor (Inflict) Tremor (Inflict) Poise (Boost) Tremor (Consume)",
+      "numeric": {
+        "base_power": 23,
+        "coin_power": -4,
+        "coin_count": 3,
+        "max_power_displayed": 11,
+        "max_power_calculated": 11,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Schismatic Stereognosis",
+      "description_raw": "When this unit gains Poise Potency or Count, gain +1 Poise Count (2 times per turn) If this unit is a Poise Identity or a Tremor Identity , Base Skills that have 1 base Atk Weight or are Unfocused Volley deal +10% damage At Attack End, if target is Staggered or defeated, randomly inflict 1/3 of Tremor Potency on target between other random enemies next turn (rounded up; for Focused Encounters, Parts) - This effect does not stack with the effects of the E.G.O Gift \"Mirror Tactile Synaesthesia\"",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "sloth": 2,
+      "gloom": 1,
+      "pride": 1
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Ineffective",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

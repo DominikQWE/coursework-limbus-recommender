@@ -4,6 +4,47 @@
 
 ---
 
+## Застосування механічного реєстру КТ-2 та КТ-3
+
+Після приймання КТ-1 від 03.12.2026 команда `--components` чинного генератора читає локальний каталог LimbusDeck і створює запуск у `data/interim/mechanic_effects_staging/run_catalog_*`. У `mechanic_effects.jsonl` кожен рядок відповідає контракту `MechanicEffect`. `catalog_components.json` містить походження карток, числові поля компонентів, вихідні тексти, джерельні фрагменти, зв’язки `SkillRelation`, посилання на правила й причини прогалин. `audit.json` містить SHA-256 вхідних даних та результатів, показники, контрольні приклади й посилання на наявні опубліковані білди та відеодокази. [Формат і показники запуску](mechanics/catalog_effects_staging.md#застосування-реєстру-кт-2-та-кт-3).
+
+Командний аналізатор читає конкретний знімок через `analyze_team(..., component_run=...)` або `--component-run` і перевіряє його SHA-256 та збіг із джерельними картками обраного складу. Для `battle_context` підтримуються `sin_stock` із відомими числами за Sin, `selected_skills` у підтвердженому порядку й `ego_passives_active` із ключами компонентів. Активація пасивки за цими даними й фактичне спрацювання окремого ефекту мають власні стани.
+
+Актуальний знімок `run_catalog_8398cd776ce195a1` відтворюється з `--components --semantic-components`. Конвеєр накладає накопичені адресні записи на автоматично структурований `run_catalog_f4b75b2114da921b`. У `semantic_delta` він вимірює приріст щодо `run_catalog_7cd7aae6be8da3e9` і перевіряє збереження ID та незалежно підтверджених записів. Для позначених самодостатніх рядків інтерпретація повторно застосовується за точним збігом джерельного тексту, групи й області. Для Discard аналізатор використовує дані Dashboard за ключем компонента в `source_condition_facts`. `incomplete_component_keys` веде до конкретних прогалин картки. [Вхідні інтерпретації](../data/review/catalog_component_semantics.jsonl) · [Поточний аудит](../data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1/audit.json) · [Методика попереднього знімка](mechanics/catalog_effects_staging.md#масштабування-адресного-розбору-каталогу).
+
+```powershell
+.venv/Scripts/python.exe -B -X utf8 -m scripts.build_catalog_effects_staging --components --semantic-components
+.venv/Scripts/python.exe -B -X utf8 -m src.recommender.team_mechanical_analysis --component-run data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1
+```
+
+## Командні розрахунки КТ-4
+
+`analyze_team(active, support, ego, component_run=..., include_team_mechanics=True, battle_context=...)` додає `team_mechanics` версії `team_mechanics_v1`. `compare_team_mechanics(first, second)` приймає два такі блоки з однаковими `component_manifest_sha256` і `context_sha256`. Для ефектів, навичок, проєкцій подій, спільного бюджету E.G.O. та готовності компонентів він повертає `gained`, `lost` і `changed` із вихідними значеннями. Текст джерела доступний у результаті для пояснення.
+
+| Поле | Як його використати |
+|---|---|
+| `effects` | Індекс за `effect_id` із джерельним компонентом, URL, SHA‑256, роллю, дією, тригером, отримувачем, величинами, умовами й партнерськими зв’язками. `potential`, `condition_status`, `activation` і прапорці верифікації описують окремі властивості. |
+| `event_projections`, `status_checks`, `resource_stocks` | Числові наслідки й кінцеві запаси за явно переданими фактами. `projected` означає умовний результат проєкції. `ineligible` відображає виключену подію або вимогу. `unknown` і `null` зберігають брак фактів або підтриманого правила. Точні дроби з реєстру представлені парою `numerator` та `denominator`. |
+| `skills`, `coverage`, `missing_entity_sources` | Джерельні характеристики й готовність входів. `nominal_all_heads` використовує наявну формулу зі знаковим Coin Power для номінального опису навички. |
+| `ego_budget`, `sin_supply` | Кандидатні джерела афінностей і витрати вибраних E.G.O. за одним спільним запасом Sin без проміжної генерації. Фактичне використання E.G.O. має окремий невідомий стан. |
+| `execution_effects`, `skill_form_projections` | Чинні проєкції виконання навичок, включно з Discard і замінами форми за наданими фактами. |
+
+Опційні входи `battle_context` доповнюють наявні `sin_stock`, `selected_skills`, `ego_passives_active`, `source_condition_facts` і `recipient_facts`.
+
+- `resource_stocks` приймає початкові записи з `resource_id`, `unit`, `amount` і `owner_id` для особистого запасу. `effect_events` застосовуються в заданому порядку. Кожна подія містить унікальний `change_id`, `effect_id` та явний `event`. Для адресних або обмежених дій передаються відповідні `target_id`, `coin_index`, `activations_in_period` і `facts`, зокрема `statuses_by_recipient`. Невирішена зміна запасу зупиняє числові проєкції, залежні від його подальшого значення.
+- Для окремого ефекту, що читає `spend_effect_id`, подайте подію дебету раніше за залежну, з однаковим `execution_id` та відповідною монетою. Для кількох розв’язань однієї монети в межах навички вкажіть окремі `resolution_id`. Для удару чи Burst потрібна та сама `target_id`. Проєктор звіряє власника, джерельний компонент, ресурс, одиницю й фазу. `stock.receipt` зберігає фактичний дебет, а `resource_stocks[].initial_amount` — початковий запас. [Складені дії та перевірки](mechanics/compound_action_projection_2026-12-15.md)
+- `status_checks` приймає `mechanic_id`, `event`, `state` та за потреби `recipient_id` і `skill`. Викликається чинний проєктор правил реєстру. Ці перевірки повертають наслідки заданого стану. Для послідовного аналізу статусів стан наступної події подається явно.
+- `ego_modes` зіставляє slug спорядженого E.G.O. з `awakening` або `corrosion`. Аналізатор перевіряє спільний попит за відомих базових витрат цільового режиму. Для невирішеної знижки, варіанта оплати чи режиму бюджет лишається невідомим.
+
+Для масштабування обчислюється точне кратне джерельного кроку, а також значення, однозначно визначене відомою верхньою межею. Дробовий випадок із невідомим округленням повертає `null`. Умови, бойові події та оплата є різними входами проєкції.
+
+```powershell
+.venv/Scripts/python.exe -B -X utf8 -m src.recommender.team_mechanical_analysis --component-run data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1 --team-mechanics
+.venv/Scripts/python.exe -B -m pytest tests/test_catalog_effects_staging.py -k 'projects_stock_in_event_order or published_status_chains or status_lifecycle_for_other' -q --run-kind=integration
+```
+
+До CLI можна додати `--battle-context шлях.json`. Опубліковані активні склади Charge, Tremor і Sinking з LCB-підтримками, приклади E.G.O. та спостережувані сценарії відтворюються наявними тестами. [Поточний стан і результати](project_status.md).
+
 ## Ролі файлів (поточний стан після MVP 0.6.5 / … / **0.8.0** / **0.7.0**)
 
 | Файл | Призначення |
@@ -14,6 +55,12 @@
 | `data/interim/identity_import_sources.csv` | Метадані та діагностика імпорту (URL, статус HTTP, `parsed_fields_count`, `missing_fields_count`, **`unknown_fields_count`**, `import_status`, `limitations_summary`). |
 | `data/interim/identity_import_discovered_sources.csv` | Аудит bulk-discovery: `id_code_guess`, `display_name_guess`, `sinner_guess`, `source_priority`, `source_url`, `discovery_source_url`, `discovery_status`, `notes`. |
 | `scripts/import_identities_from_web.py` | POC-скрипт імпорту: **requests** + **BeautifulSoup**; **`--mode test`** (три ідентіті) або **`--mode bulk`** (Category:Identities + опційний Fandom merge + метрики limbusdeck listing). Пріоритет URL на сторінку ідентіті: wiki.gg → fandom → limbusdeck (лише fallback; верстка deck не MediaWiki). |
+| `data/interim/ego_seed_template.csv` | **MVP 0.7.1:** еталон **24 колонок** для шару E.G.O (risk, awakening/corrosion/passive, tag buckets, sin resources). |
+| `data/interim/ego_seed.csv` | Verified E.G.O seed (порожній заголовок; auto **не** зливається автоматично). |
+| `data/interim/ego_seed_auto.csv` | Auto-import E.G.O з wiki; усі рядки **`is_verified=False`**, **`importer_parser_version: 0.7.1_ego_poc`**. |
+| `data/interim/ego_import_sources.csv` | Діагностика імпорту E.G.O (HTTP, parsed/missing/unknown fields). |
+| `data/interim/ego_import_discovered_sources.csv` | Discovery з **Category:E.G.O** (wiki.gg). |
+| `scripts/import_ego_from_web.py` | **MVP 0.7.1:** **`--mode test`** (5 E.G.O), **`--mode discover`**, **`--mode bulk-lite`**; wiki.gg → fandom; **не** змінює `identities_seed.csv`. |
 | `scripts/compare_identity_seed_rows.py` | Порівняння manual vs auto за `id_code`; генерує лише звіти CSV, **не** змінює verified seed. |
 | `scripts/merge_reviewed_identities.py` | **MVP 0.6.7:** переносить **обрані** рядки з auto у manual за явним `--id` / `--ids`; **`--dry-run`** без запису; **`--update-existing`** потрібен для перезапису наявного `id_code`; перед записом **`identities_seed_before_merge_<utc>.csv`** у `data/interim/backups/`. |
 | `data/interim/merge_review_log.csv` | Дописуваний журнал merge/dry-run/skip: timestamp, action, id_code, backup_path, `marked_verified`, тощо. |
@@ -98,7 +145,17 @@ python scripts/demo_recommend_build.py --profile tremor --team-size 6
 python scripts/demo_recommend_build.py --all-demos
 ```
 
-**MVP 0.8.0 (coursework report package — лише документація та метрики):** **`collect_coursework_metrics.py`** збирає показники з наявних CSV у **`coursework_dataset_metrics.csv`**; готує outline/materials/figures/tables plans для звіту **40–60 сторінок**. **`identities_seed.csv`**, **`identities_seed_auto.csv`**, recommender, API, frontend, demo dataset **не** змінюються; **`is_verified`** не чіпається; merge/patch **не** виконується. Identity шар — **frozen**; E.G.O — **schema_created_but_not_populated**.
+**MVP 0.7.2 (E.G.O у recommender):** **`ego_recommender.py`** + **`include_ego`** у **`quality_aware_recommender`**; **`ego_recommendation_demo_results.csv`**; проксі sin generation з skill slots; **не** змінює seed CSV.
+
+**MVP 0.7.3 (combinatorial optimizer):** **`combinatorial_optimizer.py`** — beam/greedy пошук команд із пулу кандидатів, team-level bonuses (tag coverage, unique mechanics, sin proxy, optional E.G.O); **`demo_optimize_build.py`** → **`build_optimization_demo_results.csv`**, **`build_optimization_team_details.csv`**; **не** змінює seed CSV.
+
+**MVP 0.7.4 (proxy evaluation):** **`evaluation.py`** + **`evaluate_recommendations.py`** — offline метрики без ground truth (`overall_proxy_score`, coverage, risk, explainability); **`recommendation_evaluation_summary.csv`**, **`recommendation_evaluation_profile_details.csv`**; **не** змінює seed CSV.
+
+**MVP 0.7.5 (demo readiness):** **`run_full_demo.py`** — один прогон recommend + optimize + evaluate; **`final_demo_summary.csv`**, **`final_demo_profile_results.csv`**; документація **`demo_scenario.md`**, **`demo_commands.md`**, **`demo_explanation_for_supervisor.md`**; **не** змінює seed CSV.
+
+**MVP 0.7.1 (E.G.O import POC):** **`import_ego_from_web.py`** імпортує E.G.O з wiki.gg у **`ego_seed_auto.csv`**; розширена схема **`ego_seed_template.csv`** (24 колонки); discovery **`ego_import_discovered_sources.csv`**; теги через таксономію + **`collect_expected_tags_from_text`**. **`ego_seed.csv`** (verified) лишається порожнім; merge auto → verified **не** виконується. **`identities_seed.csv`** не змінюється.
+
+**MVP 0.8.0 (coursework report package — лише документація та метрики):** **`collect_coursework_metrics.py`** збирає показники з наявних CSV у **`coursework_dataset_metrics.csv`**; готує outline/materials/figures/tables plans для звіту **40–60 сторінок**. **`identities_seed.csv`**, **`identities_seed_auto.csv`**, recommender, API, frontend, demo dataset **не** змінюються; **`is_verified`** не чіпається; merge/patch **не** виконується. Identity шар — **frozen**; E.G.O — **auto POC** (`ego_seed_auto.csv` після test import).
 
 Запуск:
 

@@ -1,0 +1,113 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcd-osir-team-ishmael",
+  "identity_name": "LCD OSIR Team Ishmael",
+  "meta_description": "LCD OSIR Team Ishmael is a ★★★ Ishmael identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 277 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Rending Arts",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 5+ Poise , Coin Power +1 [On Use] Clash Power +1 for every 5 Bleed on target (max 2) [On Use] At 3+ Haste , Clash Power +1 [On Use] Gain +2 Poise Count [Attack End] If this unit has Haste , gain 1 Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Dokkaebi Fire (once per turn) 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Gain 1 Poise [On Hit] Inflict 1 Bleed [On Hit] If this unit has Dokkaebi Arms and 3+ Haste , Reuse this Coin (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=lcd-osir-team-ishmael~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Acupuncture",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 5+ Poise , Coin Power +1 [On Use] Clash Power +1 for every 5 Bleed on target (max 2) [On Use] At 3+ Haste , Clash Power +2 [On Use] Gain +3 Poise Count [Attack End] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire for every Haste on self (max 2, once per turn) 1 . [On Hit] Gain 2 Poise [On Hit] Inflict 1 Bleed 2 . [On Hit] Gain 2 Poise [On Hit] Inflict 1 Bleed 3 . [On Hit] Inflict +1 Bleed Count [On Hit] If this unit has Dokkaebi Arms and 3+ Haste , Reuse this Coin (once per turn) [On Crit] Gain 2 Haste next turn (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,3&alv=68&aid=lcd-osir-team-ishmael~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Lucent Rippling Flame",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "Deal +1.5% damage on Critical Hit for every Poise on self (max 30%) [On Use] Final Power +1 for every 2 Haste on self (max 2) [On Use] Coin Power +1 for every 6 ( Poise on self + Bleed on target) (max 2) [On Use] At 10+ Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire, convert all Coins into Unbreakable Coins [On Use] Gain 3 Poise [On Use] Gain 2 Haste next turn (once per turn) [Attack End] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire for every Haste on self (max 3, once per turn) 1 . [On Hit] Gain +3 Poise Count [On Crit] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire 2 . [On Hit] Gain 2 Poise [On Crit] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire 3 . Deal +2% damage on Critical Hit for every Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire on self (max 20%) [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Slash Fragility (once per turn) [On Crit] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=lcd-osir-team-ishmael~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "I'll Light the Path Forward",
+      "text": "Pride I'll Light the Path Forward Guard Base Power 5 Coin × 1 + 8 Max 13 Poise (Boost) Clashable Guard [Combat Start] Gain 1 Assist Defense (once per turn) [On Use] Gain 2 Haste next turn (once per turn) [On Use] Gain +2 Poise Count (once per turn) [Clash Win] Gain 3 Poise [Skill End] If this unit has Haste , gain 2 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire (once per turn) 1 . Unbreakable Coin"
+    },
+    {
+      "name": "Observing the Stones on the Board",
+      "text": "Gloom Observing the Stones on the Board Guard Base Power 4 Coin × 1 + 9 Max 13 Poise (Boost) Clashable Guard Assist Defense Exclusive Skill [On Use] Heal 5 SP on target this unit guarded using Assist Defense [On Use] Gain 3 Poise 1 . Unbreakable Coin"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Demonfire Spinecleaver",
+      "text": "Combat Demonfire Spinecleaver On Base Attack Skill End, if this unit has 15+ Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire, activate \"Even the Balance - Lucent Rippling Flame\" (once per turn) On Defense Skill Clash Lose, if this unit has 3+ Haste , this unit cannot be Staggered from taking damage until Defense Skill End, and activate \"To Claim Their Bones\" after being hit (2 times per turn, excluding forced Staggers)"
+    },
+    {
+      "type": "combat",
+      "name": "To Where I Must Return",
+      "text": "Combat To Where I Must Return Upon entering the Encounter for the first time, this unit gains Bearing of a Salsu for every Blade Lineage Identity on the field excluding this unit (max 3) If 3 or more Blade Lineage Identities, excluding this unit, are defeated in this Encounter: - Before Skill Use, if this unit did not have Swordplay of the Homeland , gain Swordplay of the Homeland - When this unit gains Poise Potency and Poise Count with its Skill or Coin effects, gain 1 additional Poise Potency and Poise Count - If 5 or more Blade Lineage Identities are defeated, gain 2 additional Poise Potency and Poise Count instead"
+    },
+    {
+      "type": "combat",
+      "name": "Limbus Company Specialized Custom Prosthetic Prototype mk5 - Dokkaebi Arms",
+      "text": "Combat Limbus Company Specialized Custom Prosthetic Prototype mk5 - Dokkaebi Arms Pride x 3 Res , 3-skill Pride Resonance Combat Start: Gain Dokkaebi Arms and heal (Pride Reson.) SP for Blade Lineage allied Identities excluding this unit Combat Start: If there is an allied Identity at less than 50% HP on the field excluding this unit, gain 1 Assist Defense (once per turn) Skill End: Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire for every 3 Poise Potency on self (max 5, 2 times per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Cut Down What Must Be Felled",
+      "text": "Support Cut Down What Must Be Felled Pride x 3 Res , 3-skill Pride Resonance [ Ally ] DMG +10% [ Ally ] DMG +15% 1 ally with the fastest Speed deals +10% damage using Slash Skills - If the said ally has Haste , deal +15% damage using Slash Skills instead"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcd-osir-team-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:54:49.150665+00:00",
+    "sha256": "1c749e9c12f262b4d0cd67470074975eccc51d235637610ace1aed53cbf0290c",
+    "html_file": "data/external/limbusdeck/html/lcd-osir-team-ishmael.html"
+  },
+  "collection_issues": []
+}

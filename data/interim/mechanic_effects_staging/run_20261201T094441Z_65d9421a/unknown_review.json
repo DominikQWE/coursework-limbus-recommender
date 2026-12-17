@@ -1,0 +1,308 @@
+{
+  "mechanic": "Poise",
+  "review_method": "Ручний перегляд усіх 430 вихідних unknown із класифікацією за однією основною причиною. Номери відповідають фізичним рядкам JSONL, починаючи з 1. Кандидатні ролі, фрагменти джерела й типи MechanicEffect є різними одиницями аналізу.",
+  "candidate_source": "data/interim/poise_mechanics_candidates/run_20261121T134843Z_22bfeeb8/poise_candidates.jsonl",
+  "candidate_source_sha256": "a028feac335b20249e7b7c6e08d6696cc63cd356875e7419edc8c74349beed8a",
+  "historical_effects_sha256": "f96c9fbce336cf44d9608df11a97c528335d6cceaec22c26f3e254addce67ed5",
+  "effects_sha256": "3f01e1af0358f7855faaf5d2b5e51a7363b6350ac98a80f4cf2b3d138102d4a3",
+  "before": {
+    "source_rows": 446,
+    "effects": 448,
+    "unique_effect_ids": 448,
+    "unknown": 430
+  },
+  "after": {
+    "source_rows": 446,
+    "effects": 448,
+    "unique_effect_ids": 448,
+    "unknown": 260
+  },
+  "comparison": {
+    "unchanged_effects": 278,
+    "only_changed_fields": [
+      "effect_type",
+      "recipient"
+    ],
+    "new_candidate_self_gains": 170,
+    "source_text_units": {
+      "poise_potency": 86,
+      "poise_count": 84
+    },
+    "baseline_unknown_rows_with_unmapped_role_tags": 400,
+    "baseline_unknown_rows_without_role_tags": 30
+  },
+  "groups": [
+    {
+      "primary_reason": "structural",
+      "description": "Окрема дія з однозначним текстом, яку staging не відображав через відсутність спеціалізованого рольового тегу або підтримки синтаксису. Прості отримання можна класифікувати за повним фрагментом. Для решти потрібна підтримка точних обмежень, часу, тригерів або запобігання витраті.",
+      "before": 204,
+      "remaining_unknown": 34,
+      "examples": [
+        {
+          "candidate_line": 2,
+          "source_component_key": "blade-lineage-mentor-meursault:skills:0",
+          "clause_index": 2,
+          "bracket_marker": "On Use",
+          "source_text": "Gain +2 Poise Count 1 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": [
+            "count_gain_candidate"
+          ]
+        },
+        {
+          "candidate_line": 3,
+          "source_component_key": "blade-lineage-mentor-meursault:skills:0",
+          "clause_index": 3,
+          "bracket_marker": "On Hit",
+          "source_text": "Gain 1 Poise 2 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": [
+            "poise_gain_candidate"
+          ]
+        },
+        {
+          "candidate_line": 45,
+          "source_component_key": "blade-lineage-salsu-sinclair:skills:1",
+          "clause_index": 1,
+          "bracket_marker": "Clash Win",
+          "source_text": "Do not spend Poise Count with critical attacks landed with this skill 1 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-sinclair",
+          "candidate_roles": [
+            "conditional_damage_or_power_candidate"
+          ]
+        }
+      ],
+      "candidate_lines": [
+        2, 3, 4, 6, 8, 11, 18, 19, 20, 22, 23, 26, 31, 32, 34, 40, 41, 44,
+        45, 46, 47, 48, 51, 53, 54, 55, 56, 61, 62, 63, 64, 66, 67, 69, 71, 72,
+        76, 78, 83, 86, 91, 93, 94, 95, 96, 98, 99, 100, 101, 104, 105, 106, 107, 112,
+        114, 117, 118, 122, 123, 124, 125, 126, 127, 128, 130, 131, 132, 134, 144, 146, 147, 149,
+        152, 157, 164, 165, 167, 170, 172, 173, 174, 177, 179, 186, 188, 191, 192, 196, 198, 199,
+        202, 205, 206, 209, 210, 212, 218, 219, 220, 222, 223, 224, 227, 228, 229, 231, 232, 237,
+        238, 239, 240, 243, 244, 246, 250, 252, 253, 254, 261, 262, 264, 265, 267, 268, 270, 271,
+        274, 278, 281, 282, 285, 286, 287, 289, 291, 292, 293, 294, 297, 298, 299, 301, 303, 306,
+        307, 309, 310, 313, 314, 316, 317, 318, 320, 321, 323, 325, 327, 329, 330, 332, 339, 340,
+        343, 344, 347, 350, 352, 355, 356, 357, 359, 360, 365, 366, 368, 370, 372, 381, 383, 385,
+        387, 391, 392, 393, 401, 402, 405, 408, 412, 414, 415, 418, 421, 424, 425, 427, 428, 431,
+        438, 439, 440, 441, 443, 444
+      ]
+    },
+    {
+      "primary_reason": "conditional",
+      "description": "Одна Poise-залежна дія з порогом, формулою, селектором або передумовою. Явні пороги можна виділяти вузькими шаблонами, а формули та область умови потребують окремої перевірки.",
+      "before": 92,
+      "remaining_unknown": 92,
+      "examples": [
+        {
+          "candidate_line": 1,
+          "source_component_key": "blade-lineage-mentor-meursault:skills:0",
+          "clause_index": 0,
+          "bracket_marker": null,
+          "source_text": "At 5+ Poise , Coin Power +1",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": [
+            "threshold_condition_candidate",
+            "conditional_damage_or_power_candidate"
+          ]
+        },
+        {
+          "candidate_line": 12,
+          "source_component_key": "blade-lineage-mentor-meursault:defense_skills:1",
+          "clause_index": 1,
+          "bracket_marker": "Before Attack",
+          "source_text": "For every 7 Poise on self, Atk Weight +1 (Max +2)",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": [
+            "threshold_condition_candidate",
+            "conditional_damage_or_power_candidate"
+          ]
+        },
+        {
+          "candidate_line": 16,
+          "source_component_key": "blade-lineage-mentor-meursault:passives:2",
+          "clause_index": 1,
+          "bracket_marker": " Ally ",
+          "source_text": "DMG +15% Combat Start: 1 ally that has the most Poise deals +15% damage on Critical Hit using Slash Skills",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": [
+            "conditional_damage_or_power_candidate"
+          ]
+        }
+      ],
+      "candidate_lines": [
+        1, 5, 12, 16, 17, 21, 25, 30, 33, 38, 39, 42, 43, 49, 60, 65, 68, 82,
+        84, 87, 111, 113, 116, 119, 121, 140, 176, 178, 183, 184, 185, 187, 190, 193, 195, 204,
+        208, 217, 221, 225, 226, 241, 242, 247, 248, 251, 255, 256, 257, 260, 263, 266, 269, 273,
+        276, 277, 279, 280, 283, 284, 296, 300, 304, 319, 322, 326, 328, 335, 336, 337, 369, 371,
+        374, 386, 388, 389, 397, 398, 400, 403, 407, 410, 413, 416, 420, 423, 426, 429, 430, 434,
+        442, 445
+      ]
+    },
+    {
+      "primary_reason": "compound",
+      "description": "Один запис містить кілька дій або альтернативних гілок, у тому числі сусідні ефекти монет. Для автоматизації потрібен поділ із прив'язкою умов до конкретних дій.",
+      "before": 87,
+      "remaining_unknown": 87,
+      "examples": [
+        {
+          "candidate_line": 35,
+          "source_component_key": "blade-lineage-salsu-faust:skills:1",
+          "clause_index": 2,
+          "bracket_marker": "On Hit",
+          "source_text": "Gain +2 Poise Count Deal +30% damage on Critical Hit 2 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+          "candidate_roles": [
+            "count_gain_candidate",
+            "conditional_damage_or_power_candidate"
+          ]
+        },
+        {
+          "candidate_line": 37,
+          "source_component_key": "blade-lineage-salsu-faust:skills:2",
+          "clause_index": 1,
+          "bracket_marker": "Clash Win",
+          "source_text": "Consume half the Poise Count on self, then gain Poise equal to the Poise Count consumed (max 10) This Skill does not consume Red Plum Blossom On Crit 1 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+          "candidate_roles": [
+            "count_gain_candidate",
+            "poise_gain_candidate",
+            "conditional_damage_or_power_candidate"
+          ]
+        },
+        {
+          "candidate_line": 139,
+          "source_component_key": "family-hierarch-candidate-ishmael:skills:0",
+          "clause_index": 2,
+          "bracket_marker": "Clash Win",
+          "source_text": "Gain 3 Poise and +2 Poise Count 1 .",
+          "source_url": "https://limbusdeck.com/en/database/identities/family-hierarch-candidate-ishmael",
+          "candidate_roles": [
+            "count_gain_candidate",
+            "poise_gain_candidate"
+          ]
+        }
+      ],
+      "candidate_lines": [
+        7, 9, 13, 14, 35, 36, 37, 57, 58, 73, 74, 77, 79, 80, 81, 85, 88, 89,
+        92, 97, 108, 109, 110, 115, 129, 136, 139, 141, 142, 143, 148, 150, 151, 153, 154, 155,
+        162, 163, 166, 168, 175, 180, 181, 182, 189, 194, 197, 200, 203, 207, 211, 213, 215, 235,
+        236, 249, 258, 290, 295, 302, 305, 308, 311, 312, 324, 333, 334, 341, 342, 345, 346, 348,
+        349, 353, 354, 358, 361, 362, 363, 375, 382, 384, 390, 394, 409, 422, 435
+      ]
+    },
+    {
+      "primary_reason": "mention",
+      "description": "Poise трапляється в тегу або назві. У тому самому фрагменті дозволено інший ігровий текст, якщо він не описує дію або залежність Poise.",
+      "before": 28,
+      "remaining_unknown": 28,
+      "examples": [
+        {
+          "candidate_line": 10,
+          "source_component_key": "blade-lineage-mentor-meursault:defense_skills:0",
+          "clause_index": 0,
+          "bracket_marker": null,
+          "source_text": "Envy Overthrow Counter Base Power 8 Coin × 1 + 10 Max 18 Poise (Boost)",
+          "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+          "candidate_roles": []
+        },
+        {
+          "candidate_line": 156,
+          "source_component_key": "full-stop-office-fixer-heathcliff:defense_skills:0",
+          "clause_index": 0,
+          "bracket_marker": null,
+          "source_text": "Pride Combat Poise Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) Turn Start: At 0 Ammo , this Skill activates as 'Taking Cover' instead",
+          "source_url": "https://limbusdeck.com/en/database/identities/full-stop-office-fixer-heathcliff",
+          "candidate_roles": []
+        }
+      ],
+      "candidate_lines": [
+        10, 50, 70, 90, 102, 133, 145, 156, 169, 171, 201, 230, 233, 245, 259, 272, 288, 315,
+        331, 338, 351, 364, 367, 395, 406, 419, 433, 436
+      ]
+    },
+    {
+      "primary_reason": "markup",
+      "description": "У фрагмент потрапила піктограма пасивки чи мітка монети, або межа сегмента обірвала структурну частину опису. Службові бейджі можна відокремити за DOM після звірки з джерелом.",
+      "before": 16,
+      "remaining_unknown": 16,
+      "examples": [
+        {
+          "candidate_line": 135,
+          "source_component_key": "edgar-family-chief-butler-ryoshu:passives:0",
+          "clause_index": 2,
+          "bracket_marker": " Self ",
+          "source_text": "Poise Count +1",
+          "source_url": "https://limbusdeck.com/en/database/identities/edgar-family-chief-butler-ryoshu",
+          "candidate_roles": []
+        },
+        {
+          "candidate_line": 158,
+          "source_component_key": "full-stop-office-fixer-heathcliff:passives:1",
+          "clause_index": 1,
+          "bracket_marker": " Ally ",
+          "source_text": "Poise Potency +10",
+          "source_url": "https://limbusdeck.com/en/database/identities/full-stop-office-fixer-heathcliff",
+          "candidate_roles": []
+        },
+        {
+          "candidate_line": 399,
+          "source_component_key": "wedge-office-fixer-don-quixote:skills:0",
+          "clause_index": 1,
+          "bracket_marker": "On Use",
+          "source_text": "Gain 4 Poise Joint Combo : Upon Reson. with Wedge Office Fixer Sinclair's Skills, gain the following effects (once per turn): -",
+          "source_url": "https://limbusdeck.com/en/database/identities/wedge-office-fixer-don-quixote",
+          "candidate_roles": [
+            "poise_gain_candidate"
+          ]
+        }
+      ],
+      "candidate_lines": [
+        135, 137, 158, 160, 214, 234, 275, 373, 377, 378, 399, 404, 411, 417, 432, 437
+      ]
+    },
+    {
+      "primary_reason": "ambiguous",
+      "description": "Тип чи точне значення дії залежить від неявного оператора або незазначеної області обмеження. Потрібна перевірка джерела.",
+      "before": 3,
+      "remaining_unknown": 3,
+      "examples": [
+        {
+          "candidate_line": 103,
+          "source_component_key": "cinq-assoc-south-section-4-outis:defense_skills:0",
+          "clause_index": 1,
+          "bracket_marker": "On Evade",
+          "source_text": "Gain 1 Poise (Max 10)",
+          "source_url": "https://limbusdeck.com/en/database/identities/cinq-assoc-south-section-4-outis",
+          "candidate_roles": [
+            "poise_gain_candidate"
+          ]
+        },
+        {
+          "candidate_line": 120,
+          "source_component_key": "drifting-blade-of-hongyuan-ryoshu:defense_skills:0",
+          "clause_index": 3,
+          "bracket_marker": "Clash Win",
+          "source_text": "Gain Poise by Rupture on target (max 5; once per turn) 1 . Unbreakable Coin",
+          "source_url": "https://limbusdeck.com/en/database/identities/drifting-blade-of-hongyuan-ryoshu",
+          "candidate_roles": [
+            "poise_gain_candidate"
+          ]
+        },
+        {
+          "candidate_line": 396,
+          "source_component_key": "twinhook-pirates-first-mate-gregor:defense_skills:0",
+          "clause_index": 1,
+          "bracket_marker": "On Evade",
+          "source_text": "Gain 1 Poise (Max 5 per turn)",
+          "source_url": "https://limbusdeck.com/en/database/identities/twinhook-pirates-first-mate-gregor",
+          "candidate_roles": [
+            "poise_gain_candidate"
+          ]
+        }
+      ],
+      "candidate_lines": [
+        103, 120, 396
+      ]
+    }
+  ]
+}

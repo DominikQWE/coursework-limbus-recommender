@@ -1,0 +1,109 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+  "identity_name": "Haute Couture::Le Rouge King of Needleworks Heathcliff",
+  "meta_description": "Haute Couture::Le Rouge King of Needleworks Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Bleed, Charge). See skills, passives, resistances, HP 280 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Bla Bla Warp Bla, Yap Yap Weft Yap",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Final Power +1 for every 2 Pulsation Potency on self (max 2) [On Use] At fewer than 5 Pulsation Count, consume (2 x (5 - Pulsation Count))% HP to raise Pulsation Count to 5 [On Use] If target has 6+ Bleed , Coin Power +1 1 . [On Hit] Gain +4 Pulsation Count [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1) 2 . [On Hit] Inflict +3 Bleed Count [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1) 3 . [On Hit] Inflict Naildle on target equal to Needlekin Stack on self [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1)",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=67&aid=haute-couture-le-rouge-king-of-needleworks-heathcliff~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Stitch! Per! Inch!",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Final Power +1 for every 2 Pulsation Potency on self (max 2) [On Use] At fewer than 10 Pulsation Count, consume (2 x (10 - Pulsation Count))% HP to raise Pulsation Count to 10 [On Use] Consume 7 Pulsation Count on self to gain Final Power +2 [On Use] If target has 6+ Bleed , Coin Power +1 1 . [On Hit] Gain +2 Pulsation Count [On Hit] Inflict 1 Bleed [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1) 2 . [On Hit] Gain +2 Pulsation Count [On Hit] Inflict 1 Bleed [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1) 3 . [On Hit] Gain +2 Pulsation Count [On Hit] Inflict 1 Bleed [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1) 4 . [On Hit] Inflict 1 Bleed [On Hit] Inflict Naildle on target equal to Needlekin Stack on self [On Hit] Deal Pierce damage equal to 1% of this Coin's final damage for every Needlekin Stack on self (min 1)",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,4&alv=68&aid=haute-couture-le-rouge-king-of-needleworks-heathcliff~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "Final Power +1 for every 2 Pulsation Potency on self (max 2) [On Use] Gain Atk Weight +1 for every 15 Tiny and Sharp Nails on self (max 2) [On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) [On Use] Consume up to 20 Pulsation Count on self to apply the following effects: - Coin Power +1 for every 7 Pulsation Count consumed (max 2) - Deal +2% damage using this Skill for every Pulsation Count consumed [Attack End] Consume Tiny and Sharp Nails on self equal to (Atk Weight gained from Tiny and Sharp Nails x 15) 1 . [On Hit] Gain +3 Pulsation Count (once per Skill) [On Hit] Inflict 1 Bleed 2 . [On Hit] Gain +3 Pulsation Count (once per Skill) [On Hit] Inflict 1 Bleed 3 . [On Hit] Inflict 3 Naildle [On Hit] Inflict 1 Pierce Fragility next turn [On Hit] If target has 5+ Naildle , consume 5 Naildle on target to inflict Taxidermized on the said target next turn (counted per target)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=haute-couture-le-rouge-king-of-needleworks-heathcliff~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Gnnnngh...",
+      "text": "Lust Gnnnngh... Counter Base Power 7 Coin × 1 + 8 Max 15 Bleed (Inflict) [Clashable Counter] [Combat Start] Consume 20% HP on self to gain 2 Attack Power Up and +5 Pulsation Count next turn (once per turn) [On Use] Final Power +1 for every 2 Pulsation Potency on self (max 2) 1 . [On Hit] Inflict 2 Naildle"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Customer Complaints Haunting the Ears",
+      "text": "Combat Customer Complaints Haunting the Ears Gain 1 Pulsation Potency for every 10 cumulative Pulsation Count this unit consumes in this Encounter Turn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, gain 1 Cry of the Cocoon - Frail Turn Start: At max Cry of the Cocoon - Frail Stack, or if allied Haute Couture::The Crimson God of Le Rouge Sinclair has Noble Dignity , convert Cry of the Cocoon - Frail into Cry of the Cocoon - Vicious ; then, allied Haute Couture::The Crimson God of Le Rouge Sinclair gains the following effects: - Gain 1 Crimson Cradle - On Hit using the \"La Demande\" Skill's Coins, gain +1 Pulsation Count and heal 5% HP"
+    },
+    {
+      "type": "combat",
+      "name": "Handmade? You want me to hand-stitch this?! HAND-STITCH???!!!",
+      "text": "Combat Handmade? You want me to hand-stitch this?! HAND-STITCH???!!! Every time this unit loses 3% HP, gain +1 Pulsation Count (max 20 per turn) Every time this unit loses 1.5% HP, gain 1 Tiny and Sharp Nails HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (at 1 HP, Base Skill effects that consume HP will be activated for free) At 3 Needlekin , use the \"Double stitching past the side seam? Double-needle! Rejected!\" Skill on random enemies at Attack Skill End"
+    },
+    {
+      "type": "combat",
+      "name": "Too even, you say? Not pick-stitching, you say? Assemble!!!",
+      "text": "Combat Too even, you say? Not pick-stitching, you say? Assemble!!! Lust x 2 Res , 2-skill Lust Resonance Turn End: Gain 1 Needlekin"
+    },
+    {
+      "type": "support",
+      "name": "20 stitches an inch, minimum!!!",
+      "text": "Support 20 stitches an inch, minimum!!! Lust x 2 Res , 2-skill Lust Resonance [ Enemy ] Bleed Potency +2 1 ally with the fastest Speed: On Hit using Base Attack Skills, inflict 2 Bleed (once per turn) - If the said ally is a \"Le Rouge\" Identity, additionally inflict 1 Naildle"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:52:42.149044+00:00",
+    "sha256": "4f8ccbacc63512f3072fbcb19b3b05a414275a0dafb0881a2ac417bdb0af5800",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-rouge-king-of-needleworks-heathcliff.html"
+  },
+  "collection_issues": []
+}

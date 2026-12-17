@@ -1,0 +1,362 @@
+{
+  "source_url": "https://limbusdeck.com/en/recommended-parties",
+  "collected_at": "2026-11-25T15:16:15.070520+00:00",
+  "index_html_sha256": "30e740c7b830ccfadee1af2865062a9953e0ccd24feb9e598428b5c64621ab40",
+  "controls": [
+    {
+      "position": 1,
+      "party_slug": "la-manchaland-le-rouge-lust-bleed",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/la-manchaland-le-rouge-lust-bleed",
+      "title": "La Manchaland & Le Rouge Lust Bleed Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-manager-of-la-manchaland-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-manager-of-la-manchaland-don-quixote",
+            "display_text": "★★★ Don Quixote The Manager of La Manchaland Don Quixote Bleed"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "the-prince-of-la-manchaland-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-prince-of-la-manchaland-meursault",
+            "display_text": "★★★ Meursault The Prince of La Manchaland Meursault Bleed Rupture"
+          },
+          {
+            "source_slug": "the-princess-of-la-manchaland-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+            "display_text": "★★★ Rodion The Princess of La Manchaland Rodion Bleed Rupture"
+          },
+          {
+            "source_slug": "the-priest-of-la-manchaland-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-priest-of-la-manchaland-gregor",
+            "display_text": "★★★ Gregor The Priest of La Manchaland Gregor Bleed Rupture"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "4",
+          "Res",
+          "Lust",
+          "14",
+          "7",
+          "Defense 7",
+          "Res",
+          "Sloth",
+          "1",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "0",
+          "Pride",
+          "3",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "3",
+          "Slash",
+          "14",
+          "%",
+          "15",
+          "Pierce",
+          "71",
+          "%",
+          "3",
+          "Blunt",
+          "14",
+          "%"
+        ],
+        "Defense Types": [
+          "1",
+          "Guard",
+          "14",
+          "%",
+          "1",
+          "Evade",
+          "14",
+          "%",
+          "5",
+          "Counter",
+          "71",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "27",
+          "Rupture",
+          "Inflict",
+          "9",
+          "Charge",
+          "Boost",
+          "10"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "77d12680f2287d40d1d992573604b090a06327231f6e8feeba99bfbd723f754d"
+    },
+    {
+      "position": 2,
+      "party_slug": "blade-lineage-poise-pinky",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/blade-lineage-poise-pinky",
+      "title": "Blade Lineage Poise Build (Mentor Meursault & Pinky Apprentice Sinclair)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "blade-lineage-mentor-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+            "display_text": "★★★ Meursault Blade Lineage Mentor Meursault Poise Bleed (E.G.O-linked · Shadow-vested Bladesinger)"
+          },
+          {
+            "source_slug": "lcd-osir-team-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/lcd-osir-team-ishmael",
+            "display_text": "★★★ Ishmael LCD OSIR Team Ishmael Bleed Poise"
+          },
+          {
+            "source_slug": "blade-lineage-salsu-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-yi-sang",
+            "display_text": "★★★ Yi Sang Blade Lineage Salsu Yi Sang Poise"
+          },
+          {
+            "source_slug": "blade-lineage-salsu-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+            "display_text": "★★★ Faust Blade Lineage Salsu Faust Bleed Poise"
+          },
+          {
+            "source_slug": "blade-lineage-salsu-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-don-quixote",
+            "display_text": "★★ Don Quixote Blade Lineage Salsu Don Quixote Poise"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-pinky-apprentice-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-pinky-apprentice-sinclair",
+            "display_text": "★★★ Sinclair The House of Spiders: The Pinky Apprentice Sinclair Bleed Poise"
+          },
+          {
+            "source_slug": "s-corp-chunokkun-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/s-corp-chunokkun-hong-lu",
+            "display_text": "★★★ Hong Lu S Corp. Ch'unokkun Hong Lu Bleed Poise"
+          }
+        ]
+      },
+      "sections": {
+        "E.G.O": [
+          "Meursault",
+          "HE",
+          "Shadow-vested Bladesinger [着影揮刀] Meursault",
+          "Load in Deck Builder",
+          "Compare with my deck",
+          "Open Schemacraft Planner"
+        ],
+        "Sin Distribution": [
+          "Wrath",
+          "4",
+          "Res",
+          "Lust",
+          "1",
+          "Sloth",
+          "2",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "4",
+          "1",
+          "Defense 1",
+          "Res",
+          "Pride",
+          "13",
+          "5",
+          "Defense 5",
+          "Res",
+          "Envy",
+          "3",
+          "1",
+          "Defense 1",
+          "Res",
+          "with defense skills"
+        ],
+        "Attack Types": [
+          "19",
+          "Slash",
+          "90",
+          "%",
+          "2",
+          "Pierce",
+          "10",
+          "%",
+          "0",
+          "Blunt",
+          "0",
+          "%"
+        ],
+        "Defense Types": [
+          "3",
+          "Guard",
+          "43",
+          "%",
+          "1",
+          "Evade",
+          "14",
+          "%",
+          "3",
+          "Counter",
+          "43",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "14",
+          "Poise",
+          "Boost",
+          "26"
+        ],
+        "Faction Synergy": [
+          "Blade Lineage",
+          "5 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "3374faa4603d2fb0a3019770bbf5f1b3872cd8c94443212f81e2989cd5347ddb"
+    },
+    {
+      "position": 3,
+      "party_slug": "liu-burn-you-firefist",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/liu-burn-you-firefist",
+      "title": "Liu Burn Build (You Branch Heathcliff & Firefist Gregor)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "heishou-pack-you-branch-adept-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-you-branch-adept-heathcliff",
+            "display_text": "★★★ Heathcliff Heishou Pack - You Branch Adept Heathcliff Burn Rupture"
+          },
+          {
+            "source_slug": "liu-assoc-south-section-3-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-3-yi-sang",
+            "display_text": "★★★ Yi Sang Liu Assoc. South Section 3 Yi Sang Burn"
+          },
+          {
+            "source_slug": "liu-assoc-south-section-4-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-ishmael",
+            "display_text": "★★★ Ishmael Liu Assoc. South Section 4 Ishmael Burn"
+          },
+          {
+            "source_slug": "liu-assoc-south-section-4-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-ryoshu",
+            "display_text": "★★ Ryoshu Liu Assoc. South Section 4 Ryōshū Burn"
+          },
+          {
+            "source_slug": "firefist-office-survivor-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/firefist-office-survivor-gregor",
+            "display_text": "★★★ Gregor Firefist Office Survivor Gregor Burn"
+          },
+          {
+            "source_slug": "liu-assoc-south-section-4-director-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-4-director-rodion",
+            "display_text": "★★★ Rodion Liu Assoc. South Section 4 Director Rodion Burn"
+          },
+          {
+            "source_slug": "liu-assoc-south-section-6-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/liu-assoc-south-section-6-meursault",
+            "display_text": "★★ Meursault Liu Assoc. South Section 6 Meursault Burn"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "12",
+          "4",
+          "Defense 4",
+          "Res",
+          "Lust",
+          "6",
+          "1",
+          "Defense 1",
+          "Res",
+          "Sloth",
+          "2",
+          "Gluttony",
+          "3",
+          "1",
+          "Defense 1",
+          "Res",
+          "with defense skills",
+          "Gloom",
+          "1",
+          "1",
+          "Defense 1",
+          "Pride",
+          "1",
+          "Envy",
+          "3",
+          "Res"
+        ],
+        "Attack Types": [
+          "8",
+          "Slash",
+          "38",
+          "%",
+          "4",
+          "Pierce",
+          "19",
+          "%",
+          "9",
+          "Blunt",
+          "43",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "5",
+          "Counter",
+          "71",
+          "%"
+        ],
+        "Keywords": [
+          "Burn",
+          "Inflict",
+          "25",
+          "Rupture",
+          "Inflict",
+          "4"
+        ],
+        "Faction Synergy": [
+          "Liu Assoc.",
+          "5 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "820f15f49b0bb76b098da7dd2f3dbce46359b8fc2c2d6ac4884e4208db7bda7b"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/fanghunt-office-fixer-hong-lu",
+  "identity_name": "Fanghunt Office Fixer Hong Lu",
+  "meta_description": "Fanghunt Office Fixer Hong Lu is a ★★ Hong Lu identity in Limbus Company (Rupture). See skills, passives, resistances, HP 236 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Slam",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Rupture , Coin Power +1 1 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=fanghunt-office-fixer-hong-lu~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Bonecrusher",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Rupture , Coin Power +1 [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture or Rupture Count; instead, gain Coin Power +1 - If target is a or a , gain an additional Coin Power +1 [Clash Win] Inflict +1 Rupture Count 1 . [On Hit] Inflict +1 Rupture Count [Heads Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 2 Rupture [On Hit] Inflict 2 HP Healing Down next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=67&aid=fanghunt-office-fixer-hong-lu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "A Cheerful Hunt's End",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "If target has 6+ Rupture , Coin Power +1 [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture or Rupture Count; instead, gain Coin Power +1 - If target is a or a , gain an additional Coin Power +1 [Clash Win] Inflict +2 Rupture Count 1 . [Heads Hit] Inflict 1 Rupture 2 . [Heads Hit] Inflict 2 Rupture 3 . [On Hit] If target has 15+ Rupture , or has less than 30% HP, Reuse this Coin (once per Skill)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=68&aid=fanghunt-office-fixer-hong-lu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Emergency Styptics",
+      "text": "Wrath Emergency Styptics Guard Base Power 10 Coin × 1 + 4 Max 14 [Combat Start] Lose 2 Bleed Potency on self (3 times per turn. If Bleed Potency drops to 0 or less, the Bleed effect expires)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "How to Hunt Cheerfully",
+      "text": "Combat How to Hunt Cheerfully Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Self ] DMG +10% If the target is a <Bloodfiend>, <Bloodbag>, or if the target has 10+ Rupture , deal +10% damage On Skill Use, if this unit has Bleed , inflict 3 Rupture On Hit (2 times per turn)"
+    },
+    {
+      "type": "support",
+      "name": "Bloodfiend Hunting Manual - Styptics",
+      "text": "Support Bloodfiend Hunting Manual - Styptics Gluttony x 5 Owned , Own 5+ Gluttony sin resources [ Enemy ] Defense +1 Combat Start: 1 ally that has the highest sum of Bleed Potency and Count loses 2 Bleed Count When 1 ally with the fastest Speed hits an enemy that has Rupture , inflict 1 Defense Level Down (2 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/fanghunt-office-fixer-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:52:04.094933+00:00",
+    "sha256": "803e625407e451e194d39e2701c620cdfabd132da211f9b8675c2cebd870a5bb",
+    "html_file": "data/external/limbusdeck/html/fanghunt-office-fixer-hong-lu.html"
+  },
+  "collection_issues": []
+}

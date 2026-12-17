@@ -1,0 +1,92 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/dieci-assoc-south-section-4-yi-sang",
+  "identity_name": "Dieci Assoc. South Section 4 Yi Sang",
+  "meta_description": "Dieci Assoc. South Section 4 Yi Sang is a ★★ Yi Sang identity in Limbus Company (Sinking). See skills, passives, resistances, HP 265 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Expend Knowledge",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=64&aid=dieci-assoc-south-section-4-yi-sang~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Seal Shut",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=64&aid=dieci-assoc-south-section-4-yi-sang~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Grace of Knowledge",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Gain ( Insight x 12% of max HP) Shield if this Skill is Discarded [On Use] Gain +10 Aggro to this Skill Slot next turn [On Use] At less than 50% HP, Coin Power +1 4 . [On Hit] Inflict +3 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=68&aid=dieci-assoc-south-section-4-yi-sang~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Fixated Study",
+      "text": "Sloth Fixated Study Guard Base Power 12 Coin × 1 + 6 Max 18 [On Use] Randomly Discard 2 of this unit's Skills in ascending order of ranks from all of its Skill Slots [On Use] Gain +5 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Sinking Knowledge",
+      "text": "Combat Sinking Knowledge Sloth x 3 Owned , Own 3+ Sloth sin resources [ Enemy ] Sinking Potency +1 When hit, inflict 1 Sinking on the attacker. When hit while Shielded, inflict 1 additional Sinking on the attacker (max 4 times)"
+    },
+    {
+      "type": "support",
+      "name": "Reviewed Knowledge",
+      "text": "Support Reviewed Knowledge Sloth x 4 Owned , Own 4+ Sloth sin resources When 1 ally with the fastest Speed Discards a Skill, gain (5 x Discarded Skill rank)% of the max HP as Shield (2 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/dieci-assoc-south-section-4-yi-sang",
+    "retrieved_at_utc": "2026-11-17T19:50:13.327781+00:00",
+    "sha256": "3bcb0cc3cef97fa7fa98db58373fa1b8da49e58e4d1afce8d50b9ecf8c386e3d",
+    "html_file": "data/external/limbusdeck/html/dieci-assoc-south-section-4-yi-sang.html"
+  },
+  "collection_issues": []
+}

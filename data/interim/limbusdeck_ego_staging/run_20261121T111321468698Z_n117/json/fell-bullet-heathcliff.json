@@ -1,0 +1,80 @@
+{
+  "source_slug": "fell-bullet-heathcliff",
+  "index_metadata": {
+    "display_name": "Fell Bullet Heathcliff",
+    "sinner": "Heathcliff",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:41.868954+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Fell Bullet Heathcliff",
+    "source_url": "https://limbusdeck.com/en/database/egos/fell-bullet-heathcliff",
+    "source_html_sha256": "d8b0ffd64d9cbd9e955966b0760d3273d2d99703c50b9abd65ac765fae12db8a",
+    "awakening": {
+      "name": "Fell Bullet",
+      "description_raw": "Skills Fell Bullet Pride Pierce Base Power 7 + Coin x + 7 = Max 21 [Before Attack] Gain (highest Reson. + 1) Torn Memory (max 7) - If it was an A-Reson., gain (highest Reson. + 2) Torn Memory instead [Before Attack] Gain 1 Poise for every Torn Memory (max 7) [Before Attack] Gain +1 Poise Count [Attack End] Lose every Torn Memory 2 . +15% Damage on Critical Hit for every Torn Memory (max 105%) [On Hit] Inflict 5 Bleed [On Crit] Inflict 3 Sinking [On Crit Kill] If this unit has the Ammo effect, gain 1 Ammo (3 times per Encounter) Bleed (Inflict) Sinking (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 7,
+        "coin_power": 7,
+        "coin_count": 2,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Fell Bullet",
+      "description_raw": "Corrosion Skill Corrosion Fell Bullet Pride Pierce Base Power 30 + Coin x -12 = Max 18 [Indiscriminate] Targets randomly [Before Attack] Gain (highest Reson. + 1) Torn Memory (max 7) - If it was an A-Reson., gain (highest Reson. + 2) Torn Memory instead [Before Attack] Gain 1 Atk Weight for every 3 Torn Memory (max 2) [Before Attack] Deal +3% damage for every Torn Memory (max 21%) [Before Attack] Gain 1 Poise for every Torn Memory (max 7) [Before Attack] Deal +5% damage for every 5 Poise on self (max 25%) [Before Attack] Consume 5 Poise on self [Attack End] Lose every Torn Memory 1 . [On Hit] Inflict 3 Bleed and 3 Sinking Bleed (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Crushed Pendant",
+      "description_raw": "Combat Start: At 3+ highest Reson., gain 3 Poise .",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "pride": 3,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿identity_game_id,skill_game_id,skill_slot,skill_copies,target_uptie,base_power,base_power_source_uptie,coin_count,coin_list_json,coin_list_source_uptie,sin_type,attack_type,target_num_raw,source_commit,verification_status
+10301,1030101,1,3,3,3,3,1,"[{""operator"": ""ADD"", ""scale"": 7}]",2,SCARLET,PENETRATE,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10301,1030102,2,2,3,4,3,1,"[{""operator"": ""ADD"", ""scale"": 10}]",3,VIOLET,PENETRATE,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10301,1030103,3,1,3,3,3,3,"[{""operator"": ""ADD"", ""scale"": 3}, {""operator"": ""ADD"", ""scale"": 3}, {""operator"": ""ADD"", ""scale"": 3}]",3,SHAMROCK,PENETRATE,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10302,1030201,1,3,3,5,3,1,"[{""operator"": ""ADD"", ""scale"": 6}]",2,AMBER,SLASH,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10302,1030202,2,2,3,4,3,3,"[{""operator"": ""ADD"", ""scale"": 4}, {""operator"": ""ADD"", ""scale"": 4}, {""operator"": ""ADD"", ""scale"": 4}]",3,AZURE,PENETRATE,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10302,1030203,3,1,3,1,3,5,"[{""operator"": ""ADD"", ""scale"": 2}, {""operator"": ""ADD"", ""scale"": 2}, {""operator"": ""ADD"", ""scale"": 2}, {""operator"": ""ADD"", ""scale"": 2}, {""operator"": ""ADD"", ""scale"": 2}]",3,VIOLET,SLASH,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10303,1030301,1,3,3,4,3,1,"[{""operator"": ""ADD"", ""scale"": 6}]",2,CRIMSON,SLASH,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10303,1030302,2,2,3,4,3,2,"[{""operator"": ""ADD"", ""scale"": 6}, {""operator"": ""ADD"", ""scale"": 6}]",2,VIOLET,SLASH,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10303,1030303,3,1,3,4,3,1,"[{""operator"": ""ADD"", ""scale"": 21}]",3,SCARLET,SLASH,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10304,1030401,1,3,3,3,3,2,"[{""operator"": ""ADD"", ""scale"": 4}, {""operator"": ""ADD"", ""scale"": 4}]",2,SCARLET,PENETRATE,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10304,1030402,2,2,3,4,3,1,"[{""operator"": ""ADD"", ""scale"": 12}]",2,SHAMROCK,HIT,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified
+10304,1030403,3,1,3,4,3,3,"[{""operator"": ""ADD"", ""scale"": 3}, {""operator"": ""ADD"", ""scale"": 3}, {""operator"": ""ADD"", ""scale"": 3}]",3,CRIMSON,HIT,1,b0f287a930a9db24c036d438347dd5e353d24563,provisional_uptie_merge_unverified

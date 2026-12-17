@@ -1,0 +1,142 @@
+
+import re
+
+
+EFFECT_PATTERNS = {
+    "hp_heal": [
+        r"\bheal(?:s)?\s+\d+\s+HP\b",
+        r"\bheal(?:s)?\s+\d+\s+additional\s+HP\b",
+        r"\bheal(?:s)?\s+HP\s+equal\s+to\b",
+    ],
+    "sp_heal": [
+        r"\bheal(?:s)?\s+\d+\s+SP\b",
+    ],
+    "damage_bonus": [
+        r"\bdeal(?:s)?\s+\+\d+(?:\.\d+)?%"
+        r"\s+(?:\w+\s+){0,3}damage\b",
+    ],
+    "damage_reduction": [
+        r"\btake(?:s)?\s+-\d+(?:\.\d+)?%"
+        r"\s+damage\b",
+    ],
+    "shield_gain": [
+        r"\bgain(?:s)?\s+\d+\s+Shield\b",
+    ],
+    "charge_gain": [
+        r"\bgain(?:s)?\s+\+?\d+\s+Charge\b",
+    ],
+    "burn_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Burn\b",
+    ],
+    "bleed_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Bleed\b",
+    ],
+    "sinking_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Sinking\b",
+    ],
+    "rupture_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Rupture\b",
+    ],
+    "defense_power_bonus": [
+        r"\bgain(?:s)?\s+Final\s+Power\s+\+\d+"
+        r"\s+for\s+(?:its\s+)?Defense\s+Skills\b",
+        r"\+\d+\s+counter\s+skill\s+final\s+Power\b",
+    ],
+    "damage_up_buff": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+"
+        r"(?:Blunt|Slash|Pierce|Wrath|Lust|Sloth|"
+        r"Gluttony|Gloom|Pride|Envy)\s+DMG\s+Up\b",
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Damage\s+Up\b",
+    ],
+    "defense_level_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"(?:an\s+additional\s+)?"
+        r"\+?\d+\s+Defense\s+Level\s+Up\b",
+    ],
+    "defense_level_down": [
+        r"\binflict(?:s)?\s+\+?\d+\s+"
+        r"Defense\s+Level\s+Down\b",
+    ],
+    "offense_level_down": [
+        r"\binflict(?:s)?\s+\+?\d+\s+"
+        r"Offense\s+Level\s+Down\b",
+    ],
+    "poise_gain": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Poise\b",
+    ],
+    "clash_power_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Clash\s+Power\s+Up\b",
+    ],
+    "nails_application": [
+        r"\binflict(?:s)?\s+\+?\d+\s+Nails\b",
+    ],
+    "max_charge_increase": [
+        r"\bMax\s+Charge\b\s*\+?\d+\b",
+    ],
+}
+
+
+def classify_support_effect(
+    effect_text: str,
+) -> dict:
+    """
+    Conservative, rule-based Support Passive
+    effect classifier.
+
+    Returns evidence for each detected tag.
+    Results remain provisional until reviewed.
+    """
+
+    if not isinstance(effect_text, str):
+        raise TypeError(
+            "effect_text must be a string"
+        )
+
+    normalized = " ".join(effect_text.split())
+
+    if not normalized:
+        return {
+            "status": "empty",
+            "tags": [],
+            "evidence": {},
+            "requires_review": True,
+        }
+
+    evidence = {}
+
+    for tag, patterns in EFFECT_PATTERNS.items():
+        matches = []
+
+        for pattern in patterns:
+            for match in re.finditer(
+                pattern,
+                normalized,
+                flags=re.IGNORECASE,
+            ):
+                fragment = match.group(0)
+
+                if fragment not in matches:
+                    matches.append(fragment)
+
+        if matches:
+            evidence[tag] = matches
+
+    tags = sorted(evidence)
+
+    return {
+        "status": (
+            "classified" if tags
+            else "unclassified"
+        ),
+        "tags": tags,
+        "evidence": evidence,
+        "requires_review": True,
+    }

@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/jeongs-office-rep-ishmael",
+  "identity_name": "Jeong's Office Rep Ishmael",
+  "meta_description": "Jeong's Office Rep Ishmael is a ★★★ Ishmael identity in Limbus Company (Sinking, Tremor). See skills, passives, resistances, HP 236 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Tsuru-giri [鶴斬り]",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill [On Use] Coin Power +1 for every 6 ( Tremor + Sinking ) on target (max 2) 1 . [On Hit] Inflict +1 Sinking Count [Heads Hit] Inflict +1 Sinking Count 2 . [On Hit] Inflict +1 Tremor Count [Heads Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=67&aid=jeongs-office-rep-ishmael~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Susuki Misdirection",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill [On Use] Coin Power +1 for every 6 ( Tremor + Sinking ) on target (max 2) 1 . [On Hit] Inflict 2 Sinking [Heads Hit] Inflict 1 Sinking 2 . [On Hit] Inflict 2 Tremor [Heads Hit] Inflict 1 Tremor 3 . [On Hit] Heal 5 SP",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=jeongs-office-rep-ishmael~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Sakura-sen [桜閃]",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Deal +10% damage for every Bright -光- Potency on self [On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill [On Use] Coin Power +1 for every 6 ( Tremor + Sinking ), on target (max 3) 1 . [On Hit] Inflict +2 Tremor Count [On Hit] Inflict +2 Sinking Count [Heads Hit] Inflict +1 Sinking Count 2 . [On Hit] Inflict 3 Tremor [On Hit] Inflict 3 Sinking [Heads Hit] Inflict +1 Tremor Count 3 . If target is in either Amplitude Conversion or Amplitude Entanglement states, this Coin deals +48% damage [On Hit] If target isn't in an Amplitude Conversion state, trigger Amplitude Conversion into Tremor - Decay",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=69&aid=jeongs-office-rep-ishmael~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Shuffle Hands - Floral Deck",
+      "text": "Pride Shuffle Hands - Floral Deck Counter Base Power 5 Coin × 2 + 4 Max 13 Sinking (Inflict) Tremor (Inflict) [Clashable Counter] [Combat Start] Discard 2 Skills of the lowest rank in all of this unit's Skill Slots (once per turn) [Combat Start] If this Skill was equipped on this unit's leftmost Skill Slot, convert the Suit in this unit's Hand to a random Suit that corresponds to one of this unit's Base Attack Skills next turn. (once per turn; excluding the Suit already in this unit's Hand) [Combat Start] 50% chance to gain 1 Bright -光- Potency (once per turn) [On Use] Coin Power +1 for every 2 Bright -光- Potency on self (max 2) 1 . [On Hit] Inflict +1 Sinking Count 2 . [On Hit] Inflict 2 Tremor"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Koi-Koi [こいこい]",
+      "text": "Combat Koi-Koi [こいこい] Turn Start: if this unit does not have Bright -光-, gain 0 Bright -光- Potency and +3 Bright -光- Count Turn Start: if this unit does not have a Suit in Hand, gain a random Suit( Hand - Pine Crane Suit , Hand - Susuki Grass Suit , or Hand - Blue Sakura Suit ) that corresponds to a Base Attack Skill on this unit's leftmost Skill Slot Combat Start: when this unit uses a Base Attack Skill or an E.G.O Skill equipped on its leftmost Skill Slot, activate the following (once per turn): - Next turn, convert the Hand on self to the one corresponding to the used Skill's Affinity - If the Skill was either \"Sakura-sen\" or an E.G.O Skill, gain 1 Bright -光- Potency - If the Skill's Affinity matches the Affinity on the current Hand's description(thus \"forming a Hand\"), activate the following: &nbsp;· Gain 1 Bright -光- Potency &nbsp;· If this unit formed a Hand last turn and this turn in succession, gain 1 Bright -光- Potency &nbsp;· On Hit with the said Skill: trigger Tremor Burst ; then, reduce target's Tremor Count by 1 &nbsp;· 25% chance to gain 1 E.G.O Resource corresponding to the Skill's Affinity - At the Skill's Skill End: at 5 Bright -光- Potency, or at 0 Bright -光- Count, use \"Kōzan\""
+    },
+    {
+      "type": "combat",
+      "name": "Stacking the Deck",
+      "text": "Combat Stacking the Deck Sloth x 2 Owned , Own 2+ Sloth sin resources Gloom x 2 Owned , Own 2+ Gloom sin resources [ Self ] DMG +10% [ Self ] SP Heal +5 On Tails Hit, heal 5 SP (once per turn) Deal +10% damage against targets in either Low Morale or Panic states"
+    },
+    {
+      "type": "support",
+      "name": "Relay",
+      "text": "Support Relay Sloth x 3 Owned , Own 3+ Sloth sin resources Gloom x 3 Owned , Own 3+ Gloom sin resources [ Ally ] SP Heal +5 Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Heads Hit, it heals 5 SP (2 times per turn; excluding allies at -40 or lower SP)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/jeongs-office-rep-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:53:23.903305+00:00",
+    "sha256": "1d103defc8a3395f8bcef4a9da6245c0757ee5d42dc5bd0dc83babd10f858907",
+    "html_file": "data/external/limbusdeck/html/jeongs-office-rep-ishmael.html"
+  },
+  "collection_issues": []
+}

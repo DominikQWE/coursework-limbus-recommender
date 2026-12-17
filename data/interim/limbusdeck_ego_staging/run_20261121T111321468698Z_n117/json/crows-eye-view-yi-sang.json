@@ -1,0 +1,72 @@
+{
+  "source_slug": "crows-eye-view-yi-sang",
+  "index_metadata": {
+    "display_name": "Crow's Eye View Yi Sang",
+    "sinner": "Yi Sang",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:36.630167+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Crow's Eye View Yi Sang",
+    "source_url": "https://limbusdeck.com/en/database/egos/crows-eye-view-yi-sang",
+    "source_html_sha256": "acbd0b1f175605fdc1e8a32b014430925997dd6fcc8433a3e8efcf79c2632330",
+    "awakening": {
+      "name": "Crow’s Eye View",
+      "description_raw": "Skills Crow’s Eye View Sloth Pierce Base Power 18 + Coin x + 6 = Max 24 1 . [On Hit] Inflict 2 Attack Power Down [On Hit] Apply 3 Haste to all allies next turn [On Hit] Inflict 2 Bind next turn",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 6,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Silence",
+      "description_raw": "When hit by an attack, gain 3 Bind next turn, and deal +20% damage when attacking with a type or Affinity the target is Weak or Fatal to. (Once per turn.)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 1,
+      "sloth": 3
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Normal",
+      "sloth": "Endured",
+      "gluttony": "Normal",
+      "gloom": "Fatal",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+  "identity_name": "Blade Lineage Mentor Meursault",
+  "meta_description": "Blade Lineage Mentor Meursault is a ★★★ Meursault identity in Limbus Company (Poise). See skills, passives, resistances, HP 259 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Draw of the Sword",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At 5+ Poise , Coin Power +1 [Combat Start] Apply 1 Sword of the Homeland - Rending to (highest A-Reson.) other Blade Lineage allies in ascending order of Speeds (slowest to fastest, 2 times max) - If there are 6 or more allied Blade Lineage Identities in the Encounter, apply 2 instead [On Use] Gain +2 Poise Count 1 . [On Hit] Gain 1 Poise 2 . [On Hit] Gain 1 Poise",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=68&aid=blade-lineage-mentor-meursault~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Acupuncture",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "At 7+ Poise , Coin Power +1 [Combat Start] Apply 1 Sword of the Homeland - Penetrating to (highest A-Reson.) other Blade Lineage allies in ascending order of Speeds (slowest to fastest, 2 times max) - If there are 6 or more allied Blade Lineage Identities in the Encounter, apply 2 instead [On Use] Gain +3 Poise Count [Clash Win] Gain 1 Slash Power Up next turn 1 . [On Hit] Gain 3 Poise 3 . +60% Damage on Critical Hit",
+      "clash_calculator_href": "/en/clash-calculator?a=3,5,3&alv=68&aid=blade-lineage-mentor-meursault~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Yield My Flesh",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 20,
+      "coin_count": 1,
+      "coin_power": -8,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +3 Aggro to this Skill Slot next turn [On Use] Until this Skill ends, this unit cannot be Staggered from taking damage [Clash Win] Gain 5 Poise [Clash Lose] After getting hit, use 'To Claim Their Bones' Skill [On Crit] Deal +3% damage on Critical Hit for every Poise Potency on self (Max 75%) +30% Damage on Critical Hit Deal +0.5% damage per 1% missing HP on self (Max 25%)",
+      "clash_calculator_href": "/en/clash-calculator?a=20,-8,1&alv=65&aid=blade-lineage-mentor-meursault~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Overthrow",
+      "text": "Envy Overthrow Counter Base Power 8 Coin × 1 + 10 Max 18 Poise (Boost) [On Use] Gain 1 Slash Power Up next turn (1 time max) Deal +0.5% damage for every 1% missing HP on self (Max 25%) 1 . [On Hit] Gain 2 Poise"
+    },
+    {
+      "name": "To Claim Their Bones",
+      "text": "Pride To Claim Their Bones Counter Base Power 4 Coin × 4 + 4 Max 20 Bleed (Inflict) [Before Attack] For every 7 Poise on self, Atk Weight +1 (Max +2) [On Use] Until this Skill ends, this unit cannot be Staggered from taking damage [On Use] Deal +2% damage on Critical Hit for every Poise Potency on self (Max 50%) +30% Damage on Critical Hit Deal +0.5% damage for every 1% missing HP on self (Max 25%) If this Skill targets only a single enemy, deal +100% damage (In Focused Encounters, a single Part) 4 . [On Hit] Inflict 3 Bleed [On Hit] Inflict 5 Paralyze next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "In Memoriam",
+      "text": "Combat In Memoriam When 3 or more other Blade Lineage allies are defeated: - When gaining Poise Potency/Count using this unit's own Skills and Coin effects: Gain 1 more of each - When 5 or more other Blade Lineage allies are defeated, gain 2 more of each instead - Combat Start: Apply Swordplay of the Homeland buff on self"
+    },
+    {
+      "type": "combat",
+      "name": "Swordplay of the Homeland",
+      "text": "Combat Swordplay of the Homeland Pride x 3 Res , 3-skill Pride Resonance In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn (once per Encounter) When this unit gains Poise Potency/Count using its own Skill or Coin effects: Give 1 Poise Potency and +1 Poise Count to 2 other Blade Lineage allies that have no Poise or have the least Poise - If there are 6 or more Blade Lineage allies participating in this Encounter, give 2 Poise Potency and +2 Poise Count instead Combat Start: Apply Swordplay of the Homeland buff to all other Blade Lineage allies"
+    },
+    {
+      "type": "support",
+      "name": "Swordplay of the Homeland",
+      "text": "Support Swordplay of the Homeland Pride x 5 Owned , Own 5+ Pride sin resources [ Ally ] DMG +15% Combat Start: 1 ally that has the most Poise deals +15% damage on Critical Hit using Slash Skills"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/blade-lineage-mentor-meursault",
+    "retrieved_at_utc": "2026-11-17T19:23:35.438526+00:00",
+    "sha256": "29f6c29f4dacb0d2cb9a572e2defc077a629c3ff689a711cc86eeb1d07f5efe1",
+    "html_file": "data/external/limbusdeck/html/blade-lineage-mentor-meursault.html"
+  }
+}

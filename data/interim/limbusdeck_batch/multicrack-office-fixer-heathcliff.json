@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/multicrack-office-fixer-heathcliff",
+  "identity_name": "MultiCrack Office Fixer Heathcliff",
+  "meta_description": "MultiCrack Office Fixer Heathcliff is a ★★ Heathcliff identity in Limbus Company (Charge). See skills, passives, resistances, HP 237 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "40S-2 Activation",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Consume 5 Charge Count to gain Coin Power +1 1 . [On Hit] Gain +2 Charge Count 2 . [On Hit] Gain +2 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=multicrack-office-fixer-heathcliff~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Photoelectric Mark",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,3&alv=66&aid=multicrack-office-fixer-heathcliff~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Photoelectric Harpoon",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "Coin Power +1 for every 2 Charge on self (max 2) 2 . [On Hit] Gain +7 Charge Count 3 . [On Hit] Gain +( Charge x 3) Charge Count (max 9) 4 . [On Hit] Inflict Photoelectricity equal to Charge (max 3) [On Hit] Inflict 1 Blunt Fragility for every 2 Charge (max 2)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,2,4&alv=67&aid=multicrack-office-fixer-heathcliff~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Charge",
+      "text": "Envy Charge Guard Base Power 12 Coin × 1 + 6 Max 18 Charge (Boost) [On Use] Gain +3 Charge Count (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Charge Model L37",
+      "text": "Combat Charge Model L37 Envy x 3 Owned , Own 3+ Envy sin resources [ Self ] Charge Potency +1 [ Self ] Clash Power +1 [ Self ] Haste Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter Turn End: At 2+ Charge , gain 1 Haste next turn Turn End: At 3+ Charge , gain 1 additional Haste and 1 Clash Power Up next turn"
+    },
+    {
+      "type": "support",
+      "name": "Charging Module Installation",
+      "text": "Support Charging Module Installation Envy x 7 Owned , Own 7+ Envy sin resources #1 Deployed ally: Max Charge Count +5 (When conditions are met, this effect will remain activated until the start of the next turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/multicrack-office-fixer-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:30:39.810801+00:00",
+    "sha256": "4d5fbcd9ed5ba78e293442e572c4947c72ac63953e1acb8e869b23c89449a396",
+    "html_file": "data/external/limbusdeck/html/multicrack-office-fixer-heathcliff.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,81 @@
+{
+  "source_slug": "hollow-meursault",
+  "index_metadata": {
+    "display_name": "Hollow Meursault",
+    "sinner": "Meursault",
+    "grade": "WAW",
+    "catalog_origin": "new_candidate"
+  },
+  "collected_at_utc": "2026-11-21T11:13:49.019753+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Hollow Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/hollow-meursault",
+    "source_html_sha256": "74cc5de25113aeb8b71c035a61622e2192be8b287994c821908ef5d68aef5489",
+    "awakening": {
+      "name": "Hollow",
+      "description_raw": "Skills Hollow Pride Pierce Base Power 12 + Coin x + 2 = Max 16 If the target is defeated before this Skill is finished, prioritize a target that has the lowest HP (for Focused Encounters, the Part) Clash Power +1 for every 4 ( Poise Potency + Charge Count) on self (max 10) Clash Power +2 for every Ashen Bullet on self [Before Attack] Gain +3 Poise Count and +5 Charge Count [Before Attack] Consume 3(5 - Ashen Bullet on self) SP to gain up to max Ashen Bullet [Attack End] Gain 2 Black Wings 1 . Unbreakable Coin This Coin hits only the main target Spend 1 Ashen Bullet Deal +20% damage on Critical Hit If this is the first Coin: - Deal +( Charge Count x 5)% damage (max 100%) - Deal +( Poise Potency x Count)% damage on Critical Hit (max 100%) - For this Coin, change target's Pierce Resist. to Fatal [On Hit] Inflict 1 Pierce Fragility (once per Skill) [On Hit] Inflict 1 Sinking [On Crit] Final Coin Power +1 [Current Coin Attack End] At 1+ Ashen Bullet , Reuse this Coin (4 times per Skill) 2 . Unbreakable Coin Deal +50% damage on Critical Hit [Coin Start] When attacking just 1 target, deal +100% damage (in Focused Encounters, a Core) [Coin Start] Coin Power +1 for every 4 Charge Count (max 5) [On Hit] Inflict +3 Sinking Count Sinking (Inflict) Sinking (Inflict) Poise (Boost)",
+      "numeric": {
+        "base_power": 12,
+        "coin_power": 2,
+        "coin_count": 2,
+        "max_power_displayed": 16,
+        "max_power_calculated": 16,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Hollow",
+      "description_raw": "Corrosion Skill Corrosion Hollow Pride Pierce Base Power 16 + Coin x -2 = Max 12 [Indiscriminate] Targets randomly This Skill does not trigger Defense Skills (including Clashable Defense Skills) Clash Power +1 for every 4 ( Poise Potency + Charge Count) on self (max 10) [Before Attack] When attacking just 1 target, deal +200% damage (in Focused Encounters, a Core) [Before Attack] Gain Final Power +( Ashen Bullet on self) [Before Attack] If this unit does not have Ashen Bullet , gain 1 Ashen Bullet [Before Attack] Base Power -2 for every Cracked Coin (max -4) [On Kill] Heal 5 SP 1 . Unbreakable Coin [Coin Start] Gain 5 Black Wings [Coin Start] Gain +5 Charge Count [Coin Start] Gain 5 Poise [On Hit] Inflict 1 Bind next turn 2 . Unbreakable Coin This Coin has ( Ashen Bullet on self x 20)% chance to flip Tails regardless of this unit's SP [Heads] - This Coin does not hit - [Current Coin Attack End] Gain 5 Poise - [Current Coin Attack End] Gain +3 Poise Count - [Current Coin Attack End] Remove 1 random removable negative effect applied to self - [Current Coin Attack End] Gain 2 Ashen Bullet - [Current Coin Attack End] Refund half of the E.G.O resources consumed by this Skill (rounded down) [Tails] - Deal +( Charge Count x 5)% damage (max 100%) - Deal +130% damage on Critical Hit - [On Hit] Deal Pierce damage equal to 20% of this Coin's final damage - [On Kill] Heal 5% HP - [Current Coin Attack End] Consume all Ashen Bullet on self [On Hit] Inflict 5 Sinking [On Hit] Inflict +3 Sinking Count Sinking (Inflict) Sinking (Inflict) Charge (Boost) Poise (Boost)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": -2,
+        "coin_count": 2,
+        "max_power_displayed": 12,
+        "max_power_calculated": 12,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "L'Hémorragie interne",
+      "description_raw": "[Always Active] If this unit has 5 Ashen Bullet , does not consume E.G.O Resource when using \"Hollow\" E.G.O's Skills (both Awakening and Corrosion) Turn Start: Gain 1 Ashen Bullet [Effect On Use] Turn Start: Gain 1 Black Wings Heal 5 SP every time this unit consumes or loses 3 cumulative Ammo , and gain 1 Power Up next turn (including Unique Ammo ; counts up to 9 Ammo per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "sloth": 2,
+      "gloom": 2,
+      "pride": 4,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Normal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Endured",
+      "pride": "Ineffective",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

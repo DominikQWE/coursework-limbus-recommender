@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/effloresced-ego-spicebush-yi-sang",
+  "identity_name": "Effloresced E.G.O::Spicebush Yi Sang",
+  "meta_description": "Effloresced E.G.O::Spicebush Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Sinking). See skills, passives, resistances, HP 214 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Sprouting Bud",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Tremor Count 2 . [On Hit] Inflict +1 Sinking Count next turn 3 . [On Hit] Inflict +2 Sinking Count next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,3&alv=69&aid=effloresced-ego-spicebush-yi-sang~s1",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Moment's Floral Breeze",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[Combat Start] Consume 6 Tremor Count on self to turn this into an AoE skill with 3 Atk Weight If main target has 6+ Sinking Count, Coin Power +1 1 . [On Hit] Inflict 2 Sinking next turn 2 . [On Hit] Inflict 2 Sinking next turn 3 . [On Hit] Inflict 2 Sinking next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=effloresced-ego-spicebush-yi-sang~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Bloodsteeped Scent",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[Clash Lose] Lose 20 SP [On Use] Gain +6 Tremor Count 1 . [On Hit] Inflict +1 Sinking Count 2 . [On Hit] Inflict +1 Sinking Count 3 . [On Hit] If target has 6+ Sinking , cause Sinking Deluge [On Hit] If this unit has 10+ Tremor Count, deal 40% of damage dealt as bonus damage",
+      "clash_calculator_href": "/en/clash-calculator?a=6,4,3&alv=70&aid=effloresced-ego-spicebush-yi-sang~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Scattering Aroma",
+      "text": "Sloth Scattering Aroma Evade Base Power 4 Coin × 1 + 10 Max 14 Sinking (Inflict) [On Evade] Inflict 1 Sinking"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Full Bloom",
+      "text": "Combat Full Bloom Sloth x 4 Owned , Own 4+ Sloth sin resources [ Self ] DMG +30% When attacking 2 or more targets at once, deal +30% damage"
+    },
+    {
+      "type": "support",
+      "name": "Pungent Spring Breeze",
+      "text": "Support Pungent Spring Breeze Sloth x 3 Res , 3-skill Sloth Resonance [ Ally ] DMG +10% 1 ally that has the lowest SP deals +10% damage when attacking 2 or more targets at once"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/effloresced-ego-spicebush-yi-sang",
+    "retrieved_at_utc": "2026-11-17T19:50:38.346126+00:00",
+    "sha256": "76a6e5692f6b0adab5119ee44ecc0b0308d8c57779a76defc0b26712dd680547",
+    "html_file": "data/external/limbusdeck/html/effloresced-ego-spicebush-yi-sang.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,79 @@
+{
+  "source_slug": "bygone-days-gregor",
+  "index_metadata": {
+    "display_name": "Bygone Days Gregor",
+    "sinner": "Gregor",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:30.535194+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Bygone Days Gregor",
+    "source_url": "https://limbusdeck.com/en/database/egos/bygone-days-gregor",
+    "source_html_sha256": "77dea21c0080b06877064a031a3523f6a23ddf8ac3d4ffecc5518cd600c281ea",
+    "awakening": {
+      "name": "Bygone Days",
+      "description_raw": "Skills Bygone Days Gloom Pierce Base Power 20 + Coin x + 4 = Max 24 [Attack End] Heal 15 SP to self and 2 other allies with the least SP - If target survives this attack, consume 3 Sinking Count on target, then heal additional SP(to self & affected allies) equal to Sinking Potency on target (Max SP heal: 20) - If target is defeated, inflict 3 Sinking and 1 Curse on 3 random enemies (For Focused Encounters, random Parts) Sinking (Inflict)",
+      "numeric": {
+        "base_power": 20,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Bygone Days",
+      "description_raw": "Corrosion Skill Corrosion Bygone Days Gloom Blunt Base Power 27 + Coin x -8 = Max 19 [Indiscriminate] Targets randomly If target has Curse , deal +50% damage 1 . [On Hit] Inflict 2 Gloom Fragility . Inflict 1 additional Gloom Fragility for every 2 Gloom Reson. (max 2) [On Hit] Inflict +3 Sinking Count [On Hit] Inflict 3 Curse Sinking (Inflict)",
+      "numeric": {
+        "base_power": 27,
+        "coin_power": -8,
+        "coin_count": 1,
+        "max_power_displayed": 19,
+        "max_power_calculated": 19,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "If I Could Go Back...",
+      "description_raw": "Attack End: If the target is defeated after this unit's attack, gain 1 E.G.O resource for the least-owned E.G.O resource. Gain 1 additional E.G.O resource for every 5 ( Sinking Potency + Count) (max 3) (If there are 2 or more \"least-owned E.G.O resource\", select 1 of those Affinities at random to gain an E.G.O resource)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 2,
+      "gloom": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Ineffective",
+      "pride": "Normal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

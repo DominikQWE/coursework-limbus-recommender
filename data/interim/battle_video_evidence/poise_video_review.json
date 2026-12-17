@@ -1,0 +1,256 @@
+{
+  "reviewed_on": "2026-12-01",
+  "review_method": {
+    "decoder": "OpenCV 4.13.0 (FFMPEG backend)",
+    "container_metadata": "Windows Shell System.Media.Duration and System.Video properties",
+    "timestamp_origin": "Seconds from the beginning of the original MP4. Selected frames were checked at native resolution.",
+    "scope": "Вибірковий перегляд. Статуси описують лише наведені уривки. Авторські підписи допомагають орієнтуватися, а для висновків про дії використано видимий ігровий інтерфейс.",
+    "localized_skill_labels_url": "https://gagether.wiki/ko/games/limbus/characters/92",
+    "verification_policy": "Спостереження з відео не змінюють in_game_verified, mechanics_verified, Uptie або Level 65 у джерельних записах."
+  },
+  "videos": [
+    {
+      "video_id": "blade_lineage_guide_revised",
+      "path": "data/external/battle_videos/poise/blade_lineage_guide_revised.mp4",
+      "sha256": "cfaf24a9f586473faa2605e956575b54998b34af6f7d36cc4f10215db7770fdb",
+      "original_url": null,
+      "metadata": {
+        "size_bytes": 130968844,
+        "duration_seconds": 915.905,
+        "width": 1280,
+        "height": 720,
+        "fps": 60,
+        "video_frame_count": 54950
+      },
+      "review_windows": [
+        {"start_seconds": 362, "end_seconds": 410, "sampling": "Огляд послідовності кадрів і точкові кадри 1280×720."},
+        {"start_seconds": 768, "end_seconds": 875, "sampling": "Огляд вибіркових кадрів і збільшення фрагментів зі значками Poise."},
+        {"start_seconds": 5, "end_seconds": 740, "sampling": "Рідкісні кадри для контексту складу, пасивок і Gifts."}
+      ],
+      "observations": [
+        {
+          "observation_id": "mentor-draw-visible-state",
+          "start_seconds": 368,
+          "end_seconds": 368,
+          "identity": "Blade Lineage Mentor Meursault",
+          "skill": "Draw of the Sword",
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"potency": null, "count": null},
+          "after": {"potency": null, "count": null},
+          "visible_state": {"seconds": 368, "potency": 19, "count": 11},
+          "alternative_explanations": ["Видимий стан міг сформуватися попередніми діями та ефектами команди."],
+          "status": "partial",
+          "reason": "Видно Meursault з позначкою навички 발검 і значком Poise. Пара кадрів, яка ізолювала б окреме отримання або видачу союзнику, відсутня."
+        },
+        {
+          "observation_id": "don-draw-two-critical-hits",
+          "start_seconds": 400,
+          "end_seconds": 401.5,
+          "identity": "Blade Lineage Salsu Don Quixote",
+          "skill": "Draw of the Sword",
+          "effect_id": null,
+          "candidate_effect_ids": [
+            "blade-lineage-salsu-don-quixote:skills:0:clause:2",
+            "blade-lineage-salsu-don-quixote:skills:0:clause:3"
+          ],
+          "trigger": "on_hit",
+          "critical_hit_visible": true,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"seconds": 400, "potency": 26, "count": 13},
+          "intermediate": {"seconds": 400.5, "potency": 27, "count": 12},
+          "after": {"seconds": 401.5, "potency": 28, "count": 11},
+          "alternative_explanations": [
+            "Одночасно видно кілька активних бойових ефектів, зокрема бонус Final Power для S1.",
+            "Джерела кожного приросту й витрати Poise окремо не журналюються в показаному вікні.",
+            "Порядок двох влучань видно, але ігровий інтерфейс не підписує індекс активної монети."
+          ],
+          "status": "partial",
+          "reason": "Видно навичку 발검, два окремі CRITICAL і зміну власного Poise. Ці кадри дають числа стану для S1 і не ізолюють союзницькі ефекти або фактичний Uptie."
+        },
+        {
+          "observation_id": "don-s2-s3-ally-grants-search",
+          "start_seconds": 365,
+          "end_seconds": 875,
+          "locations": [
+            {"start_seconds": 365, "end_seconds": 410},
+            {"start_seconds": 770, "end_seconds": 875}
+          ],
+          "identity": "Blade Lineage Salsu Don Quixote",
+          "skills_sought": ["Blade Arc", "Fare Thee Well!"],
+          "skill": null,
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"potency": null, "count": null},
+          "after": {"potency": null, "count": null},
+          "alternative_explanations": [
+            "У другому уривку бойові кадри містять E.G.O., інші атаки, кілька статусів і монтажні переходи.",
+            "Сам напис CRITICAL не показує, яка навичка застосувала Poise й хто його отримав."
+          ],
+          "status": "not_observed",
+          "reason": "У перевірених кадрах не знайдено вузького вікна з ідентифікованим S2 або S3 Don, потрібною монетою й читабельним Poise союзника до та після."
+        },
+        {
+          "observation_id": "late-poise-overlay",
+          "start_seconds": 812,
+          "end_seconds": 814,
+          "identity": null,
+          "skill": null,
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"potency": null, "count": null},
+          "after": {"potency": null, "count": null},
+          "visible_state": {"seconds": 814, "potency": 99, "count": null},
+          "alternative_explanations": ["На кадрах видно кілька одночасних статусів і атак."],
+          "status": "inconclusive",
+          "reason": "Є напис 호흡 99, але кадри не дають пов’язати його з конкретним одержувачем і зміною під час S2 або S3."
+        }
+      ]
+    },
+    {
+      "video_id": "mirror_dungeon_normal_discussion",
+      "path": "data/external/battle_videos/poise/mirror_dungeon_normal_discussion.mp4",
+      "sha256": "097b56ae931752083bea276e2944d2fc017e39b7f91ebb7d5e74e6f8d4943c31",
+      "original_url": null,
+      "metadata": {
+        "size_bytes": 4864261,
+        "duration_seconds": 137.008,
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "video_frame_count": 4107
+      },
+      "review_windows": [
+        {"start_seconds": 0, "end_seconds": 130, "sampling": "Огляд кожні 10 секунд для пошуку релевантних боїв і складів."}
+      ],
+      "observations": [
+        {
+          "observation_id": "normal-discussion-roster-context",
+          "start_seconds": 20,
+          "end_seconds": 110,
+          "locations": [{"seconds": 20, "visible": "Короткий кадр бою"}, {"seconds": 80, "visible": "Екран складу"}, {"seconds": 110, "visible": "Екран складу"}],
+          "identity": null,
+          "skill": null,
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"potency": null, "count": null},
+          "after": {"potency": null, "count": null},
+          "alternative_explanations": ["Показ складу встановлює лише контекст і не дає спостерігати послідовність бойових дій."],
+          "status": "not_observed",
+          "reason": "Вибірковий перегляд показав картки складу й коротку ілюстрацію бою. Релевантна Poise-подія з читабельними значеннями не зафіксована."
+        }
+      ]
+    },
+    {
+      "video_id": "new_blade_lineage_deck",
+      "candidate_video_id": "z5u6Kyyymh4",
+      "path": "data/external/battle_videos/poise/new_blade_lineage_deck.mp4",
+      "sha256": "58e6e0e50e68030bcb0d6039c427ae5ad101a8a9739f8b8f652c90fd5592f88e",
+      "original_url": "https://www.youtube.com/watch?v=z5u6Kyyymh4",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/new-blade-lineage",
+      "reviewed_on": "2026-12-01",
+      "in_game_verified": false,
+      "metadata": {
+        "title": "검계덱",
+        "size_bytes": 66090759,
+        "duration_seconds": 213.78,
+        "decoded_video_duration_seconds": 213.7,
+        "width": 1280,
+        "height": 720,
+        "fps": 60,
+        "video_frame_count": 12822
+      },
+      "source_match": "Назва в MP4, представлений склад і бойовий контекст узгоджуються з кандидатом New Blade Lineage Deck. SHA-256 ідентифікує локальний файл.",
+      "localized_skill_labels_url": "https://soshage.com/limbus/ko/identity/10308",
+      "review_windows": [
+        {"start_seconds": 0, "end_seconds": 210, "sampling": "Огляд кадрів кожні 5 секунд для складу, E.G.O Gifts і переходів між боями."},
+        {"start_seconds": 60, "end_seconds": 199.5, "sampling": "Пошук цільових навичок із кроком 1.5 секунди."},
+        {"start_seconds": 69.9, "end_seconds": 71.9, "sampling": "Draw of the Sword із кроком 0.1 секунди."},
+        {"start_seconds": 111.25, "end_seconds": 114.15, "sampling": "Fare Thee Well! із кроком 0.1 секунди."},
+        {"start_seconds": 171, "end_seconds": 173.933, "sampling": "Уточнення епізоду з іншою навичкою Meursault."}
+      ],
+      "observations": [
+        {
+          "observation_id": "new-deck-mentor-draw",
+          "start_seconds": 70.1,
+          "end_seconds": 71.8,
+          "identity": "Blade Lineage Mentor Meursault",
+          "skill": "Draw of the Sword",
+          "candidate_effect_ids": ["blade-lineage-mentor-meursault:skills:0:clause:0"],
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "critical_hit_visible": true,
+          "uptie_iv_visible": false,
+          "before": {"seconds": 70.1, "frame_index": 4206, "potency": 9, "count": 10, "displayed_roll": 17, "displayed_coin_power": 8},
+          "intermediate": {"seconds": 71.2, "frame_index": 4272, "potency": 11, "count": 10, "displayed_roll": 25, "displayed_coin_power": 8},
+          "after": {"seconds": 71.8, "frame_index": 4308, "potency": 13, "count": 10, "displayed_roll": 25, "displayed_coin_power": 8},
+          "locations": [
+            {"seconds": 70.8, "frame_index": 4248, "visible": "Перше видиме CRITICAL, Potency 11, Count 10, roll 17."},
+            {"seconds": 71.8, "frame_index": 4308, "visible": "Видно дві позначки CRITICAL за двома влучаннями і підсумковий roll 25."}
+          ],
+          "alternative_explanations": [
+            "Початок On Use не ізольований. Значення на значку та в підказці оновлюються в різні кадри.",
+            "Інтерфейс показує Final Power +2 та окремий +4 для Slash. У відео є E.G.O Gifts і сторонні ефекти, точний внесок +1 Coin Power не ізольовано."
+          ],
+          "status": "partial",
+          "reason": "Видно застосування S1, два критичні влучання і зміну власного Poise. Усі читабельні значення Potency в цьому епізоді перевищують поріг 5, тому час перевірки порога невідомий."
+        },
+        {
+          "observation_id": "new-deck-don-fare-thee-well",
+          "start_seconds": 112.05,
+          "end_seconds": 113.95,
+          "identity": "Blade Lineage Salsu Don Quixote",
+          "skill": "Fare Thee Well!",
+          "candidate_effect_ids": [
+            "blade-lineage-salsu-don-quixote:skills:2:clause:4:base",
+            "blade-lineage-salsu-don-quixote:skills:2:clause:4:bonus:1"
+          ],
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "critical_hit_visible": true,
+          "uptie_iv_visible": false,
+          "before": {"seconds": 112.65, "frame_index": 6759, "potency": 55, "count": 61},
+          "intermediate": {"seconds": 113.15, "frame_index": 6789, "potency": 55, "count": 60},
+          "after": {"seconds": 113.95, "frame_index": 6837, "potency": 55, "count": 59},
+          "locations": [
+            {"seconds": 112.05, "frame_index": 6723, "visible": "Позначка 잘가시게! над Don Quixote."},
+            {"seconds": 113.15, "frame_index": 6789, "visible": "Портрет Don Quixote і CRITICAL."},
+            {"seconds": 113.95, "frame_index": 6837, "visible": "Видно другу позначку CRITICAL і власний Poise 55/59."}
+          ],
+          "alternative_explanations": [
+            "Видимий Count Don Quixote описує її власний стан. Значення всіх можливих одержувачів до й після влучання не видно.",
+            "Два видимі влучання не встановлюють номер останньої монети в описі. У кадрах є бафи сили й шкоди, джерело можливого приросту союзників не ізольовано."
+          ],
+          "status": "partial",
+          "reason": "Застосування S3 і критичні влучання видимі. Номер монети, видачу Count та фракційний бонус кадри не підтверджують."
+        },
+        {
+          "observation_id": "new-deck-don-blade-arc-search",
+          "start_seconds": 60,
+          "end_seconds": 199.5,
+          "identity": "Blade Lineage Salsu Don Quixote",
+          "skill": "Blade Arc",
+          "effect_id": null,
+          "trigger": null,
+          "coin_index": null,
+          "uptie_iv_visible": false,
+          "before": {"potency": null, "count": null},
+          "after": {"potency": null, "count": null},
+          "status": "not_observed",
+          "reason": "У вибірково переглянутих бойових кадрах не ідентифіковано 검궤 з читабельними станами одержувача до й після влучання."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/devyat-assoc-north-section-3-sinclair",
+  "identity_name": "Devyat' Assoc. North Section 3 Sinclair",
+  "meta_description": "Devyat' Assoc. North Section 3 Sinclair is a ★★★ Sinclair identity in Limbus Company (Rupture). See skills, passives, resistances, HP 228 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Courier Trunk - Decay Hammer",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Count with its On Hit effects; instead, it inflicts 2 Defense Level Down (once per Coin) 1 . [On Hit] Gain 1 Courier Trunk - Sinclair - If this unit has less than 15 Courier Trunk - Sinclair , gain 1 additional Courier Trunk - Sinclair 2 . [On Hit] Inflict +2 Rupture Count - At 15+ Courier Trunk - Sinclair , inflict +1 additional Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=devyat-assoc-north-section-3-sinclair~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Courier Trunk - Demolition Gadget",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture or Rupture Count with its On Hit effects; instead, it inflicts 2 Defense Level Down (once per Coin) [On Use] At 30- Courier Trunk - Sinclair , gain 1 Haste next turn (once per turn) 1 . [On Hit] Gain 1 Courier Trunk - Sinclair - If this unit has less than 15 Courier Trunk - Sinclair , gain 2 additional Courier Trunk - Sinclair 2 . [On Hit] Inflict 2 Rupture - At 15+ Courier Trunk - Sinclair , inflict +2 Rupture Count 3 . [On Hit] Inflict 3 Rupture - At 15+ Courier Trunk - Sinclair , inflict +2 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=devyat-assoc-north-section-3-sinclair~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Poludnitsa... I trust you!",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture or Rupture Count with its On Hit effects; instead, the final Coin gains +4 Coin Power [On Use] If target has 15+ Rupture , deal +4% damage for every Courier Trunk - Sinclair (max 120%) 1 . [On Hit] Inflict +1 Rupture Count - Inflict +1 additional Rupture Count for every 10 Courier Trunk - Sinclair (max 3) 2 . [On Hit] Inflict 3 Rupture - Inflict +1 additional Rupture for every 8 Courier Trunk - Sinclair (max 4) 3 . [On Hit] If this Skill's effect to raise its final Coin Power did not activate, gain 2 Haste next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=70&aid=devyat-assoc-north-section-3-sinclair~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Courier Assistance & Crisis Control System",
+      "text": "Gluttony Courier Assistance & Crisis Control System Counter Base Power 9 Coin × 1 + 7 Max 16 [Combat Start] At 15+ Courier Trunk - Sinclair , activate 'W-wait, I need to do some maintenance…!' instead (once per turn) [Combat Start] If this Skill is to be activated, gain ( Courier Trunk - Sinclair )% of this unit's max HP as Shield (max 25%, once per turn)"
+    },
+    {
+      "name": "W-wait, I need to do some maintenance...!",
+      "text": "Gluttony W-wait, I need to do some maintenance...! Counter Base Power 9 Coin × 1 + 7 Max 16 [Combat Start] If this Skill is to be activated, gain ( Courier Trunk - Sinclair )% of this unit's max HP as Shield (max 25%, once per turn) [Turn End] Activate Strategic R&R Mode"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "I'll do better next time...",
+      "text": "Combat I'll do better next time... <For Chain Battles> When, after Retreating using ' Strategic R&R Mode ', if this unit rejoins the battle, halve the Courier Trunk - Sinclair value (once per Encounter, rounded up)"
+    },
+    {
+      "type": "combat",
+      "name": "A moment, please...",
+      "text": "Combat A moment, please... Gluttony x 4 Owned , Own 4+ Gluttony sin resources [ Ally ] Clash Power +1 Turn Start: At 6+ Speed, or if this unit has Haste , gain ( Courier Trunk - Sinclair )% of this unit's max HP as Shield (max 20%) Upon Retreat, apply 1 Clash Power Up to 2 allies next turn (prioritizes Substituted units first, then in Deployment order) - Lasts for 1 additional turn for every 15 Courier Trunk - Sinclair (2 more turns max)"
+    },
+    {
+      "type": "support",
+      "name": "Speedy Courier",
+      "text": "Support Speedy Courier Gluttony x 6 Owned , Own 6+ Gluttony sin resources [ Enemy ] Defense +1 When 1 ally with the fastest Speed hits an enemy with Rupture , inflict 1 Defense Level Down (3 times per enemy per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/devyat-assoc-north-section-3-sinclair",
+    "retrieved_at_utc": "2026-11-17T19:30:15.683042+00:00",
+    "sha256": "c955f887dd2bf976cc2474df6fe33d334d19d18c50a63c67787c77d39104fb75",
+    "html_file": "data/external/limbusdeck/html/devyat-assoc-north-section-3-sinclair.html"
+  },
+  "collection_issues": []
+}

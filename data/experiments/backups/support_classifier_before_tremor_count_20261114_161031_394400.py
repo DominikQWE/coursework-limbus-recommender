@@ -1,0 +1,318 @@
+
+import re
+
+
+EFFECT_PATTERNS = {
+    "clash_power_bonus": [
+        r"\bClash\s+Power\s*\+\d+\b",
+    ],
+
+    "attack_power_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Attack\s+Power\s+Up\b",
+    ],
+
+    "defense_power_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Defense\s+Power\s+Up\b",
+
+        # Enumeration after an earlier gain/apply action.
+        r",\s*\+?\d+\s+Defense\s+Power\s+Up\b",
+    ],
+
+    "protection_gain": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Protection\b",
+
+        # Alternative effect in an enumeration.
+        r"\bor\s+\+?\d+\s+Protection\b",
+    ],
+
+    "sp_loss": [
+        r"\b(?:lose|loses|lost)\s+"
+        r"\+?\d+(?:\.\d+)?\s+(?:SP|Sanity)\b",
+
+        r"\b(?:reduce|reduces|decrease|decreases)\s+"
+        r"(?:an?\s+ally(?:'s)?\s+)?"
+        r"(?:SP|Sanity)\s+by\s+\d+\b",
+    ],
+
+    "ammo_restore": [
+        # Direct restoration: Restore 3 Ammo.
+        r"\b(?:restore|restores|regain|regains|"
+        r"recover|recovers|replenish|replenishes)\s+"
+        r"\+?\d+\s+Ammo\b",
+
+        # Formula-based restoration:
+        # regain half of the maximum Ammo capacity.
+        r"\b(?:restore|restores|regain|regains|"
+        r"recover|recovers|replenish|replenishes)\s+"
+        r"(?:half|all|a\s+portion)\s+of\s+"
+        r"(?:the\s+)?(?:maximum|max|remaining)\s+"
+        r"Ammo\b",
+
+        # Alternative amount-based phrasing.
+        r"\b(?:restore|restores|regain|regains|"
+        r"recover|recovers|replenish|replenishes)\s+"
+        r"Ammo\s+(?:by\s+)?\+?\d+\b",
+    ],
+
+    "bleed_count_application": [
+        # Direct wording: inflict +2 Bleed Count.
+        r"\b(?:inflict|inflicts|apply|applies)\s+"
+        r"\+?\d+\s+Bleed\s+Count\b",
+
+        # Wiki tooltip inserted between Bleed and Count.
+        r"\b(?:inflict|inflicts|apply|applies)\s+"
+        r"\+?\d+\s+Bleed\b"
+        r"(?:\s+Bleed\b)?"
+        r".{0,180}?\bCount\b",
+    ],
+
+    "tremor_burst_bonus": [
+        # Direct additional Tremor Burst.
+        r"\b(?:trigger|triggers|triggering)\s+"
+        r"an?\s+additional\s+Tremor\s+Burst\b",
+
+        # Extra Tremor Burst with optional numeric count.
+        r"\b(?:trigger|triggers)\s+"
+        r"\+?\d+\s+(?:additional\s+)?"
+        r"Tremor\s+Burst\b",
+
+        # Alternate wording.
+        r"\badditional\s+Tremor\s+Burst\b",
+    ],
+
+    "haste_gain": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+(?:additional\s+)?Haste\b",
+    ],
+
+    "hp_heal": [
+        r"\bheal(?:s)?\s+\d+\s+HP\b",
+        r"\bheal(?:s)?\s+\d+\s+additional\s+HP\b",
+        r"\bheal(?:s)?\s+HP\s+equal\s+to\b",
+
+        # Formula-based healing, allowing embedded wiki tooltips.
+        r"\bheal\s*\([^)]{1,500}\)\s*HP\b",
+    ],
+    "sp_heal": [
+        r"\bheal(?:s)?\s+\d+\s+SP\b",
+
+        # Formula-based SP recovery.
+        r"\bheal\s*\([^)]{1,500}\)\s*SP\b",
+    ],
+    "damage_bonus": [
+        r"\bdeal(?:s)?\s+\+\d+(?:\.\d+)?%"
+        r"\s+(?:\w+\s+){0,3}damage\b",
+
+        # Both offensive gain and increased incoming damage.
+        r"\bdeal(?:s)?\s+and\s+take(?:s)?\s+"
+        r"\+\d+(?:\.\d+)?%\s+damage\b",
+
+        # Damage scaling explicitly tied to Rupture.
+        r"\bdeal(?:s)?\s+more\s+damage"
+        r"[\s\S]{0,250}?\+\d+(?:\.\d+)?%"
+        r"\s+per\s+Rupture\b",
+    ],
+    "damage_taken_increase": [
+        # Ally deals more damage but also receives more.
+        r"\bdeal(?:s)?\s+and\s+take(?:s)?\s+"
+        r"\+\d+(?:\.\d+)?%\s+damage\b",
+
+        # Explicitly increased incoming damage.
+        r"\btake(?:s)?\s+\+\d+(?:\.\d+)?%"
+        r"\s+damage\b",
+    ],
+
+    "damage_reduction": [
+        r"\btake(?:s)?\s+-\d+(?:\.\d+)?%"
+        r"\s+damage\b",
+    ],
+    "shield_gain": [
+        r"\bgain(?:s)?\s+\d+\s+Shield\b",
+
+        # Shield amount expressed as a formula.
+        r"\bgain(?:s)?\s+\([^)]{1,100}\)%"
+        r"\s+of\s+(?:the\s+)?max\s+HP"
+        r"\s+as\s+Shield\b",
+    ],
+    "charge_gain": [
+        r"\bgain(?:s)?\s+\+?\d+\s+Charge\b",
+    ],
+    "burn_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Burn\b",
+    ],
+    "bleed_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Bleed\b",
+    ],
+    "sinking_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Sinking\b",
+    ],
+    "rupture_application": [
+        r"\binflict(?:s)?\s+\+?\d+"
+        r"\s+(?:additional\s+|more\s+)?Rupture\b",
+    ],
+    "defense_power_bonus": [
+        r"\bgain(?:s)?\s+Final\s+Power\s+\+\d+"
+        r"\s+for\s+(?:its\s+)?Defense\s+Skills\b",
+        r"\+\d+\s+counter\s+skill\s+final\s+Power\b",
+    ],
+    "damage_up_buff": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+"
+        r"(?:Blunt|Slash|Pierce|Wrath|Lust|Sloth|"
+        r"Gluttony|Gloom|Pride|Envy)\s+DMG\s+Up\b",
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Damage\s+Up\b",
+        r"\b(?:apply|applies|gain|gains)\s+\+?\d+\s+Haste"
+        r"(?:\s+Haste\s+Speed\s+\+X\s+for\s+this\s+turn\.)?"
+        r"\s+and\s+\+?\d+\s+Damage\s+Up\b",
+    ],
+    "defense_level_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"(?:an\s+additional\s+)?"
+        r"\+?\d+\s+Defense\s+Level\s+Up\b",
+    ],
+    "defense_level_down": [
+        r"\binflict(?:s)?\s+\+?\d+\s+"
+        r"Defense\s+Level\s+Down\b",
+    ],
+    "offense_level_down": [
+        r"\binflict(?:s)?\s+\+?\d+\s+"
+        r"Offense\s+Level\s+Down\b",
+    ],
+    "poise_gain": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Poise\b",
+    ],
+    "clash_power_up": [
+        r"\b(?:gain|gains|apply|applies)\s+"
+        r"\+?\d+\s+Clash\s+Power\s+Up\b",
+    ],
+    "nails_application": [
+        r"\binflict(?:s)?\s+\+?\d+\s+Nails\b",
+    ],
+    "max_charge_increase": [
+        r"\bMax\s+Charge\b\s*\+?\d+\b",
+    ],
+}
+
+
+def classify_support_effect(
+    effect_text: str,
+) -> dict:
+    """
+    Conservative, rule-based Support Passive
+    effect classifier.
+
+    Returns evidence for each detected tag.
+    Results remain provisional until reviewed.
+    """
+
+    if not isinstance(effect_text, str):
+        raise TypeError(
+            "effect_text must be a string"
+        )
+
+    normalized = " ".join(effect_text.split())
+
+    if not normalized:
+        return {
+            "status": "empty",
+            "tags": [],
+            "evidence": {},
+            "requires_review": True,
+        }
+
+    evidence = {}
+
+    for tag, patterns in EFFECT_PATTERNS.items():
+        matches = []
+
+        for pattern in patterns:
+            for match in re.finditer(
+                pattern,
+                normalized,
+                flags=re.IGNORECASE,
+            ):
+                fragment = match.group(0)
+
+                if tag == "clash_power_bonus":
+                    prefix = normalized[:match.start()]
+                    nearby = prefix[-200:]
+
+                    # Ignore Clash Power text inside
+                    # the known Assist status tooltip.
+                    assist_context = (
+                        "Assist [" in nearby
+                        and "Max Stack: 1" in nearby
+                        and "5+ negative effects" in nearby
+                    )
+
+                    if assist_context:
+                        # Only suppress the first direct
+                        # Clash Power fragment in tooltip.
+                        context_start = nearby.rfind(
+                            "5+ negative effects"
+                        )
+
+                        after_condition = nearby[
+                            context_start:
+                        ]
+
+                        if (
+                            "Clash Power" not in after_condition
+                            and re.search(
+                                r"5\+ negative effects,\s*$",
+                                nearby,
+                                flags=re.IGNORECASE,
+                            )
+                        ):
+                            continue
+
+
+                # Exclude damage text embedded in the
+                # known Assist status explanation.
+                # Do not suppress independent bonuses.
+                if tag == "damage_bonus":
+                    prefix = normalized[:match.start()]
+
+                    # Match only the immediate Assist
+                    # status explanation before damage.
+                    # Inspect only the nearby explanation,
+                    # not every earlier occurrence of Assist.
+                    nearby = prefix[-200:]
+
+                    is_assist_explanation = (
+                        "Assist [" in nearby
+                        and "Max Stack: 1" in nearby
+                        and "5+ negative effects" in nearby
+                        and "Clash Power +1" in nearby
+                        and fragment.casefold()
+                        == "deal +10% damage"
+                    )
+
+                    if is_assist_explanation:
+                        continue
+
+                if fragment not in matches:
+                    matches.append(fragment)
+
+        if matches:
+            evidence[tag] = matches
+
+    tags = sorted(evidence)
+
+    return {
+        "status": (
+            "classified" if tags
+            else "unclassified"
+        ),
+        "tags": tags,
+        "evidence": evidence,
+        "requires_review": True,
+    }

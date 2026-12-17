@@ -1,0 +1,20 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+  "identity_name": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+  "skills": [],
+  "defense_skills": [],
+  "passives": [],
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+    "retrieved_at_utc": "2026-11-17T19:52:42.149044+00:00",
+    "sha256": "4f8ccbacc63512f3072fbcb19b3b05a414275a0dafb0881a2ac417bdb0af5800",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-rouge-king-of-needleworks-heathcliff.html"
+  },
+  "target_standard_verified_by_page": false,
+  "collection_issues": [
+    "parser_error: ValueError: Not an expected LimbusDeck identity page",
+    "incomplete_attack_skills"
+  ],
+  "status": "needs_review"
+}

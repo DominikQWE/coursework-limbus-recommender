@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-you-branch-sinclair",
+  "identity_name": "Heishou Pack",
+  "meta_description": "Heishou Pack - You Branch Sinclair is a ★★★ Sinclair identity in Limbus Company (Burn, Rupture). See skills, passives, resistances, HP 238 and speed 4–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Oh, Let the Smell of Burning Blood...",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 2,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 6+ ( Burn + Rupture ), Coin Power +1 2 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict 1 Burn 3 . [On Hit] Inflict +1 Burn Count [Heads Hit] Inflict +1 Rupture Count",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,3&alv=66&aid=heishou-pack-you-branch-sinclair~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "... Fuel My Rampage.",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Burn (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 6+ ( Burn + Rupture ), Coin Power +1 1 . [On Hit] Inflict 1 Rupture [Heads Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 1 Burn [Heads Hit] Inflict +1 Rupture Count 3 . [Heads Hit] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, Reuse this Coin (once per Skill) [Heads Hit] Deal (10% of this Coin's final damage) bonus Wrath damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=heishou-pack-you-branch-sinclair~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Bloodflame Massacre [血炎亂舞]",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Burn (Inflict)",
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "Unfocused Volley Deal +1% damage for every 2% (missing HP percentage on target + missing HP percentage on self) (max 50%) [Combat Start] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, convert all Coins to Unbreakable Coins [On Use] Gain 1 Bloodflame -血炎- [On Use] Coin Power +1 for every 6 ( Burn + Rupture ) on target (max 2) [On Use] Clash Power +1 for every 20% missing HP on self (max 2) [Clash Lose] Apply 2 Burn to target and self 2 . [On Hit] Inflict +1 Burn Count [On Hit] Inflict +1 Rupture Count 3 . [On Hit] Inflict 1 Burn [On Hit] Inflict 1 Rupture [Heads Hit] Deal (10% of this Coin's final damage) bonus Gluttony damage 4 . [On Hit] Inflict 2 Burn [On Hit] Inflict 2 Rupture [Heads Hit] Deal (20% of this Coin's final damage) bonus Gluttony damage against all targets",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=68&aid=heishou-pack-you-branch-sinclair~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Rooster's Deathstrike [鷄窮則殺]",
+      "text": "Gluttony Rooster's Deathstrike [鷄窮則殺] Counter Base Power 5 Coin × 2 + 4 Max 13 Rupture (Inflict) Burn (Inflict) [Clashable Counter] [On Use] Gain 3 Bloodflame -血炎- next turn [On Use] If target has 10+ ( Burn + Rupture ), Base Power +1 [On Use] If this unit has Bloodflame -血炎-, Coin Power +1 [On Use] This Skill deals +1% damage for every 3% HP this unit cumulatively lost in this Encounter (max 30%) [Clash Lose] Apply 2 Burn to target and self 1 . [On Hit] Inflict +1 Rupture Count 2 . [On Hit] Inflict 1 Burn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Gamefowl",
+      "text": "Combat Gamefowl [ Enemy ] Burn Potency +1 When activating Exalted Command , The Lord of Hongyuan Hong Lu gains the following effect as the Heishou Bolus Contamination -黑獸丸染- effect: - When using a Skill to inflict Rupture Potency or Count, inflict 1 Burn (3 times per turn) Cannot be Staggered or fall below 1 HP due to Burn damage. Gain 3 Bloodflame -血炎- in the same turn it Substitutes or Returns in"
+    },
+    {
+      "type": "combat",
+      "name": "Let's Get Battle-drunk",
+      "text": "Combat Let's Get Battle-drunk Wrath x 3 Owned , Own 3+ Wrath sin resources Gluttony x 3 Owned , Own 3+ Gluttony sin resources [ Enemy ] Burn Potency +1 On Hit against targets that have 7+ Rupture , (highest Reson. x 15)% chance to inflict 1 Burn (4 times per turn) Combat End: If this unit has Burn , gain 1 Bloodflame -血炎-, 1 Wrath DMG Up , and 1 Gluttony DMG Up at the next Turn Start Combat Start: Gain 1 Offense Level Up and Defense Level Up for every 20% missing HP on self (max 3)"
+    },
+    {
+      "type": "support",
+      "name": "Bloodflame Blade [血炎刀]",
+      "text": "Support Bloodflame Blade [血炎刀] Wrath x 3 Owned , Own 3+ Wrath sin resources Gluttony x 3 Owned , Own 3+ Gluttony sin resources [ Enemy ] Burn Potency +1 When an ally with the fastest Speed inflicts Burn or Rupture Potency with their Skills, inflict 1 Burn and Rupture Potency (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/heishou-pack-you-branch-sinclair",
+    "retrieved_at_utc": "2026-11-17T19:53:17.055601+00:00",
+    "sha256": "60f1841200f57b385a92f2a98bf7740dfc7018f72068d84508de6daffec2fef5",
+    "html_file": "data/external/limbusdeck/html/heishou-pack-you-branch-sinclair.html"
+  },
+  "collection_issues": []
+}

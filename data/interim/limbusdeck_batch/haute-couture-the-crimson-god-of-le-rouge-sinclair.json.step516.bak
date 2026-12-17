@@ -1,0 +1,120 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+  "identity_name": "Haute Couture::The Crimson God of Le Rouge Sinclair | Limbus Company",
+  "meta_description": "Haute Couture::The Crimson God of Le Rouge Sinclair is a ★★★ Sinclair identity in Limbus Company (Bleed, Charge). See skills, passives, resistances, HP 266 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "La Pulsion",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Target Fixed] Duality [On Use] Gain +( Pulsation Potency on self - 1) Atk Weight (max 2) - Prioritize \"Le Rouge\" allies as sub-targets; selected in ascending order of HP percentage [On Use] Clash Power +1 for every 4 Bleed on target (max 2) [On Use] Gain +5 Pulsation Count - If target is an ally, gain an additional +5 Pulsation Count 1 . [Current Coin Attack End] If target is an ally, apply the following effects (2 times per turn): - Target heals (10 + Pulsation Potency on self)% HP (max 15%) · If target is a \"Le Rouge\" ally, consume 20% of its max HP and apply 2 Power Up instead - Target heals (10 + Pulsation Potency on self) SP (max 15) · If target is at max SP, target gains +4 Charge Count instead",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,1&alv=66&aid=haute-couture-the-crimson-god-of-le-rouge-sinclair~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "L'Appétit",
+      "sin": "Wrath",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Target Fixed] Duality [On Use] Gain +1 Atk Weight for every 2 Pulsation Potency on self (max 2) - Prioritize \"Le Rouge\" allies as sub-targets; selected in descending order of HP percentage [On Use] Clash Power +1 for every 3 Pulsation Count on self (max 3) [On Use] Gain +3 Pulsation Count [On Use] If target is an ally, end Skill after activating Coin 1 effects 1 . [Current Coin Attack End] If target is an ally, apply the following effects: - Apply 1 Clash Power Up and 1 Desperate Hunger - If target is a Charge Identity , apply +4 Charge Count - If target is a \"Le Rouge\" ally, consume 10% of its max HP and apply 2 Offense Level Up 2 . [On Hit] Inflict 3 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=67&aid=haute-couture-the-crimson-god-of-le-rouge-sinclair~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Le Baptême rouge",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Combat Start] Consume 15% of their max HP on 2 other allies and apply 3 Offense Level Up - Selected in descending order of current HP among allies that have 50%+ HP - \"Le Rouge\" allies: · Prioritized regardless of their HP as long as they have 2+ HP · Consume 25% HP instead of 15%; additionally apply 1 Attack Power Up [On Use] Final Power +1 for every 4 Bleed on target (max 2) [On Use] At 3+ Pulsation Potency, Coin Power +1 [On Use] When in Uncontrollable Rampage state, convert all Coins to Unbreakable Coins - At 10+ Pulsation Count, consume up to 10 Pulsation Count to gain +2 Atk Weight and Coin Power +1 [On Use] Deal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts) 1 . [On Hit] Inflict 3 Bleed [On Hit] Gain 3 Relentless Hunger 2 . [On Hit] Inflict 3 Bleed [On Hit] Gain 3 Relentless Hunger 3 . [On Hit] Inflict +3 Bleed Count [On Hit] Gain 3 Relentless Hunger",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=haute-couture-the-crimson-god-of-le-rouge-sinclair~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "La Fuite",
+      "text": "Lust La Fuite Evade Base Power 3 Coin × 1 + 10 Max 13 Charge (Boost) [Combat Start] If this unit does not have Uncontrollable Rampage , and is at fewer than 15 Pulsation Count, consume (15 - current Pulsation Count)% HP to raise Pulsation Count to 15 (once per turn) [On Evade] Gain +2 Pulsation Count (2 times per turn)"
+    },
+    {
+      "name": "La Garde",
+      "text": "Gluttony La Garde Guard Base Power 2 Coin × 1 + 7 Max 9 Clashable Guard This Skill counts as Assist Defense only for the unit that uses the Skill When the user is hit while using this Skill, Haute Couture::The Crimson God of Le Rouge Sinclair gains 2 Relentless Hunger [On Use] Final Power +1 for every 4 Bleed on target (max 3) 1 . Unbreakable Coin"
+    },
+    {
+      "name": "Le Trait unaire",
+      "text": "Lust Le Trait unaire Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) [Clashable Counter] Noble Dignity exclusive Skill [Combat Start] If this unit does not have Uncontrollable Rampage , and is at fewer than 15 Pulsation Count, consume (15 - current Pulsation Count)% HP to raise Pulsation Count to 15 (once per turn) [On Use] Final Power +1 for every 4 Bleed on target (max 2) [On Use] At 3+/5+ Pulsation Potency, Coin Power +1/+2 1 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 L'Abject 2 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 L'Abject [On Hit] When in Uncontrollable Rampage state, inflict 1 L'Abject"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "La Fin de l'Enfance",
+      "text": "Combat La Fin de l'Enfance Gain Relentless Hunger based on the following conditions (50 per turn): - When this unit consumes Pulsation Count, gain Stack equal to Pulsation Count consumed - When this unit's Base Skills heal other allies' HP, gain Stack equal to actual amount healed - Gain 1 Stack for every 10 cumulative HP allies lost - On Base Attack hit by another \"Le Rouge\" allied Identity, gain 2 Stacks - Turn End: Gain 5 Stacks for every other \"Le Rouge\" allied Identity on the field Turn End: At 100+ Relentless Hunger , and if this unit does not have Noble Dignity , replace the Skill on the leftmost Skill Slot's bottom row with \"La Voracité\" at the next Turn Start Combat Start: If this unit equipped \"La Voracité\" or \"La Castration\" for the first time in this Encounter, gain Desperate Hunger and Noble Dignity ; then, remove this unit's Stagger Threshold - Replace equipped Base Skills with Noble Dignity exclusive Skills - Base Skills that targeted allies instead activate Unopposed Attack against random enemies - At Attack End of the Skill activated by the said effect, consume all Relentless Hunger Turn End: At 150 Relentless Hunger , if this unit has Noble Dignity , and if this unit does not have \"La Voracité\" on its Dashboard at the next Turn Start, replace a Base Skill with \"La Voracité\" (prioritizes the Skill on the leftmost Slot's bottom row)"
+    },
+    {
+      "type": "combat",
+      "name": "La Moisson",
+      "text": "Combat La Moisson When this unit's Base Skill effects consume an ally's HP, the ally cannot become Staggered by the said effects, and its HP does not drop below 1. Combat End: At 3+ Lust Reson., apply Desperate Hunger next turn on (Lust Reson. / 3) other allies (rounded up) - Prioritizes \"Le Rouge\" allies, in Deployment order - If this unit has Noble Dignity , apply this effect +1 more ally (max 4 allies) If this unit does not have Noble Dignity , - When using a Duality Skill on an ally, apply 1 Attending the Divine to the non-immobilized \"Le Rouge\" ally with the highest current HP (once per turn) - At Base Attack End by another allied Charge Identity , if the said Skill did not defeat its main target, use \"Je vous aide\" against that enemy (once per turn) If this unit has Noble Dignity , - Gain Crimson Cradle - Activate Buffet on the current battlefield - Turn End: Gain Desperate Hunger next turn - Combat Start: Apply 1 Attending the Divine to the non-immobilized \"Le Rouge\" ally with the highest current HP - At Attack End of a Base Attack Skill against enemies, if the main target has 5 L'Abject , use \"La Demande\" (once per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "La Jouissance phallique",
+      "text": "Combat La Jouissance phallique Gain 1 Pulsation Count every time Bleed is activated in this Encounter (10 times per turn) Combat End: At 15+ Pulsation Count, if this unit is not in Uncontrollable Rampage state, consume all Pulsation Count to gain 3 Uncontrollable Rampage next turn - Heal SP equal to (3 x Pulsation Count consumed beyond 15) (max 15) When Uncontrollable Rampage expires, consume all Pulsation Count on self to heal HP equal to ( Pulsation Count consumed x 2) Gain 1 Pulsation Potency for every 10 cumulative Pulsation Count this unit consumes in this Encounter This unit's Base Attack Skills and Clashable Counter Skills are considered as Skills that gain Charge Count"
+    },
+    {
+      "type": "combat",
+      "name": "Les Pouvoirs de la vie",
+      "text": "Combat Les Pouvoirs de la vie Lust x 2 Owned , Own 2+ Lust sin resources Gluttony x 2 Owned , Own 2+ Gluttony sin resources When a \"Le Rouge\" ally becomes Staggered due to damage, use \"Le Manque-à-être\" on the said ally (once per turn, excluding forced Stagger) If this unit does not have Noble Dignity , - When a non-\"Le Rouge\" ally becomes Staggered due to damage, use \"Le Manque-à-être\" on the said ally (once per Encounter, excluding forced Stagger) If this unit has Noble Dignity , - When another \"Le Rouge\" ally takes damage that brings its HP down to 0, HP does not drop below 1, and the said ally heals 50% HP (rounded up, once per Encounter per Identity)"
+    },
+    {
+      "type": "support",
+      "name": "Voracious Overindulgence",
+      "text": "Support Voracious Overindulgence Lust x 3 Res , 3-skill Lust Resonance Combat Start: Apply 2 Offense Level Up to the ally with the lowest HP The said ally heals 5% HP at Attack Skill End (min 1, once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+    "retrieved_at_utc": "2026-11-17T19:52:45.534280+00:00",
+    "sha256": "abe483a1679f7bfdcb35b90776a033d1a228f2877183bc3937688f8c9c2e15bf",
+    "html_file": "data/external/limbusdeck/html/haute-couture-the-crimson-god-of-le-rouge-sinclair.html"
+  },
+  "collection_issues": []
+}

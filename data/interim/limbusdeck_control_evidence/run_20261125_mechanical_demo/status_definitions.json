@@ -1,0 +1,5510 @@
+{
+  "declared_count": 437,
+  "records": [
+    {
+      "tag": "Sinking",
+      "name": "Sinking",
+      "desc": "When hit by an attack, take fixed SP damage by the effect’s Potency.\n(Non-SP Units take Gloom damage instead.)\nThen, reduce its Count by 1.",
+      "identities": [
+        1,
+        5,
+        8,
+        10,
+        11,
+        15,
+        20,
+        29,
+        41,
+        42,
+        43,
+        57,
+        67,
+        72,
+        80,
+        83,
+        91,
+        94,
+        103,
+        104,
+        106,
+        111,
+        120,
+        125,
+        126,
+        129,
+        144,
+        146,
+        150,
+        155,
+        164,
+        169,
+        173,
+        174,
+        176
+      ],
+      "egos": [
+        1,
+        7,
+        22,
+        25,
+        28,
+        44,
+        51,
+        54,
+        56,
+        61,
+        62,
+        64,
+        68,
+        69,
+        71,
+        74,
+        81,
+        91,
+        95,
+        99,
+        100,
+        103,
+        104,
+        110,
+        115,
+        116
+      ]
+    },
+    {
+      "tag": "Vulnerable",
+      "name": "Fragile",
+      "desc": "Take more damage from skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        1,
+        2,
+        13,
+        15,
+        22,
+        35,
+        57,
+        79,
+        88,
+        90,
+        91,
+        101,
+        106,
+        109,
+        116,
+        135,
+        147,
+        164
+      ],
+      "egos": [
+        2,
+        24,
+        27,
+        41,
+        49,
+        58,
+        59,
+        60,
+        86,
+        88,
+        92,
+        95,
+        103,
+        105,
+        116
+      ]
+    },
+    {
+      "tag": "AttackDmgUp",
+      "name": "Damage Up",
+      "desc": "Deal more damage with skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        1,
+        13,
+        36,
+        39,
+        43,
+        80,
+        81,
+        84,
+        85,
+        94,
+        107,
+        109,
+        115,
+        125,
+        133,
+        139,
+        144,
+        164,
+        177,
+        187
+      ],
+      "egos": [
+        8,
+        13,
+        41,
+        42,
+        52,
+        60,
+        71,
+        80,
+        90,
+        95,
+        105,
+        106,
+        111,
+        115,
+        117
+      ]
+    },
+    {
+      "tag": "Burst",
+      "name": "Rupture",
+      "desc": "When hit by an attack, take fixed damage by the effect’s Potency.\nThen, reduce its Count by 1.",
+      "identities": [
+        2,
+        6,
+        9,
+        10,
+        14,
+        18,
+        22,
+        27,
+        33,
+        35,
+        41,
+        42,
+        45,
+        46,
+        54,
+        56,
+        62,
+        63,
+        68,
+        70,
+        72,
+        75,
+        77,
+        79,
+        84,
+        88,
+        90,
+        91,
+        97,
+        98,
+        101,
+        102,
+        106,
+        110,
+        122,
+        123,
+        124,
+        127,
+        130,
+        131,
+        137,
+        140,
+        142,
+        146,
+        147,
+        151,
+        153,
+        156,
+        159,
+        161,
+        165,
+        167,
+        170,
+        184
+      ],
+      "egos": [
+        5,
+        12,
+        13,
+        23,
+        24,
+        25,
+        37,
+        46,
+        50,
+        52,
+        54,
+        62,
+        80,
+        87,
+        88,
+        90,
+        91,
+        94,
+        95,
+        99,
+        101,
+        105
+      ]
+    },
+    {
+      "tag": "PenetrateTakeDamageUp",
+      "name": "Pierce Fragility",
+      "desc": "Take more damage from Pierce skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        2,
+        71,
+        82,
+        95,
+        156,
+        192,
+        193
+      ],
+      "egos": [
+        8,
+        11,
+        116,
+        117
+      ]
+    },
+    {
+      "tag": "Paralysis",
+      "name": "Paralyze",
+      "desc": "Fix the Power of Coins to 0 for one turn, with one Coin per the effect’s Count.",
+      "identities": [
+        2,
+        15,
+        16,
+        17,
+        21,
+        32,
+        49,
+        50,
+        66,
+        73,
+        91,
+        101,
+        112,
+        114,
+        115,
+        133,
+        147,
+        158,
+        175,
+        177,
+        179
+      ],
+      "egos": [
+        4,
+        15,
+        21,
+        37,
+        39,
+        55,
+        66,
+        98
+      ]
+    },
+    {
+      "tag": "Vibration",
+      "name": "Tremor",
+      "desc": "When attacked by skills that trigger Tremor Burst, raise the Stagger Threshold by the effect’s Potency.\nAt the end of the turn, reduce the Count by 1.",
+      "identities": [
+        3,
+        8,
+        10,
+        14,
+        23,
+        32,
+        38,
+        46,
+        48,
+        55,
+        57,
+        58,
+        60,
+        69,
+        81,
+        85,
+        93,
+        99,
+        101,
+        102,
+        106,
+        108,
+        111,
+        117,
+        119,
+        128,
+        131,
+        132,
+        139,
+        146,
+        148,
+        154,
+        155,
+        159,
+        168,
+        175,
+        180,
+        181,
+        182,
+        183,
+        186,
+        188,
+        189,
+        191,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        17,
+        21,
+        22,
+        28,
+        38,
+        40,
+        42,
+        45,
+        48,
+        54,
+        58,
+        61,
+        63,
+        65,
+        68,
+        69,
+        73,
+        95,
+        97,
+        98,
+        99,
+        103,
+        106,
+        110,
+        113
+      ]
+    },
+    {
+      "tag": "Discard",
+      "name": "Discard",
+      "desc": "- Delete Skills that fit the condition and are selectable during the Chaining Phase from the Dashboard. (Defensive & E.G.O Skills do not count. Does not delete the Skill from the upcoming Skills list)\n- Discarded Skills will not activate Skill effects or Coin effects other than effects from Discard, and will not give E.G.O resources.",
+      "identities": [
+        3,
+        5,
+        14,
+        15,
+        29,
+        37,
+        39,
+        42,
+        55,
+        56,
+        67,
+        70,
+        75,
+        80,
+        111,
+        112,
+        120,
+        123,
+        138,
+        141,
+        148,
+        165,
+        169,
+        170,
+        173,
+        175,
+        177,
+        182,
+        183,
+        184,
+        193,
+        194
+      ],
+      "egos": [
+        7,
+        23,
+        25,
+        34,
+        78,
+        86,
+        93,
+        96,
+        106,
+        107,
+        109,
+        110,
+        114,
+        116
+      ]
+    },
+    {
+      "tag": "VibrationExplosion",
+      "name": "Tremor Burst",
+      "desc": "Raise target's Stagger Threshold by Tremor Potency on target",
+      "identities": [
+        3,
+        14,
+        23,
+        32,
+        38,
+        46,
+        48,
+        55,
+        57,
+        58,
+        60,
+        69,
+        81,
+        85,
+        91,
+        93,
+        99,
+        101,
+        102,
+        108,
+        111,
+        117,
+        119,
+        128,
+        131,
+        132,
+        139,
+        148,
+        154,
+        155,
+        159,
+        168,
+        175,
+        180,
+        181,
+        182,
+        183,
+        186,
+        188,
+        189,
+        191,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        17,
+        21,
+        22,
+        38,
+        40,
+        41,
+        42,
+        45,
+        58,
+        61,
+        63,
+        65,
+        68,
+        69,
+        73,
+        74,
+        77,
+        91,
+        95,
+        97,
+        98,
+        103,
+        106,
+        110,
+        113
+      ]
+    },
+    {
+      "tag": "DefenseDown",
+      "name": "Defense Level Down",
+      "desc": "Defense Level decreases based on the effect's Potency for one turn.",
+      "identities": [
+        3,
+        23,
+        24,
+        28,
+        40,
+        42,
+        45,
+        63,
+        77,
+        84,
+        88,
+        89,
+        103,
+        106,
+        110,
+        111,
+        114,
+        122,
+        124,
+        137,
+        147,
+        168,
+        171,
+        172,
+        173,
+        185
+      ],
+      "egos": [
+        10,
+        23,
+        45,
+        47,
+        60,
+        73,
+        76,
+        82,
+        87,
+        103
+      ]
+    },
+    {
+      "tag": "Binding",
+      "name": "Bind",
+      "desc": "Speed decreases by the effect’s Count for one turn.",
+      "identities": [
+        4,
+        6,
+        9,
+        14,
+        15,
+        17,
+        23,
+        24,
+        36,
+        38,
+        50,
+        52,
+        53,
+        55,
+        64,
+        82,
+        103,
+        112,
+        117,
+        145,
+        151,
+        154,
+        158,
+        168,
+        169,
+        171,
+        172,
+        177,
+        178,
+        185
+      ],
+      "egos": [
+        1,
+        2,
+        4,
+        10,
+        15,
+        30,
+        32,
+        35,
+        36,
+        38,
+        47,
+        48,
+        50,
+        57,
+        61,
+        63,
+        66,
+        69,
+        73,
+        74,
+        82,
+        91,
+        94,
+        105,
+        111,
+        116
+      ]
+    },
+    {
+      "tag": "Laceration",
+      "name": "Bleed",
+      "desc": "When tossing an attack Coin, take fixed damage by the effect’s Potency.\nThen, reduce its Count by 1.",
+      "identities": [
+        4,
+        10,
+        13,
+        21,
+        28,
+        30,
+        37,
+        39,
+        49,
+        50,
+        53,
+        55,
+        61,
+        65,
+        66,
+        70,
+        71,
+        73,
+        76,
+        77,
+        78,
+        87,
+        90,
+        92,
+        96,
+        107,
+        109,
+        112,
+        113,
+        115,
+        118,
+        123,
+        133,
+        134,
+        138,
+        141,
+        146,
+        152,
+        158,
+        160,
+        163,
+        165,
+        168,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        187,
+        190,
+        192
+      ],
+      "egos": [
+        6,
+        18,
+        20,
+        21,
+        26,
+        34,
+        35,
+        43,
+        46,
+        54,
+        56,
+        70,
+        72,
+        76,
+        79,
+        82,
+        83,
+        86,
+        94,
+        95,
+        98,
+        99,
+        108,
+        109,
+        112
+      ]
+    },
+    {
+      "tag": "Breath",
+      "name": "Poise",
+      "desc": "On hit, gain a Potency-based chance to deal critical damage, reducing the Count by 1 if successful.\nAt the end of the turn, reduce the Count by 1.",
+      "identities": [
+        4,
+        7,
+        13,
+        14,
+        15,
+        18,
+        22,
+        24,
+        27,
+        28,
+        29,
+        31,
+        34,
+        40,
+        43,
+        44,
+        46,
+        52,
+        55,
+        56,
+        66,
+        68,
+        82,
+        84,
+        86,
+        92,
+        95,
+        100,
+        103,
+        107,
+        110,
+        116,
+        118,
+        124,
+        129,
+        133,
+        135,
+        141,
+        143,
+        145,
+        149,
+        163,
+        167,
+        176,
+        178,
+        179,
+        180,
+        185,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        6,
+        7,
+        16,
+        21,
+        29,
+        33,
+        35,
+        51,
+        54,
+        56,
+        71,
+        91,
+        109,
+        113,
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "tag": "KnowledgeExplored",
+      "name": "Insight",
+      "desc": "The rank of the last Skill Discarded by the unit with this effect (Base Value: 1)",
+      "identities": [
+        5,
+        67,
+        80,
+        120
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Aggro",
+      "name": "Aggro",
+      "desc": "In focused encounters, slots with higher Aggro values are more likely to be targeted by enemies.",
+      "identities": [
+        5,
+        6,
+        19,
+        33,
+        38,
+        64,
+        66,
+        67,
+        79,
+        92,
+        101,
+        102,
+        107,
+        108,
+        112,
+        116,
+        120,
+        128,
+        132,
+        138,
+        145,
+        155,
+        162,
+        165,
+        169,
+        170,
+        175,
+        177,
+        187
+      ],
+      "egos": [
+        81,
+        106
+      ]
+    },
+    {
+      "tag": "SuperCoin",
+      "name": "Unbreakable Coin",
+      "desc": "- This coin does not break upon Clash Lose.\n- If an Attack Skill has this Coin, attack with this Coin after getting hit.\n- Upon Clash Lose, fix the Coin Power of the unbroken Coin to 1",
+      "identities": [
+        6,
+        13,
+        14,
+        15,
+        26,
+        27,
+        29,
+        39,
+        41,
+        42,
+        43,
+        55,
+        56,
+        69,
+        70,
+        71,
+        82,
+        84,
+        95,
+        96,
+        97,
+        98,
+        108,
+        110,
+        124,
+        125,
+        132,
+        139,
+        140,
+        141,
+        154,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        186,
+        187,
+        190,
+        191,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        3,
+        7,
+        10,
+        13,
+        20,
+        25,
+        26,
+        28,
+        31,
+        35,
+        43,
+        51,
+        52,
+        69,
+        75,
+        78,
+        84,
+        86,
+        89,
+        106,
+        108,
+        109,
+        110,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "tag": "GlowingLantern",
+      "name": "Fairy Lure",
+      "desc": "- Max Stack: 5\n- Turn Start: leftmost Slot on the Dashboard gains +10 Aggro\n- Take +50% damage\n- When hit, inflict 1 Rupture against the Attacker (3 times per target's Skill)\n· At less than 50% HP, inflict 1 additional Rupture\n· If the target has 15+ Rupture, this effect does not inflict Rupture\n- Reduced by 1 at Turn End",
+      "identities": [
+        6
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Charge",
+      "name": "Charge",
+      "desc": "Resource used by certain skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.",
+      "identities": [
+        9,
+        17,
+        25,
+        35,
+        41,
+        51,
+        53,
+        60,
+        63,
+        65,
+        75,
+        83,
+        89,
+        90,
+        97,
+        104,
+        119,
+        125,
+        126,
+        151,
+        159,
+        170,
+        171,
+        172,
+        184,
+        186,
+        188,
+        189,
+        190
+      ],
+      "egos": [
+        5,
+        15,
+        19,
+        24,
+        25,
+        29,
+        37,
+        49,
+        54,
+        55,
+        57,
+        59,
+        71,
+        93,
+        102,
+        111,
+        114,
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "tag": "DimensionRift",
+      "name": "Dimensional Rift",
+      "desc": "At the end of the turn, gain Rupture Count by this effect’s Stack. Then, remove this effect.",
+      "identities": [
+        9,
+        184
+      ],
+      "egos": [
+        5,
+        49,
+        93
+      ]
+    },
+    {
+      "tag": "ChargeForceField",
+      "name": "Charge Barrier",
+      "desc": "- Gain (Charge Barrier # x 3) Shield.\n- Lose 1 Charge Barrier after losing (Charge Barrier # x 3) Shield.\n- (If the unit is a W Corp. employee, ALL Charge Barrier effects activate at (Charge Barrier # x 5) instead of at (Charge Barrier # x 3))\n- Turn End: Gain a Charge Count for each Charge Barrier #, and Charge Barrier and Shield gained from Charge Barrier expire completely next turn",
+      "identities": [
+        9,
+        51,
+        75,
+        97,
+        151,
+        170,
+        184
+      ],
+      "egos": [
+        114
+      ]
+    },
+    {
+      "tag": "Agility",
+      "name": "Haste",
+      "desc": "Speed increases by the effect’s Count for one turn.",
+      "identities": [
+        9,
+        11,
+        14,
+        18,
+        19,
+        22,
+        27,
+        30,
+        31,
+        36,
+        40,
+        50,
+        51,
+        52,
+        53,
+        54,
+        68,
+        70,
+        75,
+        76,
+        89,
+        90,
+        95,
+        103,
+        115,
+        119,
+        122,
+        132,
+        135,
+        137,
+        141,
+        144,
+        145,
+        146,
+        147,
+        153,
+        162,
+        164,
+        168,
+        169,
+        171,
+        172,
+        178,
+        179,
+        180,
+        184,
+        185,
+        189,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        2,
+        12,
+        15,
+        17,
+        28,
+        39,
+        40,
+        46,
+        49,
+        52,
+        53,
+        54,
+        55,
+        70,
+        71,
+        84,
+        93
+      ]
+    },
+    {
+      "tag": "Combustion",
+      "name": "Burn",
+      "desc": "At the end of the turn, take fixed damage by the effect’s Potency.\nThen, reduce its Count by 1.",
+      "identities": [
+        10,
+        12,
+        15,
+        26,
+        40,
+        47,
+        59,
+        69,
+        71,
+        74,
+        98,
+        105,
+        107,
+        112,
+        121,
+        134,
+        136,
+        139,
+        140,
+        146,
+        149,
+        157,
+        166,
+        169,
+        172,
+        175,
+        176,
+        177,
+        180,
+        181,
+        182,
+        183,
+        185,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        3,
+        7,
+        10,
+        13,
+        20,
+        27,
+        31,
+        35,
+        40,
+        54,
+        57,
+        65,
+        67,
+        75,
+        78,
+        84,
+        85,
+        86,
+        95,
+        96,
+        99,
+        106,
+        107,
+        108,
+        111
+      ]
+    },
+    {
+      "tag": "AttackUp",
+      "name": "Offense Level Up",
+      "desc": "Offense level increases based on the effect's Potency for one turn.",
+      "identities": [
+        10,
+        14,
+        26,
+        27,
+        70,
+        92,
+        94,
+        98,
+        107,
+        110,
+        132,
+        138,
+        140,
+        148,
+        150,
+        170,
+        172,
+        174,
+        175,
+        177,
+        180,
+        183,
+        188,
+        189,
+        190,
+        195
+      ],
+      "egos": [
+        28,
+        37,
+        54,
+        61,
+        62,
+        70,
+        71,
+        76,
+        106,
+        112,
+        115
+      ]
+    },
+    {
+      "tag": "BulletLament",
+      "name": "The Living & The Departed",
+      "desc": "- Unique Ammo\n- The sum of Potency and Count maxes out at 20.\n- Consumed for certain Skills.\n- Whether The Living(Potency) or The Departed(Count) will be consumed for each shot is randomly determined\n- Some attacks cancel if this unit runs out of ammo.",
+      "identities": [
+        11
+      ],
+      "egos": [
+        110
+      ]
+    },
+    {
+      "tag": "SinkingWhite",
+      "name": "Butterfly",
+      "desc": "- Unique Sinking\n- Base Value: 0, Max Value: 15\n- The Potency and the Count of this effect are called \"The Living\" and \"The Departed\", respectively.\n- When hit, the attacker heals (The Living/4) SP. (min 1; rounded down)\n- When hit, and if this unit's SP is at less than 0, take (Sinking Potency/5) Gloom damage for every value of The Departed. (max Gloom damage 30; rounded down; deals half damage to targets that are Non-SP Units.)\n- Turn End: Reset The Departed of this effect to 0; then, gain Sinking equal to The Living and convert The Living into The Departed.\n- No external effects can raise the amount of Butterfly inflicted. \"Inflict additional Sinking\" effects inflict additional Sinking instead of additional Butterfly.\n- This effect expires when both The Living and The Departed reach 0.",
+      "identities": [
+        11
+      ],
+      "egos": [
+        104,
+        110
+      ]
+    },
+    {
+      "tag": "ReloadLament",
+      "name": "Reload",
+      "desc": "- Effect applied to The Living & The Departed(Unique Ammo)\n- Consume (30 - (The Living + The Departed))/2 SP. (rounded down)\n- Reset both The Living and The Departed values on self to 0, and gain the max value of their sum based on the probabilities listed in the Passive 'ISeeTheDyingButterfly.'\n- On Reload, gain at least 1 of The Living and The Departed.",
+      "identities": [
+        11
+      ],
+      "egos": [
+        110
+      ]
+    },
+    {
+      "tag": "Bullet",
+      "name": "Ammo",
+      "desc": "Spent by certain skills.\nSome attacks cancel if lacking Ammo.",
+      "identities": [
+        11,
+        46,
+        69,
+        82,
+        90,
+        95,
+        101,
+        139,
+        149,
+        163
+      ],
+      "egos": [
+        56,
+        96,
+        116
+      ]
+    },
+    {
+      "tag": "BoseProjektil",
+      "name": "Torn Memory",
+      "desc": "- Max Value : 7\n- Used for certain Skills",
+      "identities": [
+        13,
+        55
+      ],
+      "egos": [
+        6,
+        56
+      ]
+    },
+    {
+      "tag": "FellBulletPersonality",
+      "name": "Fell Bullet",
+      "desc": "Max Stack: 1\n+3% damage on Critical Hit for every Torn Memory (max 18%)\nOn Hit, inflict 1 Bleed (3 per turn)\nOn Kill, gain 3 Poise and +2 Poise Count (2 times per turn)\nExpires at Turn End",
+      "identities": [
+        13
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BreakthroughHorse",
+      "name": "Linebreaker",
+      "desc": "- Max Stack: 5\n- Turn Start: gain (Stack x 10) Shield for the turn\n- At max Stack, gain 2 Final Power\n- When hit: if this unit took 100+ damage from a single Skill, gain 1 Protection after that Skill ends (2 times per turn; includes damage against Shield HP; does not count damage from Keywords)",
+      "identities": [
+        14
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ConcussionYisang",
+      "name": "Concussion",
+      "desc": "- Max Stack: 2\n- Multiply the amount of Stagger Threshold raised by Tremor Burst and Rupture damage dealt against this unit by 1.2 (rounded down)\n- Lose 1 Stack at Turn End",
+      "identities": [
+        14
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LegStrengthHorseYisang",
+      "name": "Strider【Wu】",
+      "desc": "- Max Stack: 3\n- Turn End: gain 2 Haste and (Stack x 2) Aggro next turn\n- Before Attack: inflict (Stack) Tremor Potency against the main target (max 6 per turn)\n- Lose 1 Stack at Turn End",
+      "identities": [
+        14
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CanDuelGuard",
+      "name": "Clashable Guard",
+      "desc": "- On Clash Win: raise the target's Stagger Threshold by this unit's final Clash Power.\n- On Clash Lose: when hit, reduce the attacker's final Skill Power by this unit's Final Power.\n- On Clash Lose: does not gain Final Power from the following sources: Resonance and the Level disparity against the Attack Skill",
+      "identities": [
+        14,
+        27,
+        41,
+        56,
+        84,
+        95,
+        97,
+        108,
+        124,
+        125,
+        132,
+        141,
+        154,
+        167,
+        168,
+        169,
+        171,
+        179,
+        181,
+        187,
+        190,
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BattlefieldHorse",
+      "name": "Commanding Cry",
+      "desc": "- Gain 1 Clash Power and 2 Defense Level\n- Expires at Turn End",
+      "identities": [
+        14
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeishouCombo",
+      "name": "Exalted Command",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)\n- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.\n- Does not activate if affected ally's Skill 3 is not unlocked.",
+      "identities": [
+        14,
+        42,
+        84,
+        98,
+        140
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeishouComboCountHonglu",
+      "name": "Heishou Bolus Contamination [黑獣丸染]",
+      "desc": "- Max Stack: 11\n- Empowers The Lord of Hongyuan Hong Lu based on which Heishou he activated combo with\n- The Heishou Bolus Contamination effects can stack with each other\n\n· Heishou - Mao Adept Faust: take -5% damage from Skills\n· Heishou - Mao Ryōshū: if this unit's Speed is faster than the target's, deal +5% damage\n· Heishou - Mao Outis: inflict +1 Rupture Count On Hit with Unopposed Attacks (once per turn)\n· Heishou - Si Rodion: Inflict 1 Rupture On Critical Hit (3 times per turn)\n· Heishou - Si Gregor: Gain +1 Poise Count when dealing Rupture damage (once per turn)",
+      "identities": [
+        14,
+        42,
+        84,
+        98,
+        140
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Enhancement",
+      "name": "Attack Power Up",
+      "desc": "Attack skills gain final Power by the effect’s Count for one turn.",
+      "identities": [
+        14,
+        30,
+        45,
+        57,
+        64,
+        76,
+        84,
+        85,
+        90,
+        94,
+        104,
+        111,
+        121,
+        123,
+        127,
+        133,
+        144,
+        157,
+        175,
+        188,
+        190,
+        192
+      ],
+      "egos": [
+        19,
+        31,
+        39,
+        41,
+        53,
+        61,
+        70,
+        80,
+        83,
+        92,
+        103,
+        104,
+        115
+      ]
+    },
+    {
+      "tag": "CoverAttack",
+      "name": "Assist Attack",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Skill 1 against the same enemy Unit A attacked with its Skill. Activates at Unit A's Attack End.\n- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.",
+      "identities": [
+        14,
+        107
+      ],
+      "egos": []
+    },
+    {
+      "tag": "KarmaOfIndexAlly",
+      "name": "Karmic Consequence",
+      "desc": "- Turn Start:\n· Gain 1 Defense Level Down for every 10 Stacks\n· Gain 1 Fragile for every 20 Stacks\n- Max Stack: 100",
+      "identities": [
+        15,
+        29,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptTargetMarkToEnemy",
+      "name": "Mark of the Prescript",
+      "desc": "- Apply Mark of the Prescript to a Base Attack Skill on this unit's Dashboard",
+      "identities": [
+        15,
+        29,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "UnlockBuff_Base",
+      "name": "Unlock",
+      "desc": "- Gain this effect when over certain Grace of the Prescript Stack\n- Effect stage increases based on Grace of the Prescript Stack\n- Max: Stage 3",
+      "identities": [
+        15,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "StackYisangSpecialSkill",
+      "name": "Procuration [Hermes]",
+      "desc": "- Turn Start: At 9 Stack, a powerful Skill becomes available\n- Can be gained up to (Unlock stage + 2) Stack per turn\n- Max Stack: 9\n· At below Unlock - II, this effect's maximum Stack is limited to 8",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "UnlockBuffAlly_3",
+      "name": "Unlock - III",
+      "desc": "- Defense Level +3\n- Combat End: Heal 15 SP",
+      "identities": [
+        15,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "UnlockBuffAlly_2",
+      "name": "Unlock - II",
+      "desc": "- Defense Level +2\n- Combat End: Heal 10 SP",
+      "identities": [
+        15,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlessingOfIndexPrescriptAlly",
+      "name": "Grace of the Prescript",
+      "desc": "- Offense Level +1 for every 3 Stacks\n- Max Stack: 9",
+      "identities": [
+        15,
+        29,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WideAreaRampage",
+      "name": "Unfocused Volley",
+      "desc": "- When this Skill flips Coins, each Coin flips against a random enemy among its targets\n· The first Coin always targets the main target\n· All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected",
+      "identities": [
+        15,
+        57,
+        83,
+        98,
+        124,
+        126,
+        140,
+        141,
+        174,
+        183,
+        184,
+        192
+      ],
+      "egos": [
+        110,
+        113
+      ]
+    },
+    {
+      "tag": "IndexPrescriptYi_0",
+      "name": "Prescript: [Device] I",
+      "desc": "Use a Skill marked with Mark of the Prescript or hit a target with a marked Skill.\n\n- Turn Start: Gain this effect when this unit has no Unlock\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 3",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptYi_1",
+      "name": "Prescript: [Device] II",
+      "desc": "Hit a target with a Skill marked with Mark of the Prescript.\n\n- Turn Start: Gain this effect if this unit has Unlock - I\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 6",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptYi_2",
+      "name": "Prescript: [Device] III",
+      "desc": "Gain Procuration [Hermes]. Repeat this Prescript until Procuration [Hermes] reaches 9 Stacks.\n\n- Turn Start: Gain this effect if this unit has Unlock - II\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 9",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptYi_3",
+      "name": "Prescript: [Device] IV",
+      "desc": "Eliminate all enemies before the next Prescript arrives.\n\n- Turn Start: Gain this effect if this unit has Unlock - III",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptTargetToEnemy",
+      "name": "The Prescript's Target",
+      "desc": "- Take +10% damage from The Index units\n- This effect is applied to a single target every turn regardless of the number of The Index units deployed",
+      "identities": [
+        15,
+        29,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescript_Base_2nd",
+      "name": "Prescript",
+      "desc": "Receive Prescript: [Device] under specific conditions",
+      "identities": [
+        15,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "UnlockBuffAlly_1",
+      "name": "Unlock - I",
+      "desc": "- Defense Level +1\n- Combat End: Heal 5 SP",
+      "identities": [
+        15,
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Shin_IndexFingerYisang",
+      "name": "Shin (心) - Fate",
+      "desc": "- Min & Max Speed +1\n- Gain +1 more Poise Potency and Count from Base Skills\n- If this unit's SP is higher than the target's, deal +1% damage for every 3 SP difference (max 15%; Non-SP Units are considered to be at 0 SP)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BurningWoundYisangMask",
+      "name": "Wound-casing Mask",
+      "desc": "- Offense Level +2, Defense Level -2\n- Take -10% damage from Unopposed Attacks",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BurningWoundYisang",
+      "name": "Sizzling Wound",
+      "desc": "- Offense Level +3, Defense Level -3\n- Take -25% damage from Unopposed Attacks\n- Turn Start: Gain 1 Burn and 1 Bleed\n- Deal +15% damage with Base Attack Skill's Unbreakable Coins",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SatisfyingEsteemNeeds",
+      "name": "Desire for Acknowledgement Sated",
+      "desc": "- Deal +7.5% damage with Skills marked with Mark of the Prescript\n- Deal +7.5% damage against The Prescript's Targets",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon01Hatchet",
+      "name": "When hacking through the ribs with a hatchet...",
+      "desc": "- This Coin deals Blunt damage\n- On Hit without Cracking, gain 2 Poise",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon02Stiletto",
+      "name": "When penetrating the lungs with a stiletto...",
+      "desc": "- This Coin deals Pierce damage\n- On Hit without Cracking, inflict 2 Sinking",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon03Greatsword",
+      "name": "When cleaving through the shoulder and the skull with a bastard sword...",
+      "desc": "- This Coin deals Slash damage\n- This Coin deals +5% damage\n- On Hit without Cracking, gain 1 Offense Level Up next turn (2 times per turn)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon04Rapier",
+      "name": "When punching 10 or more holes in the torso with a rapier...",
+      "desc": "- This Coin deals Pierce damage\n- This Coin deals +5% damage\n- On Hit without Cracking, inflict 1 Defense Level Down next turn (2 times per turn)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon05Sledgehammer",
+      "name": "When caving in the back of the skull with a hammer...",
+      "desc": "- This Coin deals Blunt damage\n- This Coin deals +5% damage\n- On Hit without Cracking, raise target's Stagger Threshold by 3",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon06Ultragreatsword",
+      "name": "When rending the body with a great sword...",
+      "desc": "- This Coin deals Slash damage\n- This Coin deals +15% damage\n- On Hit without Cracking, inflict 1 Slash Fragility until next turn (2 times per turn)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon07Lance",
+      "name": "When boring a 20-inch hole with a lance...",
+      "desc": "- This Coin deals Pierce damage\n- This Coin deals +15% damage\n- On Hit without Cracking, inflict 1 Pierce Fragility until next turn (2 times per turn)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon08Chain",
+      "name": "When ripping the flesh to ten thousand strips with a whip...",
+      "desc": "- This Coin deals Blunt damage\n- This Coin deals +15% damage\n- On Hit without Cracking, inflict 1 Blunt Fragility until next turn (2 times per turn)",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "YisangWeapon09Scythe",
+      "name": "When lacerating through space itself with a scythe, like a certain someone...",
+      "desc": "- This Coin deals Slash damage\n- This Coin deals +30% damage\n- On Hit without Cracking, it hits a guaranteed Crit",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlackNightmareYisang",
+      "name": "Indulgence in Prescripts",
+      "desc": "- Min & Max Speed +5\n- Apply the following effects to 'Furioso-Replica':\n· On Hit, inflict +1 more Sinking Potency and gain +1 more Poise Potency\n· On Hit, inflict +3 Sinking Count (once per target)\n· Deal +30% damage\n- Expires at Turn End",
+      "identities": [
+        15
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AttackDown",
+      "name": "Offense Level Down",
+      "desc": "Offense level decreases based on the effect's Potency for one turn.",
+      "identities": [
+        16,
+        23,
+        46,
+        49,
+        62,
+        84,
+        96,
+        109,
+        124,
+        147,
+        160,
+        172
+      ],
+      "egos": [
+        45,
+        66,
+        103,
+        113
+      ]
+    },
+    {
+      "tag": "Reduction",
+      "name": "Attack Power Down",
+      "desc": "Attack skills lose final Power by the effect’s Count for one turn.",
+      "identities": [
+        16,
+        17,
+        32,
+        53,
+        60,
+        64,
+        72,
+        82,
+        96,
+        101,
+        108,
+        144,
+        160,
+        178
+      ],
+      "egos": [
+        2,
+        14,
+        36,
+        52,
+        60,
+        74,
+        85,
+        103
+      ]
+    },
+    {
+      "tag": "DefenseUp",
+      "name": "Defense Level Up",
+      "desc": "Defense Level increases based on the effect's Potency for one turn.",
+      "identities": [
+        19,
+        70,
+        92,
+        97,
+        98,
+        107,
+        108,
+        132,
+        138,
+        140,
+        162,
+        169,
+        171,
+        172,
+        174,
+        175,
+        183,
+        189
+      ],
+      "egos": [
+        37,
+        54,
+        60,
+        61,
+        106
+      ]
+    },
+    {
+      "tag": "EchoOfMansion",
+      "name": "Echoes of the Manor",
+      "desc": "- 50% chance to gain +1 Sinking Count when gaining Sinking Potency or Count from Skill or Coin effects\n- SP Units: Change Panic Type to Echoes of the Manor. When this unit Panics, inflict 2 Echoes of the Manor to 2 random other allies of this unit next turn\n- Non-SP Units: -10% chance to flip Heads\n- Reduced by 1 at Turn End\nThis effect is not cumulative; inflicting it will replace the current value with the inflicted value.\n※ Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types.",
+      "identities": [
+        20,
+        150
+      ],
+      "egos": [
+        64
+      ]
+    },
+    {
+      "tag": "PenetrateDamageUp",
+      "name": "Pierce DMG Up",
+      "desc": "Deal more damage with Pierce skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        21,
+        28,
+        67,
+        135,
+        146,
+        163,
+        167,
+        169,
+        192,
+        193,
+        194
+      ],
+      "egos": [
+        52,
+        94,
+        117
+      ]
+    },
+    {
+      "tag": "HitDamageUp",
+      "name": "Blunt DMG Up",
+      "desc": "Deal more damage with Blunt skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        21,
+        37,
+        67,
+        91,
+        112,
+        119,
+        120,
+        166,
+        169,
+        173,
+        177
+      ],
+      "egos": [
+        69,
+        107
+      ]
+    },
+    {
+      "tag": "SlashResultUp",
+      "name": "Slash Power Up",
+      "desc": "Slash skills gain final Power by the effect’s Count for one turn.",
+      "identities": [
+        22,
+        66,
+        84,
+        96,
+        109,
+        141
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ResultEnhancement",
+      "name": "Power Up",
+      "desc": "Skills gain final Power by the effect’s Count for one turn.",
+      "identities": [
+        23,
+        61,
+        87,
+        107,
+        125,
+        134,
+        187,
+        190
+      ],
+      "egos": [
+        8,
+        15,
+        38,
+        40,
+        105,
+        116
+      ]
+    },
+    {
+      "tag": "RedApricotBlossom",
+      "name": "Red Plum Blossom",
+      "desc": "- Unique Bleed\n- Max value: 10\n- +10% chance for this unit to be Critically Hit if this unit is the main target\n- When struck by a Critical Hit, gain Bleed equal to the half of the value and take +(value x 3)% damage on Critical Hit\n- Reduce value by 1 when hit",
+      "identities": [
+        24
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SlashTakeDamageUp",
+      "name": "Slash Fragility",
+      "desc": "Take more damage from Slash skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        24,
+        45,
+        51,
+        63,
+        96,
+        103,
+        109,
+        176,
+        179
+      ],
+      "egos": [
+        30,
+        32,
+        109
+      ]
+    },
+    {
+      "tag": "VioletTakeDamageUp",
+      "name": "Envy Fragility",
+      "desc": "Take more damage from Envy skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        25,
+        61,
+        177
+      ],
+      "egos": [
+        11
+      ]
+    },
+    {
+      "tag": "EnhanceZilu",
+      "name": "Tianjiu Star's Blade",
+      "desc": "- Max Stack: 20\n- At 10+ Stack: at Turn End, gain 1 Haste next turn\n- Used for certain Skills",
+      "identities": [
+        27
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BurstAgility",
+      "name": "Deathrite【Haste】",
+      "desc": "Base Stack: 3\nWhen getting Rupture triggered by getting hit by an Attack Skill from a target with 10+ Speed, lose 1 Stack and gain +1 Rupture Count\nAt 0 Stack, take Gluttony damage equal to Rupture Potency on self; then, this effect expires\n※ Cannot gain additional Stacks of this effect while it is already active",
+      "identities": [
+        27,
+        54,
+        153
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BurstZilu",
+      "name": "Deathrite 【Fissure】",
+      "desc": "- Base Stack: 3\n- When getting Rupture triggered while this unit has Deathrite, lose 1 Stack, and gain 1 Bind next turn\n· When this effect activates, if this unit is to gain 3 or more Bind next turn, lose 2 Stacks instead of gaining Bind\n- At 0 Stack, take Gluttony damage equal to Rupture Potency on self\n※ Cannot gain additional Stacks of this effect while it is already active.",
+      "identities": [
+        27
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SupportProtect",
+      "name": "Assist Defense",
+      "desc": "- Max Stack: 3\n- When an ally is about to take an Unopposed Attack from an enemy, consume 1 Stack to redirect the enemy's targeting to self; then, use the unique Skill that activates for Assist Defense\n- When there are multiple allies that have Assist Defense Stacks, the ally that has the highest Stack has the highest activation priority\n- Does not activate for allies who equipped Defense Skills\n- Expires at Turn End",
+      "identities": [
+        27,
+        84,
+        171,
+        172,
+        179,
+        181,
+        182,
+        190,
+        191,
+        193
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LegStrength",
+      "name": "Strider【Mao】",
+      "desc": "Max Stack: 3\nTurn End: gain 5 Haste next turn\nReduced by 1 at Turn End",
+      "identities": [
+        27,
+        54,
+        153
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Protection",
+      "name": "Protection",
+      "desc": "Take less damage from skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        27,
+        55,
+        58,
+        63,
+        64,
+        91,
+        106,
+        107,
+        109,
+        118,
+        125,
+        128,
+        131,
+        144,
+        155,
+        177,
+        179,
+        181,
+        182,
+        191
+      ],
+      "egos": [
+        4,
+        8,
+        14,
+        36,
+        39,
+        41,
+        42,
+        80,
+        81,
+        82,
+        91,
+        99,
+        106
+      ]
+    },
+    {
+      "tag": "BurstVulnerableZilu",
+      "name": "Mark of Decay",
+      "desc": "- Max Stack: 1\n- Take +10% damage from Gluttony Skills\n- Take +10% damage from Deathrite\n- Removed at Turn End",
+      "identities": [
+        27
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ArrowShiFau",
+      "name": "Arrow - Shi",
+      "desc": "- Min Capacity: 0\n- Max Capacity: 4\n- Arrows spent by certain Skills",
+      "identities": [
+        28
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SnipingArrowMode",
+      "name": "Ready to Loose",
+      "desc": "- When this unit has this effect, activate the following:\n· Converts the leftmost Base Attack Skill on the Dashboard to \"Bow's Glimmer\", then uses it at Combat Start\n· This unit cannot be Staggered from taking damage, Tremor Burst, or raised Stagger Threshold\n· Does not trigger Assist Attack\n· Removed if an E.G.O Skill was equipped at Combat Start",
+      "identities": [
+        28
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AimForTheGoal",
+      "name": "Target Aim",
+      "desc": "- Max Stack: 4\n- Expires if this unit does not have \"Ready to Loose\"",
+      "identities": [
+        28
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ArrowInTheEyeFau",
+      "name": "Lodged Arrow",
+      "desc": "- Max Stack: 4\n- Turn Start: gain Bleed Potency by Stack\n- Lose Defense Level by Stack\n- Turn End: at 2+ Stack, gain 1 Fragile next turn (once per turn)\n- Expires on: Death, Retreat, buff removal/expiration. When it expires, apply Arrow - Shi to Shi East Section 3 Faust by Stack",
+      "identities": [
+        28
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AStrokeOfDeath",
+      "name": "Liferender",
+      "desc": "- Offense Level +2\n- Final Power +1\n- Expires at Turn End",
+      "identities": [
+        28
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SlashDamageUp",
+      "name": "Slash DMG Up",
+      "desc": "Deal more damage with Slash skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        28,
+        34,
+        44,
+        143,
+        171,
+        172
+      ],
+      "egos": [
+        109
+      ]
+    },
+    {
+      "tag": "IndexPrescriptFaust_0",
+      "name": "Prescript: [Paper Slip] I",
+      "desc": "Use a Skill marked with Mark of the Prescript or hit a target with a marked Skill.\n\n- Turn Start: At 0~2 Grace of the Prescript, gain this effect\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 3",
+      "identities": [
+        29
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptFaust_1",
+      "name": "Prescript: [Paper Slip] II",
+      "desc": "Hit a target with a Skill marked with Mark of the Prescript.\n\n- Turn Start: At 3~5 Grace of the Prescript, gain this effect\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 6",
+      "identities": [
+        29
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptFaust_2",
+      "name": "Prescript: [Paper Slip] III",
+      "desc": "Hit a target with E.G.O Awakening Skill or 'Skill 3' marked with Mark of the Prescript.\n\n- Turn Start: At 6~8 Grace of the Prescript, gain this effect\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 9",
+      "identities": [
+        29
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptFaust_3",
+      "name": "Prescript: [Paper Slip] IV",
+      "desc": "Eliminate all enemies before the next Prescript arrives.\n\n- Turn Start: At 9 Grace of the Prescript, gain this effect",
+      "identities": [
+        29
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescript_Base",
+      "name": "Prescript",
+      "desc": "- Receive 'Prescript: [Paper Slip]' under specific conditions",
+      "identities": [
+        29
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DuelDeclaration_DonQuixote",
+      "name": "Declared Duel - Don Quixote",
+      "desc": "- In a Clash between the unit that inflicted Declared Duel and the unit with the status, the declarer has +1 Clash Power. On Hit, the declarer gains 1 Haste next turn. (4 times per turn)\n- Expires when the unit inflicts Declared Duel on a different target. Replaced when other unit inflicts Declared Duel on the same target.",
+      "identities": [
+        36
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AttackDmgDown",
+      "name": "Damage Down",
+      "desc": "Deal less damage with skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        37,
+        49,
+        128,
+        171,
+        172
+      ],
+      "egos": [
+        105
+      ]
+    },
+    {
+      "tag": "VioletDamageUp",
+      "name": "Envy DMG Up",
+      "desc": "Deal more damage with Envy skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        37,
+        61,
+        177
+      ],
+      "egos": [
+        37,
+        86
+      ]
+    },
+    {
+      "tag": "RetaliationBook",
+      "name": "Vengeance Mark",
+      "desc": "Applied to the unit that dealt the most damage to an ally (Max 1)",
+      "identities": [
+        37,
+        61,
+        112,
+        175,
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TimeSuspend",
+      "name": "Time Moratorium",
+      "desc": "- Does not take any damage as long as this effect is active; store all damage received instead\n- Combat End: If there is only 1 Count left of this effect, the effect triggers Tremor Burst (Stack) times after dealing (100 + (Stack x 15))% of stored damage as Sloth damage\n- Turn End: Gain 1 Stack and lose 1 Count\n- The Time Moratorium will immediately expire after triggering the Tremor Burst and the Sloth damage effect if another instance of Time Moratorium is inflicted on a unit that has Time Moratorium.",
+      "identities": [
+        38,
+        117,
+        154
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TimeRentalTwoPersonality",
+      "name": "Borrowed Time",
+      "desc": "Turn End at 2+ Count:\n- Gain (Borrowed Time Count - 1) Haste, Clash Power Up, and Fragile next turn\n- If this unit is set to gain more Bind than Haste next turn, the Borrowed Time effect expires at the next Turn Start, and this unit gets Staggered\n\nTurn End: At 1 Count, gain 2(Borrowed Time Stack - 1) Bind next turn\nTurn End: Gain 1 Stack, lose 1 Count",
+      "identities": [
+        38,
+        117,
+        154
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VibrationChainPersonality",
+      "name": "Tremor - Chain",
+      "desc": "- Lose 1 Clash Power for every 10 Tremor Potency on self (max 3)\n- When Hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n- (Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [
+        38,
+        154
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Switch_Vibration",
+      "name": "Amplitude Conversion",
+      "desc": "Converts Tremor or already converted Tremor on target to a different type of Tremor.\nPotency and Count values do not change over the conversion.",
+      "identities": [
+        38,
+        55,
+        69,
+        93,
+        111,
+        139,
+        154,
+        168,
+        180,
+        181,
+        182,
+        183,
+        189,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        45,
+        58,
+        97
+      ]
+    },
+    {
+      "tag": "BloodDinner",
+      "name": "Bloodfeast",
+      "desc": "- Max Value: 999\n- Stores all Bleed damage dealt in this zone\n- Resets when moving to a different zone\n- This value is shared by all characters\n- If there is a higher Kindred among the allies who also consumes Bloodfeast, this unit cannot consume Bloodfeast until that ally consumes it first.",
+      "identities": [
+        39,
+        70,
+        123,
+        152,
+        165
+      ],
+      "egos": [
+        26
+      ]
+    },
+    {
+      "tag": "BloodArmorPersonalityFirst",
+      "name": "Hardblood",
+      "desc": "- Max Stack: 10\n- Stage 1 Hardblood\n- At 10+ Hardblood, converts to Hardblood II.\n- At 20+ Hardblood, converts to Hardblood III.\n- Reverts to the previous Stage when the Stack drops below the requirements.\n- Hardblood does not drop below 1.\n- Raise Min & Max Speed values by 1 for every 10 Hardblood\n- At Hardblood II, gain 1 Offense Level Up based on the Stack\n- At Hardblood III, gain 1 Offense Level Up and 1 Defense Level Up based on the Stack",
+      "identities": [
+        39
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BloodDinner_Accumulation",
+      "name": "Bloodfeast Consumed",
+      "desc": "- Max Value: 999\n- Displays the total amount of Bloodfeast consumed in this Encounter",
+      "identities": [
+        39,
+        123,
+        152
+      ],
+      "egos": [
+        26
+      ]
+    },
+    {
+      "tag": "BloodDinner_Common_Accumulation",
+      "name": "Bloodfeast Consumed (shared)",
+      "desc": "Total Bloodfeast consumed in this Encounter",
+      "identities": [
+        39
+      ],
+      "egos": [
+        26
+      ]
+    },
+    {
+      "tag": "SwirlingBloodPersonality",
+      "name": "Shimmering【Bloodfiend】",
+      "desc": "- Max Stack: 50\n- As long as this effect exists, all Bleed damage taken by the Shield HP is converted to Bloodfeast.\n- Gain Shield HP equal to the Stack at the moment of its application\n- Expires at Turn End",
+      "identities": [
+        39
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SadLamanchaland",
+      "name": "Responsibility",
+      "desc": "- Max Value: 1\n- Clash Power +1\n- Deal +20% damage\n- Take +20% damage",
+      "identities": [
+        39
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DianxueDonQuixote",
+      "name": "Nerve Strike - Don Quixote",
+      "desc": "- Max Stack: 3\n- The unit that inflicted this Nerve Strike gains the following effects based on target's (or targeted Part's) Nerve Strike Stack\n· 1x Stack: Gain Clash Power +1\n· 2x Stack: Gain Base Power +1\n· 3x Stack: Gain Clash Power +1 and Base Power +1\n- Expires if the unit that inflicted it inflicts this effect against a different target (or a different Part)\n- Replaced when another unit inflicts Nerve Strike (Stacks are preserved)",
+      "identities": [
+        40
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ThePowerOfLoveAndHate",
+      "name": "Love/Hate",
+      "desc": "- Max Count: 20\n- Unique Charge\n- Resource used by certain skills for additional effects. Its Count can go up to 20. Count lowers by 1 at the end of each turn.\n(Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency/Count)",
+      "identities": [
+        41
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VillainMark",
+      "name": "Mark of Villainy",
+      "desc": "- Take +10% damage from Don Quixote\n\n- Applies only to the first target to receive the effect in each turn",
+      "identities": [
+        41
+      ],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "ArcanaQueenOfHate",
+      "name": "Magical Arcana",
+      "desc": "- Max Stack: 3\n- Base Attack Skills deal +(Stack x 5)% damage\n- Turn End: At 3 Stack and with -25 or higher SP, change SP to -25",
+      "identities": [
+        41
+      ],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "HystericGauge",
+      "name": "Hysteria",
+      "desc": "- Base Stack: 0\n- Max Stack: 3\n- At Turn End...\n· At 0 or higher SP, lose 1 Stack\n· At less than 0 SP, gain 1 Stack",
+      "identities": [
+        41
+      ],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "MagicalGirlAppear",
+      "name": "Here Comes Magical Girl!",
+      "desc": "- For this turn, this unit uses Plus Coin Base Attack Skills\n\n- Base Attack Skills deal +3% damage for every Love/Hate on self (max 15%)",
+      "identities": [
+        41
+      ],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "NoVillain",
+      "name": "Regressive Transformation - Reversed",
+      "desc": "- For this turn, this unit uses Minus Coin Base Attack Skills",
+      "identities": [
+        41
+      ],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "CrushMarks",
+      "name": "Shattermark",
+      "desc": "- Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Non-SP Units: Clash Power -1\n- Turn End: Reduce 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types\n\n※ Shattermark Panic-type Effects\n- Low Morale: Clash Power -1, Defense Level -2 on self\n- Panic: Clash Power -2, Defense Level -3 on self",
+      "identities": [
+        42
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GrownHorns",
+      "name": "Burgeoning of Horns [發角]",
+      "desc": "- Max value: 3\n- This unit's Base Skills inflict +1 more of Rupture and Sinking Potency\n- Turn End: Lose 1 Stack",
+      "identities": [
+        42
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptDon_0",
+      "name": "Prescript: [Device] I",
+      "desc": "Use a Skill marked with Mark of the Prescript or hit a target with a marked Skill.\n\n- Turn Start: Gain this effect when this unit has no Unlock\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 3",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptDon_1",
+      "name": "Prescript: [Device] II",
+      "desc": "Hit a target with a Skill marked with Mark of the Prescript.\n\n- Turn Start: Gain this effect if this unit has Unlock - I\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 6",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptDon_2",
+      "name": "Prescript: [Device] III",
+      "desc": "Hit a target with E.G.O Awakening Skill, or, in Effloresced E.G.O::Procuration state, 'Skill 3' marked with Mark of the Prescript.\n\n- Turn Start: Gain this effect if this unit has Unlock - II\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 9",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndexPrescriptDon_3",
+      "name": "Prescript: [Device] IV",
+      "desc": "Eliminate all enemies before the next Prescript arrives.\n\n- Turn Start: Gain this effect if this unit has Unlock - III",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Blandishment_Shin",
+      "name": "Shin (心) - Procuration",
+      "desc": "- Min & Max Speed +2\n- Offense Level +1, Defense Level +1\n- Gain 1 more Poise Potency and Poise Count from Base Skills\n- Deal +(missing HP percentage / 2)% damage with Base Skills (max 40%)\n- Max Stack: 1",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Blandishment",
+      "name": "Faith Beyond Question",
+      "desc": "- Min & Max Speed +1\n- Offense Level +2, Defense Level +2\n- Gain 1 more Poise Potency from Base Skills\n- This unit's SP does not drop below -15 from SP loss effects on this unit's Base Attack Skills\n- Max Stack: 1",
+      "identities": [
+        43
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TakeHpHealReduce",
+      "name": "HP Healing Down",
+      "desc": "HP healed by Passives, Skill effects, or Coin effects decreases proportionally to the value of this effect. (Max 5)",
+      "identities": [
+        50,
+        77,
+        89
+      ],
+      "egos": [
+        46
+      ]
+    },
+    {
+      "tag": "MarkOfButler",
+      "name": "B.M.",
+      "desc": "Enhances Edgar Family Chief Butler Ryōshū Skills against targets with this effect.\nTurn End: reduce the Count by 1",
+      "identities": [
+        52
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RedEyeFirst",
+      "name": "Red Eyes",
+      "desc": "- Base Skill Coin effects inflict +1 more Bleed\n- Max Value : 20\n- Unique Charge (fixed Potency)\n- Resource used by certain Skills for additional effects\n- Enhances the buff based on Value\n· Stage 1 (1~7) : Red Eyes\n· Stage 2 (8~15) : Red Eyes - Alert\n· Stage 3 (16~20) : Red Eyes - Devouring\n- The amount of additional bleed inflicted by the first line of this buff is equal to the buff enhancement Stage (max 3)",
+      "identities": [
+        53
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PenanceFirst",
+      "name": "Penitence",
+      "desc": "- Heal 2 SP On Hit with Base Skill Coins that gain Penitence\n- Max Value : 20\n- Unique Charge (fixed Potency)\n- Turn Start: gain (Penitence)% of max HP as Shield\n- Resource used by certain Skills for additional effects\n- Enhances the buff Stage based on Value\n· Stage 1 (1~7) : Penitence\n· Stage 2 (8~15) : Penitence - Periphery\n· Stage 3 (16~20) : Penitence - Confession\n- The amount of SP healed by the first line of this buff is based on the enhancement Stage (enhancement Stage x 2)",
+      "identities": [
+        53
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Emptiness",
+      "name": "Only Ashes Remain",
+      "desc": "- Cannot maintain Red Eyes & Penitence\n- When gaining Red Eyes with Base Skill effects, heal self and 1 ally with the lowest HP percentage by (Red Eyes gained)% of this unit's max HP (2 times per turn)\n- When gaining Penitence with Base Skill effects, heal self and 1 ally with the least SP by ((Penitence gained)/2) SP (2 times per turn)\n- Turn End: this effect expires",
+      "identities": [
+        53
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GazeRyoshu",
+      "name": "Gaze",
+      "desc": "- Max Stack: 7\n- Take and deal +10% damage from and against Ryōshū for every 1 Stack of Gaze\n- On death, transfers to this unit's ally (for Focused Encounters, a different Part) that has no Contempt or Gaze, or has the least Contempt or Gaze (this effect does not activate if this unit was killed during the Skill attack 'Cascading Gaze of Awe Underneath Contempt')\n- Turn End: At 7 Stacks, convert this effect into Contempt next turn",
+      "identities": [
+        55
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ContemptRyoshu",
+      "name": "Contempt",
+      "desc": "- Max Stack: 1\n- Take and deal -50% damage from and against Ryōshū\n- Targets that have Contempt cannot gain Gaze\n- On death, transfers to this unit's ally (for Focused Encounters, a different Part) that has no Contempt or Gaze, or has the least Contempt or Gaze (this effect does not activate if this unit was killed during the Skill attack 'Cascading Gaze of Awe Underneath Contempt')\n- Turn End: Expires; then, this unit gains 7 Gaze next turn",
+      "identities": [
+        55
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VibrationBleeding",
+      "name": "Tremor - Hemorrhage",
+      "desc": "- On Tremor Burst, take Lust Damage equal to (sum of Tremor Potency and Bleed Potency / 2), and lose 1 Bleed Count\n- When hit by Skills that trigger Tremor Burst, raise this unit's Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [
+        55,
+        168
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ContemptPersonality",
+      "name": "Contempt of the Gaze",
+      "desc": "- Gain 7 Protection\n- Gain 7 Damage Down\n- One of this unit's Skill Slots gains +20 Aggro\n- Cannot gain Gaze of Contempt as long as Contempt of the Gaze is active\n- Turn End: this effect expires",
+      "identities": [
+        55
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GazePersonality",
+      "name": "Gaze of Contempt",
+      "desc": "- Max Value: 7\n- Deal +7% damage for every Gaze of Contempt\n- Turn End: this effect expires\n- Turn End: At 7 Gaze of Contempt value, convert it to Contempt of the Gaze next turn instead of expiring\n\n[Contempt of the Gaze]\n- Gain 7 Protection\n- Gain 7 Damage Down\n- One of this unit's Slots gains +20 Aggro\n- Cannot gain Gaze of Contempt as long as Contempt of the Gaze is active\n- Turn End: this effect expires",
+      "identities": [
+        55
+      ],
+      "egos": [
+        34
+      ]
+    },
+    {
+      "tag": "ProtectStanceRyoshu",
+      "name": "Protector's Stance",
+      "desc": "- Max Stack: 2\n- Take (Stack x 10)% less damage\n- Turn Start: Gain Shield by Poise on self (max 20)\n- Turn End: Gain 3 Poise Potency and +1 Poise Count; this unit's leftmost Skill Slot gains +5 Aggro next turn\n- Turn End: Lose 1 Stack",
+      "identities": [
+        56
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BulletGodok",
+      "name": "Bullet - Solitude",
+      "desc": "- Unique Ammo\n- Max Capacity: 6\nSpent when using certain Skills\n\n- This Ammo's count cannot be gained or lost due to external effects",
+      "identities": [
+        57
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AlriuneEGOThey",
+      "name": "Faint Aroma",
+      "desc": "- Max Stack: 30\n- Gain 1 Stack if this unit takes Sinking damage\n- Upon Tremor Burst, apply 1~2 Faint Aroma on 3 other random allies (for Abnormalities, the Part)\n- At max Stack, gain 2 Tremor and trigger Tremor Burst on self; then, take Gloom damage equal to Sinking on self and lose all Faint Aroma. Cannot gain Faint Aroma for the rest of the turn.\n- If this unit is killed, inflict (remaining Faint Aroma on this unit / 2) Faint Aroma randomly between this unit's allies (rounded down)",
+      "identities": [
+        57
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AlriuneEGOWe",
+      "name": "Petals",
+      "desc": "- Max Stack: 30\n- Offense Level +1 for every 10 Stack\n- Can be gained up to 15 Stacks per turn",
+      "identities": [
+        57
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GodokPanicType",
+      "name": "Solitude",
+      "desc": "- Take +10% damage from Gloom Skills\n- SP Units: Change their Panic Type to 'Solitude'\n- Non-SP Units: Gain +2 Sinking Count at Turn End\n\n- Turn End: Lose 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but cannot change their Panic Types\n\n※ Solitude Panic Effect:\n- Low Morale: Gain +2 Sinking Count at Turn End\n- Panic: Gain +3 Sinking Count at Turn End",
+      "identities": [
+        57
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FullReload",
+      "name": "Reload",
+      "desc": "Lose all currently owned Ammo, and reload it back to full",
+      "identities": [
+        57,
+        82,
+        95,
+        155,
+        180
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Endurance",
+      "name": "Defense Power Up",
+      "desc": "Defense skills gain final Power by the effect’s Count for one turn.",
+      "identities": [
+        58,
+        84,
+        96,
+        109,
+        128,
+        144,
+        147,
+        162
+      ],
+      "egos": [
+        39,
+        41,
+        82
+      ]
+    },
+    {
+      "tag": "BladeResultUpTier1",
+      "name": "Sword of the Homeland - Rending",
+      "desc": "Skill 1 gains Final Power by the effect’s Count for this turn.",
+      "identities": [
+        66
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BladeResultUpTier2",
+      "name": "Sword of the Homeland - Penetrating",
+      "desc": "Skill 2 gains Final Power by the effect’s Count for this turn.",
+      "identities": [
+        66
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SwordPlayOfTheHomeland",
+      "name": "Swordplay of the Homeland",
+      "desc": "- When at 5+ Poise, upon Skill use, Skill 1 and Skill 2 gain Coin Power +(3/# of Coins, minimum 1) and deal +(30/# of Coins)% damage on Critical Hit\n- When at 7+ Poise, upon Skill use, Skill 3 deals +(30/# of Coins)% damage and deals +(50/# of Coins)% damage on Critical Hit",
+      "identities": [
+        66,
+        179
+      ],
+      "egos": []
+    },
+    {
+      "tag": "KnowledgeTraining",
+      "name": "Erudition",
+      "desc": "- Max Value: 6\n- When Discarding a Skill, gain (Erudition x 1.5)% of this unit's max HP as Shield (once per turn)\n- If this unit Discards a Skill at 2+ Insight, gain 1 Clash Power (once per turn)\n- Reduced by 1 when taking HP damage after getting hit by an enemy's Attack Skill\n- Expires when Staggered",
+      "identities": [
+        67
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ConcentratedAttackMeursault",
+      "name": "Focused Attack - Meursault",
+      "desc": "<Focused Encounters Only>\nThe unit that inflicted this Focused Attack gains the following effects based on the target Slot's Focused Attack Stack.\n  · 1x Stack: Gain Clash Power +1\n  · 2x Stack: Gain Base Power +1\n  · 3x Stack: Gain Base Power +1 and Coin Power +1\n- Expires if, for a turn, the unit that inflicted it fails to hit the Slot inflicted with their Focused Attack.\n- Expires if the unit that inflicted Focused Attack inflicts it on a different Slot.\n- Replaced if a different unit inflicts Focused Attack on a Slot already inflicted with Focused Attack.\n- At the start of the next turn, if a Slot inflicted with Focused Attack is no longer present, rearrange all Focused Attacks inflicted against the Slots of that Part in the order of Deployment",
+      "identities": [
+        68
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BulletPropellantAlly",
+      "name": "Tigermark Round",
+      "desc": "- Unique Ammo\n- At 8+ (cumulative sum of Tigermark Rounds and Savage Tigermark Rounds spent), gain Shin (心) - Tiantui Star [天退星] instead of Tiantui Star [天退星] from this unit's Passive\n- Max Capacity: 12",
+      "identities": [
+        69
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BulletPropellantSpecialAlly",
+      "name": "Savage Tigermark Round",
+      "desc": "- Unique Ammo\n- At 8+ (cumulative sum of Tigermark Rounds and Savage Tigermark Rounds spent), gain Shin (心) - Tiantui Star [天退星] instead of Tiantui Star [天退星] from this unit's Passive\n- Activates the same way as Tigermark Round does\n- Max Capacity: 8",
+      "identities": [
+        69
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VibrationIgnition",
+      "name": "Tremor - Scorch",
+      "desc": "- On Tremor Burst, take Wrath Damage equal to (sum of Tremor Potency and Burn Potency / 2), and lose 1 Burn Count\n- When hit by Skills that trigger Tremor Burst, raise this unit's Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [
+        69,
+        139,
+        180,
+        181,
+        182,
+        183,
+        193
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IrritationAlly",
+      "name": "Tiantui Star [天退星]",
+      "desc": "- Min & Max Speed +1\n- If this unit's Speed is faster than the target's by 3 or more, deal +(Speed difference x 2.5)% damage (max 20%)\n- Inflict +1 more Tremor Potency and Tremor Count with this unit's Skills\n- If this unit has spent 8+ (sum of Tigermark Round and Savage Tigermark Round): at Turn End, convert this buff to Shin (心) - Tiantui Star [天退星] next turn\n- Max Stack: 1",
+      "identities": [
+        69
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HugeIrritationAlly",
+      "name": "Shin (心) - Tiantui Star [天退星]",
+      "desc": "- Min & Max Speed +3\n- If this unit's Speed is faster than the target's by 3 or more, deal +(Speed difference x 5)% damage (max 40%)\n- Inflict +2 more Tremor Potency and Tremor Count with this unit's Skills\n- Max Stack: 1",
+      "identities": [
+        69
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BeastEyesAlly",
+      "name": "Overheat",
+      "desc": "- Loses this effect when this unit gains Savage Tigermark Round\n- Min & Max Speed +2\n- Base Attack Skills Lose (cumulative number of Tigermark & Savage Tigermark Rounds spent / 2) Clash Power (max 10); however, gain the following effects(cumulative):\n· 8+ Rounds spent: Gain 1 Protection for every 10% missing HP on self at Turn Start (max 5)\n· 14+ Rounds spent: On Clash Lose, Unbreakable Coins of this unit's Base Attack Skills deal +(75 + missing HP percentage on self)% damage (max 150%)\n· 20+ Rounds Spent: Deal +(HP percentage difference)% damage against targets with higher remaining HP percentage than this unit (max 50%; except E.G.O Skills)",
+      "identities": [
+        69
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BloodArmorMeursault",
+      "name": "Hardblood Armor",
+      "desc": "- Max Stack: 5\n- If this unit isn't at max HP: after its Skill attack, heal 10% of HP damage dealt (once per turn; max 40 healing)\n- Attack End: If this unit dealt HP damage, lose 1 Stack (once per turn)\n• If Lust Reson. was activated, halve the amount of HP healed, but do not lose any Hardblood Armor Stack",
+      "identities": [
+        70
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ScarletTakeDamageUp",
+      "name": "Lust Fragility",
+      "desc": "Take more damage from Lust skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        70,
+        187,
+        190
+      ],
+      "egos": [
+        47,
+        85,
+        92,
+        108
+      ]
+    },
+    {
+      "tag": "ParadeConcentration",
+      "name": "La Mancha Parade",
+      "desc": "- Max Stack: 4\n- Take +10% damage from Lust Skills\n• If the target is a <La Manchaland> Identity, take +20% damage regardless of the Skill's Affinity\n• At max Stack, deal -20% damage against <La Manchaland> Identities\n- Lose 1 Stack either after this unit's Skill hits and ends or after the Skill that attacked this unit hits and ends",
+      "identities": [
+        70
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FocusOnActing",
+      "name": "Focused Performance",
+      "desc": "- Max Stack: 3\n- <La Manchaland> Identities only; includes Empowered Skills\n- Skill 1 and Skill 2 gain Final Power +1; deal +5% damage for every Stack (max 15%)\n- Skill 3 gains Final Power +2; deals +10% damage for every Stack (max 30%)\n- Lose 1 Stack when:\n  1) Skill 3 Attack End\n  2) If this unit does not have Hardblood Armor at Turn Start",
+      "identities": [
+        70
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeursaultBeeSpore",
+      "name": "Spore",
+      "desc": "- Max Stack: 15\n- Turn End: Gain +1 Burn Count for every 5 Stack\n- Gain 1 Bind next turn",
+      "identities": [
+        71
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeursaultSporeBulletLong",
+      "name": "Spore Round [Base]",
+      "desc": "- Unique Ammo\n- Max Stack: 10\n- Spent when using certain Skills\n- Some attacks cancel if lacking Ammo\n- When spent, inflict 2 Spore on target On Hit",
+      "identities": [
+        71
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeursaultWorkerBee",
+      "name": "Loyalty Pheromone",
+      "desc": "- Max Stack: 3\n- Gain the following effects next turn based on Stack at Turn End:\n1+ Stack: 1 Protection\n2+ Stack: 1 Haste\n3 Stack: 1 Clash Power Up",
+      "identities": [
+        71
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeursaultSporeBulletReloading",
+      "name": "Reload [Germination]",
+      "desc": "- Effect applied to Spore Round (Unique Ammo)\n- Consume ((16 - sum of Spore Round) / 2) SP(rounded down), reset both Spore Round [Base] and Spore Round [Buckshot] to 0 Stacks, and gain them up to max Stacks",
+      "identities": [
+        71
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeursaultSporeBulletShort",
+      "name": "Spore Round [Buckshot]",
+      "desc": "- Unique Ammo\n- Max Stack: 6\n- Spent when using certain Skills\n- Some attacks cancel if lacking Ammo\n- When spent, inflict 3 Spore on target On Hit",
+      "identities": [
+        71
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VibrationEcho",
+      "name": "Tremor - Reverb",
+      "desc": "- On Tremor Burst, take Sloth damage equal to Tremor Potency on self.\n- When hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency.\n- Turn End: reduce the Count by 1.\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [
+        81
+      ],
+      "egos": [
+        45
+      ]
+    },
+    {
+      "tag": "FusionVibration",
+      "name": "Amplitude Entanglement",
+      "desc": "- Fuses the effects of the Tremor type added by Amplitude Entanglement and the Tremor type currently on target together under Tremor - Superposition.\n- Potency and Count values do not change over Entanglement.\n- When triggering Amplitude Conversion on Tremor - Superposition, it activates as Amplitude Entanglement instead.\n- Turn End: converted into base Tremor.",
+      "identities": [
+        81,
+        111,
+        154,
+        193,
+        194,
+        195
+      ],
+      "egos": [
+        17,
+        42
+      ]
+    },
+    {
+      "tag": "CoveringFire",
+      "name": "Target Spotted",
+      "desc": "If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Skill 2 against the same enemy Unit A attacked with its Skill. Activates at Unit A's Attack End.\n- The Skill used due to this effect does not affect Unit B's upcoming Skills list.",
+      "identities": [
+        82,
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Retreat_FullStop",
+      "name": "Overwatch Assignment",
+      "desc": "- Turn End: Recover from Stagger and Retreat from the Encounter (excluding forced Staggers; does not count as death)\n· In Chain Battles, give this unit's Slots to a Substituted unit and move to the rearmost place in the Backup units' Deployment order (escape from the Encounter entirely if there are no other Backup Units remaining to swap places with next turn. When returning to battle, return in the order they retreated in)\n· When returning to battle, return with the same amount of HP and SP this unit had when it retreated, and eliminate all effects on self save for a select few (if this unit had less than 0 SP when retreating, reset SP to 0 instead)",
+      "identities": [
+        82,
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ShamrockDamageUp",
+      "name": "Gluttony DMG Up",
+      "desc": "Deal more damage with Gluttony skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        84,
+        140
+      ],
+      "egos": [
+        52
+      ]
+    },
+    {
+      "tag": "HeishouComboCount",
+      "name": "Unrelenting Storm",
+      "desc": "- Number of times this unit activated combo with The Lord of Hongyuan Hong Lu Identity\n- Max Stack: 2\n- Turn Start: gain 1 Offense Level Up and 1 Defense Level Up for every Stack",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeishouAttack",
+      "name": "Your Will Guides My Blade.",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Skill 1 against the same enemy unit A attacked with its Skill. Activates at unit A's Skill Attack End.\n- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RetreatForCommon",
+      "name": "Battlefield Retreat",
+      "desc": "- Turn End: Recover from Stagger and Retreat from the Encounter (excluding forced Staggers; does not count as death)\n· In Chain Battles, give this unit's Slots to a Substituted unit and move to the rearmost place in the Backup units' Deployment order (escape from the Encounter entirely if there are no other Backup Units remaining to swap places with next turn. When returning to battle, return in the order they retreated in)\n· When returning to battle, return with the same amount of HP and SP this unit had when it retreated, and eliminate all effects on self save for a select few (if this unit had less than 0 SP when retreating, reset SP to 0 instead)",
+      "identities": [
+        84,
+        110
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SlashResistDown",
+      "name": "Slash Resist Down",
+      "desc": "Increase Slash Resistance based on Stack.\n(0.1 per Stack)",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeishouDeathCount",
+      "name": "Life from Death [死中求活]",
+      "desc": "- Max Stack: 5\n- Turn Start: activate the following\n· Gain 1 Offense Level Up for every 1 Stack (max 5)\n· Gain 1 Damage Up for every 2 Stack (max 2)\n· Gain 1 Attack Power Up at 3+ Stack",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeishouSupportProtect",
+      "name": "Lordsguard",
+      "desc": "- Unique Assist Defense\n- Max Stack: 1\n- When The Lord of Hongyuan Hong Lu is about to take an Unopposed Attack from an enemy, consume 1 Stack to redirect the enemy's targeting to self; then, copy and use The Lord of Hongyuan Hong Lu's 'Lordsguard' Skill\n- When there are multiple allies that have Assist Defense Stacks, the ally that has the highest Stack has the highest activation priority\n- This effect counts as Assist Defense, and is counted toward calculating Assist Defense Stacks\n- Expires at Turn End",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CondensedBlood",
+      "name": "Tarnished Blood",
+      "desc": "Max Stack: 5\n- Turn End: take 20% HP damage per Stack (cannot be Staggered by this effect)\n- Gain 1 Stack at Turn End\n- Expires upon death or Retreat",
+      "identities": [
+        84
+      ],
+      "egos": [
+        52
+      ]
+    },
+    {
+      "tag": "HeishouSynergy",
+      "name": "Leash-holder of All Heishou",
+      "desc": "- Max Stack: 11\n- Gain the following effects based on Stack:\n· For every 1 Stack, gain 1 Max Speed (max 5) and deal +1% damage with Skills\n· For every 2 Stack, gain 1 Min Speed (max 2) and 1 Defense Level Up (max 5)\n· For every 3 Stack, gain 1 Offense Level Up (max 3)\n· At 5+ Stack, gain 1 Damage Up and apply 1 Offense Level Up to all Heishou Pack Identities",
+      "identities": [
+        84
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PhotoElectricity",
+      "name": "Photoelectricity",
+      "desc": "Max Value: 3\nWhen this unit is hit, the Attacker gains Charge Count equal to the value (once per Skill)\n- If the Attacker has 5- Charge Count, they gain +3 additional Charge Count\nTurn End: this effect expires",
+      "identities": [
+        89,
+        170
+      ],
+      "egos": [
+        114
+      ]
+    },
+    {
+      "tag": "HitTakeDamageUp",
+      "name": "Blunt Fragility",
+      "desc": "Take more damage from Blunt skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        89,
+        99,
+        126,
+        128
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ParryingResultUp",
+      "name": "Clash Power Up",
+      "desc": "In a Clash, gain Clash Power equal to the value",
+      "identities": [
+        89,
+        98,
+        122,
+        125,
+        137,
+        151,
+        169,
+        174,
+        190
+      ],
+      "egos": [
+        82
+      ]
+    },
+    {
+      "tag": "VibrationCollapse",
+      "name": "Tremor - Decay",
+      "desc": "Lose 1 Defense Level for every 4 Tremor Potency on self\nWhen Hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\nTurn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raises or reduces Tremor Potency/Count)",
+      "identities": [
+        93,
+        111,
+        193,
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Coffin",
+      "name": "Coffin",
+      "desc": "- Max Value: 10\n- At Turn End:\n  - Gain 2 Damage Up next turn for every 3 Value (max 6)\n  - Raise minimum Speed by 1 next turn for every 4 Value (max 2)\n  - Gain 1 Clash Power Up next turn for every 5 Value (max 2)",
+      "identities": [
+        94
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NightPathfinding",
+      "name": "Dullahan",
+      "desc": "- Max Value: 3\n- Gain 3 Offense Level\n- Lose 3 Defense Level\n- Raise Min & Max Speed values by 1\n- Turn End: Gain 1 Dullahan next turn (At -25 SP or less, however, completely lose Dullahan)\n- Turn End: If this unit has Dullahan, lose (15 - (Coffin/2)) SP. (min 10)",
+      "identities": [
+        94
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WanderingFootsteps",
+      "name": "Impending Ruin",
+      "desc": "- SP Units: change their Panic Type to \"Ruin\".\n(Ruin: When this unit enters Low Morale state, gain 3 Sinking at every Turn End and lose 1 Clash Power. When this unit Panics, gain 5 Sinking and 3 Sinking Count at every Turn End and lose 2 Clash Power)\n- Non-SP Units: -10% chance to flip Heads\n- Reduced by 1 at Turn End\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value.\n※ Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types.",
+      "identities": [
+        94
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WildHunt",
+      "name": "Wild Hunt",
+      "desc": "- In the same turn this unit gained Wild Hunt for the first time, always have 1 remaining HP; \"revive\"(heal 50% HP and reset SP to 0) this unit at Turn End.\n- On death, gain 1 E.G.O resource for the least-owned E.G.O resource\n- If this unit is killed by an attack, inflict 3 Sinking against the last attacker\n- Dies at the end of the same turn this unit was revived in",
+      "identities": [
+        94
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Bullet_LogicAtelier",
+      "name": "Ammo - Atelier Logic",
+      "desc": "Unique Ammo\nAtelier Logic Workshop Special Ammo\n- This Ammo's count cannot be gained or lost due to external effects",
+      "identities": [
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LogicAtelierAM",
+      "name": "Concentration【Sniper】",
+      "desc": "- Max Stack: 4\n- Turn End: gain 1 Stack",
+      "identities": [
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MeleeCover",
+      "name": "Melee Support",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with the 'Melee Support' Skill against the same enemy that attacked Unit A. Activates at Unit A's Skill End.\n- The Skill used due to the 'Melee Support' effect does not affect Unit B's upcoming Skills list.",
+      "identities": [
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PenetrateResistDown",
+      "name": "Pierce Resist Down",
+      "desc": "Increase Pierce Resistance based on Stack.\n(0.1 per Stack)",
+      "identities": [
+        95
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PenetrateResultUp",
+      "name": "Pierce Power Up",
+      "desc": "Pierce skills gain final Power by the effect’s Count for one turn.",
+      "identities": [
+        95,
+        107,
+        146,
+        168,
+        193
+      ],
+      "egos": [
+        71,
+        117
+      ]
+    },
+    {
+      "tag": "CloudWall",
+      "name": "Cumulus Wall",
+      "desc": "Max Stack: 1\nDefense Skill Final Power +1\nThis effect expires at Turn End or Attack End of the following: 'Rules of the Backstreets'",
+      "identities": [
+        96
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlackCloudBlade",
+      "name": "Dark Cloud Blade",
+      "desc": "Max Stack: 1\nGain 1 Slash Power\nInflict 1 Bleed On Hit with Slash Skills",
+      "identities": [
+        96,
+        109
+      ],
+      "egos": []
+    },
+    {
+      "tag": "EngageToBattle",
+      "name": "Battle Ready",
+      "desc": "Max Value: 1\nBleed Potency and Count inflicted using this unit's Skill or Coin effects: +1\nGain 1 Slash Power Up and 3 Slash DMG Up for the duration of this Encounter",
+      "identities": [
+        96,
+        109
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WOverCharge",
+      "name": "Overcharge",
+      "desc": "- Max Value : 1\n- Become Immobilized\n- Take 10 + (Charge Potency on self x 5)% less damage (max 25%)\n- Turn Start: Gain Charge Barrier based on Charge Potency on self (max 5)\n- Turn End: Gain +10 Charge Count and 2 Attack Power Up next turn, and lose this effect\n- Gain Aggro to this unit's leftmost Slot based on Charge Potency on self (max 5)\n- When hit, gain +1 Charge Count and 1 Load next turn (max 5 per turn)\n- If this unit is in Panic or in E.G.O Corrosion at Turn Start, or if this unit is Staggered, lose this effect",
+      "identities": [
+        97
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChickenStance",
+      "name": "Bloodflame [血炎]",
+      "desc": "- Max Stack: 3\n- This unit inflicts +1 more Burn and Rupture Potency with its Base Skills\n- While this unit has this effect, heal 3 SP upon Staggering or killing an enemy (3 times per turn)\n· If this unit's SP is at max when the above effect activates, gain 1 Offense Level Up and 1 Haste next turn\n- Lose 1 Stack at Turn End",
+      "identities": [
+        98,
+        140
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChickenFightlust",
+      "name": "Battleblood Instinct",
+      "desc": "- Max Stack: 20\n- For every Stack, deal +0.75% damage\n- For every 10 Stack, gain 1 Haste next turn",
+      "identities": [
+        98
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Disarming",
+      "name": "Defense Power Down",
+      "desc": "Defense skills lose final Power by the effect’s Count for one turn.",
+      "identities": [
+        99,
+        114,
+        168
+      ],
+      "egos": [
+        28,
+        47,
+        85
+      ]
+    },
+    {
+      "tag": "PlusCoinValueUp",
+      "name": "Plus Coin Boost",
+      "desc": "Raise the Power of Plus Coins by the effect’s Count.",
+      "identities": [
+        105,
+        163,
+        164,
+        169
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeatedGasHarpoon",
+      "name": "Heated Gas Harpoon",
+      "desc": "For 1 turn, inflict 1 Burn with Heads Hit",
+      "identities": [
+        107
+      ],
+      "egos": []
+    },
+    {
+      "tag": "OverHeatedGasHarpoon",
+      "name": "Overheated Gas Harpoon",
+      "desc": "For 1 turn, inflict 1 Burn On Hit",
+      "identities": [
+        107
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DefensiveStance",
+      "name": "Defensive Stance",
+      "desc": "- Max Value: 2\n- This effect does not compound in potency; stacking it only extends its duration.\n- Reduced by 1 at Turn End\n- When a unit gains this effect, gain the following effects next turn:\n  · Fix this unit's Speed to its minimum value\n  · Gain 5 Defense Level Up\n  · Each of this unit's Slots gain +(10 / this unit's # of Slots) Aggro\n  · When chaining Skills, this unit can draw enemies' attack toward this unit regardless of Speed (Focused Encounters only)\n  · Upon Clash Win, trigger Tremor Burst\n  · Cannot be Staggered by damage",
+      "identities": [
+        108
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlackCloud",
+      "name": "Dark Cloud",
+      "desc": "Max Stack: 1\nConverts all of this unit's Base Attack Skill Coins used this turn to Unbreakable Coins, prevents damage from Staggering this unit until Skill End, and inflict +1 more of Bleed effects\nOn Clash Lose: gain Final Power +3\nTurn End: this effect expires",
+      "identities": [
+        109
+      ],
+      "egos": []
+    },
+    {
+      "tag": "StartXichun",
+      "name": "Launcher [始]",
+      "desc": "- Max Stack: 6\n- Number of turns this unit spent active in the Encounter\n- Expires upon Retreat\n- Gain 1 Stack at Turn End",
+      "identities": [
+        110
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WaitingXichun",
+      "name": "Ready [待]",
+      "desc": "- Max Stack: 3\n- Number of turns this unit spent in Retreat or as a Backup unit",
+      "identities": [
+        110
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CheerUpXichun",
+      "name": "Assist [援]",
+      "desc": "- Max Stack: 1\n- If target has 5+ types of negative effects, Clash Power +1, deal +10% damage",
+      "identities": [
+        110
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HanafudaCombo",
+      "name": "Bright【光】",
+      "desc": "- Potency : Base 0, Max 5\n- Count : Base 3, Max 3\n\n- Turn Start: gain 1 Offense Level Up for every Potency\n- Turn Start: lose 1 Stack",
+      "identities": [
+        111
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HanafudaOne",
+      "name": "Hand - Pine Crane Suit",
+      "desc": "- Skill 1 Base Power +2\n- When this unit equips and uses a Wrath Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "identities": [
+        111
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HanafudaTwo",
+      "name": "Hand - Susuki Grass Suit",
+      "desc": "- Skill 2 Base Power +1\n- When this unit equips and uses a Sloth Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "identities": [
+        111
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HanafudaThree",
+      "name": "Hand - Blue Sakura Suit",
+      "desc": "- Skill 3 Base Power +1\n- When this unit equips and uses a Gloom Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "identities": [
+        111
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ReinforcedTattooIshmael",
+      "name": "The Middle Styled Augmentation Tattoos",
+      "desc": "- Max Stack: 10\n- Final Power +1 for Base Skills for every 5 Stack (max 2)\n- Envy Skills and Blunt Skills deal +5% damage for every Stack (max 50%)",
+      "identities": [
+        112
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HeatingWireIshmael",
+      "name": "Thermal Blades",
+      "desc": "- Max Stack: 2\n- If target hit by Base Skills has Burn, heal 3 SP (2 times per turn)\n- Inflict Burn when inflicting Bleed with certain Skill Coins\n- Turn End: Lose 1 Stack",
+      "identities": [
+        112
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ResentmentIshmael",
+      "name": "The Middle - Grudge",
+      "desc": "- Max Stack: 15\n- If target has Vengeance Mark, deal +20% damage",
+      "identities": [
+        112,
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CrimsonDamageUp",
+      "name": "Wrath DMG Up",
+      "desc": "Deal more damage with Wrath skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        121,
+        140
+      ],
+      "egos": [
+        65,
+        75,
+        78,
+        86,
+        107
+      ]
+    },
+    {
+      "tag": "DevyatDimensionalSack",
+      "name": "Courier Trunk - Rodion",
+      "desc": "- Base Value: 0\n- Turn Start: gain 3 Stack\n- Stack does not expire upon Retreat; it is stored instead\n- At 10+ Stack: raise Min & Max Speed values by 1\n- At 20+ Stack: Gain 1 Clash Power Up and 1 Slash Damage Up\n- At 30+ Stack:\n· On Skill Use, take (Stack/3)% HP damage and (Stack/3) SP damage\n· On Turn End, take (Stack/2)% HP damage and (Stack/2) SP damage (applies before Retreat)",
+      "identities": [
+        122
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Retreat",
+      "name": "Strategic R&R Mode",
+      "desc": "- Turn End: Recover from Stagger and Retreat from the Encounter (excluding forced Staggers; does not count as death)\n· In Chain Battles, give this unit's Slots to a Substituted unit and move to the rearmost place in the Backup units' Deployment order (escape from the Encounter entirely if there are no other Backup Units remaining to swap places with next turn. When returning to battle, return in the order they retreated in)\n· When returning to battle, return with the same amount of HP and SP this unit had when it retreated, and eliminate all effects on self save for a select few (if this unit had less than 0 SP when retreating, reset SP to 0 instead)",
+      "identities": [
+        122,
+        137
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BloomingThornsRodionFirst",
+      "name": "Blooming Thorn",
+      "desc": "- Max Value: 10\n- Stage 1 Blooming Thorn\n- Gain 1 Defense Level for every 2 Stack (max 5)\n- When hit, inflict 1 Bleed against the attacker and lose 1 Stack\n- [The Princess of La Manchaland Rodion Only]\n· At max Stack, convert to the next Stage of this effect.\n· Inflict +(Stage - 1) more Bleed and Rupture Potency using this unit's Base Attack Skill Coin effects.\n· Reverts to previous Stage when the Stack drops below the requirements.",
+      "identities": [
+        123
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FestivalFeverRodion",
+      "name": "Festive Fever",
+      "desc": "- Max Value: 10\n- Expires at Turn End\n- Against targets that have Bleed: deal +1.5% damage for every Stack\n- Skills that consume or gain Bloodfeast deal +3% damage for every Stack instead",
+      "identities": [
+        123
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SnakeStance",
+      "name": "Serpent Arm",
+      "desc": "Max Stack: 3\nTurn End: gain 3 Poise and +2 Poise Count next turn\nOn Base Attack Skill use, if target has Rupture, gain 5 Poise\nTurn End: lose 1 Stack",
+      "identities": [
+        124,
+        167
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BurstPoison",
+      "name": "Deathrite【Venom】",
+      "desc": "Base Stack: 5\n- Deathrite\n- When getting Rupture triggered by a Critical Hit from the target, lose 1 Stack\n- When losing Stacks due to this effect, gain 1 Offense Level Down or 1 Defense Level Down (3 times per turn)\n- When losing Stacks due to this effect, if the Stack drops to 0, take Gluttony damage equal to Rupture Potency on self\n- ※ Cannot gain additional Stacks of this effect while it is already active",
+      "identities": [
+        124,
+        167
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ProtectiveSword",
+      "name": "Protecting Sword",
+      "desc": "- Turn Start: gain 1 Defense Level Up for every Stack (max 5)\n- Turn Start: +(Stack x 3) Aggro to the leftmost Skill Slot on the Dashboard (max 15)\n- Max Stack: 5\n- Expires at Turn End",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlackTearsAlly",
+      "name": "Deep Tears",
+      "desc": "- Unique Charge (fixed Potency)\n- Resource used by certain skills for additional effects\n- Max Stack: 20",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SwordCutwithTear",
+      "name": "Tear-sharpened",
+      "desc": "- Turn Start: gain 5 Deep Tears\n· At 3 Stack, gain additional 5 Deep Tears\n- Turn End: lose (Stack x 15) SP\n- Base Attack Skills deal +(Stack x 10)% damage (max 30%)\n- If this unit has Blessing, gain Clash Power Up by the effect's Stack at Turn Start\n- If this unit has Despair, gain Pierce Power Up by the effect's Stack at Turn Start\n- Max Stack: 3",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PenetratingSword",
+      "name": "Piercing Sword",
+      "desc": "- Turn Start: gain 1 Offense Level Up for every Stack (max 5)\n- Turn Start: -(Stack x 0.15) Aggro to all Skill Slots on the Dashboard (max 0.75)\n- Max Stack: 5\n- Expires at Turn End",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlessingAlly",
+      "name": "Blessing",
+      "desc": "- Turn Start: gain 1 Protecting Sword for every 8 SP (max 5)\n- When Clash ends, inflict 2 Sinking (once per turn)\n- When hit, inflict 2 Sinking on the attacker (once per turn)\n- For every 20 SP, inflict +1 more Sinking Potency with above effects (max 2)\n- Replace this unit's Base Skills with Plus Coin Skills",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DespairAlly",
+      "name": "Despair",
+      "desc": "- Turn Start: gain 1 Piercing Sword for every -8 SP (max 5)\n- When Clash ends, inflict +1 Sinking Count (once per turn)\n- On Hit with the first Coin of a Base Attack Skill, inflict +1 Sinking Count (once per turn)\n- For every -20 SP, inflict +1 more Sinking Count with above effects (max 2)\n- Replace this unit's Base Skills with Minus Coin Skills",
+      "identities": [
+        125
+      ],
+      "egos": []
+    },
+    {
+      "tag": "Talisman",
+      "name": "Talisman",
+      "desc": "Max Stack: 6\nOn Hit, consume 1 Rupture Count on target to inflict (Stack / 2) Rupture (inflicts at least 1 Rupture if Rupture Count was consumed; rounded down)\nWhen hit, gain (Stack / 2) Rupture and lose 1 Stack (gain at least 1 Rupture; rounded down)\nTurn End: at 6+ Stack, remove all Talisman on self and take fixed damage by Stack",
+      "identities": [
+        130
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DuelDeclaration_Sinclair",
+      "name": "Declared Duel - Sinclair",
+      "desc": "- In a Clash between the unit that inflicted Declared Duel and the unit that has the status, the declarer has +1 Clash Power. On Hit, the declarer gains 1 Haste next turn. (4 times per turn)\n- Expires when the unit inflicts Declared Duel on a different target. Replaced when another unit inflicts Declared Duel on the same target.",
+      "identities": [
+        135
+      ],
+      "egos": []
+    },
+    {
+      "tag": "OneOnOneDuel",
+      "name": "Single Combat",
+      "desc": "Established when the attacked Slot is targeted by a single unit, and only by that single unit. This condition is established only between the attacking unit and the attacked Slot. (Does not apply to reused Skills)",
+      "identities": [
+        135
+      ],
+      "egos": []
+    },
+    {
+      "tag": "UnstableFeeling",
+      "name": "Volatile Passion",
+      "desc": "- On Hit, inflict 1 Burn\n- If the main target has Burn, Final Power +1\n- When hit, if this unit had a Defense Skill chained at Combat Start, inflict Burn against the attacker for the turn\n- Turn End: lose (# of turns spent in Volatile E.G.O state x 5) SP. (Max SP loss : 40)",
+      "identities": [
+        136
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DevyatDimensionalSackSinclair",
+      "name": "Courier Trunk - Sinclair",
+      "desc": "- Base Value: 0\n- Turn Start: gain 3 Stack\n- Stack does not expire upon Retreat; it is stored instead\n- At 10+ Stack: raise Min & Max Speed values by 1\n- At 20+ Stack: Gain 1 Clash Power Up and 1 Blunt Damage Up\n- At 30+ Stack:\n· On Skill Use, take (Stack/3)% HP damage and (Stack/3) SP damage\n· On Turn End, take (Stack/2)% HP damage and (Stack/2) SP damage (applies before Retreat)",
+      "identities": [
+        137
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VengeanceBookSinclair",
+      "name": "Book of Vengeance [Sinclair]",
+      "desc": "- Max Stack: 30\n- Deal more damage equal to (Stack)% (max 30%)\n- Gain the following effects next turn based on Stack:\n· At 10+ Stack: gain 1 Blunt DMG Up\n· At 20+ Stack: Max Speed +1, gain 1 Power Up\n· At 30 Stack: gain 2 Blunt DMG Up",
+      "identities": [
+        138
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VendettaMark",
+      "name": "Vendetta Mark",
+      "desc": "- Max Stack: 10\n- Consumed by certain Skills or Passives\n- Take +2% damage from The Middle enemies for every Stack (max 20%)\n- Turn End: The unit that has the highest Stack of this effect gains 1 Sibling Vengeance Mark next turn\n(Counted separately from Vengeance Mark; if more than a single unit has the highest Stack of this effect, this effect targets the one that has a higher HP percentage)",
+      "identities": [
+        138,
+        175
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FireBulletPropellant",
+      "name": "Scorch Propellant Ammo",
+      "desc": "- Unique Ammo\n- Max Stack : 15\n- Consumed when using certain Skills",
+      "identities": [
+        139
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LittleFingerID",
+      "name": "Moonlit Azure Blade",
+      "desc": "- Max Stack: 20\n- Turn Start: Gain 2 Shield for every Stack\n- Deal +1% damage on Critical Hit for every Stack",
+      "identities": [
+        141
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CriticalDamageUp",
+      "name": "Crit DMG Up",
+      "desc": "For this turn: Deal +10% damage on Critical Hit for every Stack",
+      "identities": [
+        141,
+        176
+      ],
+      "egos": [
+        35,
+        115,
+        117
+      ]
+    },
+    {
+      "tag": "DuelDeclaration_Outis",
+      "name": "Declared Duel - Outis",
+      "desc": "- In a Clash between the unit that inflicted Declared Duel and the unit with the status, the declarer has +1 Clash Power. On Hit, the declarer gains 1 Haste next turn. (4 times per turn)\n- Expires when the unit inflicts Declared Duel on a different target. Replaced when other unit inflicts Declared Duel on the same target.",
+      "identities": [
+        145
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DarkFlame",
+      "name": "Dark Flame",
+      "desc": "- Unique Burn\n- Max Value: 7\n- Target loses Defense Level equal to the value of this effect\n- Turn End: Deal (Value x Burn on target) Pride Affinity damage, then expires",
+      "identities": [
+        149
+      ],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreischutzShotCount",
+      "name": "Magic Bullet",
+      "desc": "- Max: 7\n- Value changes depending on certain Skill effects.\n- [Lobotomy E.G.O::Magic Bullet Outis Only]\n· The higher the value, the higher the Base Power and Coin Power of Skill 3",
+      "identities": [
+        149
+      ],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "ChargeLoad",
+      "name": "Load",
+      "desc": "- Max Value : 6\n- Attack Skills that consumed Charge Count deal +2.5% damage for every value on self (max 15%)\n- If the affected unit is a W Corp. employee., deal +5% damage for every value instead (max 30%)\n- Turn End: this effect expires",
+      "identities": [
+        151
+      ],
+      "egos": [
+        93
+      ]
+    },
+    {
+      "tag": "BloodScissorPersonalityFirst",
+      "name": "Blood-tinged Scissorblades",
+      "desc": "- Max Value: 10\n- Stage 1 Blood-tinged Scissorblades\n- At 10+ Blood-tinged Scissorblades, converts to Blood-tinged Scissorblades II.\n- At 20+ Blood-tinged Scissorblades, converts to Blood-tinged Scissorblades III.\n- Reverts to previous Stage when the Stack drops below the requirements.\n- Blood-tinged Scissorblades does not drop below 1.\n- At Blood-tinged Scissorblades II, gain 1 Offense Level Up and 1 Defense Level Down based on the Stack\n- At Blood-tinged Scissorblades III, gain 1 Offense Level Up based on the Stack",
+      "identities": [
+        152
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LineCuttingPersonality",
+      "name": "Sewing Target",
+      "desc": "- Max Value: 1\n- Take +0.5% damage for every Bleed on self (max 10%)\n- Turn End: reduced by 1",
+      "identities": [
+        152
+      ],
+      "egos": []
+    },
+    {
+      "tag": "OutisNoHat",
+      "name": "Violent Collections",
+      "desc": "- If this unit has Haste, gain +1 more Tremor Count from its Base Skills\n- If this unit's Speed is faster than the target's, deal +(Speed difference x 3)% damage (max 15%)",
+      "identities": [
+        154
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TheUdjatOutis",
+      "name": "The Udjat [Vanguard]",
+      "desc": "- Max Stack: 2\n- Min & Max Speed +3\n- Combat Start: gain 1 Protection\n- Gain the following effects during the Combat Phase (once per Skill, 3 times per turn)\n· When this unit is the main target of an Unopposed Attack Skill, halve the chance for the Skill's first Coin to flip Heads\n· Clash Start: In the first Clash, halve the target's chance to flip Heads for all of its Coins\n· For both of the above effects, if the target uses Minus Coins, halve their chance to flip Tails instead\n- Turn End: Reduce 1 Stack",
+      "identities": [
+        155
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SheutFracture",
+      "name": "Sheut Fracture",
+      "desc": "- Unique Sinking\n- Max Stack: 10\n- For every Stack, take +1% more damage from Sloth and Gloom Skills\n- At max Stack, gain 1 Gloom Fragility (once per turn), take Gloom damage equal to Sinking Potency on self (lose 1 Sinking Count), then expires\n- If the unit that has this effect dies, transfer half of its Stack to its ally that has the highest SP (rounded down)\n- Turn Start: If there are no LCA Identities on the field, expires",
+      "identities": [
+        155
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LCA_Bullet",
+      "name": "LCA Fracture Round",
+      "desc": "- Unique Ammo\n- Max Capacity: 16\n- Spent by certain Skills\n- Some attacks cancel if lacking Ammo",
+      "identities": [
+        155
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BlueSand",
+      "name": "Blue Sand",
+      "desc": "- On Clash Lose, gain +1 Sinking Count (3 times per turn)\n- SP Units: change their Panic Type to \"Blue Sand\"\n- Non-SP Units: Min & Max Speed -1\n- Turn End: Reduce 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types\n\n※ Blue Sand Panic Effects\n- Low Morale: Clash Power -1, Min & Max Speed -1\n- Panic: Clash Power -2, Min & Max Speed -1",
+      "identities": [
+        155
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AzureResistDown",
+      "name": "Gloom Resist Down",
+      "desc": "Increase Gloom Resistance based on Stack.\n(0.1 per Stack)",
+      "identities": [
+        155
+      ],
+      "egos": [
+        110
+      ]
+    },
+    {
+      "tag": "AzureTakeDamageUp",
+      "name": "Gloom Fragility",
+      "desc": "Take more damage from Gloom skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        155
+      ],
+      "egos": [
+        55,
+        64,
+        69,
+        100,
+        110
+      ]
+    },
+    {
+      "tag": "AzureDamageUp",
+      "name": "Gloom DMG Up",
+      "desc": "Deal more damage with Gloom skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        164
+      ],
+      "egos": [
+        61,
+        69
+      ]
+    },
+    {
+      "tag": "BloodyHandGregFirst",
+      "name": "Bloodied Hand",
+      "desc": "- Max Value: 10\n- Stage 1 Bloodied Hand\n- At 10+ Bloodied Hand, converts to Bloodied Hand II.\n- At 20+ Bloodied Hand, converts to Bloodied Hand III.\n- Reverts to previous Stage when the Stack drops below the requirements.\n- At Bloodied Hand II, gain 1 Offense Level Up based on the Stack\n- At Bloodied Hand III, gain 1 Offense Level Up based on the Stack, and additionally inflict 1 Rupture and 1 Bleed On Hit with Base Skills",
+      "identities": [
+        165
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WornHeartGreg",
+      "name": "Ailing Heart",
+      "desc": "- Max Value: 10\n- Turn End: gain 1 Stack\n- Turn Start: gain 1 Defense Level Up for every 3 Stack\n- At 50%- HP, gain 1 Defense Level for every 3 Stack\n- At 40%- HP, On Hit with Base Skills, heal (Stack x 5)% of damage dealt On Hit as HP (min 1; rounded down; heal up to 30 HP per Skill)",
+      "identities": [
+        165
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FirePunchFuel",
+      "name": "District 12 Fuel",
+      "desc": "Max Stack: 100\nConsumed by certain Skills.\nAt 50- Stack, become Overheated Fuel",
+      "identities": [
+        166
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FirePunchFuelOverheated",
+      "name": "Overheated Fuel",
+      "desc": "Max Stack: 100\nConsuming District 12 Fuel in Overheated Fuel State consumes Overheated Fuel instead\nConsuming Overheated Fuel counts as consuming District 12 Fuel\nAt over 50 Stack, become District 12 Fuel",
+      "identities": [
+        166
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HurtNightStiletto",
+      "name": "Open Wound",
+      "desc": "- Max Stack: 2\n- Turn End: Gain 1 Bind next turn\n- Turn End: At 2 Stack, replace this effect with Deep Wound next turn",
+      "identities": [
+        168
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HorrHurtNightStiletto",
+      "name": "Fatal Wound",
+      "desc": "- Base Stack: 3\n- On Tremor Burst, gain +3 Bleed Count (2 times per turn)\n- Cannot gain Open Wound (in Focused Encounters, the Part)\n- Turn End: Gain Bind equal to Stack next turn\n- Turn End: Reduce Stack by 1",
+      "identities": [
+        168
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CriHurtNightStiletto",
+      "name": "Deep Wound",
+      "desc": "- Base Stack: 3\n- On Tremor Burst, gain +1 Bleed Count (2 times per turn)\n- Cannot gain Open Wound (in Focused Encounters, the Part)\n- Turn End: Gain (Stack - 1) Bind next turn\n- Turn End: Reduce Stack by 1",
+      "identities": [
+        168
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DelusionGregBigBird",
+      "name": "Dazzle",
+      "desc": "- For every 1 (Sinking + Burn), take +0.5% damage from Base Attack Skills (max 10%)\n- SP Units: Change their Panic Type to \"Dazzle\"\n- Non-SP Units: Defense Level -2\n- Turn End: Lose 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types\n\n※ Dazzle Panic-type Effects\n- Low Morale: Turn End: Gain 1 Bind and 2 Offense Level Down next turn\n- Panic: Turn End: Gain 1 Bind and 4 Offense Level Down next turn",
+      "identities": [
+        169
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LanternGregBigBird",
+      "name": "Lamp",
+      "desc": "- Max Stack: 8\n- Turn End: Gain 1 Bind next turn for every 2 Stack (max 4)\n- Turn End: At max Stack, if there are enemies on the field, consume all Stack to activate the following effects next turn:\n• Gain +10 Aggro to the leftmost Slot\n• Inflict 3 Dazzle to the enemy(Core) with the most current HP",
+      "identities": [
+        169
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ObedienceGregBigBird",
+      "name": "Guardians of the Forest",
+      "desc": "Before Attack, activate the following effects:\n- Plus Coin Skills heal 4 SP (if already at max SP, gain 2 Offense Level Up next turn)\n- Minus Coin Skills lose 8 SP (this effect cannot reduce the unit's SP below -40)\n- Lose this effect",
+      "identities": [
+        169
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HighVoltageExoshell",
+      "name": "High-voltage Exoskeleton",
+      "desc": "- Gain (Stack x 5) Shield\n- If this unit loses (Stack x 5) Shield, lose 1 Stack\n- Turn End: Gain Charge Count equal to Stack; both High-voltage Exoskeleton and Shield gained from its effect expire\n- Max Stack: 20",
+      "identities": [
+        170
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChargedSting",
+      "name": "Charged Sting",
+      "desc": "- For every Stack, take +4% damage from Skills that gain or consume Charge Count (including 'Unique Charge') (max 20%)\n· For Envy Skills, strengthen this effect and take +8% damage for every Stack instead (max 40%)\n- Max Stack: 5\n- Lose 1 Stack at Attack End or Turn End after being hit by Skills that fulfill the effect-triggering conditions above (excluding Base Attack Skills that inflict Charged Sting)",
+      "identities": [
+        170
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SelfChargeAlly",
+      "name": "Self-charge",
+      "desc": "- Final Power +2\n- Gain Charge Count equal to Stack lost\n- Lose Stack at:\n· Attack End of Skills that hit this unit (lose 1 Stack)\n· Attack End (lose 3 Stack)\n· Turn End (lose 5 Stack)\n- Max Stack: 20\n- This unit's HP cannot drop below 1 before this effect expires",
+      "identities": [
+        170
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IronMaidenPersonality",
+      "name": "Iron Maiden",
+      "desc": "- Gain +4 Aggro to the leftmost Slot\n- Turn Start: Gain 1 Protection, 5 Defense Level Up, and Shield HP equal to 5% of this unit's current HP\n- When hit by the last Coin of an attacker, deal Pierce damage equal to 20% of the said Coin's damage and inflict +2 Bleed Count (max once per Skill, 3 times per turn. Max damage per turn: 60)",
+      "identities": [
+        171
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChargeBodyArt",
+      "name": "Corpus Ingredient",
+      "desc": "- Max Count: 20\n- Unique Charge\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "identities": [
+        171,
+        172
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SilverOpportunity",
+      "name": "The Self Unbound - Flow State",
+      "desc": "- Min & Max Speed +2\n- Gain a new set of Base Skills\n- Deal +20% damage with Base Attack Skills to enemies whose Speed is slower than this unit",
+      "identities": [
+        171
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MelodyBodyArt",
+      "name": "Somatic Frisson-inspiring Melody",
+      "desc": "- Min & Max Speed +1\n- Base Attack Skills gain Clash Power +1 and deal +10% damage",
+      "identities": [
+        171,
+        172,
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FasciaPersonality",
+      "name": "Artwork: Fascia",
+      "desc": "Apply the following effects to this unit's Base Attack Skills and Clashable Counter Skill based on Corpus Ingredient Potency:\n- 1+ : Base Power +1\n- 2+ : If the enemy has Bleed or 'Unique Bleed', deal +10% damage\n- 3+ : Inflict +1 more Bleed Potency and Count\n- 4+ : Base Power +1",
+      "identities": [
+        171
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LivingSpecimenPersonality",
+      "name": "Corpus Theater",
+      "desc": "- Base Stack: 3\n- When this unit gains Bleed from enemy Attack Skills, randomly gain 1 of the following effects next turn and lose 1 Stack of this effect (once per Skill)\n  · 3 Bleed Potency\n  · 1 Bind\n  · 1 Defense Power Down",
+      "identities": [
+        172
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TibiaPersonality",
+      "name": "Artwork: Tibia",
+      "desc": "Apply the following effects to this unit's Base Attack Skills and Clashable Counter Skill based on Corpus Ingredient Potency:\n- 1+ : Base Power +1\n- 2+ : If the enemy has Bleed or 'Unique Bleed', deal +10% damage\n- 3+ : Inflict +1 more Bleed Potency and Count\n- 4+ : Base Power +1\n- 5+ : Base Power +1",
+      "identities": [
+        172
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GoldenOpportunity",
+      "name": "Viewing the Tableau",
+      "desc": "- If The House of Spiders: The Ring Apprentice Faust is on the field, gain 2 Protection at Turn Start\n- Turn End: Lose 2 Stack",
+      "identities": [
+        172
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BearClawWoundAlly",
+      "name": "Mauled Color [Rouge]",
+      "desc": "- Max Stack: 9\n- When hit, gain 1 Bleed Potency for every 3 Stack (once per turn)\n- Turn End: Gain 1 Defense Level Down next turn for every 4 Stack (max 2)\n- Turn End: Lose 1 Stack",
+      "identities": [
+        173,
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FaubismMaskMeursault",
+      "name": "Le Fauvisme - Masque de Chien",
+      "desc": "- Deal +5% damage for every 3 Mauled Color on target (max 15%)\n- Inflict +1 more Bleed and Sinking Potency with Base Skills\n- Before hitting with a Base Skill, if target does not have Bleed, inflict +2 Bleed Count on target (once per turn)",
+      "identities": [
+        173
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TestWaitingMeursault",
+      "name": "Imperfections Addressed",
+      "desc": "- Deal +10% damage\n- On Reuse of a Coin in The Ring Fauvist Docent Rodion's \"Critique\" Skill, heal 3 SP (once per turn)\n- Turn Start: If The Ring Fauvist Docent Rodion does not have Réflexion, this effect expires",
+      "identities": [
+        173
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IntenseColorsRodion",
+      "name": "Palette Vibrante",
+      "desc": "- Max Stack: 4\n- Take +(Stack x 2.5)% damage from The Ring-faction Identities\n· If the attacker is in both The Ring faction and School of Fauvism faction, take +(Stack x 5)% damage instead\n- Combat Start: Randomly gain 1 Bleed, 1 Sinking, 1 Bleed Count, or 1 Sinking Count (Stack) times\n- Combat End: This effect expires. Halve Mauled Color [Rouge] and Mauled Color [Bleu] Stacks on this unit (rounded down)",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "EagleClawWoundAlly",
+      "name": "Mauled Color [Bleu]",
+      "desc": "- Max Stack: 9\n- When hit, gain 1 Sinking Potency for every 3 Stack (once per turn)\n- Turn End: At 5+ Stack, lose 5 SP\n- Turn End: Lose 1 Stack",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BoldBrushstrokesRodion",
+      "name": "Touche Hardie",
+      "desc": "- Max Stack: 2\n- Take +10% HP and SP damage from Bleed and Sinking effects for every Stack (max 20%, rounded down)\n- Turn End: Lose 1 Stack",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TestWaitDocentRodion",
+      "name": "Réflexion",
+      "desc": "- Max Stack: 2\n- Cannot use \"Critique\" during the turn this unit has this effect\n- Turn Start: Heal 5 SP\n- Turn End: Lose 1 Stack\n- When this effect expires, gain L'Hommage next turn equal to the number of The Ring Student Identities on the field",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ThankyouDocentRodion",
+      "name": "L'Hommage",
+      "desc": "- Max Stack: 3\n- Turn Start: Randomly gain 1 Offense Level Up or 1 Defense Level Up for every Stack (max 3 times)\n- Turn End: This effect expires",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FaubismWolfMaskRodion",
+      "name": "Le Fauvisme - Masque de Loup",
+      "desc": "- Min & Max Speed +1\n- Inflict +1 more Bleed and Sinking Potency with Base Skills\n- On Hit, if target has 3+ Mauled Color [Bleu], inflict +1 Sinking Count (once per turn)\n- On Hit, if target has 3+ Mauled Color [Rouge], inflict +1 Bleed Count (once per turn)",
+      "identities": [
+        174
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VengeanceBookHeathcliff",
+      "name": "Book of Vengeance [Heathcliff]",
+      "desc": "- Max Stack: 30\n- Offense Level +1, Defense Level +1 for every 5 Stack",
+      "identities": [
+        175
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFingerTattooID",
+      "name": "Vengeance Tattoo",
+      "desc": "- Max Stack: 20\n- Base Skills deal +1% damage for every Stack",
+      "identities": [
+        175
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PhantomIncisionID",
+      "name": "Bladetrail [Afterimage]",
+      "desc": "- Max Stack: 100\n- Take +1% damage from Slash Skills for every 10 Stacks",
+      "identities": [
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SojiRyoshuEchoPast",
+      "name": "Entanglement",
+      "desc": "- Max Stack: 4\n- Skill and Passive effects can increase Min & Max Stack of this effect to 5 and 9, respectively",
+      "identities": [
+        176,
+        177,
+        180,
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SojiRyoshuEntangle",
+      "name": "String Severance [絕緣]",
+      "desc": "- Max Stack: 4\n- Gain 1 Stack for every defeated The House of Spiders Nursefather Identity\n- Gain a different unique effect based on which of The House of Spiders ally was defeated\n- Take -7.5% damage for every Stack",
+      "identities": [
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RyoshuEGOPF",
+      "name": "Entangled Life [羅生]",
+      "desc": "Max Stack: 999\n- Gain 1 Stack for every HP damage dealt by Ryōshū's Skills\n- Deal +1% damage with Base Skills for every 33 Stack (max 10%)",
+      "identities": [
+        176
+      ],
+      "egos": [
+        35
+      ]
+    },
+    {
+      "tag": "SojiRyoshuEchoFuture",
+      "name": "Phantom Trace",
+      "desc": "- Max Stack: 1\n- Take +5% damage from Blade of the House of Spiders Ryōshū's Base Attack Skills",
+      "identities": [
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PhantomIncisionTotalID",
+      "name": "Dihui Star's Blade",
+      "desc": "- Max Stack: 70\n- Total sum of Bladetrail Stacks inflicted by this unit\n- Can gain up to 25 Stacks per turn",
+      "identities": [
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SojiRyoshuShin",
+      "name": "Shin (心) - Dihui Star [地慧星]",
+      "desc": "- Min & Max Speed +2\n- Upon using a Base Attack Skill, gain 2 Poise Potency and +1 Poise Count\n- This unit's Base Attack Skills deal +10% damage on Critical Hit\n- Take -20% damage from Unopposed Attacks and Unbreakable Coins",
+      "identities": [
+        176
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFatherSwordFourOutis",
+      "name": "Lævateinn",
+      "desc": "- Turn Start: Inflict 3 Burn on all units on the field\n- Replace this unit's Base Skills with Lævateinn-exclusive Skills corresponding to each Skill's rank\n- Blunt Base Skills deal +2% damage for every 4 (Burn + Bleed) on target (max 10%)\n- On final Coin Hit using Base Skills, if target has 20+ (Burn + Bleed), deal (10% of the Coin's final damage) Pierce damage (rounded down)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ReinforcedTattooSpiderOutis",
+      "name": "The Middle - Vengeance Tattoo [Great Sister]",
+      "desc": "- Max Stack: 10\n- Final Power +1 for Base Skills for every 5 Stack (max 2)\n- Envy Skills and Blunt Skills deal +5% damage for every Stack (max 50%)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFatherSwordTwoOutis",
+      "name": "First Seal Removed",
+      "desc": "- Turn End: Gain 1 Haste next turn\n- Blunt Base Skills deal +2% damage for every 4 (Burn + Bleed) on target (max 10%)\n- On final Coin Hit using Base Skills, if target has 20+ (Burn + Bleed), deal (10% of the Coin's final damage) Blunt damage (rounded down)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFatherSwordThreeOutis",
+      "name": "Second Seal Removed",
+      "desc": "- Turn End: Gain 1 Haste next turn\n- Blunt Base Skills deal +2% damage for every 4 (Burn + Bleed) on target (max 10%)\n- On final Coin Hit using Base Skills, if target has 20+ (Burn + Bleed), deal (10% of the Coin's final damage) Slash damage (rounded down)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ResentmentSpiderOutis",
+      "name": "The Middle - Grudge",
+      "desc": "- Max Stack: 15\n- If target has Vengeance Mark, deal +20% damage",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RetaliationBookSpiderOutis",
+      "name": "Book of Vengeance [The House of Spiders]",
+      "desc": "- Against units that have this effect, The House of Spiders: The Middle Nursefather Outis and The House of Spiders: The Middle Apprentice Ishmael heal 5 SP On Hit using a Skill (once per Skill, 2 times per turn)\n- On Hit using a Skill against The House of Spiders: The Middle Nursefather Outis, gain 1 additional Stack of The Middle - Grudge (once per Skill, 2 times per turn for each Identity)\n- On Hit using a Skill against The House of Spiders: The Middle Apprentice Ishmael, gain 1 additional Stack of The Middle - Grudge (once per Skill, 2 times per turn for each Identity)\n- Expires at Turn End",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFatherSwordOneOutis",
+      "name": "Sealed Sword",
+      "desc": "- Turn End: Gain 2 Haste next turn\n- Blunt Base Skills deal +2% damage for every 4 Bleed on target (max 10%)\n- On final Coin Hit using Base Skills, if target has 20+ Bleed, deal (10% of the Coin's final damage) Blunt damage (rounded down)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DaughterEducationSpiderOutis",
+      "name": "Check This Out, Kiddo!",
+      "desc": "- Max Stack: 10\n- Reduced by 1 when this unit is hit by 2 Skills\n- At 5+ Stack, Base Skills gain Final Power +1\n- Blunt Skills deal +1% damage for every Stack (max 10%)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "GotAComplimentIshmael",
+      "name": "I Got Praised!",
+      "desc": "- Max Stack: 10\n- Reduced by 1 when this unit is hit by 2 Skills\n- At 5+ Stack, Base Skills gain Final Power +1\n- Blunt Skills deal +1% damage for every Stack (max 10%)",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MidFamilyOutis",
+      "name": "Avenging My Family",
+      "desc": "- Envy Base Skills deal +20% damage\n- Base Skills gain Final Power +1",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CountSkillMidOutis",
+      "name": "Rising Fever",
+      "desc": "Lose 1 Stack when meeting one of the following conditions (once per turn):\n- Using the \"Stamp of Vengeance\" Skill (including activation via Counter)\n- At Turn End after activating 6+ Envy A-Reson.\n\nAt 0 Stack, use the \"Time to Unpack!\" Skill",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MiddleFatherGutsOutis",
+      "name": "Ridiculous Grit",
+      "desc": "- Max Stack: 3\n- Fix any Attack Type Resistances that exceed Normal (1.0) to Normal (unless Staggered)\n- Take -(30 + (The Middle - Vengeance Tattoo [Great Sister] Stack x 4))% damage from Skills (max 50%; rounded down)\n- On Clash Win, heal an additional (Clash count x 5) SP (max 15)\n- Turn End: If this unit lost SP this turn due to its Skill effects, deal +10% damage next turn using Base Skills (once per turn)\n- Turn End: Lose 1 Stack",
+      "identities": [
+        177
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TiedRopeHonglu",
+      "name": "Trussed [Hong Lu]",
+      "desc": "- Base Stack: 3\n- Min & Max Speed -2\n- Take +10% Pride damage\n- Expires when the inflicter Retreats, is killed, or inflicts it on a different target. Replaced when Trussed by another unit\n- Turn End: Lose 1 Stack if the inflicter did not hit this unit this turn",
+      "identities": [
+        178
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ScratchesHurtID",
+      "name": "Avulsion Wound",
+      "desc": "- Max Stack: 3\n- Turn Start: Gain 2 Bleed\n- Turn End: Gain 1 Bind next turn\n- Turn End: Lose 1 Stack",
+      "identities": [
+        178
+      ],
+      "egos": []
+    },
+    {
+      "tag": "IndigoTakeDamageUp",
+      "name": "Pride Fragility",
+      "desc": "Take more damage from Pride skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [
+        178
+      ],
+      "egos": [
+        71
+      ]
+    },
+    {
+      "tag": "TiedWithRopeID",
+      "name": "Prisoner Transport Arrangements",
+      "desc": "- Base Stack: 1\n- In a Clash against enemies that have Trussed [Hong Lu], Clash Power +1\n- On Hit against enemies that have Trussed [Hong Lu], inflict 1 Bleed and gain 1 Poise (2 Skills per turn)\n- If there are no Trussed targets, expires",
+      "identities": [
+        178
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WindBladeIshmael",
+      "name": "Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Dokkaebi Fire",
+      "desc": "- Max Stack: 20\n- Can gain up to 10 Stacks per turn\n- Slash Base Attack Skills deal +1% damage for every Stack (max 10%)\n- Defense Skills lose 1 Clash Power for every 2 Stacks (max 5)\n- Turn End: Gain 1 Haste next turn for every 5 Stacks (max 3)",
+      "identities": [
+        179
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AengduNewArmIshmael",
+      "name": "Dokkaebi Arms",
+      "desc": "- Take -15% damage\n- On Skill Use, gain 1 Haste next turn (2 times per turn)\n- Combat End: This effect expires, and gain +2 Poise Count",
+      "identities": [
+        179
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BladelineagePride",
+      "name": "Bearing of a Salsu",
+      "desc": "- Max Stack: 3\n- Gain Offense Level for every Stack\n- On Attack Hit using Slash Skills, gain 1 Poise (2 times per turn)\n- Lose 1 Stack when an allied Blade Lineage Identity is defeated",
+      "identities": [
+        179
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FutureEyeOnRodion",
+      "name": "Eye of Precognition",
+      "desc": "- Max Stack: 30\n- Can lose up to 10 Stacks per turn",
+      "identities": [
+        180,
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AccelBullet",
+      "name": "Acceleration Round",
+      "desc": "- Max Capacity: 10\n- Unique Ammo\n- Spent by certain Skills",
+      "identities": [
+        180
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FutureEyeOffRodion",
+      "name": "Eye of Precognition - Overheat",
+      "desc": "- Max Stack: 30\n- Offense Level +3, Defense Level -3\n- Turn Start: Gain 10 Stacks\n- At 30 Stacks, convert into \"Eye of Precognition\"",
+      "identities": [
+        180,
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TeachersPreyRodion",
+      "name": "Game Target",
+      "desc": "- Take +15% damage from Base Skills used by The House of Spiders: The Thumb Nursefather Rodion",
+      "identities": [
+        180
+      ],
+      "egos": []
+    },
+    {
+      "tag": "LookingFutureRodion",
+      "name": "Accelerating Future",
+      "desc": "- Max Stack: 5\n- Base Skills deal +3% damage for every Stack (max 15%)\n- Base Skill Clash Power +1 for every 2 Stacks\n- At 5 Stacks, Base Skill Coin Power +1\n- Expires at Skill End",
+      "identities": [
+        180
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ObsessionAndGreedRodion",
+      "name": "Shin (心) - Disgrace",
+      "desc": "- Min & Max Speed +1\n- Base Skills inflict +1 more Tremor and Burn Potency and Count\n- Deal +3% damage for every 3 Poise Potency on self (max 15%)",
+      "identities": [
+        180
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DuelEdgeAlly",
+      "name": "The Duel Escalates",
+      "desc": "- Affects The House of Spiders: The Thumb Apprentice Heathcliff's Skills and Passive effects\n- Can gain up to 3 Stacks per turn\n- Max Stack: 5",
+      "identities": [
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "EvolvingManual",
+      "name": "Maturing Textbook",
+      "desc": "- Base Skills deal +(10 + (Stack x 5))% damage\n- Can gain up to 2 Stacks per turn\n- Max Stack: 3",
+      "identities": [
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SeveredTendonAlly",
+      "name": "Severed Tendon",
+      "desc": "- Base Power -1\n- Expires at Turn End\n- Max Stack: 1",
+      "identities": [
+        181
+      ],
+      "egos": []
+    },
+    {
+      "tag": "StigmaWorkshopHandStep1",
+      "name": "Light of Daybreak",
+      "desc": "- Max Stack: 30\n- Can gain up to 20 Stack per turn\n- Turn Start: Gain 1 Burn for every 5 Stack; then, gain +1 Burn Count for every 10 Stack\n- On Hit using a Base Attack Skill, gain (1 + (Burn on target / 3)) Stack (max 3)\n- At 10+ Stack, Base Skills inflict +1 more Burn Potency on enemies\n- At 20+ Stack, Base Skills inflict +1 more Burn Count on enemies",
+      "identities": [
+        182
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnLight",
+      "name": "Dawnherald",
+      "desc": "- Max Stack: 3\n- Base Skills that inflict Burn Potency, Count, or 'Unique Burn' deal +10% damage\n· If the said Skill is a Wrath Skill, deal +15% damage instead\n\n- Base Skills that inflict Burn Potency, Count, or 'Unique Burn', gain Clash Power +1\n· If this unit is a Dawn Office Identity, gain Base Power +1 instead\n- Turn End: Lose 1 Stack",
+      "identities": [
+        182
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnTeam",
+      "name": "Dawn Office",
+      "desc": "- Max Stack: 3\n- Gain 1 Offense Level for every Stack\n- Turn Start: At 3 Stack, heal 5 SP\n- Turn Start: If all other allied Identities that have \"Dawn Office\" are defeated, expires",
+      "identities": [
+        182,
+        183,
+        193
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnGregor",
+      "name": "From Dawnbreak to Sunset",
+      "desc": "- If this unit has 3+ Stagger Thresholds, remove the first Stagger Threshold\n- Turn End: If this unit is Staggered, recover from Stagger; if this unit is at Uptie 3 or higher, replace 1 of its Base Skills with Skill 3\n(excluding forced Staggers; once per Encounter; prioritizes the Skill of lowest rank)\n\n- Turn Start: Heal 5 SP\n- Passive \"Unstable Shell of Ego\" effects, Base Attack Skill effects, and Volatile Passion effects cannot reduce this unit's SP below 25\n\n- When in Volatile E.G.O::Waxen Pinion state, gain the following effects:\n  · Turn Start: Gain Shield equal to 15% of max HP\n  · When hit while this unit has Shield, inflict 1 Burn against the attacker (2 times per turn)\n  · Activate Scorchfield on this field\n\n※ Scorchfield effects\n- Stores all Burn damage dealt in this zone\n- Resets when moving to a different zone\n- This value is shared by all characters",
+      "identities": [
+        182
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnGregorDying",
+      "name": "Blazing Sunset",
+      "desc": "$38",
+      "identities": [
+        182
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RunSinclair",
+      "name": "Escape Apparatus",
+      "desc": "- When this unit takes damage that brings its HP down to 10, this unit's HP does not drop below 10 for the turn\n- Turn End after the above effect activates: Recover from Stagger and Retreat from the Encounter (excluding forced Staggers; does not count as death; in Encounters where Retreat is disabled, the Retreat effect does not activate and expires at Turn End)\n  · In Chain Battles, give this unit's Slots to a Substituted unit and move to the rearmost place in the Backup units' Deployment order (escape from the Encounter entirely if there are no other Backup Units remaining to swap places with next turn. When returning to battle, return in the order they retreated in)\n  · When returning to battle, return with the same amount of HP and SP this unit had when it retreated, and eliminate all effects on self save for a select few (if this unit had less than 0 SP when retreating, reset SP to 0 instead)",
+      "identities": [
+        182
+      ],
+      "egos": []
+    },
+    {
+      "tag": "StigmaWorkshopCelloCaseOne",
+      "name": "Fire Butterfly Coffin",
+      "desc": "- Max Stack: 30\n- Can gain up to 20 Stacks per turn\n- On Hit using a Base Skill, gain 2 Stacks\n- Turn End: At 20+ Stacks, gain Burn next turn equal to half of surplus Stacks past 20 (rounded down)\n· At 30 Stacks, gain 5 Burn and +2 Burn Count instead",
+      "identities": [
+        183
+      ],
+      "egos": []
+    },
+    {
+      "tag": "CaseOverheating",
+      "name": "Overheated Coffin",
+      "desc": "- Max Stack: 1\n- Turn End:\n· Gain 3 Burn next turn\n· This effect expires",
+      "identities": [
+        183
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ResultReduction",
+      "name": "Power Down",
+      "desc": "All skills lose final Power by the effect’s Count for one turn.",
+      "identities": [
+        183
+      ],
+      "egos": [
+        89,
+        105,
+        112
+      ]
+    },
+    {
+      "tag": "Firstlight",
+      "name": "Battle Instinct",
+      "desc": "- Max Stack: 3\n- Min & Max Speed +2\n- Base Skills inflict +1 more Burn Potency and Burn Count on enemies\n- Skill \"Eject\" deals +(Stack x 5)% damage\n- Skills \"Eject - High Noon\" and \"Dismemberment at High Noon\" deal +(Stack x 10)% damage",
+      "identities": [
+        183
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnFaust",
+      "name": "High Noon",
+      "desc": "- Min Speed +2\n- On Base Attack Skill Use: Gain Base Power +2 and deal +(45 / # of Coins)% damage\n\n- Apply the following effects to \"Sunset Blade\"\n· On final Coin Hit: If target has 15+ Burn, activate Burn on target; then, reduce target's Burn Count by 1\n\n- Apply the following effects to \"Blazing Strike\"\n· Deal +100% damage\n· On Use: Convert all Coins into Unbreakable Coins\n· On Hit against an enemy, activate Burn on target; then, reduce target's Burn Count by 1\n· On Use: At 3+ Volatile Passion, consume up to 100 Scorchfield\n· Deal +1% damage for every Scorchfield consumed (max 100%)\n\n* Scorchfield Effects\n- Stores all Burn damage dealt in this zone\n- Resets when moving to a different zone\n- This value is shared by all characters",
+      "identities": [
+        183
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DawnFaustDying",
+      "name": "Loneliness at High Noon",
+      "desc": "- Min Speed +2\n- On Base Attack Skill Use: Gain Base Power +3 and deal +(90 / # of Coins)% damage\n\n- Apply the following effects to \"Sunset Blade\"\n· On final Coin Hit: If target has 15+ Burn, activate Burn on target; then, reduce target's Burn Count by 1\n\n- Apply the following effects to \"Blazing Strike\"\n· Deal +150% damage\n· On Use: Convert all Coins into Unbreakable Coins\n· On Hit against an enemy, activate Burn on target; then, reduce target's Burn Count by 1\n· On Use: Consume up to 100 Scorchfield and deal +1.5% damage for every Scorchfield consumed (max 150%)\n\n- When this unit takes damage that brings its HP down to 0 this turn, this unit's HP cannot drop below 1 for the turn, and recovers from Stagger when Staggered due to damage (once per Encounter)\n\n* Scorchfield Effects\n- Stores all Burn damage dealt in this zone\n- Resets when moving to a different zone\n- This value is shared by all characters",
+      "identities": [
+        183
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DriftingDimensionYisang",
+      "name": "Dimensional Castaway",
+      "desc": "Max Stack: 3\nBefore Getting Hit, gain Shield equal to (Stack)% HP (3 times per turn)",
+      "identities": [
+        184
+      ],
+      "egos": []
+    },
+    {
+      "tag": "FourDimensionYisang",
+      "name": "Quadricolor Dimensions",
+      "desc": "- Max Stack: 4\n- Gain the following effects based on Stack:\n· 1+: Offense Level +1\n· 2+: Defense Level +2\n· 3+: Gain +1 more Charge Count from this unit's Skills\n· 4+: This unit's Skills deal +(Charge Potency x 4)% damage (max 20%)\n\n- If this unit gains this effect past its max cap, this unit gains the surplus Stack next turn\n- Turn End: Lose 1 Stack",
+      "identities": [
+        184
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DianxueHongLu",
+      "name": "Nerve Strike - Hong Lu",
+      "desc": "- Max Stack: 3\n- The unit that inflicted this Nerve Strike gains the following effects based on target's (or targeted Part's) Nerve Strike Stack\n· 1x Stack: Gain Clash Power +1\n· 2x Stack: Gain Base Power +1\n· 3x Stack: Gain Clash Power +1 and Base Power +1\n- Expires if the unit that inflicted it inflicts this effect against a different target (or a different Part)\n- Replaced when another unit inflicts Nerve Strike (Stacks are preserved)",
+      "identities": [
+        185
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DuelSousTemoinsEast",
+      "name": "Witnessed - Eastern Cinq",
+      "desc": "- Max Stack: 3\n- Offense Level +(Stack)\n- At 2+ Stack, Base Skills gain +1 more Poise Potency\n- At 3+ Stack, Base Skills gain +1 more Poise Count",
+      "identities": [
+        185
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChargeNoirAlly",
+      "name": "Preservation",
+      "desc": "- Unique Charge\n- Max Count: 20\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "identities": [
+        186,
+        189,
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirSuitAlly",
+      "name": "Le Noir: Gabardine Overcoat",
+      "desc": "- Max Stack: 100\n- Defense Level +1 for every 25 Stacks\n- Gain +5 Aggro to the leftmost Slot\n- When hit while this unit has Shield, gain 5 Stacks (10 per turn)\n- Turn End: If this unit has remaining Shield, gain 10 Stacks\n- Apply the following when this unit gains or consumes Preservation Count due to its Skill or Passive effects:\n · Gain Stack equal to Preservation Count gained (this effect's Stack is gained regardless of Preservation's max Count)\n · Gain Stack equal to (Preservation Count consumed x 2)\n · Can gain up to 30 Stacks per turn via this effect\n- At 100 Stacks, convert this effect into Armure Éveillée next turn",
+      "identities": [
+        186
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RealisationAlly",
+      "name": "Armure Éveillée",
+      "desc": "- Max Stack: 100\n- Min & Max Speed +2\n- Offense Level +1 and Defense Level +1 for every 25 Stacks\n- Convert all Base Attack Skill Coins into Unbreakable Coins\n- Turn Start: Heal 8 SP\n- At 0 Stacks, convert this effect into \"Le Noir: Gabardine Overcoat\"",
+      "identities": [
+        186
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChargeRougeAlly",
+      "name": "Pulsation",
+      "desc": "- Unique Charge\n- Max Count: 20\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "identities": [
+        187,
+        190,
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RougeIshmaelEclose",
+      "name": "Full Makeover",
+      "desc": "- Min & Max Speed +1\n- Max HP increased by 25%\n- Take -10% damage from Skills\n- Base Skills inflict +1 more Bleed Potency on enemies",
+      "identities": [
+        187
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RougeIshmaelCocoon",
+      "name": "Changing Room",
+      "desc": "- Max Stack: 2\n- Fix this unit's Speed to 1\n- Take -50% damage from Skills\n- Immediately after gaining this effect, remove Stagger Thresholds; when Staggered, recover from Stagger\n- Turn Start: Gain 10 Aggro\n- When hit, gain +1 Pulsation Count (20 times per turn)\n- Turn End: Lose 1 Stack\n- Cannot Retreat\n- Cannot enter E.G.O Corrosion; instead, enters default Panic state (is affected by Panic-changing effects)\n- While in this state, aside from its exclusive Skill \"As the Voice Says, I Gladly Withdraw into Myself\", cannot equip Defense Skills or E.G.O Skills",
+      "identities": [
+        187
+      ],
+      "egos": []
+    },
+    {
+      "tag": "SupportAlly",
+      "name": "Duality",
+      "desc": "Skills can target allied Identities\nUpon auto-targeting Skills, or in Regular Encounters, prioritize the ally with the earliest Deployment Order\n- If target is an ally, the attack does not hit, and does not trigger Defense Skills (including Clashable Defense Skills)\nIf target is an ally, activate this Skill at Combat Start",
+      "identities": [
+        188,
+        190
+      ],
+      "egos": [
+        117
+      ]
+    },
+    {
+      "tag": "NoirScissorShield",
+      "name": "Second is Welcome-snipping",
+      "desc": "- Max Stack: 1\n- Offense Level +3, Defense Level +3\n- On Skill Use, heal 5 SP if this unit is a Charge Identity (once per turn)\n- On Base Skill Hit, deal Slash damage equal to 5% of each Coin's final damage\n- Expires at Turn End",
+      "identities": [
+        188
+      ],
+      "egos": []
+    },
+    {
+      "tag": "PersonalityCharge",
+      "name": "Charge Identity",
+      "desc": "Identities that have Base Attack Skills that apply, gain, or consume Charge or Unique Charge",
+      "identities": [
+        188,
+        189,
+        190
+      ],
+      "egos": [
+        117
+      ]
+    },
+    {
+      "tag": "ChargeKhakiAlly",
+      "name": "Inertia of Drifting",
+      "desc": "- Max Count: 20\n- Unique Charge\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "identities": [
+        188
+      ],
+      "egos": []
+    },
+    {
+      "tag": "AmberResistDown",
+      "name": "Sloth Resist Down",
+      "desc": "Increase Sloth Resistance based on Stack.\n(0.1 per Stack)",
+      "identities": [
+        188,
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirScissorCut",
+      "name": "Blossom Scissors",
+      "desc": "- Max Stack: 2\n- Deal +7% damage for every Stack",
+      "identities": [
+        188
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirScissorAlly",
+      "name": "Mark of Shearing",
+      "desc": "- Max Stack: 4\n- When a target that has this effect is defeated, the unit that inflicted this effect heals 5 SP and gains 1 Offense Level Up next turn (3 times per turn)",
+      "identities": [
+        188
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ChargeKhaki",
+      "name": "Inertia of Drifting",
+      "desc": "- Unique Charge\n- Max Count: 20\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "identities": [
+        188
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirNailDonQuixote",
+      "name": "Promised Nail",
+      "desc": "- Max Stack: 30\n- Upon Tremor Burst due to Skill effects, take 1 Sloth damage for every Stack (max 10; once per Skill)\n- Turn End: At 4+ Stack, gain 1 Bind next turn\n- Turn Start: If Haute Couture::Le Noir Brand Manager Don Quixote is not on the field, expires",
+      "identities": [
+        189
+      ],
+      "egos": []
+    },
+    {
+      "tag": "OathFieldDonQuixote",
+      "name": "Sanctum of Conservation",
+      "desc": "- Max Stack: 5\n- Apply the following effect on all allied Identities:\n  · On Skill Use, each ally gains Shield equal to (Preservation Potency on Don Quixote x 2)% of their respective max HP (once per turn, max 10%)\n\n- Apply the following effects on all \"Le Noir\" allied Identities:\n  · Offense Level +(Preservation Potency on Don Quixote / 3) (rounded down; max 2)\n  · Defense Level +(Preservation Potency on Don Quixote / 2) (rounded down; max 3)\n\n- Apply the following effects on all enemies:\n  · Min & Max Speed -1 (this effect cannot reduce Min & Max Speed below 1)\n  · Stagger Threshold raised by Tremor Burst +10%\n  · Take +10% damage from Skills that consume Charge Count or Unique Charge (from \"Le Noir\" allied Identities' Skills, take +20% damage instead)\n\n- Turn End: Lose 1 Stack",
+      "identities": [
+        189
+      ],
+      "egos": []
+    },
+    {
+      "tag": "VibrationFocusing",
+      "name": "Tremor - Conservation",
+      "desc": "- On Tremor Burst, take Sloth Damage equal to (60 + sum of Charge Potency or Unique Charge on the attacker x 8)% of Tremor Potency, and reduce the Count by 1 (max 120%)\n · When \"Le Noir\" units' Skills and Passives trigger Tremor Burst, the above effect does not reduce the Count\n- When hit by Tremor Burst Skills, raise Stagger Threshold by this effect's Potency\n- Turn End: Lose 1 Count\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [
+        189
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirShieldUpDonQuixote",
+      "name": "Blessing of the Obsidian God",
+      "desc": "- Max Stack: 100\n- Turn Start: Gain Shield equal to (Stack / 5)% of this unit's max HP (rounded down)\n- At 25+ Stack, On Base Attack Skill Use, convert all Coins into Unbreakable Coins\n- At 40+ Stack, this unit cannot be Staggered (excluding forced Staggers)",
+      "identities": [
+        189
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BuffetThirst",
+      "name": "Desperate Hunger",
+      "desc": "- Offense Level +2\n\n- At Coin Start of a Base Attack Skill used against an enemy, consume 1 Charge Count to deal +5% damage\n · Skills that inflict Bleed Potency or Count deal +10% damage instead (including Unique Bleed)\n · At 1+ Buffet Value on the field, if this unit is not at max Charge Count, consume 1 Buffet to gain +1 Charge Count\n · If both Charge Count and Buffet are at 0, consume 1% HP on self instead to activate the effect (rounded down; damage dealt by this effect does not Stagger or reduce this unit's HP below 1; activates even at 1 HP)\n\n- Turn End: This effect expires",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BuffetSinclair",
+      "name": "Uncontrollable Rampage",
+      "desc": "- Max Stack: 3\n- Offense Level +1 for every Stack (max 3)\n- Min & Max Speed +1\n- Deal +1% damage for every Bleed on self (max 15%)\n\n- Cannot become Staggered (excluding forced Stagger)\n- Take -50% damage from Bleed\n- Cannot be defeated by Bleed damage\n\n- On Base Attack Skill Use, gain +3 Bleed Count\n- On Base Attack Skill Hit, gain Bleed equal to Uncontrollable Rampage Stack\n\n- Turn End: Lose 1 Count",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HungrySinclair",
+      "name": "Relentless Hunger",
+      "desc": "- Max Stack: 150\n- Can gain up to 50 Stacks per turn",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TransformSinclair",
+      "name": "Noble Dignity",
+      "desc": "Gain all of the following effects based on Pulsation Potency on self:\n- 2+: Take -25% damage from Bleed\n- 3+: Base Skills inflict +1 more Bleed Potency and Count\n- 4+: Base Skill Base Power +1\n\n- Min & Max Speed +1\n- When this unit takes damage that brings its HP down to 0, this unit's HP does not drop below 1 for the turn (once per Encounter)\n\n- Apply the following effects to \"Le Rouge\" allied Identities (including this unit):\n  · Min & Max Speed +1\n  · If there is not enough Charge Count to activate the effects of Skills that consume Charge Count, consume 1 Buffet to gain 1 Charge Count for every missing Charge Count required for activation",
+      "identities": [
+        190,
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BoneNailSinclair",
+      "name": "L'Abject",
+      "desc": "- Unique Bleed\n- Max Stack: 5\n- Take +2% damage from \"Le Rouge\" Identities for every Stack (max 10%)\n- Turn Start: Gain +1 Bleed Count\n- Turn End: Gain (Stack / 2) Bind next turn (rounded down)\n- Turn Start: If Haute Couture::The Crimson God of Le Rouge Sinclair is not on the field, this effect expires",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BuffetFriendShield",
+      "name": "Attending the Divine",
+      "desc": "- Unique Assist Defense\n- Max Stack: 1\n\n- When Haute Couture::The Crimson God of Le Rouge Sinclair is about to take an Unopposed Attack from an enemy, consume 1 Stack to redirect the enemy's targeting to self\n · Then, copy and use Haute Couture::The Crimson God of Le Rouge Sinclair's \"La Garde\"\n- When there are multiple allies that have Assist Defense Stacks, the ally that has the highest Stack has the highest activation priority\n- This effect counts as Assist Defense, and is counted toward calculating Assist Defense Stacks\n\n- Turn End: This effect expires",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "RougeFamilySinclair",
+      "name": "Crimson Cradle",
+      "desc": "When conditions are met by other \"Le Rouge\" allies, activate corresponding effects for Haute Couture::The Crimson God of Le Rouge Sinclair\n- Effects remain active even if the corresponding ally is defeated\n\nHaute Couture::Boutique du Rouge Ishmael\n- If Ishmael is in \"Full Makeover\" state, Sinclair's max HP +10%; Sinclair heals 5% max HP On Base Attack Hit (rounded up, 5 times per turn)\n\nHaute Couture::Le Rouge King of Needleworks Heathcliff\n- On Hit using the \"La Demande\" Skill's Coins, gain +1 Pulsation Count and heal 5% HP",
+      "identities": [
+        190,
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "DinnerField",
+      "name": "Buffet",
+      "desc": "- Max Value: 999\n- This value is increased by (actual HP healed / 10) whenever allies' or enemies' HP is healed on the field\n · Max 100 per instance of healing\n · Rounded up for each instance\n · Healing from E.G.O Gifts does not count\n\n- This value is shared by all characters\n- Resets when moving to a different zone",
+      "identities": [
+        190
+      ],
+      "egos": []
+    },
+    {
+      "tag": "TimeToListenHonglu",
+      "name": "Time to Listen",
+      "desc": "- Max Stack: 2\n- Base Skill Base Power +1\n- Combat Start (once per turn per Sinner):\n  · Identities that equipped Plus Coin Skills in their leftmost Slots heal 4 SP\n  · Identities that equipped Minus Coin Skills in their leftmost Slots lose 4 SP (this effect cannot reduce the unit's SP below -40)\n- Combat Start: Apply 1 Sloth DMG Up on the following Identities (once per turn per Sinner):\n  · Identities that equipped Plus Coin Skills and have 40 or higher SP; Le Noir Identities additionally gain 1 Base Power Up\n  · Identities that equipped Minus Coin Skills and have -40 or lower SP; Le Noir Identities additionally gain 1 Base Power Up\n- Turn End: Lose 1 Stack",
+      "identities": [
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WarinessHonglu",
+      "name": "Auditive Punishment",
+      "desc": "- Max Stack: 2\n- Lose Offense Level equal to Stack\n- If there is an Identity that has Time to Listen, take +(Stack x 10)% damage from \"Le Noir\" Identities\n- Turn End: If there is an Identity that has Time to Listen, lose 1 Stack (if the Identity that inflicted this effect has been defeated or Retreated, expires)",
+      "identities": [
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NoirBindArmorAlly",
+      "name": "Le Noir: Worsted Overcoat",
+      "desc": "- Max Stack: 15\n- Offense Level +1, Defense Level +1 for every 5 Stack\n- When hit while this unit has Shield, gain 1 Stack (5 Stacks per turn)\n- Turn End: Next turn, gain (Stack x 5) Shield and lose 1 Stack",
+      "identities": [
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ReadyToListenHonglu",
+      "name": "Ready to Narrate",
+      "desc": "- Max Stack: 2\n- Turn End: Gain (Stack) Protection next turn\n- Turn End: At max Stack, consume all Stacks to gain 2 Time to Listen next turn\n- Can gain up to 1 Stack per turn\n- If this unit has Time to Listen, it cannot gain Ready to Narrate",
+      "identities": [
+        191
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NeedlekinAlly",
+      "name": "Needlekin",
+      "desc": "- Max Stack: 3\n- Offense Level +1 for every Stack",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NiddlePinAlly",
+      "name": "Naildle",
+      "desc": "- Unique Bleed\n- Max Stack: 10\n- Turn End: Lose 1 Stack\n\n- When losing this effect's Stack, gain 1 Bleed Potency and take 3 Lust damage for every Stack lost\n\n- Turn End: If enemy Haute Couture::The Crimson God of Le Rouge Sinclair is on the field and this unit has this effect, this unit gains 1 L'Abject",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NiddlePinGather",
+      "name": "Tiny and Sharp Nails",
+      "desc": "- Max Stack: 30",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "NiddlePinnedAlly",
+      "name": "Taxidermized",
+      "desc": "- Max Stack: 1\n- Skill Final Power -1\n- On Attack Skill Use, activate Bleed on self and lose 1 Bleed Count (once per Skill)\n- Turn End: Gain +2 Bleed Count, 1 Power Down, and 2 Bind next turn\n- Turn End: This effect expires",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HowlingCocoonAlly",
+      "name": "Cry of the Cocoon - Frail",
+      "desc": "- Max Stack: 5\n- Base Skill Final Power +1\n- On Hit using Base Skills, heal 3% HP (5 times per turn)\n\n- Turn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is not on the field, this effect expires",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "HowlingCocoonTwoAlly",
+      "name": "Cry of the Cocoon - Vicious",
+      "desc": "- Max Stack: 1\n- Base Skill Final Power +1\n- Deal +10% damage using Base Skills\n- On Hit using Base Skills, heal 6% HP (5 times per turn)\n\n- Turn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is not on the field, this effect expires",
+      "identities": [
+        192
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WedgeOffice",
+      "name": "Wedge Office",
+      "desc": "- Max Stack: 3\n- Offense Level +1 for every Stack\n- Combat Start: At 3 Stacks, gain 1 Pierce DMG Up\n- Expires at Turn End",
+      "identities": [
+        193
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ComboSkill",
+      "name": "Joint Combo",
+      "desc": "If the pertinent Identity is on the field, alive, and isn't immobilized, activate the linked effects (does not activate if the pertinent Identity is in any of the following states: all types of immobilized states, E.G.O Corrosions, and Staggers)",
+      "identities": [
+        193,
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ComboWedgeDawn",
+      "name": "Dawn's Camaraderie",
+      "desc": "- Max Stack: 5",
+      "identities": [
+        193,
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "ComboWedge",
+      "name": "Momentum",
+      "desc": "- Max Stack: 30\n- Can gain up to 20 Stacks per turn\nTurn Start: If this unit is Staggered, recover from Stagger (once per Encounter; excluding forced Staggers)",
+      "identities": [
+        193,
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "BattleFieldKnow",
+      "name": "Field Analysis",
+      "desc": "- Max Stack: 5\n- Gain +1 Poise Count when gaining Stacks of this effect\n- Turn End: Gain +(Stack) Poise Count\n- Turn Start: If this unit is Staggered at Turn Start, recover from Stagger (2 times per Encounter; excluding forced Staggers)\n- Base Attack Skills gain the following effects based on Stack:\n  · 2+: On Skill Use, deal +(30 / # of Coins)% damage on enemies (rounded down)\n  · 3+: Coin Power +1; On Skill Use, convert the final Coin to Unbreakable Coin\n  · 4+: On Skill Use, deal +(30 / # of Coins)% damage on enemies (rounded down)\n  · 5+: Target's Pierce Resist. +0.1 from Attack Start to Attack End\n- The Stack immediately before Skill Use is used to determine whether the damage-boosting and Unbreakable Coin conversion effects are activated",
+      "identities": [
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WedgeMarkGreen",
+      "name": "Wedge - Sinclair",
+      "desc": "- Max Stack: 8\n- At sufficient Stacks, empower a certain Skill of Wedge Office Fixer Don Quixote\n- Turn End: Gain +1 Tremor Count\n- Turn Start: If there are no enemy \"Wedge Office\" characters on the field, this effect expires",
+      "identities": [
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "WedgeMarkYellow",
+      "name": "Wedge - Don Quixote",
+      "desc": "- Max Stack: 8\n- At sufficient Stacks, empower a certain Skill of Wedge Office Fixer Sinclair\n- Turn End: Gain +1 Tremor Count\n- Turn Start: If there are no enemy \"Wedge Office\" characters on the field, this effect expires",
+      "identities": [
+        194,
+        195
+      ],
+      "egos": []
+    },
+    {
+      "tag": "MatchesPersonality",
+      "name": "Blazing",
+      "desc": "- Min & Max Speed +1\n- This turn's first-used Base Attack Skill gains Final Power +2\n- Take 2% HP damage On Hit with the affected Skill (max 10%; this damage does not Stagger or reduce this unit's HP below 1)\n- Expires at Turn End",
+      "identities": [],
+      "egos": [
+        3
+      ]
+    },
+    {
+      "tag": "AmberTakeDamageUp",
+      "name": "Sloth Fragility",
+      "desc": "Take more damage from Sloth skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [],
+      "egos": [
+        4,
+        8,
+        58,
+        77
+      ]
+    },
+    {
+      "tag": "ThreeMirrorpartYiSang",
+      "name": "Shattered World",
+      "desc": "- Max Stack: 1\n- Expires at Turn End\n- Take x1.2 damage from Burn (rounded down; except Unique Burn)\n- Take +10% damage from Yi Sang's Wrath and Gloom Base Attack Skills",
+      "identities": [],
+      "egos": [
+        7
+      ]
+    },
+    {
+      "tag": "Curse",
+      "name": "Curse",
+      "desc": "Turn End: Next turn, randomly gain one of the following, then reduce this effect’s Count by 1.\n1 Attack Power Down/1 Defense Power Down/2 Offense Level Down/2 Defense Level Down.",
+      "identities": [],
+      "egos": [
+        11,
+        64,
+        76,
+        82,
+        89,
+        100
+      ]
+    },
+    {
+      "tag": "ShamrockResultUp",
+      "name": "Gluttony Power Up",
+      "desc": "Gluttony Skills gain final Power by the effect’s Count for one turn.",
+      "identities": [],
+      "egos": [
+        12
+      ]
+    },
+    {
+      "tag": "Snare",
+      "name": "Lasso",
+      "desc": "- Max Value: 3\n- Turn End: gain Rupture Potency equal to this unit's current Speed value (max 5), and gain 1 Bind next turn\n- Turn End: reduced by 1",
+      "identities": [],
+      "egos": [
+        12,
+        46
+      ]
+    },
+    {
+      "tag": "CuredFilm",
+      "name": "Hardened Shell-Barrier",
+      "desc": "- Turn Start: gain (Stack / 3) Defense Level Up (max 3; rounded down)\n- Immediately before getting hit by an enemy, consume half of Hardened Shell-Barrier and gain Protection equal to the Stack consumed (once per turn, rounded up)\n- Turn End: lose 3 Stack\n- Max Stack: 10",
+      "identities": [],
+      "egos": [
+        13
+      ]
+    },
+    {
+      "tag": "ReleaseBreath",
+      "name": "Shallow Exhale",
+      "desc": "- Max Value: 1\n- At 20+ Poise Potency, gain +1 Count as well whenever this unit gains Poise Potency with Skill and Coin effects\n- Expires at Turn End",
+      "identities": [],
+      "egos": [
+        16
+      ]
+    },
+    {
+      "tag": "IndigoDamageUp",
+      "name": "Pride DMG Up",
+      "desc": "Deal more damage with Pride skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [],
+      "egos": [
+        16,
+        117
+      ]
+    },
+    {
+      "tag": "NebulizerExhale",
+      "name": "Nebulizer α",
+      "desc": "- Max Stack: 5\n- This effect persists throughout the Encounter\n- Combat Start: on all allies, including this unit, apply 1 Poise Potency and +1 Poise Count",
+      "identities": [],
+      "egos": [
+        16
+      ]
+    },
+    {
+      "tag": "VibrationContinue",
+      "name": "Tremor - Everlasting",
+      "desc": "- When hit by Skills or Coin effects that trigger Tremor Burst, (Tremor Potency on self)% chance to trigger an additional Tremor Burst. (max 50%)\n- When hit by Skills or Coin effects that trigger Tremor Burst, (Tremor Count on self)% chance to trigger an additional Tremor Burst. (max 50%)\n- When hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [],
+      "egos": [
+        17
+      ]
+    },
+    {
+      "tag": "ScarletResultUp",
+      "name": "Lust Power Up",
+      "desc": "Lust Skills gain Final Power by the effect’s Count for one turn.",
+      "identities": [],
+      "egos": [
+        20
+      ]
+    },
+    {
+      "tag": "ScarletDamageUp",
+      "name": "Lust DMG Up",
+      "desc": "Deal more damage with Lust skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [],
+      "egos": [
+        20,
+        86,
+        92
+      ]
+    },
+    {
+      "tag": "EntangledCurseTalisman",
+      "name": "Twisted Curse Talisman",
+      "desc": "- Max Stack: 10\n- Expires at Turn End\n- At 10+ Stack, when taking 30+ damage from a Skill: gain +1 Rupture Count; take Gluttony damage equal to Rupture Potency on self (once per turn)\n- When this effect expires, gain (Stack / 4) Attack Power Down next turn (max 2)\n※ Cannot gain additional Stacks of this effect while it is already active",
+      "identities": [],
+      "egos": [
+        23
+      ]
+    },
+    {
+      "tag": "MagicalGirlResponse",
+      "name": "Magical Girl's Chant",
+      "desc": "- Max Stack: 2\n- When gaining this effect, gain 1 Attack Power Up and 1 Damage Up\n- This unit's Attack Skills that gain or consume Charge Count gain Final Power +1 and deal +10% damage\n- Reduced by 1 at Turn End",
+      "identities": [],
+      "egos": [
+        25
+      ]
+    },
+    {
+      "tag": "ThirstyRose",
+      "name": "Polydipsic Rose",
+      "desc": "- Max Value: 5\n- Turn End: at 10+ Bleed Potency, take Lust damage equal to 1% of this unit's max HP. (max 30)\n- Turn End: reduced by 1",
+      "identities": [],
+      "egos": [
+        26
+      ]
+    },
+    {
+      "tag": "GainSinStockAdder",
+      "name": "E.G.O Resource Amp",
+      "desc": "Increases the amount of E.G.O resources earned from skills by the effect’s Count for one turn.",
+      "identities": [],
+      "egos": [
+        28,
+        84
+      ]
+    },
+    {
+      "tag": "HoldingBreath",
+      "name": "Deep Inhale",
+      "desc": "- Max Stack: 20\n- On Crit, at 15+ Poise Potency and 5+ Poise Count, consume (Poise Potency on self / 5) Poise Potency to deal +(Poise Potency consumed x 4)% damage on Critical Hit and lose 1 Stack",
+      "identities": [],
+      "egos": [
+        33
+      ]
+    },
+    {
+      "tag": "NebulizerInhale",
+      "name": "Nebulizer β",
+      "desc": "- Max Stack: 5\n- This effect persists throughout the Encounter\n- When activating Pride A-Reson.: on Combat Start, apply 3 Poise and +3 Poise Count on self and (Stack) allies (prioritizes allies that gain or use Poise or Poise Count; among them, prioritize allies with the least Poise Potency)",
+      "identities": [],
+      "egos": [
+        33
+      ]
+    },
+    {
+      "tag": "CrimsonResultUp",
+      "name": "Wrath Power Up",
+      "desc": "Wrath skills gain final Power by the effect’s Count for one turn.",
+      "identities": [],
+      "egos": [
+        40,
+        75,
+        78
+      ]
+    },
+    {
+      "tag": "AccumulatedPastSinner",
+      "name": "Accumulated Past",
+      "desc": "- Max Stack: 12\n- Turn Start: gain 1 Clash Power Up and 1 Offense Level Up for every 3 Stack",
+      "identities": [],
+      "egos": [
+        42
+      ]
+    },
+    {
+      "tag": "RoseWedge",
+      "name": "Rose Wedge",
+      "desc": "- Max Potency: 10\n- Max Count: 4\n- Gain 1 Potency every time this unit takes 10 Bleed damage\n- When gaining Bleed or 'Unique Bleed' from getting hit, gain 2 Bleed and inflict 1 Bleed against the Attacker. (5 times per turn)\n· At 10 Potency, gain +1 Bleed Count as well when triggering the above effect.\n- Turn End: lose 1 Count\n- Combat End: at 10 Potency or 1 Count, this effect expires, and this unit takes (Potency x 10) Lust damage.\n- If the unit inflicted with this effect dies, or when this effect expires: increase Bloodfeast by (Potency x 10), and deal (Potency x 2) Lust damage against all of its allies (min 1)",
+      "identities": [],
+      "egos": [
+        43
+      ]
+    },
+    {
+      "tag": "ShamrockTakeDamageUp",
+      "name": "Gluttony Fragility",
+      "desc": "Take more damage from Gluttony skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [],
+      "egos": [
+        50,
+        70,
+        94
+      ]
+    },
+    {
+      "tag": "Cianjing",
+      "name": "Thunderer",
+      "desc": "- Turn Start: gain 1 Offense Level Up and 1 Defense Level Up\n- Turn End: lose 1 Stack\n- Max Stack: 5",
+      "identities": [],
+      "egos": [
+        51
+      ]
+    },
+    {
+      "tag": "SeniorCianjing",
+      "name": "Higher Thunderer",
+      "desc": "- Turn Start: gain 2 Offense Level Up and 2 Defense Level Up\n- Turn End: lose 1 Stack\n- Max Stack: 5",
+      "identities": [],
+      "egos": [
+        51
+      ]
+    },
+    {
+      "tag": "DragonLance",
+      "name": "Flower-burying Wedge [埋花櫼]",
+      "desc": "Base Stack: 0\nMax Stack: 3\n- All Coins on this unit's leftmost Base Attack Skill on the Dashboard become Unbreakable Coins\n- Turn Start: gain 2 Offense Level Up and 2 Defense Level Down for every Stack\n- Turn Start: at 3+ Stack, gain 1 Tarnished Blood (once per Encounter)\n- Turn End: gain 1 Stack\n※ Cannot raise the effect's Stack by any other means than the ones above\n- Expires upon death or Retreat\n\n- When this unit takes damage that brings their HP down to 0: instead of letting this unit's HP drop below 1, or becoming Staggered or Defeated, use the 'Tears of the Tarnished Blood - The End' Skill at the very end of that turn. Remove the Flower-burying Wedge when the Skill ends.\nWhen this unit takes damage that brings their HP down to 1 at Turn End, use 'Tears of the Tarnished Blood - The End' Skill based on this unit's Speed next turn",
+      "identities": [],
+      "egos": [
+        52
+      ]
+    },
+    {
+      "tag": "IDMicroChip",
+      "name": "Resident Reg. Microchip",
+      "desc": "- Max Stack: 2\n- Take +10% damage from Wrath and Envy Skills\n- On Clash Lose, gain 1 Burn (3 times per turn)\n- Turn End: Lose 1 Stack",
+      "identities": [],
+      "egos": [
+        57,
+        111
+      ]
+    },
+    {
+      "tag": "VibrationSpring",
+      "name": "Tremor - Clockwinding",
+      "desc": "- Max Speed + 2\n- Consume Tremor Count on self to inflict 1 more of Tremor Potency or Count when inflicting them with this unit's Skill or Coin effects\n- When hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n- (Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "identities": [],
+      "egos": [
+        58
+      ]
+    },
+    {
+      "tag": "ForwardToTheBoundKing",
+      "name": "Before the King in Binds",
+      "desc": "When this unit's attack with 1 Atk Weight hits, inflict 100% of the resulting Coin value On Hit as (Affinity/Attack Type of the Attack Skill used to hit) damage against 2 other attackable enemies with the least HP",
+      "identities": [],
+      "egos": [
+        61
+      ]
+    },
+    {
+      "tag": "ForwardToTheKing",
+      "name": "Before the King",
+      "desc": "When this unit's attack with 1 Atk Weight hits, inflict 50% of the resulting Coin value On Hit as (Affinity/Attack Type of the Attack Skill used to hit) damage against 2 other attackable enemies with the least HP.",
+      "identities": [],
+      "egos": [
+        61
+      ]
+    },
+    {
+      "tag": "CentipedePoison",
+      "name": "Centipede Venom",
+      "desc": "- Max Stack: 20\n- Turn End: Gain (Stack / 4) Defense Level Down next turn (rounded down)\n- Turn End: Take Gluttony damage equal to Stack, and halve the Stack (rounded down)\nUpon death, transfers to this unit's ally (for Focused Encounters, a different Part) that has none or the least Centipede Venom Stacks.",
+      "identities": [],
+      "egos": [
+        62
+      ]
+    },
+    {
+      "tag": "UninvitedGuestPersonality",
+      "name": "The Uninvited",
+      "desc": "- Max Value: 2\n- Upon death, the last attacker heals 3 SP; then, a random ally without this effect gains 2 Stacks of this effect.\n- Take +0.5% damage for every Sinking on self (max 10%; for Focused Encounters, count Sinking on each Part separately)\n- Turn End: reduced by 1",
+      "identities": [],
+      "egos": [
+        64
+      ]
+    },
+    {
+      "tag": "CrimsonTakeDamageUp",
+      "name": "Wrath Fragility",
+      "desc": "Take more damage from Wrath skills based on the effect’s Count for one turn. (Max 10)",
+      "identities": [],
+      "egos": [
+        65,
+        75,
+        108
+      ]
+    },
+    {
+      "tag": "NailPersonality",
+      "name": "Nails",
+      "desc": "Unique Bleed\nTurn Start: Gain 1 Bleed and increase the Bleed Count by this effect’s Count.\nTurn End: Halve the Count. (Rounded down)",
+      "identities": [],
+      "egos": [
+        76,
+        82,
+        89
+      ]
+    },
+    {
+      "tag": "BirdCage",
+      "name": "Searing Birdcage",
+      "desc": "Max Stack: 5\nIf this unit has Burn, Wrath Resistance +0.1 for every Stack (cannot exceed 2.0 Wrath Resistance with this effect)\nTurn End: gain Bind equal to Stack next turn\nTurn End: halve Stack (rounded down)\n※ Cannot gain additional Stacks of this effect while it is already active",
+      "identities": [],
+      "egos": [
+        78
+      ]
+    },
+    {
+      "tag": "ShieldManagerCryingToad",
+      "name": "Blubberbubble",
+      "desc": "- This effect counts as a 'Shield Management' effect.\n- Turn End: Reduce Count by 1\n- This unit does not lose Shield at Turn End as long as it has the Blubberbubble effect (unless depleted by damage or effect)\n- If the Shield affected by Blubberbubble breaks due to taking damage, inflict 4 Sinking Potency/Count against the attacker. (How much of that '4' value is Potency or Count is randomly determined)\n- This unit can stack their Shield value by using this effect. However, as long as Blubberbubble is in effect, the Shield value cannot exceed 60% of this unit's Max HP.",
+      "identities": [],
+      "egos": [
+        81
+      ]
+    },
+    {
+      "tag": "ParryingResultDown",
+      "name": "Clash Power Down",
+      "desc": "In a Clash, lose Clash Power equal to the value",
+      "identities": [],
+      "egos": [
+        82
+      ]
+    },
+    {
+      "tag": "ThatIsRhythm",
+      "name": "Rhythm",
+      "desc": "- Max Stack: 5\n- Deal +2% damage for every Stack (max 10%)\n- Offense Level +1 for every Stack (max 5)\n- Defense Level -1 for every Stack (max -5)\n- Turn End: This effect expires",
+      "identities": [],
+      "egos": [
+        86
+      ]
+    },
+    {
+      "tag": "YesdragonSelf",
+      "name": "Flower-burying Pin [埋花針]",
+      "desc": "Max Stack: 20\n- Gain 1 Stack at Turn End or when hit\n- Gain 1 Offense Level per 5 Stack\n- If the unit that has this effect dies, inflict Gluttony damage equal to Stack and inflict 5 Rupture\n- Expires upon death or Retreat",
+      "identities": [],
+      "egos": [
+        88
+      ]
+    },
+    {
+      "tag": "YesdragonNodie",
+      "name": "Denial [不許]",
+      "desc": "When this unit takes damage that brings their HP down to 0: this unit's HP does not drop below 1; recover from Stagger due to damage.\nIf the above effect activated, dies at Turn End.\nExpires upon death, Retreat, or Turn End",
+      "identities": [],
+      "egos": [
+        88
+      ]
+    },
+    {
+      "tag": "NiddleEGO",
+      "name": "Needle",
+      "desc": "- Unique Bleed\n- When taking Envy damage, gain +1 Bleed Count and reduce this effect's Stack by 1\n- Turn End: Gain 1 Bleed and reduce this effect's Stack by 1",
+      "identities": [],
+      "egos": [
+        89,
+        112
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_1st",
+      "name": "The First Magic Bullet",
+      "desc": "- Deals +20% damage\n- Raise the target's Stagger Threshold by damage dealt (max 30)",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_2nd",
+      "name": "The Second Magic Bullet",
+      "desc": "- Deal +10% damage\n- Deal damage to targets other than the main target (max targets: 4); the main target takes 0 damage\n- On Hit, inflict 3 Paralyze",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_3rd",
+      "name": "The Third Magic Bullet",
+      "desc": "- Deal +20% damage\n- Before Attack: gain +2 Atk Weight\n- On Hit, inflict 2 Attack Power Down and 10 Burn",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_4th",
+      "name": "The Fourth Magic Bullet",
+      "desc": "- Deal +30% damage\n- Before Attack: gain +3 Atk Weight\n- On Hit, raise the target's Stagger Threshold by damage dealt (max 20); then, inflict 3 Fragility next turn",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_5th",
+      "name": "The Fifth Magic Bullet",
+      "desc": "- Deal +30% damage\n- Before Attack: gain +4 Atk Weight\n- On Hit, inflict 10 Burn; then, inflict 4 Offense Level down and 4 Defense Level Down next turn",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_6th",
+      "name": "The Sixth Magic Bullet",
+      "desc": "- Before Attack: gain +6 Atk Weight\n- On Hit, raise the target's Stagger Threshold by damage dealt (max 30)\n- Reuse the Coin for every 7 Burn on the main target (2 times max)\n- Plus Coin Skill Base Power -16\n- Minus Coin Skill Base Power -22\n - Plus Coin Power -8\n - Minus Coin Power -12",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "FreishutzOutisEgoBullet_7th",
+      "name": "The Seventh Magic Bullet",
+      "desc": "- Deal +200% damage\n- Deal +2.5% damage for every 1% missing HP on target (max 200%)\n- Before Attack: for this attack, if the Pierce Damage Res. on target or on self are less than 2.0, change them to Fatal(x2.0)\n- Attack End: kills this unit",
+      "identities": [],
+      "egos": [
+        96
+      ]
+    },
+    {
+      "tag": "VibrationCrack",
+      "name": "Tremor - Fracture",
+      "desc": "- When Staggered, and when the sum of Tremor Potency and Count adds up to 20 or higher, raise Stagger Level by 1\n- Cannot exceed maximum Stagger Level with this effect\n\nWhen hit by attacks that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\nTurn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raises or reduces Tremor Potency/Count)",
+      "identities": [],
+      "egos": [
+        97
+      ]
+    },
+    {
+      "tag": "MlynarWaiting",
+      "name": "Man in Scabbard",
+      "desc": "- Max Stack: 40\n- For every (Stack / 8), gain 1 Aggro (max 5; rounded down; affects the leftmost Skill Slot on the Dashboard)\n- For every (Stack / 20), gain 1 Protection (max 2; rounded down)\n- Gain 10 Stacks at Turn End\n※ Can gain up to 20 per turn",
+      "identities": [],
+      "egos": [
+        106
+      ]
+    },
+    {
+      "tag": "FaustFlameMothEmber",
+      "name": "Embers",
+      "desc": "- Max Potency: 3\n- Max Count: 6\n- If this unit has Burn, lose 1 Embers Count when hit by a Skill that inflicts Burn Potency, Count, or 'Unique Burn' (including E.G.O Skills)\n\n- If this unit does not have Burn, reset Embers Count to 6 when hit (independent of Skills that inflict Burn)\n\n- At 0 Embers Count, activate the following effects:\n· Activate Burn on self once and lose 1 Burn Count\n· Lose 1 Embers Potency\n· If this unit has 1+ remaining Embers Potency, reset Embers Count to 6",
+      "identities": [],
+      "egos": [
+        107
+      ]
+    },
+    {
+      "tag": "ScarletMothRodion",
+      "name": "Scarlet Moth",
+      "desc": "- Max Stack: 3\n- Turn End: Heal (Stack)% HP (minimum HP healed: 1)\n- Turn End: Heal SP equal to Stack\n- Turn End: Lose 1 Stack",
+      "identities": [],
+      "egos": [
+        108
+      ]
+    },
+    {
+      "tag": "AlcoholKimPersonal",
+      "name": "Drink to the Fallen",
+      "desc": "- Max Stack: 4\n- Turn Start: Gain 1 Poise for every Stack\n· Blade Lineage Mentor Meursault gains 2 Poise for every Stack instead\n- Base Skills deal +(Poise on self x 1.5)% damage on Critical Hit (max 15%)\n- Base Skills that gain Poise and Poise Count gain Clash Power +1\n- Turn End: Lose 1 Stack",
+      "identities": [],
+      "egos": [
+        109
+      ]
+    },
+    {
+      "tag": "GhostKimPersonal",
+      "name": "Resentment",
+      "desc": "- Min & Max Speed +2\n- On Hit, heal HP by 10% of damage dealt using the Skill (can heal up to 50% of this unit's max HP per Skill)",
+      "identities": [],
+      "egos": [
+        109
+      ]
+    },
+    {
+      "tag": "RootSoupKimPersonal",
+      "name": "Resentful Scabbard",
+      "desc": "- When an ally, including this unit, takes HP damage, gain Growing Resentment equal to damage taken\n- In Memoriam Passive now ignores conditionals and activates at max potential\n- When activating Pride Reson., apply Swordplay of the Homeland - The True Essence on all Blade Lineage allies other than this unit\n\n- On Using \"Yield My Flesh\", until Skill End:\n· This unit's HP does not drop below 10 (once per turn)\n· Lose (Poise on self / 2) Clash Power (rounded down)\n- On Using \"To Claim Their Bones\", gain 4 Poise\n\n※ Sword of the Homeland - The True Essence effects:\n- Base Attack Skills gain Final Power +(# of Blade Lineage allies on the field / 3) (max 2, rounded down)\n- If this unit is a Blade Lineage Salsu, Base Skills gain Final Power +1 and deal +(120 / # of Coins)% damage\n- Turn End: Gain 1 Haste next turn and this effect expires",
+      "identities": [],
+      "egos": [
+        109
+      ]
+    },
+    {
+      "tag": "GrudgePersonal",
+      "name": "Growing Resentment",
+      "desc": "- Max Stack: 999\n- \"To Claim Their Bones\" gains (Stack / 100) Final Power (max 6; rounded down)\n- On Hit using the final Coins of either \"Yield My Flesh\" or \"To Claim Their Bones\", deal +(Stack / 10)% damage; then, this effect expires",
+      "identities": [],
+      "egos": [
+        109
+      ]
+    },
+    {
+      "tag": "EmpathicDistressAlly",
+      "name": "Fracturing of the Senses",
+      "desc": "- Max Stack: 5\n- When other allies are hit, gain +1 Tremor Count, and lose 1 Stack (once per Skill)\n- If there are no other allies on the field, gain 2 Tremor Potency when hit, and lose 1 Stack (once per Skill)\n- When hit by Crit Attack, take +(Tremor Potency on self)% damage (max 15%)",
+      "identities": [],
+      "egos": [
+        113
+      ]
+    },
+    {
+      "tag": "PersonalityBreath",
+      "name": "Poise Identity",
+      "desc": "Identities that have Base Attack Skills that apply or gain Poise Potency or Poise Count",
+      "identities": [],
+      "egos": [
+        113,
+        117
+      ]
+    },
+    {
+      "tag": "PersonalityVibration",
+      "name": "Tremor Identity",
+      "desc": "Identities that have Base Attack Skills that inflict Tremor Potency, Tremor Count, or Unique Tremor",
+      "identities": [],
+      "egos": [
+        113
+      ]
+    },
+    {
+      "tag": "BulletHole",
+      "name": "Ashen Bullet",
+      "desc": "- Unique Ammo\n- Max Capacity: 5\n- This Ammo cannot be gained or raised due to external effects, excluding the \"Hollow\" E.G.O Skill",
+      "identities": [],
+      "egos": [
+        115,
+        116
+      ]
+    },
+    {
+      "tag": "BlackWingHole",
+      "name": "Black Wings",
+      "desc": "- Max Stack: 12\n- Turn Start: Gain (Stack / 4) Charge Count (rounded down)\n- Turn Start: Gain 1 Offense Level Up for every 4 Stacks\n- This unit's Skills that gain or consume Charge or Poise deal +(Stack)% damage",
+      "identities": [],
+      "egos": [
+        115,
+        116
+      ]
+    },
+    {
+      "tag": "DespairKnightEGOSword",
+      "name": "Sword Sharpened with Tears",
+      "desc": "- Max Stack: 3\n- Skills that gain or consume Charge deal +(Charge Potency x 2)% damage (max 10%)\n- Pierce Skills and Pride Skills deal +(Stack x 5)% damage\n- On Hit using this unit's Pierce or Pride Skills, deal Pride damage equal to ((Stack x 2) + (5% of the Coin's final damage))\n- Attack End: If the main target is an enemy, inflict Sinking Potency equal to Stack",
+      "identities": [],
+      "egos": [
+        117
+      ]
+    },
+    {
+      "tag": "DespairKnightEGOMind",
+      "name": "Weathered Pride",
+      "desc": "- Max Stack: 999\n- Can gain up to 500 Stacks per turn",
+      "identities": [],
+      "egos": [
+        117
+      ]
+    },
+    {
+      "tag": "DespairKnightEGOProtect",
+      "name": "The Knight's Loyal Protection",
+      "desc": "Base Stack: 3\nThis unit's Attack Type Resist. that are higher than 1.5 are adjusted to 1.5 (except while Staggered)\nIf this unit is Staggered, take -30% damage (including forced Staggers)\n\nTurn End: Lose 1 Stack\nExpires when the character that applied this effect retreats, is defeated, or applies this effect to a different target; replaced when another character applies an equivalent effect\n\nIf this unit is defeated by an enemy, inflict 2 Fragile against the attacker next turn, and the unit that applied this effect gains 2 Attack Power Up and 3 Damage Up next turn (once per turn)",
+      "identities": [],
+      "egos": [
+        117
+      ]
+    }
+  ],
+  "source_url": "https://limbusdeck.com/en/status-dictionary",
+  "collected_at": "2026-11-25T15:16:15.070520+00:00",
+  "source_html_sha256": "0f3893fab6111b53afbcd842ffce13cacd2128d4525a018bdc02c4da393c9461"
+}

@@ -1,0 +1,773 @@
+diff --git a/web/builder.html b/web/builder.html
+new file mode 100644
+index 0000000..2a93158
+--- /dev/null
++++ b/web/builder.html
+@@ -0,0 +1,767 @@
++
++<!DOCTYPE html>
++<html lang="uk">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1">
++    <title>Limbus Company — Team Builder</title>
++    <style>
++        :root {
++            color-scheme: dark;
++            --surface: #1c232b;
++            --inset: #151b22;
++            --line: #35414e;
++            --muted: #b9c4d0;
++            --accent: #f1c979;
++            --support: #9edbd0;
++        }
++        * { box-sizing: border-box; }
++        body {
++            font: 16px/1.5 system-ui, sans-serif;
++            max-width: 1280px;
++            margin: auto;
++            padding: clamp(16px, 4vw, 52px);
++            background: #11171d;
++            color: #f4f6f8;
++        }
++        header { margin-bottom: 28px; border-bottom: 1px solid var(--line); padding-bottom: 22px; }
++        h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 10px; }
++        h2, h3, h4, p { margin: 0 0 10px; }
++        a { color: var(--support); }
++        .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: clamp(14px, 2.5vw, 26px); margin-bottom: 18px; }
++        .controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-bottom: 14px; }
++        .field { flex: 1 1 160px; min-width: 0; }
++        .wide { flex-grow: 2; }
++        label { display: block; color: var(--muted); font-size: .88rem; margin-bottom: 4px; }
++        input, select, button { font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; }
++        input, select { width: 100%; background: var(--inset); color: inherit; }
++        button { background: var(--accent); color: #191915; font-weight: 650; cursor: pointer; }
++        button.secondary { background: transparent; color: inherit; }
++        button:disabled { cursor: default; opacity: .55; }
++        :focus-visible { outline: 2px solid var(--support); outline-offset: 3px; }
++        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 10px; margin-bottom: 18px; }
++        .card { min-width: 0; padding: 12px; background: var(--inset); border: 1px solid var(--line); border-radius: 9px; overflow-wrap: anywhere; }
++        .member { border-top: 3px solid var(--accent); }
++        .bench { border-top-color: var(--support); }
++        .sinner { color: var(--accent); display: block; font-size: .82rem; font-weight: 700; }
++        .bench .sinner { color: var(--support); }
++        .muted, .note { color: var(--muted); }
++        .note { font-size: .88rem; }
++        .error { color: #ff9c9c; }
++        .tag { display: inline-block; padding: 1px 7px; margin: 4px 4px 4px 0; border-radius: 5px; background: #313d49; font-size: .78rem; }
++        .tag.active { color: var(--support); }
++        .tag.potential { color: var(--accent); }
++        .tag.inactive { color: #ffadad; }
++        .affinity { border-top: 3px solid var(--sin, var(--line)); }
++        .affinity strong { display: block; }
++        .skill { display: block; font-size: .82rem; margin-top: 6px; }
++        details { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
++        details > :last-child { margin-bottom: 4px; }
++        summary { cursor: pointer; margin-bottom: 6px; }
++        ul { padding-left: 22px; }
++        #status { min-height: 1.5em; margin: 0 0 18px; }
++        #selected:empty { display: none; }
++        #stock-controls { margin-top: 10px; }
++        #comparison-result { margin-top: 14px; }
++    </style>
++</head>
++<body>
++
++<header>
++    <h1>Конструктор команди</h1>
++    <p class="muted">Limbus Company · 7 активних Identity і 5 підтримки</p>
++</header>
++
++<main>
++    <section class="panel" aria-labelledby="setup-title">
++        <h2 id="setup-title">Початковий склад</h2>
++        <div class="controls">
++            <div class="field">
++                <label for="profile">Профіль пошуку</label>
++                <select id="profile">
++                    <option value="poise">Poise</option>
++                    <option value="bleed">Bleed</option>
++                    <option value="burn">Burn</option>
++                    <option value="rupture">Rupture</option>
++                    <option value="sinking">Sinking</option>
++                    <option value="tremor">Tremor</option>
++                    <option value="charge">Charge</option>
++                </select>
++            </div>
++            <div class="field">
++                <label for="sinner">Sinner</label>
++                <select id="sinner"></select>
++            </div>
++            <div class="field wide">
++                <label for="identity">Identity</label>
++                <select id="identity"></select>
++            </div>
++            <button id="addBtn" type="button" class="secondary" disabled>Зафіксувати</button>
++        </div>
++        <h3>Зафіксовані Identity (<span id="count">0</span>/7)</h3>
++        <div id="selected" class="grid"></div>
++        <details>
++            <summary>Запас Sin для перевірки Owned</summary>
++            <p class="note">Заповніть відомі значення. Порожнє поле означає невідомий запас.</p>
++            <div id="stock-controls" class="grid"></div>
++        </details>
++        <div class="controls">
++            <button id="buildBtn" type="button" disabled>Підібрати команду</button>
++            <button id="exampleBtn" type="button" class="secondary" disabled>Відкрити приклад Poise</button>
++        </div>
++        <details id="control-builds">
++            <summary>18 контрольних складів LimbusDeck</summary>
++            <div id="controls-result" aria-live="polite"></div>
++        </details>
++    </section>
++    <p id="status" role="status" aria-live="polite"></p>
++    <div id="results"></div>
++</main>
++
++<script>
++    let identities = [];
++    let fixed = [];
++    let busy = false;
++    const sinColors = {wrath: "#e27677", lust: "#f5a36b", sloth: "#e9c960", gluttony: "#9ed679", gloom: "#7ed6e1", pride: "#8da8ff", envy: "#ce9ae6"};
++    const statuses = {present: "Є джерело", absent: "Відсутнє", unknown: "Невідомо"};
++    const activation = {active: "Умова виконана", inactive: "Умова не виконана", potential: "Потенційно", unknown: "Невідомо"};
++    const requirementTypes = {owned: "Owned", res: "Resonance", absolute_res: "Absolute Resonance"};
++    const unknown = "Невідомо";
++    const sinnerSelect = document.getElementById("sinner");
++    const identitySelect = document.getElementById("identity");
++    const selectedEl = document.getElementById("selected");
++    const resultsEl = document.getElementById("results");
++    const statusEl = document.getElementById("status");
++    const addBtn = document.getElementById("addBtn");
++    const buildBtn = document.getElementById("buildBtn");
++    const exampleBtn = document.getElementById("exampleBtn");
++    const stockControls = document.getElementById("stock-controls");
++
++    function node(tag, text = "", className = "") {
++        const item = document.createElement(tag);
++        item.textContent = text;
++        item.className = className;
++        return item;
++    }
++
++    function details(title, content) {
++        const item = node("details");
++        item.append(node("summary", title), content);
++        return item;
++    }
++
++    function panel(title) {
++        const item = node("section", "", "panel");
++        item.append(node("h2", title));
++        return item;
++    }
++
++    function titleCase(value) {
++        return value ? value[0].toUpperCase() + value.slice(1) : unknown;
++    }
++
++    function sinnerKey(name) {
++        const key = name.trim().toLowerCase().normalize("NFC");
++        return key === "ryōshū" ? "ryoshu" : key;
++    }
++
++    function sourceLink(url) {
++        const anchor = node("a", "Джерело", "note");
++        if (!url || !/^https?:\/\//i.test(url)) return document.createTextNode("");
++        anchor.href = url;
++        anchor.target = "_blank";
++        anchor.rel = "noopener noreferrer";
++        return anchor;
++    }
++
++    function showStatus(message, error = false) {
++        statusEl.textContent = message;
++        statusEl.className = error ? "error" : "muted";
++    }
++
++    async function jsonRequest(url, payload) {
++        const options = payload ? {
++            method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
++        } : {};
++        const response = await fetch(url, options);
++        const data = await response.json();
++        if (!response.ok) {
++            const detail = data.detail;
++            throw new Error(Array.isArray(detail) ? detail.map(item => item.msg).join(" · ") : detail ?? "Запит не виконано");
++        }
++        return data;
++    }
++
++    function makeOption(value, label) {
++        const option = document.createElement("option");
++        option.value = value;
++        option.textContent = label;
++        return option;
++    }
++
++    async function loadIdentities() {
++        try {
++            const data = await jsonRequest("/identities");
++            identities = data.identities;
++            const sinners = [...new Set(identities.map(item => item.sinner))].sort();
++            sinnerSelect.replaceChildren(...sinners.map(sinner => makeOption(sinner, sinner)));
++            updateIdentityOptions();
++            updateControls();
++        } catch (error) {
++            showStatus(`Каталог Identity · ${error.message}`, true);
++        }
++    }
++
++    function updateIdentityOptions() {
++        identitySelect.replaceChildren();
++
++        identities
++            .filter(item => item.sinner === sinnerSelect.value)
++            .forEach(item => {
++                identitySelect.appendChild(
++                    makeOption(item.id_code, item.display_name)
++                );
++            });
++    }
++
++    function renderFixed() {
++        document.getElementById("count").textContent = fixed.length;
++        selectedEl.replaceChildren(...fixed.map(item => {
++            const row = node("div", "", "card");
++            const remove = node("button", "Зняти фіксацію", "secondary");
++            remove.type = "button";
++            remove.onclick = () => {
++                fixed = fixed.filter(chosen => chosen.id_code !== item.id_code);
++                renderFixed();
++                resultsEl.replaceChildren();
++                showStatus("");
++            };
++            row.append(node("p", item.display_name), remove);
++            return row;
++        }));
++        updateControls();
++    }
++
++    function updateControls() {
++        addBtn.disabled = busy || !identities.length || fixed.length >= 7;
++        buildBtn.disabled = busy || !identities.length;
++        exampleBtn.disabled = busy;
++        selectedEl.querySelectorAll("button").forEach(button => { button.disabled = busy; });
++    }
++
++    function addIdentity() {
++        const item = identities.find(entry => entry.id_code === identitySelect.value);
++        if (!item || fixed.length >= 7) return;
++        if (fixed.some(entry => sinnerKey(entry.sinner) === sinnerKey(item.sinner))) {
++            showStatus("Для цього Sinner уже є зафіксована Identity.", true);
++            return;
++        }
++        fixed.push(item);
++        renderFixed();
++        resultsEl.replaceChildren();
++        showStatus("");
++    }
++
++    function renderRoster(team) {
++        const section = panel(`Склад команди · ${team.structure.distinct_sinners} Sinners`);
++        const slots = new Map(team.sin.identities.map(item => [item.source_slug, item.skills]));
++        const mechanical = new Map((team.support_evidence?.active_identities ?? []).map(item => [item.source_slug, item]));
++        for (const [role, title] of [["active", "Активні Identity"], ["support", "Підтримка"]]) {
++            const group = node("div", "", "grid");
++            const members = team.roster[role];
++            section.append(node("h3", `${title} (${members.length})`), group);
++            members.forEach(member => {
++                const card = node("article", "", `card member ${role === "support" ? "bench" : ""}`);
++                card.append(node("span", member.sinner, "sinner"), node("strong", member.name));
++                if (member.fixed) card.append(document.createElement("br"), node("span", "Зафіксовано", "tag"));
++                if (!team.evidence.identities[member.source_slug].source_snapshot) {
++                    card.append(node("div", "Немає локального знімка механік", "note"));
++                }
++                for (const skill of slots.get(member.source_slug) ?? []) {
++                    const sin = skill.verified_sin ?? skill.catalog_sin;
++                    const type = mechanical.get(member.source_slug)?.skills.find(row => row.slot === skill.slot)?.attack_type;
++                    card.append(node("span", `S${skill.slot} · ${skill.name ?? unknown} · ${titleCase(sin)}${type ? ` · ${type}` : ""}${skill.verified_copies ? ` ×${skill.verified_copies}` : ""}`, "skill"));
++                }
++                group.append(card);
++            });
++        }
++        return section;
++    }
++
++    function renderSin(profile) {
++        const section = panel("Sin Coverage · S1–S3");
++        const group = node("div", "", "grid");
++        for (const row of profile.affinities) {
++            const card = node("article", "", "card affinity");
++            card.style.setProperty("--sin", sinColors[row.sin]);
++            card.append(
++                node("strong", titleCase(row.sin)),
++                node("div", `У каталозі · ${statuses[row.catalog_availability]}`, "note"),
++                node("div", `Спостережені слоти · ${row.catalog_slots_observed}`, "note"),
++                node("div", `На Uptie IV · ${statuses[row.verified_availability]}`, "note"),
++                node("div", row.verified_copies_total === null
++                    ? `Копії · ${row.verified_copies_observed} підтверджено, підсумок невідомий`
++                    : `Копії · ${row.verified_copies_total}`, "note")
++            );
++            group.append(card);
++        }
++        section.append(group, node("p", "Affinity показує потенційне джерело Sin. Фактична генерація ресурсів залежить від навичок, використаних у бою.", "note"));
++        return section;
++    }
++
++    function renderPassives(team) {
++        const section = panel("Пасивні здібності");
++        const roster = new Map(Object.values(team.roster).flat().map(member => [member.source_slug, member]));
++        const supplied = Object.entries(team.passives.provided_owned_stock);
++        section.append(node("p", supplied.length ? `Запас для Owned · ${supplied.map(([sin, count]) => `${sin} ${count}`).join(" · ")}` : "Запас Sin невідомий.", "note"));
++        section.append(node("p", "Resonance залежить від вибору навичок, Absolute Resonance також залежить від їх порядку.", "note"));
++        for (const [role, title] of [["combat", "Combat Passive"], ["support", "Support Passive"]]) {
++            const grid = node("div", "", "grid");
++            for (const passive of team.passives[role]) {
++                const card = node("article", "", "card");
++                const member = roster.get(passive.source_slug);
++                const condition = passive.verified_requirement ?? passive.candidate_requirement;
++                const state = passive.resource_activation.status;
++                card.append(node("span", member.sinner, "sinner"), node("strong", passive.passive_name ?? "Пасивка невідома"));
++                card.append(node("div", condition
++                    ? `${condition.sin} ×${condition.amount} · ${requirementTypes[condition.activation_type]} · ${passive.verified_requirement ? "Підтверджена вимога" : "Кандидатна вимога"}`
++                    : "Ресурсна умова невідома", "note"));
++                if (passive.legacy_observation?.status === "conflict") {
++                    card.append(node("div", "Є розбіжність із попереднім імпортом вимоги", "note"));
++                }
++                card.append(node("span", activation[state], `tag ${state}`), node("div", "Спрацювання ефекту невідоме", "note"));
++                if (passive.source_text) {
++                    const text = node("div");
++                    text.append(node("p", passive.source_text, "note"), sourceLink(member.source_url));
++                    if (condition?.activation_type !== "absolute_res" && passive.absolute_resonance_mention) {
++                        card.append(node("div", "Згадка Absolute Resonance · спрацювання невідоме", "note"));
++                    }
++                    card.append(details("Текст пасивки", text));
++                }
++                grid.append(card);
++            }
++            section.append(node("h3", title), grid);
++        }
++        return section;
++    }
++
++    function list(items) {
++        const item = node("ul");
++        item.append(...items.map(text => node("li", text)));
++        return item;
++    }
++
++    function renderStatuses(data) {
++        const section = panel(`Статусні взаємодії · ${data.mechanic}`);
++        for (const [key, label] of [["verified", "Підтверджені зв’язки"], ["candidate", "Кандидатні зв’язки"]]) {
++            section.append(node("h3", `${label} (${data[key].length})`));
++            if (!data[key].length) section.append(node("p", "У цьому звіті немає записів.", "note"));
++            for (const link of data[key]) {
++                const unit = link.rule.required_gain_unit === "poise_count" ? "Poise Count" : "Poise Potency";
++                const evidence = node("div");
++                const effect = link.provenance.support_effect;
++                evidence.append(node("p", effect.source_text, "note"), sourceLink(effect.source_url));
++                for (const {effect: skill} of link.provenance.matching_skill_effects) {
++                    const entry = node("p", skill.source_text + " ", "note");
++                    entry.append(sourceLink(skill.source_url));
++                    evidence.append(entry);
++                }
++                section.append(details(`${link.passive_name} → ${link.recipient_identity.sinner} · ${unit}`, evidence));
++            }
++        }
++        const missing = new Set(data.unknown.map(row => `${row.support_identity.sinner} → ${row.recipient_identity.sinner}`));
++        if (missing.size) section.append(details(`Недостатньо даних (${data.unknown.length})`, list([...missing])));
++        section.append(node("p", "Спрацювання залежить від ресурсів, вибору цілі та стану бою. Покриття аналізатора обмежене підтримкою Poise.", "note"));
++        return section;
++    }
++
++    function renderEgo(data) {
++        const section = panel("E.G.O");
++        if (data.selection_method === "catalog_affinity_options") {
++            section.append(node("p", "Кандидати за власником і наявністю джерел потрібних Sin серед S1–S3.", "note"));
++        }
++        if (!data.requested_selections.length) section.append(node("p", "Для цього складу E.G.O не вибрано.", "note"));
++        for (const item of data.resource_coverage) {
++            const report = item.report;
++            const assignment = data.equipment.assignments[item.assignment_index];
++            const card = node("article", "", "card");
++            card.append(node("h3", report.ego.name ?? report.ego.slug));
++            card.append(node("p", `${report.ego.sinner ?? unknown} · ${assignment.slot ?? unknown}`, "note"));
++            const cost = report.ego.resource_cost;
++            card.append(node("p", cost ? `Кандидатна вартість · ${Object.entries(cost).map(([sin, amount]) => `${titleCase(sin)} ${amount}`).join(" · ")}` : "Вартість невідома", "note"));
++            if (report.required_sin_coverage) {
++                card.append(node("p", `Джерела за каталогом · ${Object.entries(report.required_sin_coverage).map(([sin, value]) => `${titleCase(sin)} (${statuses[value].toLowerCase()})`).join(" · ")}`, "note"));
++            }
++            if (assignment.violations.length) card.append(node("p", `Конфлікти спорядження · ${assignment.violations.join(" · ")}`, "error"));
++            card.append(node("p", "Можливість оплати та використання невідома.", "note"));
++            const reviewed = data.threadspin_evidence[report.ego.slug];
++            if (reviewed) {
++                const observed = node("div");
++                for (const [component, label] of [["awakening", "Awakening"], ["corrosion", "Corrosion"], ["passive", "E.G.O. Passive"]]) {
++                    const field = reviewed.fields[`${component}.description_raw`];
++                    observed.append(node("h4", label), node("p", field?.local?.value ?? "Текст у локальному джерелі відсутній", "note"));
++                }
++                const resistances = Object.entries(reviewed.fields).filter(([key, field]) => key.startsWith("resistance_display.") && field.local.value);
++                if (resistances.length) observed.append(node("p", resistances.map(([key, field]) => `${titleCase(key.split(".")[1])} ${field.local.value}`).join(" · "), "note"));
++                if (report.ego.sanity_display?.first_value !== null && report.ego.sanity_display?.first_value !== undefined) {
++                    observed.append(node("p", `Показано біля SP · ${report.ego.sanity_display.first_value}. Семантика витрат потребує підтвердження.`, "note"));
++                }
++                observed.append(sourceLink(reviewed.snapshot?.source_url));
++                const threadspin = Object.keys(reviewed.verified_iv_fields).length ? "є перевірені поля Threadspin IV" : "Threadspin IV невідомий";
++                card.append(details(`Навички, пасивка та спостережені значення · ${threadspin}`, observed));
++            }
++            section.append(card);
++        }
++        for (const item of data.unavailable_selections) {
++            section.append(node("p", `${item.sinner} · ${item.source_slug} · Локальні дані відсутні`, "note"));
++        }
++        return section;
++    }
++
++    function coverageText(counts) {
++        return Object.entries(counts).map(([key, count]) => `${key} ${count}`).join(" · ") || "Даних недостатньо";
++    }
++
++    function supportComparison(team, item) {
++        const alternatives = [...new Map([item.baseline, ...item.alternatives].map(row => [row.id_code, row])).values()]
++            .filter(row => row.id_code !== item.identity.id_code);
++        if (!alternatives.length) return document.createTextNode("");
++        const form = node("div");
++        const select = node("select");
++        select.setAttribute("aria-label", `Альтернатива для ${item.identity.sinner}`);
++        select.append(...alternatives.map(row => makeOption(row.id_code, row.name)));
++        const button = node("button", "Зіставити підтримку", "secondary");
++        button.type = "button";
++        const result = node("div");
++        result.setAttribute("aria-live", "polite");
++        form.append(select, button, result);
++        button.onclick = async () => {
++            button.disabled = true;
++            result.replaceChildren();
++            try {
++                const report = await jsonRequest("/builder/support-comparison", {
++                    active_identity_ids: team.roster.active.map(row => row.id_code),
++                    support_identity_ids: team.roster.support.map(row => row.id_code),
++                    outgoing_identity_id: item.identity.id_code, incoming_identity_id: select.value,
++                    owned_resources: team.passives.provided_owned_stock
++                });
++                for (const candidate of [report.before, report.after]) {
++                    result.append(node("h4", candidate.identity.name));
++                    const observations = candidate.support_links.map(link => `${link.passive_name} · ${link.mechanic} · ${activation[link.resource_gate]}`);
++                    result.append(observations.length ? list(observations) : node("p", "Механічні зв’язки невідомі.", "note"));
++                    result.append(node("p", `Sin · ${coverageText(candidate.reserve.sin_slots)}`, "note"));
++                    result.append(node("p", `Типи атак · ${coverageText(candidate.reserve.attack_slots)}`, "note"));
++                }
++            } catch (error) {
++                result.replaceChildren(node("p", error.message, "error"));
++            } finally {
++                button.disabled = false;
++            }
++        };
++        return details("Порівняти варіант підтримки", form);
++    }
++
++    function renderSupportEvidence(team) {
++        const {support, links, active_coverage: coverage, status_dictionary: dictionary} = team.support_evidence;
++        const section = panel("Чому обрано підтримку");
++        section.append(node("p", `Типи атак S1–S3 за знімками · ${coverageText(coverage.attack_slots)}`, "note"));
++        const group = node("div", "", "grid");
++        for (const item of support) {
++            const card = node("article", "", "card");
++            card.append(node("span", item.identity.sinner, "sinner"), node("h3", item.identity.name));
++            const reason = item.reason === "missing_comparable_evidence"
++                ? "Початковий вибір за браку зіставних доказів."
++                : "Вибір із варіантів, для яких є механічні свідчення.";
++            card.append(node("p", reason, "note"));
++            for (const link of item.support_links) {
++                const label = link.category === "universal" ? "Бойовий бонус" : "Статусна підтримка";
++                const proof = node("div");
++                const condition = team.passives.support.find(row => row.source_component_key === link.source_component_key);
++                if (condition) {
++                    const requirement = condition.verified_requirement ?? condition.candidate_requirement;
++                    if (requirement) proof.append(node("p", `${requirement.sin} ×${requirement.amount} · ${requirementTypes[requirement.activation_type]}`, "note"));
++                    proof.append(node("p", `Ресурсна умова · ${activation[condition.resource_activation.status]}`, "note"));
++                }
++                proof.append(node("p", link.source_text, "note"), sourceLink(link.source_url));
++                if (link.independent_source_url) {
++                    const corroboration = sourceLink(link.independent_source_url);
++                    corroboration.textContent = "Незалежне джерело для тексту";
++                    proof.append(document.createTextNode(" · "), corroboration);
++                }
++                if (link.conditional_value !== null && link.conditional_value !== undefined) {
++                    proof.append(node("p", `Умовний бонус за джерелом · ${link.conditional_value}%`, "note"));
++                }
++                card.append(details(`${label} · ${link.mechanic} · ${link.verification_status === "verified_effect" ? "Ефект перевірено" : "Кандидатний ефект"}`, proof));
++            }
++            if (!item.support_links.length) card.append(node("p", "Прямі зв’язки пасивки для складу невідомі.", "note"));
++            const reserve = node("div");
++            for (const skill of item.identity.skills) {
++                reserve.append(node("p", `S${skill.slot} · ${skill.name ?? unknown} · ${skill.sin ?? unknown} · ${skill.attack_type ?? unknown}`, "note"));
++            }
++            reserve.append(node("p", `Захист · ${item.identity.defense_skills.map(skill => skill.name).join(" · ") || unknown}`, "note"));
++            reserve.append(node("p", `Статусні дії · ${item.reserve.status_sources.join(" · ") || unknown}`, "note"));
++            if (item.baseline.source_slug !== item.identity.source_slug) {
++                reserve.append(node("p", `Початкова LCB Identity · ${item.baseline.name}`, "note"));
++            }
++            card.append(details("Бойовий резерв · дані зі знімка", reserve));
++            card.append(supportComparison(team, item));
++            group.append(card);
++        }
++        section.append(group, node("p", "Фактична дія пасивок залежить від умови, вибору цілі та перебігу бою.", "note"));
++        const interactions = panel("Взаємодії навичок за статусами");
++        if (dictionary.count) {
++            const source = node("p", `Індекс статусів · ${dictionary.count} записів `, "note");
++            source.append(sourceLink(dictionary.source_url));
++            interactions.append(source);
++        }
++        const names = new Map(team.roster.active.map(row => [row.source_slug, row.sinner]));
++        const byMechanic = new Map();
++        for (const link of links) {
++            if (!byMechanic.has(link.mechanic)) byMechanic.set(link.mechanic, []);
++            byMechanic.get(link.mechanic).push(link);
++        }
++        for (const [mechanic, collection] of byMechanic) {
++            const block = node("div");
++            for (const link of collection) {
++                const proof = node("p", `${link.source.source_text} → ${link.complement.source_text} `, "note");
++                proof.append(sourceLink(link.source.source_url), document.createTextNode(" · "), sourceLink(link.complement.source_url));
++                block.append(details(`${names.get(link.source_owner)} → ${names.get(link.target_owner)} · ${link.unit}`, proof));
++            }
++            interactions.append(details(`${mechanic} · ${collection.length} кандидатних зв’язків`, block));
++        }
++        if (!links.length) interactions.append(node("p", "Для активних Identity бракує зіставних умов і дій з джерел.", "note"));
++        interactions.append(node("p", "Зв’язки потребують того самого ворога та відповідного порядку дій.", "note"));
++        return [section, interactions];
++    }
++
++    function reservePanel(team) {
++        const section = panel("Склад після вибуття");
++        section.append(node("p", "Оцініть покриття після втрати одного або двох активних. Це сценарій складу; фактичний вихід резерву залежить від режиму й порядку розгортання.", "note"));
++        const controls = node("div", "", "controls");
++        const selects = [];
++        for (const [index, role] of ["active", "support", "active", "support"].entries()) {
++            const field = node("div", "", "field");
++            const label = node("label", role === "active" ? "Вибуває" : "Виходить з резерву");
++            const select = node("select");
++            select.id = `reserve-choice-${index}`;
++            label.htmlFor = select.id;
++            select.append(makeOption("", index < 2 ? "Виберіть Identity" : "Друга заміна за потреби"));
++            select.append(...team.roster[role].map(row => makeOption(row.id_code, row.name)));
++            field.append(label, select);
++            controls.append(field);
++            selects.push(select);
++        }
++        const compare = node("button", "Оцінити сценарій");
++        const output = node("div");
++        output.setAttribute("aria-live", "polite");
++        compare.type = "button";
++        compare.onclick = async () => {
++            compare.disabled = true;
++            output.replaceChildren(node("p", "Зіставляємо навички…", "note"));
++            try {
++                const result = await jsonRequest("/builder/reserve", {
++                    active_identity_ids: team.roster.active.map(row => row.id_code),
++                    support_identity_ids: team.roster.support.map(row => row.id_code),
++                    outgoing_identity_ids: [selects[0].value, selects[2].value].filter(Boolean),
++                    incoming_identity_ids: [selects[1].value, selects[3].value].filter(Boolean)
++                });
++                output.replaceChildren(node("p", result.departed.map((row, index) => `${row.name} → ${result.fielded[index].name}`).join(" · ")));
++                output.append(node("p", `Sin · ${coverageText(result.before.sin_slots)} → ${coverageText(result.after.sin_slots)}`, "note"));
++                output.append(node("p", `Типи атак · ${coverageText(result.before.attack_slots)} → ${coverageText(result.after.attack_slots)}`, "note"));
++                output.append(node("p", `Збережені статусні дії · ${result.retained_status_sources.join(" · ") || unknown}`, "note"));
++                if (result.lost_status_sources.length) output.append(node("p", `Статусні дії, яких більше не спостерігаємо · ${result.lost_status_sources.join(" · ")}`, "note"));
++                for (const member of result.fielded) output.append(node("p", `${member.sinner} · Combat Passive ${result.fielded_combat_passives[member.source_slug].join(" · ") || unknown}`, "note"));
++            } catch (error) {
++                output.replaceChildren(node("p", error.message, "error"));
++            } finally {
++                compare.disabled = false;
++            }
++        };
++        controls.append(compare);
++        section.append(controls, output);
++        return section;
++    }
++
++    async function loadControls() {
++        const output = document.getElementById("controls-result");
++        output.replaceChildren(node("p", "Завантажуємо склади…", "note"));
++        try {
++            const result = await jsonRequest("/builder/controls");
++            output.replaceChildren();
++            if (!result.controls.length) output.append(node("p", "Локальний знімок контрольних складів відсутній.", "note"));
++            for (const row of result.controls) {
++                const content = node("div");
++                if (row.source_archetypes?.length) content.append(node("p", row.source_archetypes.join(" · "), "note"));
++                for (const [role, members] of Object.entries(row.roles)) {
++                    content.append(node("h4", role), list(members.map(member => `${member.display_text}${member.local_id_code ? "" : " · запис відсутній"}`)));
++                }
++                content.append(node("p", `Типи атак у локальних знімках · ${coverageText(row.observed_member_coverage.attack_slots)}`, "note"));
++                content.append(node("p", `Sin у локальних знімках · ${coverageText(row.observed_member_coverage.sin_slots)}`, "note"));
++                content.append(sourceLink(row.source_url));
++                const members = row.roles["Deck Members"];
++                if (members?.length && members.length <= 7 && members.every(member => member.local_id_code)) {
++                    const scenario = node("button", "Зафіксувати цих учасників у новому сценарії", "secondary");
++                    scenario.type = "button";
++                    scenario.onclick = () => {
++                        const catalog = new Map(identities.map(item => [item.id_code, item]));
++                        const combined = new Map([...fixed.map(item => [item.id_code, item]),
++                            ...members.map(member => [member.local_id_code, catalog.get(member.local_id_code)])]);
++                        const next = [...combined.values()];
++                        if (busy || next.length > 7 || next.some(item => !item) || new Set(next.map(item => sinnerKey(item.sinner))).size !== next.length) {
++                            showStatus("Для цього сценарію потрібні доступні Identity без конфлікту з фіксаціями.", true);
++                            return;
++                        }
++                        fixed = next;
++                        const profile = row.source_archetypes?.[0]?.toLowerCase();
++                        if (profile) document.getElementById("profile").value = profile;
++                        renderFixed();
++                        resultsEl.replaceChildren();
++                        buildTeam(false);
++                    };
++                    const action = node("div");
++                    action.append(scenario);
++                    content.append(action);
++                }
++                output.append(details(`${row.position}. ${row.title} · ${row.catalog_match.matched}/${row.catalog_match.total}`, content));
++            }
++        } catch (error) {
++            output.replaceChildren(node("p", error.message, "error"));
++        }
++    }
++
++    function formatComparison(data, output) {
++        const {before, after} = data.replacement;
++        output.append(node("h3", `${before.name} → ${after.name}`));
++        for (const [field, label] of [["catalog_candidate", "Sin Coverage за каталогом"], ["verified_target", "Підтверджене Sin Coverage"]]) {
++            const changes = Object.entries(data.sin[field].basic_affinity_changes);
++            output.append(node("h4", label));
++            output.append(changes.length ? list(changes.map(([sin, change]) =>
++                `${titleCase(sin)} · ${statuses[change.before]} → ${statuses[change.after]}`)) : node("p", "Без змін у покритті.", "note"));
++        }
++        const skills = data.sin.substituted_skill_sources;
++        const describe = skill => `${titleCase(skill.sin)} · копії ${skill.verified_target.copies ?? "невідомо"}`;
++        output.append(node("h4", "Слоти заміненої Identity"), list(skills.before.skills.map((skill, index) =>
++            `S${skill.slot} · ${describe(skill)} → ${describe(skills.after.skills[index])}`)));
++        output.append(node("h4", "Потенційні зв’язки Poise"));
++        const changes = data.poise.pair_changes.filter(row => row.status_changed &&
++            (row.before?.status === "potential" || row.after?.status === "potential"));
++        output.append(changes.length ? list(changes.map(row => {
++            const link = row.before?.status === "potential" ? row.before : row.after;
++            return `${link.passive_name} · ${link.recipient_identity.sinner} · ${activation[row.before?.status] ?? unknown} → ${activation[row.after?.status] ?? unknown}`;
++        })) : node("p", "Без змін у статусах зв’язків.", "note"));
++    }
++
++    function comparisonPanel(team) {
++        const section = panel("Порівняння заміни");
++        const editable = team.roster.active.filter(member => !member.fixed);
++        if (!editable.length) {
++            section.append(node("p", "Усі 7 активних Identity зафіксовано.", "note"));
++            return section;
++        }
++        const outgoing = node("select");
++        const incoming = node("select");
++        outgoing.id = "outgoing-identity";
++        incoming.id = "incoming-identity";
++        outgoing.append(...editable.map(item => makeOption(item.id_code, item.name)));
++        const output = node("div");
++        output.id = "comparison-result";
++        output.setAttribute("aria-live", "polite");
++        const compare = node("button", "Порівняти");
++        compare.type = "button";
++        const fill = () => {
++            const current = editable.find(item => item.id_code === outgoing.value);
++            const alternatives = identities.filter(item => sinnerKey(item.sinner) === sinnerKey(current.sinner) && item.id_code !== current.id_code);
++            incoming.replaceChildren(...alternatives.map(item => makeOption(item.id_code, item.display_name)));
++            compare.disabled = !alternatives.length;
++            output.replaceChildren();
++            if (!alternatives.length) output.append(node("p", "Для цього Sinner немає іншої Identity в каталозі.", "note"));
++        };
++        outgoing.addEventListener("change", fill);
++        incoming.addEventListener("change", () => output.replaceChildren());
++        compare.addEventListener("click", async () => {
++            outgoing.disabled = incoming.disabled = compare.disabled = true;
++            output.replaceChildren(node("p", "Порівнюємо…", "note"));
++            try {
++                const data = await jsonRequest("/builder/compare", {
++                    active_identity_ids: team.roster.active.map(row => row.id_code),
++                    support_identity_ids: team.roster.support.map(row => row.id_code),
++                    ego_selections: team.ego.requested_selections,
++                    fixed_identity_ids: team.fixed_identity_ids,
++                    outgoing_identity_id: outgoing.value, incoming_identity_id: incoming.value
++                });
++                output.replaceChildren();
++                formatComparison(data, output);
++            } catch (error) {
++                output.replaceChildren(node("p", error.message, "error"));
++            } finally {
++                outgoing.disabled = incoming.disabled = compare.disabled = false;
++            }
++        });
++        const controls = node("div", "", "controls");
++        for (const [select, text] of [[outgoing, "Поточна Identity"], [incoming, "Альтернатива того ж Sinner"]]) {
++            const field = node("div", "", "field");
++            const label = node("label", text);
++            label.htmlFor = select.id;
++            field.append(label, select);
++            controls.append(field);
++        }
++        controls.append(compare);
++        section.append(controls, output);
++        fill();
++        return section;
++    }
++
++    async function buildTeam(example) {
++        const controls = [...stockControls.querySelectorAll("input")];
++        const invalid = controls.find(input => !input.validity.valid);
++        if (invalid) {
++            invalid.reportValidity();
++            return;
++        }
++        const stock = Object.fromEntries(controls.filter(input => input.value !== "").map(input => [input.name, input.valueAsNumber]));
++        busy = true;
++        updateControls();
++        showStatus("Формуємо команду й читаємо механічні дані…");
++        try {
++            const team = await jsonRequest("/builder/build", {
++                example, profile_id: document.getElementById("profile").value,
++                fixed_identity_ids: fixed.map(item => item.id_code), owned_resources: stock,
++                mechanical_support: !example
++            });
++            resultsEl.replaceChildren(renderRoster(team), renderSin(team.sin), renderPassives(team),
++                renderStatuses(team.statuses), renderEgo(team.ego),
++                ...(team.support_evidence ? renderSupportEvidence(team) : []), comparisonPanel(team), reservePanel(team));
++            showStatus(example ? "Демонстраційний склад Poise" : "Активних підібрано за профілем, підтримку — за доступними механічними даними.");
++        } catch (error) {
++            showStatus(error.message, true);
++        } finally {
++            busy = false;
++            updateControls();
++        }
++    }
++
++    for (const sin of Object.keys(sinColors)) {
++        const field = node("div");
++        const label = node("label", titleCase(sin));
++        const input = node("input");
++        input.type = "number";
++        input.min = "0";
++        input.step = "1";
++        input.name = sin;
++        input.id = `stock-${sin}`;
++        label.htmlFor = input.id;
++        field.append(label, input);
++        stockControls.append(field);
++    }
++    sinnerSelect.addEventListener("change", updateIdentityOptions);
++    addBtn.addEventListener("click", addIdentity);
++    buildBtn.addEventListener("click", () => buildTeam(false));
++    exampleBtn.addEventListener("click", () => buildTeam(true));
++    document.getElementById("control-builds").addEventListener("toggle", event => {
++        if (event.target.open && !document.getElementById("controls-result").childNodes.length) loadControls();
++    });
++    loadIdentities();
++</script>
++
++</body>
++</html>

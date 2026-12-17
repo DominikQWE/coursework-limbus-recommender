@@ -1,0 +1,6 @@
+id_code,display_name,current_high_issues,passive_issue_count,proposed_added_tags_count,confidence,apply_recommendation,main_blocker,recommended_next_action
+t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,1,1,4,high,apply_after_manual_review,passive_tags_placeholder_UNKNOWN_FROM_SOURCE,Human review proposed tags vs wiki; then optional MVP follow-up patch.
+lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,1,1,0,low,improve_importer_first,passive_text_too_complex_for_tag_lexicon,Extend importer + structured passive fields or manual tagging session.
+r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,1,1,3,high,apply_after_manual_review,passive_tags_placeholder_UNKNOWN_FROM_SOURCE,Human review proposed tags vs wiki; then optional MVP follow-up patch.
+w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,1,1,3,medium,apply_after_manual_review,passive_tags_placeholder_UNKNOWN_FROM_SOURCE,Human review proposed tags vs wiki; then optional MVP follow-up patch.
+the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,1,1,2,medium,apply_after_manual_review,passive_tags_placeholder_UNKNOWN_FROM_SOURCE,Human review proposed tags vs wiki; then optional MVP follow-up patch.

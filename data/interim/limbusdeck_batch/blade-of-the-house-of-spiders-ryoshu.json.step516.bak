@@ -1,0 +1,117 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/blade-of-the-house-of-spiders-ryoshu",
+  "identity_name": "Blade of the House of Spiders Ryoshu",
+  "meta_description": "Blade of the House of Spiders Ryoshu (Blade of the House of Spiders Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Burn, Bleed, Poise). See skills, passives, resistances, HP 263 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Tripleslash [三連]",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Burn (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 6+ Poise , Coin Power +1 [On Use] Final Power +1 for every 6 ( Burn + Bleed ) on target (max 2) [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 1 Poise [On Crit] Inflict +2 Bleed Count 2 . [On Hit] Gain 2 Poise [On Crit] Inflict +1 Burn Count 3 . [On Hit] Gain 2 Poise [On Hit] Inflict 2 Bladetrail -Afterimage- [On Hit] Inflict Bladetrail -Afterimage- equal to Entanglement on self (max 4) [On Crit] Inflict 2 Bleed [On Crit] Deal Slash damage equal to ( Entanglement x 2)% of this Coin's final damage",
+      "clash_calculator_href": "/en/clash-calculator?a=3,3,3&alv=67&aid=blade-of-the-house-of-spiders-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Tripleslash - Echoshear [三連 - 殘]",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Burn (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] At 6+ Poise , Coin Power +1 [On Use] Final Power +1 for every 6 ( Burn + Bleed ) on target (max 2) [On Use] Gain +3 Poise Count 1 . [On Hit] Gain 2 Poise [On Crit] Inflict 1 Bleed 2 . [On Hit] Inflict 2 Burn [On Crit] Inflict 1 Bleed 3 . [On Hit] Inflict 2 Burn [On Crit] Inflict 2 Bleed [On Crit] Deal Slash damage equal to ( Entanglement x 3)% of this Coin's final damage",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=blade-of-the-house-of-spiders-ryoshu~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rend Space [空間斬]",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 10,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 22,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Burn (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Final Power +1 for every 4 Poise on self (max 5) [On Use] Base Power +1 for every 6 ( Burn + Bleed ) on the main target (max 5) [On Use] Deal +5% damage for every Entanglement on self [On Use] Gain 5 Poise [On Use] Gain +1 Atk Weight for every 2 Entanglement on self (max 2) [On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) [Attack End] Randomly inflict ( Entanglement on self + 10) Bladetrail -Afterimage- between targets hit by this Skill 1 . Deal +50% damage on Critical Hit [On Hit] Inflict 3 Bleed [On Hit] Inflict 3 Burn [On Crit] Activate Burn on target. Target loses 1 Burn Count [On Crit] Activate Bleed on target. Target loses 1 Bleed Count [On Crit] Deal Slash damage equal to ( Entanglement x 4)% of this Coin's final damage",
+      "clash_calculator_href": "/en/clash-calculator?a=10,12,1&alv=69&aid=blade-of-the-house-of-spiders-ryoshu~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Phantom Step [殘像步]",
+      "text": "Pride Phantom Step [殘像步] Evade Base Power 4 Coin × 1 + 10 Max 14 Poise (Boost) [Combat Start] Targets 1 The House of Spiders ally with the lattermost Deployment order (2 times per turn) - At 1+ String Severance -絕緣-, target 1 additional ally - At Skill End of all of the Skills equipped by target this turn, or if target is Staggered, or if target does not have any Skills remaining to be used, use \"Slay the Heavens - Tiansha\" against target as an Unopposed Attack (once per Identity) - Prioritizes The House of Spiders: The Pinky Apprentice Sinclair last [Combat Start] Gain +3 Poise Count (once per turn) [On Evade] Gain 1 Poise (3 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Saikai [再会]",
+      "text": "Combat Saikai [再会] [ Ally ] DMG +10% [ Enemy ] Burn Potency +1 [ Enemy ] Sinking Potency +1 [ Ally ] Poise Count +1 Upon entering the Encounter for the first time, gain 0 Entanglement and 0 String Severance -絕緣- Upon entering the Encounter for the first time, for every 3 The House of Spiders Identities in the Loadout (including this unit), raise Entanglement 's Min & Max Stack cap by 1 (max 3) If any of The House of Spiders allied Identities are on the field, transfer HP damage taken to The House of Spiders Identity that has the lowest current HP percentage When this unit takes damage that brings its HP down to 0, this unit's HP does not drop below 1 for the turn (once per Encounter) Apply the following effects based on The House of Spiders ally death: - Gain 1 Entanglement - For this Encounter, gain additional effects based on which of The House of Spiders allied Identity was defeated · The House of Spiders: The Index Nursefather Yi Sang: On Base Attack Skill Use, convert the final Coin into Unbreakable Coin . Deal +10% damage with Base Attack Skills' Unbreakable Coins · The Index Proxy - Effloresced E.G.O::Procuration Don Quixote: On Base Attack Skill Use, gain 2 Poise . On Crit using Base Attack Skills, inflict 1 Sinking · The House of Spiders: The Middle Apprentice Ishmael: Defense Level +2. Inflict +1 more Burn Potency using Base Skills · The House of Spiders: The Ring Nursefather Hong Lu: Gain Somatic Frisson-inspiring Melody · The House of Spiders: The Ring Apprentice Faust: Gain Shield equal to 10% HP at every Turn Start · The House of Spiders: The Pinky Apprentice Sinclair: Gain +1 Poise Count and 1 Crit DMG Up at every Turn Start If there are no Identities left to Substitute or Return, Blade of the House of Spiders Ryōshū gains +1 Skill Slot for every 3 The House of Spiders allies that are defeated (max 3 times) - This effect cannot increase Skill Slots beyond the maximum Skill Slot cap of this Encounter - For certain game contents, this effect can activate regardless of the contents' Skill Slot increase restriction This Identity only counts as an \"Identity that applies Burn , Bleed , and Poise \" When conditions are met, change battle music for the rest of the Encounter (excluding certain Encounters)"
+    },
+    {
+      "type": "combat",
+      "name": "Spacetime Afterimage Collapse",
+      "text": "Combat Spacetime Afterimage Collapse Turn Start: Inflict Phantom Trace on a random enemy (in Focused Encounters, the Core) - Inflict Phantom Trace on 1 additional random enemy for every 3 defeated The House of Spiders allied Identities (max 3) - Combat Start: If an enemy that has Phantom Trace is the main target of this unit's Base Attack Skills, use \"Inevitable Termination\" as an Unopposed Attack before using the said Base Attack Skill (once per turn) - On Base Attack Skill Use against the target that has Phantom Trace , · Convert all Coins of the said Skill into Unbreakable Coins and gain Final Power +1 · Gain 1 Entanglement (once per turn)"
+    },
+    {
+      "type": "combat",
+      "name": "Dihui Star [地慧星]",
+      "text": "Combat Dihui Star [地慧星] At 50+ Dihui Star's Blade , activate \"Rend Space - String Connection\" against a random enemy at the very end of that turn (once per Encounter) - After using \"Rend Space - String Connection\" due to this effect, apply the following effects on self: · Cannot Retreat for this Encounter · Turn End: At 50+ Dihui Star's Blade , replace a Base Skill with \"Rend Space - Echoshear\" at the next Turn Start (prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)"
+    },
+    {
+      "type": "combat",
+      "name": "Afterimage Reverberation",
+      "text": "Combat Afterimage Reverberation Pride x 5 Owned , Own 5+ Pride sin resources [ Ally ] DMG +1% Deal +1% damage on Critical Hit using Base Attack Skills for every 1 surplus Poise past 20 Poise on self (max 10%) On Crit using Base Attack Skills, inflict 1 Bladetrail -Afterimage- Great Trichiliocosm Ryōshū E.G.O Passive can be activated using Attack Skills targeting allies"
+    },
+    {
+      "type": "support",
+      "name": "The Master's Tutelage [師事]",
+      "text": "Support The Master's Tutelage [師事] Pride x 3 Res , 3-skill Pride Resonance [ Ally ] Poise Potency +2 When the ally with the earliest Deployment order uses a Base Skill, the said ally gains 2 Poise Potency (3 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/blade-of-the-house-of-spiders-ryoshu",
+    "retrieved_at_utc": "2026-11-17T19:25:03.689171+00:00",
+    "sha256": "b72d4653fd749e02efa3eee9f4a67607f9121db43e933650da35b4a130865b4b",
+    "html_file": "data/external/limbusdeck/html/blade-of-the-house-of-spiders-ryoshu.html"
+  },
+  "collection_issues": []
+}

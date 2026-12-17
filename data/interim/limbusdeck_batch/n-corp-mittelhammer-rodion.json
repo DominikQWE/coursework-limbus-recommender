@@ -1,0 +1,94 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/n-corp-mittelhammer-rodion",
+  "identity_name": "N Corp. Mittelhammer Rodion",
+  "meta_description": "N Corp. Mittelhammer Rodion is a ★★ Rodion identity in Limbus Company (Bleed). See skills, passives, resistances, HP 224 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Devoted Hammering",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 1 Bleed [On Hit] If target has Nails, inflict 1 Nails 2 . [On Hit] Inflict 1 Bleed [On Hit] If target has Nails, inflict 1 Nails",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=68&aid=n-corp-mittelhammer-rodion~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Zealous Purge",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 2,
+      "shown_max": 10,
+      "nominal_max_check": true,
+      "tags": [],
+      "effects_text": "",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,2&alv=68&aid=n-corp-mittelhammer-rodion~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Ironclad Retribution",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "If this unit is Fanatic , deal +15% damage Deal +5% damage for each 'N Corp. Fanatic ' present in the party 3 . [Heads Hit] Inflict 1 Bleed 4 . [Heads Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,2,4&alv=68&aid=n-corp-mittelhammer-rodion~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Counter",
+      "text": "Wrath Counter Counter Base Power 7 Coin × 1 + 6 Max 13 1 . [On Hit] Inflict 1 Nails"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Joy of Execution",
+      "text": "Combat Joy of Execution Wrath x 5 Owned , Own 5+ Wrath sin resources [ Self ] Haste After an enemy is defeated, gain 1 Haste and 1 Damage Up next turn. If this unit defeated an enemy, also gain 1 Fanatic. (Once per turn.)"
+    },
+    {
+      "type": "support",
+      "name": "Rising Faith",
+      "text": "Support Rising Faith Wrath x 3 Owned , Own 3+ Wrath sin resources After an enemy is defeated, apply 1 Haste and 1 Damage Up next turn to the ally with the most SP. (Once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/n-corp-mittelhammer-rodion",
+    "retrieved_at_utc": "2026-11-17T20:31:04.917672+00:00",
+    "sha256": "2700c46e92c602db23d07658b34e2ec6c19ef921a6413cdb782fcfd968e79307",
+    "html_file": "data/external/limbusdeck/html/n-corp-mittelhammer-rodion.html"
+  },
+  "collection_issues": []
+}

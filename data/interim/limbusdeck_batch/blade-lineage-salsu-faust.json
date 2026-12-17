@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+  "identity_name": "Blade Lineage Salsu Faust",
+  "meta_description": "Blade Lineage Salsu Faust is a ★★★ Faust identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 239 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Moonlit Blade Dance",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 9,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "At 5+ Poise , Coin Power +1 [On Use] Gain +2 Poise Count 2 . [Heads Hit] Gain 1 Poise 3 . [On Crit] Inflict 1 Red Plum Blossom",
+      "clash_calculator_href": "/en/clash-calculator?a=3,2,3&alv=67&aid=blade-lineage-salsu-faust~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Acupuncture",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "At 7+ Poise , Coin Power +1 [On Use] Gain +2 Poise Count 1 . [On Hit] Gain +2 Poise Count Deal +30% damage on Critical Hit 2 . [On Hit] Inflict 1 Bind next turn [On Crit] Inflict 2 Red Plum Blossom",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=67&aid=blade-lineage-salsu-faust~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Red Plum Blossoms Scatter",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal +3% damage for every Red Plum Blossom on target Coin Power +1 for every 7 Poise on self (max 3) [Clash Win] Consume half the Poise Count on self, then gain Poise equal to the Poise Count consumed (max 10) This Skill does not consume Red Plum Blossom On Crit 1 . [On Crit] Inflict 5 Red Plum Blossom [On Crit] If target has 10 Red Plum Blossom , inflict 1 Slash Fragility 2 . [On Crit] Inflict 5 Red Plum Blossom [On Crit] If target has 10 Red Plum Blossom , inflict 1 Slash Fragility",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=67&aid=blade-lineage-salsu-faust~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Redirect",
+      "text": "Gloom Redirect Guard Base Power 10 Coin × 1 + 4 Max 14 [On Use] For every 4 Poise on self, gain Final Power +1 (max 5)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Sanguine Plum Blossoms",
+      "text": "Combat Sanguine Plum Blossoms Pride x 4 Owned , Own 4+ Pride sin resources [ Enemy ] Defense +1 On Crit, inflict 1 Red Plum Blossom If target has 10 Red Plum Blossom , inflict 1 Defense Level Down instead (max 6 times)"
+    },
+    {
+      "type": "support",
+      "name": "Lingering Bladepoint",
+      "text": "Support Lingering Bladepoint Pride x 4 Owned , Own 4+ Pride sin resources [ Enemy ] Defense +1 When the ally with the earliest Deployment order hits Critically using a Slash Skill, inflict 1 Defense Level Down (max 3 times per enemy per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/blade-lineage-salsu-faust",
+    "retrieved_at_utc": "2026-11-17T19:19:48.204705+00:00",
+    "sha256": "a6aa57f8c7bdb3edfabe396ff01decb9d63bc64ab62b02f2d12660fb6654c63f",
+    "html_file": "data/external/limbusdeck/html/blade-lineage-salsu-faust.html"
+  }
+}

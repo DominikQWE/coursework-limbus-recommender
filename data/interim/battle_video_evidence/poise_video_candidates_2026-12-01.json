@@ -1,0 +1,237 @@
+{
+  "reviewed_on": "2026-12-01",
+  "observation_registry": "data/interim/battle_video_evidence/poise_video_review.json",
+  "discovery_sources": [
+    "https://limbusdeck.com/en/recommended-parties?kw=poise",
+    "https://limbusdeck.com/en/recommended-parties/blade-lineage-guide"
+  ],
+  "review_method": {
+    "scope": "Перевірено сторінки білдів, Related Video, опубліковані метадані YouTube, локальний архів білдів і метадані двох MP4. Інструмент перегляду повертав помилку JavaScript або не відкривав відео, а прямий HTTPS-запит із середовища не підключився.",
+    "verification_policy": "Склад LimbusDeck підтверджує налаштування білду. Використання Identity у записі та поведінка конкретного ефекту потребують спостереження кадрів. Таймкоди й спостереження локальних файлів залишаються в наявному реєстрі."
+  },
+  "review_targets": {
+    "draw_of_the_sword": {
+      "identity": "blade-lineage-mentor-meursault",
+      "skill": "Draw of the Sword",
+      "question": "Поріг 5 Potency, стан до S1 і між монетами, сила кожної монети."
+    },
+    "blade_arc": {
+      "identity": "blade-lineage-salsu-don-quixote",
+      "skill": "Blade Arc",
+      "question": "On Crit монети 2, зміна Potency, одержувачі й додаткова видача Blade Lineage."
+    },
+    "fare_thee_well": {
+      "identity": "blade-lineage-salsu-don-quixote",
+      "skill": "Fare Thee Well!",
+      "question": "On Crit монети 3, зміна Count, одержувачі й додаткова видача Blade Lineage."
+    }
+  },
+  "candidates": [
+    {
+      "video_id": "I95yo8XX9MA",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/blade-lineage-guide",
+      "build_title": "Blade Lineage Guide (Revised)",
+      "build_members": [
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-sinclair",
+        "s-corp-chunokkun-hong-lu",
+        "lcd-osir-team-ishmael",
+        "blade-lineage-salsu-outis"
+      ],
+      "original_url": "https://www.youtube.com/watch?v=I95yo8XX9MA",
+      "channel": "제리",
+      "video_title": "[Limbus Company] Blade Lineage Team Guide - Updated Edition",
+      "link_source": "limbusdeck_related_video",
+      "reason": "Локальний гайд містить бойові демонстрації та спостереження Draw of the Sword обох Identity.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "published_metadata_indexed",
+      "playback_status": "local_copy_available",
+      "review_status": "reviewed_local",
+      "identity_usage_in_video": "both_observed_in_local_review",
+      "local_duplicate": {
+        "video_id": "blade_lineage_guide_revised",
+        "match_basis": "Назва, автор, блоки бойових демонстрацій і локальний SHA-256 за реєстром."
+      },
+      "duplicate_check": "matched_local_reference",
+      "in_game_verified": false,
+      "observations": []
+    },
+    {
+      "video_id": "WPVFh6UDO1E",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/normal-poise-kimsang",
+      "build_title": "Normal Mirror Blade Lineage & Pinky Sinclair Poise Speedrun",
+      "build_members": [
+        "the-house-of-spiders-the-pinky-apprentice-sinclair",
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-salsu-outis",
+        "edgar-family-chief-butler-ryoshu"
+      ],
+      "original_url": "https://www.youtube.com/watch?v=WPVFh6UDO1E",
+      "channel": "림쌤화람",
+      "video_title": "거던 노말런에 관한 잡담 #림버스컴퍼니",
+      "link_source": "limbusdeck_related_video",
+      "reason": "За попереднім переглядом локальна копія містить обговорення, картки складу й короткий бойовий уривок.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "published_metadata_indexed",
+      "playback_status": "local_copy_available",
+      "review_status": "reviewed_local",
+      "identity_usage_in_video": "unknown",
+      "local_duplicate": {
+        "video_id": "mirror_dungeon_normal_discussion",
+        "match_basis": "Оригінальна корейська назва точно збігається з метаданими MP4, SHA-256 збігається з реєстром."
+      },
+      "duplicate_check": "matched_local_reference",
+      "in_game_verified": false,
+      "observations": []
+    },
+    {
+      "video_id": "z5u6Kyyymh4",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/new-blade-lineage",
+      "build_title": "New Blade Lineage Deck",
+      "build_members": [
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-sinclair",
+        "s-corp-chunokkun-hong-lu",
+        "lcd-osir-team-ishmael",
+        "blade-lineage-salsu-outis"
+      ],
+      "original_url": "https://www.youtube.com/watch?v=z5u6Kyyymh4",
+      "channel": "종제봉",
+      "video_title": "뉴 검계덱",
+      "link_source": "limbusdeck_related_video",
+      "reason": "Індексований оригінал зі складом обох цільових Identity на прив’язаній сторінці.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "published_metadata_indexed",
+      "playback_status": "local_copy_available",
+      "review_status": "reviewed_local",
+      "identity_usage_in_video": "both_observed_in_local_review",
+      "local_duplicate": {
+        "video_id": "new_blade_lineage_deck",
+        "match_basis": "Назва, склад і бойовий контекст узгоджуються з кандидатом. SHA-256 зафіксовано в реєстрі локального перегляду."
+      },
+      "duplicate_check": "matched_local_reference",
+      "in_game_verified": false,
+      "observations": []
+    },
+    {
+      "video_id": "TqIHdKyNA3o",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/blade-lineage-poise-bleed-slash-7",
+      "build_title": "Blade Lineage Poise Bleed Slash Build (7 Members)",
+      "build_members": [
+        "blade-lineage-mentor-meursault",
+        "lcd-osir-team-ishmael",
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "s-corp-chunokkun-hong-lu",
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-salsu-sinclair"
+      ],
+      "original_url": "https://www.youtube.com/watch?v=TqIHdKyNA3o",
+      "channel": "Koiodon",
+      "video_title": null,
+      "link_source": "limbusdeck_related_video",
+      "reason": "Склад включає обидві цільові Identity. Є пряме Related Video для семичленного варіанта.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "embed_link_found",
+      "playback_status": "unavailable_in_review_environment",
+      "review_status": "pending_review",
+      "identity_usage_in_video": "unknown",
+      "local_duplicate": null,
+      "duplicate_check": "distinct_from_identified_local_youtube_ids",
+      "in_game_verified": false,
+      "observations": []
+    },
+    {
+      "video_id": "pCSTkKDnugw",
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/blade-lineage-poise-bleed",
+      "build_title": "Blade Lineage Poise-Bleed Slash (Revised)",
+      "build_members": [
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "blade-lineage-salsu-don-quixote",
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-sinclair",
+        "s-corp-chunokkun-hong-lu",
+        "lcd-osir-team-ishmael",
+        "blade-lineage-salsu-outis"
+      ],
+      "original_url": "https://www.youtube.com/watch?v=pCSTkKDnugw",
+      "channel": "림쌤화람",
+      "video_title": null,
+      "link_source": "limbusdeck_related_video",
+      "reason": "Окреме Related Video для того самого складу, інший YouTube ID.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "embed_link_found",
+      "playback_status": "unavailable_in_review_environment",
+      "review_status": "pending_review",
+      "identity_usage_in_video": "unknown",
+      "local_duplicate": null,
+      "duplicate_check": "distinct_from_identified_local_youtube_ids",
+      "in_game_verified": false,
+      "observations": []
+    },
+    {
+      "video_id": "FBBWog0xxoM",
+      "limbusdeck_page": null,
+      "build_title": null,
+      "build_members": null,
+      "original_url": "https://www.youtube.com/watch?v=FBBWog0xxoM",
+      "channel": "SealDoo",
+      "video_title": "[Limbus Company] New Meursault Facade w/ Blade Lineage Team | MD7E 60 Adv + Hidden Boss",
+      "link_source": "youtube_search_fallback",
+      "reason": "Автор описує повне проходження Mirror Dungeon Extreme з Blade Lineage. Наповнення складу і зміни сили від Gifts треба звірити за кадрами.",
+      "targets": ["draw_of_the_sword", "blade_arc", "fare_thee_well"],
+      "availability_status": "published_metadata_indexed",
+      "playback_status": "unavailable_in_review_environment",
+      "review_status": "pending_review",
+      "identity_usage_in_video": "unknown",
+      "local_duplicate": null,
+      "duplicate_check": "distinct_from_identified_local_youtube_ids",
+      "in_game_verified": false,
+      "observations": []
+    }
+  ],
+  "builds_without_related_video": [
+    {
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/blade-lineage-poise-pinky",
+      "build_title": "Blade Lineage Poise Build (Mentor Meursault & Pinky Apprentice Sinclair)",
+      "build_members": [
+        "blade-lineage-mentor-meursault",
+        "lcd-osir-team-ishmael",
+        "blade-lineage-salsu-yi-sang",
+        "blade-lineage-salsu-faust",
+        "blade-lineage-salsu-don-quixote",
+        "the-house-of-spiders-the-pinky-apprentice-sinclair",
+        "s-corp-chunokkun-hong-lu"
+      ],
+      "original_url": null,
+      "search_status": "no_matching_video_found",
+      "reason": "У поточній сторінці й збереженому HTML немає секції Related Video для цього білду. Збігів за назвою і складом не встановлено."
+    },
+    {
+      "limbusdeck_page": "https://limbusdeck.com/en/recommended-parties/blade-lineage-poise-bleed-shi-faust",
+      "build_title": "Blade Lineage Poise Bleed Build (LCD Ishmael & Shi Faust)",
+      "build_members": [
+        "lcd-osir-team-ishmael",
+        "s-corp-chunokkun-hong-lu",
+        "blade-lineage-mentor-meursault",
+        "blade-lineage-salsu-sinclair",
+        "blade-lineage-salsu-yi-sang",
+        "shi-assoc-east-section-3-faust",
+        "blade-lineage-salsu-don-quixote"
+      ],
+      "original_url": null,
+      "search_status": "no_matching_video_found",
+      "reason": "Сторінка містить обидві цільові Identity. Збігів YouTube за назвою і складом не встановлено."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+  "identity_name": "Haute Couture::Le Noir Footwear Hall Ryōshū",
+  "meta_description": "Haute Couture::Le Noir Footwear Hall Ryoshu (Haute Couture::Le Noir Footwear Hall Ryōshū) is a ★★★ Ryoshu identity in Limbus Company (Tremor, Charge). See skills, passives, resistances, HP 282 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "You, Revolting Thing.",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Combat Start] At 3+ Preservation Potency and 12+ Preservation Count, consume 6 Preservation Count to gain Shield equal to 5% of this unit's max HP (2 times per turn) [On Use] At fewer than 12 Preservation Count, gain +2 Preservation Count [On Use] At 50+ Le Noir Gabardine Overcoat, Clash Power +1 and deal +30% damage [On Use] Consume up to 15 Armure Éveillée to apply the following: - Final Power +1 - Deal +( Armure Éveillée consumed x 3)% damage (max 45%) 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Gain +5 Preservation Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=haute-couture-le-noir-footwear-hall-ryoshu~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Come and Try It On",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[On Use] - At 12+ Preservation Count, consume 6 Preservation Count to gain Final Power +1 and deal +20% damage - Gain +4 Preservation Count [On Use] At 50+ Le Noir Gabardine Overcoat, deal +15% damage [On Use] Consume up to 20 Armure Éveillée to apply the following: - Final Power +1 - Deal +( Armure Éveillée consumed)% damage (max 20%) 1 . [On Hit] Gain +( Preservation Potency + 3) Preservation Count (max 6) 2 . [On Hit] Inflict 2 Tremor and +2 Tremor Count 3 . [On Hit] At 3+ Preservation Potency, trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=haute-couture-le-noir-footwear-hall-ryoshu~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Triple Stamped Stitching",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Charge (Boost)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Combat Start] Gain 20 Le Noir Gabardine Overcoat (once per turn) [On Use] - At 10+ Preservation Count, consume up to 20 Preservation Count to deal +( Preservation Count consumed)% damage (max 20%) - Gain +5 Preservation Count [On Use] For every 30 Le Noir Gabardine Overcoat, Clash Power +1 and deal +20% damage (max 3 and 60% respectively) 1 . [On Hit] Gain +5 Preservation Count 2 . [On Hit] Inflict 3 Tremor and +3 Tremor Count 3 . Deal +(Le Noir Gabardine Overcoat Stack)% damage (max 100%) [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1 [On Hit] At 3+ Preservation Potency, trigger Tremor Burst 2 times; then, reduce target's Tremor Count by 2",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=haute-couture-le-noir-footwear-hall-ryoshu~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Tch. Stupid Customer. You're Wrinkling the Merchandise!",
+      "text": "Sloth Tch. Stupid Customer. You're Wrinkling the Merchandise! Counter Base Power 5 Coin × 2 + 4 Max 13 Tremor (Inflict) Charge (Boost) [Clashable Counter] [Combat Start] - At 60+ Le Noir Gabardine Overcoat, convert the said effect into Armure Éveillée next turn - At fewer than 60 Armure Éveillée , convert the said effect into Le Noir Gabardine Overcoat next turn [Before Use] At 60+ Armure Éveillée , activate as \"Single Kick - Couture Multiple\" (once per turn) - If the above effect was triggered, consume all Armure Éveillée at Attack End [On Use] At 3+/5+ Preservation Potency on self, Coin Power +1/+2 [On Use] Gain +2 Preservation Count (2 times per turn) 2 . Unbreakable Coin [On Hit] Inflict 2 Tremor (2 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Le Noir: Gabardine Fabric",
+      "text": "Combat Le Noir: Gabardine Fabric Upon entering the field, gain 25 Le Noir Gabardine Overcoat Turn Start: - Gain Shield equal to ((Le Noir Gabardine Overcoat + Armure Éveillée ) / 5)% of this unit's max HP - If this unit has Armure Éveillée , convert \"Triple Stamped Stitching\" into \"Single Kick - Couture Multiple\""
+    },
+    {
+      "type": "combat",
+      "name": "Conservation",
+      "text": "Combat Conservation Gain 1 Preservation Potency for every 10 cumulative Preservation Count this unit consumes in this Encounter Turn End: At fewer than 3 Preservation Potency, consume all Preservation Count to gain ( Preservation Count consumed x 5) Shield next turn At 3+ Preservation Potency, this unit's Base Skills gain +1 more Preservation Count when this unit has fewer than 12 Preservation Count On Base Attack Skill Use, - If target has 6+ Tremor Potency, Coin Power +1 - At 3+ Preservation Potency, Coin Power +1 - Deal +( Preservation Potency x 2)% damage (max 10%) · If the said Skill is \"Triple Stamped Stitching\" or \"Single Kick - Couture Multiple\", deal +( Preservation Potency x 4)% damage instead (max 20%)"
+    },
+    {
+      "type": "combat",
+      "name": "Feedback",
+      "text": "Combat Feedback Sloth x 1 Owned , Own 1+ Sloth sin resources Pride x 1 Owned , Own 1+ Pride sin resources Envy x 2 Owned , Own 2+ Envy sin resources [ Enemy ] Tremor Potency +2 When triggering Tremor Burst on the enemy, increase the Stagger Threshold raise by +15% - At 12+ Preservation Count, consume 1 Preservation Count when triggering Tremor Burst to increase the Stagger Threshold raise by +30% instead (effect applied per target) When hit, if this unit has Shield, inflict 2 Tremor Potency on the attacker (2 times per turn per enemy)"
+    },
+    {
+      "type": "support",
+      "name": "Le Noir's Virtue and Worth",
+      "text": "Support Le Noir's Virtue and Worth Sloth x 6 Owned , Own 6+ Sloth sin resources Among allies that have Charge or Unique Charge , when 1 ally with the earliest Deployment Order triggers Tremor Burst using its Base Skills, increase the Stagger Threshold raise by +12.5%"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+    "retrieved_at_utc": "2026-11-17T19:52:38.851729+00:00",
+    "sha256": "d60d82eda1e7b3ae7ee582e01e9124fb148d3991add9ed2930081ca21c503afc",
+    "html_file": "data/external/limbusdeck/html/haute-couture-le-noir-footwear-hall-ryoshu.html"
+  },
+  "collection_issues": []
+}

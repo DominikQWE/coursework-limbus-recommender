@@ -1,0 +1,2212 @@
+{
+  "source_url": "https://limbusdeck.com/en/recommended-parties",
+  "collected_at": "2026-11-24T14:31:22.917347+00:00",
+  "index_html_sha256": "18e4e8f43a2339b70367434dcd6b557be9d5c8355cbc25b147c03f5904a140d6",
+  "controls": [
+    {
+      "position": 1,
+      "party_slug": "haute-couture-seven-charge",
+      "build_name": "Haute Couture Seven Charge Build",
+      "keyword_tags": "charge",
+      "listing_sinners": "Heathcliff;Sinclair;Don Quixote;Hong Lu;Ryoshu;Rodion;Ishmael",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/haute-couture-seven-charge",
+      "title": "Haute Couture Seven Charge Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "6",
+          "3",
+          "Defense 3",
+          "Res",
+          "Sloth",
+          "8",
+          "4",
+          "Defense 4",
+          "Res",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "1",
+          "Pride",
+          "3",
+          "Res",
+          "Envy",
+          "6",
+          "Res"
+        ],
+        "Attack Types": [
+          "3",
+          "Slash",
+          "14",
+          "%",
+          "9",
+          "Pierce",
+          "43",
+          "%",
+          "9",
+          "Blunt",
+          "43",
+          "%"
+        ],
+        "Defense Types": [
+          "0",
+          "Guard",
+          "0",
+          "%",
+          "1",
+          "Evade",
+          "14",
+          "%",
+          "6",
+          "Counter",
+          "86",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "11",
+          "Tremor",
+          "Inflict",
+          "11",
+          "Consume",
+          "8",
+          "Charge",
+          "Boost",
+          "25"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "bd1f9b7acfc9255106469232446b68e779c8281845f78f5542ab9eb8413120b6"
+    },
+    {
+      "position": 2,
+      "party_slug": "le-rouge-trio-ring-bleed-charge-shredder",
+      "build_name": "Le Rouge Trio & Ring Bleed Charge Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Hong Lu;Sinclair;Faust;Yi Sang;Heathcliff;Gregor;Ishmael",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-rouge-trio-ring-bleed-charge-shredder",
+      "title": "Le Rouge Trio & Ring Bleed Charge Build (Dimension Shredder Yi Sang)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "lce-ego-dimension-shredder-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-dimension-shredder-yi-sang",
+            "display_text": "★★★ Yi Sang LCE E.G.O::Dimension Shredder Yi Sang Rupture Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "lce-ego-aedd-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+            "display_text": "★★★ Gregor LCE E.G.O::AEDD Gregor Charge Rupture"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          }
+        ],
+        "Alternative Identities": [
+          {
+            "source_slug": "w-corp-l4-cleanup-agent-cca-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/w-corp-l4-cleanup-agent-cca-heathcliff",
+            "display_text": "★★★ Heathcliff W Corp. L4 Cleanup Agent - CCA Heathcliff Charge Rupture"
+          },
+          {
+            "source_slug": "r-corp-4th-pack-rabbit-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-rabbit-heathcliff",
+            "display_text": "★★★ Heathcliff R Corp. 4th Pack Rabbit Heathcliff Bleed Charge Rupture"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "10",
+          "5",
+          "Defense 5",
+          "Res",
+          "Sloth",
+          "0",
+          "Gluttony",
+          "4",
+          "Res",
+          "Gloom",
+          "1",
+          "Pride",
+          "2",
+          "Envy",
+          "8",
+          "2",
+          "Defense 2",
+          "Res"
+        ],
+        "Attack Types": [
+          "12",
+          "Slash",
+          "57",
+          "%",
+          "9",
+          "Pierce",
+          "43",
+          "%",
+          "0",
+          "Blunt",
+          "0",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "3",
+          "Evade",
+          "43",
+          "%",
+          "2",
+          "Counter",
+          "29",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "20",
+          "Rupture",
+          "Inflict",
+          "6",
+          "Charge",
+          "Boost",
+          "17"
+        ],
+        "Faction Synergy": [
+          "LCE E.G.O",
+          "2 members",
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "0bf18588f7f8de51065dc91428716848c2dc8ee4c864c04a7cfddfe31aa632f2"
+    },
+    {
+      "position": 3,
+      "party_slug": "le-noir-tremor-charge-pa-room-solemn",
+      "build_name": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Solemn Lament Yi Sang)",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Hong Lu;Ryoshu;Rodion;Yi Sang;Gregor",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-tremor-charge-pa-room-solemn",
+      "title": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Solemn Lament Yi Sang)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "lobotomy-ego-solemn-lament-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-solemn-lament-yi-sang",
+            "display_text": "★★★ Yi Sang Lobotomy E.G.O::Solemn Lament Yi Sang Sinking Tremor (E.G.O-linked · Solemn Lament)"
+          },
+          {
+            "source_slug": "lce-ego-aedd-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+            "display_text": "★★★ Gregor LCE E.G.O::AEDD Gregor Charge Rupture"
+          }
+        ]
+      },
+      "sections": {
+        "E.G.O": [
+          "Yi Sang",
+          "HE",
+          "Solemn Lament Yi Sang",
+          "Load in Deck Builder",
+          "Compare with my deck"
+        ],
+        "Sin Distribution": [
+          "Wrath",
+          "0",
+          "Lust",
+          "0",
+          "Sloth",
+          "9",
+          "4",
+          "Defense 4",
+          "Res",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "4",
+          "1",
+          "Defense 1",
+          "Res",
+          "Pride",
+          "4",
+          "Res",
+          "Envy",
+          "6",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "6",
+          "Slash",
+          "33",
+          "%",
+          "3",
+          "Pierce",
+          "17",
+          "%",
+          "9",
+          "Blunt",
+          "50",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "4",
+          "Counter",
+          "67",
+          "%"
+        ],
+        "Keywords": [
+          "Tremor",
+          "Inflict",
+          "11",
+          "Consume",
+          "8",
+          "Rupture",
+          "Inflict",
+          "3",
+          "Sinking",
+          "Inflict",
+          "3",
+          "Charge",
+          "Boost",
+          "19"
+        ]
+      },
+      "ego": [
+        {
+          "source_slug": "solemn-lament-yi-sang",
+          "source_url": "https://limbusdeck.com/en/database/egos/solemn-lament-yi-sang",
+          "display_text": "HE Solemn Lament Yi Sang"
+        }
+      ],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "19bd85e3be48a31512fab52ca73b898e5787f8e896f3012fbcd1b36aa7283d1b"
+    },
+    {
+      "position": 4,
+      "party_slug": "le-rouge-ncorp-ego-pierce-bleed",
+      "build_name": "Le Rouge & N Corp. E.G.O Pierce Bleed Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Sinclair;Heathcliff;Ishmael;Gregor;Ryoshu;Yi Sang",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-rouge-ncorp-ego-pierce-bleed",
+      "title": "Le Rouge & N Corp. E.G.O Pierce Bleed Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "night-awls-capitano-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/night-awls-capitano-gregor",
+            "display_text": "★★★ Gregor Night Awls Capitano Gregor Bleed Tremor"
+          },
+          {
+            "source_slug": "n-corp-ego-contempt-awe-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-contempt-awe-ryoshu",
+            "display_text": "★★★ Ryoshu N Corp. E.G.O::Contempt, Awe Ryōshū Bleed Tremor"
+          },
+          {
+            "source_slug": "n-corp-ego-fell-bullet-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-fell-bullet-yi-sang",
+            "display_text": "★★★ Yi Sang N Corp. E.G.O::Fell Bullet Yi Sang Bleed Poise"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "5",
+          "Res",
+          "Lust",
+          "10",
+          "4",
+          "Defense 4",
+          "Res",
+          "Sloth",
+          "2",
+          "1",
+          "Defense 1",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "0",
+          "Pride",
+          "3",
+          "1",
+          "Defense 1",
+          "Res",
+          "with defense skills",
+          "Envy",
+          "3",
+          "Res"
+        ],
+        "Attack Types": [
+          "0",
+          "Slash",
+          "0",
+          "%",
+          "17",
+          "Pierce",
+          "94",
+          "%",
+          "1",
+          "Blunt",
+          "6",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "1",
+          "Evade",
+          "17",
+          "%",
+          "3",
+          "Counter",
+          "50",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "21",
+          "Tremor",
+          "Inflict",
+          "7",
+          "Consume",
+          "4",
+          "Poise",
+          "Boost",
+          "4",
+          "Charge",
+          "Boost",
+          "10"
+        ],
+        "Faction Synergy": [
+          "N Corp.",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "56bb84be3cc4bca3ea3765ba6fd006905fd1cde7064dae96b59898110715a511"
+    },
+    {
+      "position": 5,
+      "party_slug": "ring-four-le-rouge-three-bleed-charge",
+      "build_name": "Ring Quartet & Le Rouge Trio Bleed Charge Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Sinclair;Ishmael;Faust;Hong Lu;Rodion;Yi Sang;Heathcliff",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/ring-four-le-rouge-three-bleed-charge",
+      "title": "Ring Quartet & Le Rouge Trio Bleed Charge Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-ring-fauvist-docent-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-docent-rodion",
+            "display_text": "★★★ Rodion The Ring Fauvist Docent Rodion Bleed Sinking"
+          },
+          {
+            "source_slug": "the-ring-pointillist-student-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-pointillist-student-yi-sang",
+            "display_text": "★★★ Yi Sang The Ring Pointillist Student Yi Sang Bleed"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "14",
+          "7",
+          "Defense 7",
+          "Res",
+          "Sloth",
+          "1",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "2",
+          "Pride",
+          "1",
+          "Envy",
+          "5",
+          "Res"
+        ],
+        "Attack Types": [
+          "6",
+          "Slash",
+          "29",
+          "%",
+          "12",
+          "Pierce",
+          "57",
+          "%",
+          "3",
+          "Blunt",
+          "14",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "2",
+          "Evade",
+          "29",
+          "%",
+          "3",
+          "Counter",
+          "43",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "28",
+          "Sinking",
+          "Inflict",
+          "5",
+          "Charge",
+          "Boost",
+          "10"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "2e4a5bb9fc641c527fef1b2cc8958056bfb51c21955ba8f04f652f6f65987fd8"
+    },
+    {
+      "position": 6,
+      "party_slug": "le-noir-tremor-charge-pa-room-dawn",
+      "build_name": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Dawn Office)",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Ryoshu;Hong Lu;Rodion;Meursault;Gregor;Faust",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-tremor-charge-pa-room-dawn",
+      "title": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Dawn Office)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "rosespanner-workshop-fixer-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/rosespanner-workshop-fixer-meursault",
+            "display_text": "★★ Meursault Rosespanner Workshop Fixer Meursault Charge Tremor"
+          },
+          {
+            "source_slug": "dawn-office-rep-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/dawn-office-rep-gregor",
+            "display_text": "★★★ Gregor Dawn Office Rep Gregor Tremor Burn"
+          },
+          {
+            "source_slug": "dawn-office-fixer-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/dawn-office-fixer-faust",
+            "display_text": "★★★ Faust Dawn Office Fixer Faust Burn Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "4",
+          "2",
+          "Defense 2",
+          "Res",
+          "with defense skills",
+          "Lust",
+          "0",
+          "Sloth",
+          "12",
+          "5",
+          "Defense 5",
+          "Res",
+          "Gluttony",
+          "0",
+          "Gloom",
+          "2",
+          "Pride",
+          "6",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "9",
+          "Slash",
+          "43",
+          "%",
+          "0",
+          "Pierce",
+          "0",
+          "%",
+          "12",
+          "Blunt",
+          "57",
+          "%"
+        ],
+        "Defense Types": [
+          "1",
+          "Guard",
+          "14",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "6",
+          "Counter",
+          "86",
+          "%"
+        ],
+        "Keywords": [
+          "Burn",
+          "Inflict",
+          "10",
+          "Tremor",
+          "Inflict",
+          "24",
+          "Consume",
+          "14",
+          "Charge",
+          "Boost",
+          "16"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "8916b9c524f0f5ce0438f65b9cf845a83227ace0902be5fa8c65c52f8b4cebb6"
+    },
+    {
+      "position": 7,
+      "party_slug": "le-rouge-trio-ring-bleed-charge-alteration-rhino",
+      "build_name": "Le Rouge Trio & Ring Bleed Charge Build (Alteration Shop Rodion & Rhino Meursault)",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Hong Lu;Faust;Sinclair;Heathcliff;Ishmael;Rodion;Meursault",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-rouge-trio-ring-bleed-charge-alteration-rhino",
+      "title": "Le Rouge Trio & Ring Bleed Charge Build (Alteration Shop Rodion & Rhino Meursault)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "r-corp-4th-pack-rhino-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-rhino-meursault",
+            "display_text": "★★★ Meursault R Corp. 4th Pack Rhino Meursault Bleed Charge"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "11",
+          "5",
+          "Defense 5",
+          "Res",
+          "Sloth",
+          "2",
+          "1",
+          "Defense 1",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "1",
+          "Pride",
+          "2",
+          "Envy",
+          "7",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "11",
+          "Slash",
+          "52",
+          "%",
+          "9",
+          "Pierce",
+          "43",
+          "%",
+          "1",
+          "Blunt",
+          "5",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "2",
+          "Evade",
+          "29",
+          "%",
+          "3",
+          "Counter",
+          "43",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "22",
+          "Tremor",
+          "Inflict",
+          "3",
+          "Consume",
+          "2",
+          "Charge",
+          "Boost",
+          "16"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "40a7d31f1f9e497259a82607c29e63aca93f26bb3c35c706985aad856da38e73"
+    },
+    {
+      "position": 8,
+      "party_slug": "le-noir-tremor-charge-wu-pa-room",
+      "build_name": "Le Noir Tremor Charge Build (Wu Branch Yi Sang & Public Address Room Hong Lu)",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Ryoshu;Hong Lu;Rodion;Yi Sang;Meursault",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-tremor-charge-wu-pa-room",
+      "title": "Le Noir Tremor Charge Build (Wu Branch Yi Sang & Public Address Room Hong Lu)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "heishou-pack-wu-branch-adept-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/heishou-pack-wu-branch-adept-yi-sang",
+            "display_text": "★★★ Yi Sang Heishou Pack - Wu Branch Adept Yi Sang Rupture Tremor"
+          },
+          {
+            "source_slug": "rosespanner-workshop-fixer-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/rosespanner-workshop-fixer-meursault",
+            "display_text": "★★ Meursault Rosespanner Workshop Fixer Meursault Charge Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "0",
+          "Lust",
+          "0",
+          "Sloth",
+          "11",
+          "5",
+          "Defense 5",
+          "Res",
+          "Gluttony",
+          "2",
+          "1",
+          "Defense 1",
+          "Gloom",
+          "2",
+          "Pride",
+          "4",
+          "Res",
+          "Envy",
+          "5",
+          "Res"
+        ],
+        "Attack Types": [
+          "6",
+          "Slash",
+          "33",
+          "%",
+          "0",
+          "Pierce",
+          "0",
+          "%",
+          "12",
+          "Blunt",
+          "67",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "4",
+          "Counter",
+          "67",
+          "%"
+        ],
+        "Keywords": [
+          "Tremor",
+          "Inflict",
+          "17",
+          "Consume",
+          "11",
+          "Rupture",
+          "Inflict",
+          "3",
+          "Charge",
+          "Boost",
+          "16"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "572664bda62b761cc131562907cb273acdb2872ce9f1713a3bf04b7e6b3bcc8e"
+    },
+    {
+      "position": 9,
+      "party_slug": "le-noir-tremor-charge-pa-room-jeong",
+      "build_name": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Jeong's Office Ishmael, 7 Members)",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Ryoshu;Rodion;Hong Lu;Ishmael;Yi Sang;Meursault",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-tremor-charge-pa-room-jeong",
+      "title": "Le Noir Tremor Charge Build (Public Address Room Hong Lu & Jeong's Office Ishmael, 7 Members)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "jeongs-office-rep-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/jeongs-office-rep-ishmael",
+            "display_text": "★★★ Ishmael Jeong's Office Rep Ishmael Sinking Tremor"
+          },
+          {
+            "source_slug": "lobotomy-ego-solemn-lament-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-solemn-lament-yi-sang",
+            "display_text": "★★★ Yi Sang Lobotomy E.G.O::Solemn Lament Yi Sang Sinking Tremor (E.G.O-linked · Solemn Lament)"
+          },
+          {
+            "source_slug": "rosespanner-workshop-fixer-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/rosespanner-workshop-fixer-meursault",
+            "display_text": "★★ Meursault Rosespanner Workshop Fixer Meursault Charge Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "E.G.O": [
+          "Yi Sang",
+          "HE",
+          "Solemn Lament Yi Sang",
+          "Load in Deck Builder",
+          "Compare with my deck"
+        ],
+        "Sin Distribution": [
+          "Wrath",
+          "1",
+          "Lust",
+          "0",
+          "Sloth",
+          "12",
+          "5",
+          "Defense 5",
+          "Res",
+          "Gluttony",
+          "0",
+          "Gloom",
+          "5",
+          "1",
+          "Defense 1",
+          "Res",
+          "Pride",
+          "6",
+          "1",
+          "Defense 1",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "6",
+          "Slash",
+          "29",
+          "%",
+          "3",
+          "Pierce",
+          "14",
+          "%",
+          "12",
+          "Blunt",
+          "57",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "5",
+          "Counter",
+          "71",
+          "%"
+        ],
+        "Keywords": [
+          "Tremor",
+          "Inflict",
+          "18",
+          "Consume",
+          "9",
+          "Sinking",
+          "Inflict",
+          "7",
+          "Charge",
+          "Boost",
+          "16"
+        ]
+      },
+      "ego": [
+        {
+          "source_slug": "solemn-lament-yi-sang",
+          "source_url": "https://limbusdeck.com/en/database/egos/solemn-lament-yi-sang",
+          "display_text": "HE Solemn Lament Yi Sang"
+        }
+      ],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "96330720a0ef80c5ceea335fb77182043408a7a024fbc046165ef7ff9ca17aab"
+    },
+    {
+      "position": 10,
+      "party_slug": "le-rouge-bleed-charge-no-season7",
+      "build_name": "Le Rouge Bleed Charge Build (No Season 7 Identities)",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Sinclair;Heathcliff;Ishmael;Don Quixote;Yi Sang;Meursault",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-rouge-bleed-charge-no-season7",
+      "title": "Le Rouge Bleed Charge Build (No Season 7 Identities)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "the-ring-pointillist-student-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-pointillist-student-yi-sang",
+            "display_text": "★★★ Yi Sang The Ring Pointillist Student Yi Sang Bleed"
+          },
+          {
+            "source_slug": "r-corp-4th-pack-rhino-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/r-corp-4th-pack-rhino-meursault",
+            "display_text": "★★★ Meursault R Corp. 4th Pack Rhino Meursault Bleed Charge"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "9",
+          "4",
+          "Defense 4",
+          "Res",
+          "Sloth",
+          "3",
+          "1",
+          "Defense 1",
+          "Res",
+          "with defense skills",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "2",
+          "Pride",
+          "1",
+          "Envy",
+          "5",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "2",
+          "Slash",
+          "11",
+          "%",
+          "12",
+          "Pierce",
+          "67",
+          "%",
+          "4",
+          "Blunt",
+          "22",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "1",
+          "Evade",
+          "17",
+          "%",
+          "3",
+          "Counter",
+          "50",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "16",
+          "Tremor",
+          "Consume",
+          "2",
+          "Charge",
+          "Boost",
+          "17"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "85c3cb40c27a56ae568fe565d1131b84f6d8a9d1be50cf0d71a87ddad6b6c927"
+    },
+    {
+      "position": 11,
+      "party_slug": "la-manchaland-le-rouge-lust-bleed",
+      "build_name": "La Manchaland & Le Rouge Lust Bleed Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Don Quixote;Sinclair;Heathcliff;Ishmael;Meursault;Rodion;Gregor",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/la-manchaland-le-rouge-lust-bleed",
+      "title": "La Manchaland & Le Rouge Lust Bleed Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-manager-of-la-manchaland-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-manager-of-la-manchaland-don-quixote",
+            "display_text": "★★★ Don Quixote The Manager of La Manchaland Don Quixote Bleed"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "the-prince-of-la-manchaland-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-prince-of-la-manchaland-meursault",
+            "display_text": "★★★ Meursault The Prince of La Manchaland Meursault Bleed Rupture"
+          },
+          {
+            "source_slug": "the-princess-of-la-manchaland-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+            "display_text": "★★★ Rodion The Princess of La Manchaland Rodion Bleed Rupture"
+          },
+          {
+            "source_slug": "the-priest-of-la-manchaland-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-priest-of-la-manchaland-gregor",
+            "display_text": "★★★ Gregor The Priest of La Manchaland Gregor Bleed Rupture"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "4",
+          "Res",
+          "Lust",
+          "14",
+          "7",
+          "Defense 7",
+          "Res",
+          "Sloth",
+          "1",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "0",
+          "Pride",
+          "3",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "3",
+          "Slash",
+          "14",
+          "%",
+          "15",
+          "Pierce",
+          "71",
+          "%",
+          "3",
+          "Blunt",
+          "14",
+          "%"
+        ],
+        "Defense Types": [
+          "1",
+          "Guard",
+          "14",
+          "%",
+          "1",
+          "Evade",
+          "14",
+          "%",
+          "5",
+          "Counter",
+          "71",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "27",
+          "Rupture",
+          "Inflict",
+          "9",
+          "Charge",
+          "Boost",
+          "10"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "e6ae95938f7ff4bc2afddbea1e3032e44c75c2e30642897f28e3e4b5b562c957"
+    },
+    {
+      "position": 12,
+      "party_slug": "le-noir-tremor-pa-room-regret",
+      "build_name": "Le Noir Tremor Build (Public Address Room Hong Lu & Regret Faust)",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Rodion;Hong Lu;Ryoshu;Faust;Sinclair",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-tremor-pa-room-regret",
+      "title": "Le Noir Tremor Build (Public Address Room Hong Lu & Regret Faust)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "lobotomy-ego-regret-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-regret-faust",
+            "display_text": "★★★ Faust Lobotomy E.G.O::Regret Faust Tremor"
+          },
+          {
+            "source_slug": "zwei-assoc-south-section-6-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/zwei-assoc-south-section-6-sinclair",
+            "display_text": "★★ Sinclair Zwei Assoc. South Section 6 Sinclair Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "2",
+          "Lust",
+          "0",
+          "Sloth",
+          "10",
+          "4",
+          "Defense 4",
+          "Res",
+          "Gluttony",
+          "0",
+          "Gloom",
+          "4",
+          "2",
+          "Defense 2",
+          "Res",
+          "with defense skills",
+          "Pride",
+          "4",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "3",
+          "Slash",
+          "17",
+          "%",
+          "0",
+          "Pierce",
+          "0",
+          "%",
+          "15",
+          "Blunt",
+          "83",
+          "%"
+        ],
+        "Defense Types": [
+          "1",
+          "Guard",
+          "17",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "5",
+          "Counter",
+          "83",
+          "%"
+        ],
+        "Keywords": [
+          "Tremor",
+          "Inflict",
+          "15",
+          "Consume",
+          "10",
+          "Charge",
+          "Boost",
+          "15"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "811f193706209ad60a94617c5c62a6ffcff7056e95e8568baa67b743382e4b94"
+    },
+    {
+      "position": 13,
+      "party_slug": "ncorp-haute-couture-bleed-tremor",
+      "build_name": "N Corp. & Haute Couture Bleed Tremor Build (Public Address Room Hong Lu & Boutique Ishmael)",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Yi Sang;Don Quixote;Ryoshu;Hong Lu;Ishmael;Outis;Gregor",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/ncorp-haute-couture-bleed-tremor",
+      "title": "N Corp. & Haute Couture Bleed Tremor Build (Public Address Room Hong Lu & Boutique Ishmael)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "n-corp-ego-fell-bullet-yi-sang",
+            "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-fell-bullet-yi-sang",
+            "display_text": "★★★ Yi Sang N Corp. E.G.O::Fell Bullet Yi Sang Bleed Poise"
+          },
+          {
+            "source_slug": "n-corp-mittelhammer-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/n-corp-mittelhammer-don-quixote",
+            "display_text": "★★ Don Quixote N Corp. Mittelhammer Don Quixote Tremor Bleed"
+          },
+          {
+            "source_slug": "n-corp-ego-contempt-awe-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-contempt-awe-ryoshu",
+            "display_text": "★★★ Ryoshu N Corp. E.G.O::Contempt, Awe Ryōshū Bleed Tremor"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-3f-public-address-room-hong-lu",
+            "display_text": "★★★ Hong Lu Haute Couture::Le Noir 3F Public Address Room Hong Lu Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "t-corp-class-3-vdcu-staff-outis",
+            "source_url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-vdcu-staff-outis",
+            "display_text": "★★★ Outis T Corp. Class 3 VDCU Staff Outis Tremor"
+          },
+          {
+            "source_slug": "night-awls-capitano-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/night-awls-capitano-gregor",
+            "display_text": "★★★ Gregor Night Awls Capitano Gregor Bleed Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "4",
+          "Res",
+          "Lust",
+          "9",
+          "3",
+          "Defense 3",
+          "Res",
+          "Sloth",
+          "6",
+          "3",
+          "Defense 3",
+          "Res",
+          "Gluttony",
+          "1",
+          "Gloom",
+          "1",
+          "Pride",
+          "4",
+          "1",
+          "Defense 1",
+          "Res",
+          "Envy",
+          "3",
+          "Res"
+        ],
+        "Attack Types": [
+          "0",
+          "Slash",
+          "0",
+          "%",
+          "12",
+          "Pierce",
+          "57",
+          "%",
+          "9",
+          "Blunt",
+          "43",
+          "%"
+        ],
+        "Defense Types": [
+          "4",
+          "Guard",
+          "57",
+          "%",
+          "0",
+          "Evade",
+          "0",
+          "%",
+          "3",
+          "Counter",
+          "43",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "16",
+          "Tremor",
+          "Inflict",
+          "16",
+          "Consume",
+          "9",
+          "Poise",
+          "Boost",
+          "4",
+          "Charge",
+          "Boost",
+          "8"
+        ],
+        "Faction Synergy": [
+          "N Corp.",
+          "3 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "2ecddaab15f90e4de9aa3b11133d01df2903572a01672fe9d29b7a05ce511d66"
+    },
+    {
+      "position": 14,
+      "party_slug": "crimson-god-ring-bleed-charge-alteration-fauvist",
+      "build_name": "Crimson God & Ring Bleed Charge Build (Alteration Shop Rodion & Fauvist Meursault)",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Sinclair;Ishmael;Hong Lu;Faust;Gregor;Rodion;Meursault",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/crimson-god-ring-bleed-charge-alteration-fauvist",
+      "title": "Crimson God & Ring Bleed Charge Build (Alteration Shop Rodion & Fauvist Meursault)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "lce-ego-aedd-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+            "display_text": "★★★ Gregor LCE E.G.O::AEDD Gregor Charge Rupture"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "the-ring-fauvist-student-meursault",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-student-meursault",
+            "display_text": "★★★ Meursault The Ring Fauvist Student Meursault Bleed Sinking"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "3",
+          "Res",
+          "Lust",
+          "10",
+          "5",
+          "Defense 5",
+          "Res",
+          "Sloth",
+          "2",
+          "1",
+          "Defense 1",
+          "Gluttony",
+          "3",
+          "Res",
+          "Gloom",
+          "1",
+          "Pride",
+          "3",
+          "Res",
+          "Envy",
+          "6",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "12",
+          "Slash",
+          "57",
+          "%",
+          "6",
+          "Pierce",
+          "29",
+          "%",
+          "3",
+          "Blunt",
+          "14",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "2",
+          "Evade",
+          "29",
+          "%",
+          "3",
+          "Counter",
+          "43",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "20",
+          "Tremor",
+          "Inflict",
+          "3",
+          "Consume",
+          "2",
+          "Rupture",
+          "Inflict",
+          "3",
+          "Sinking",
+          "Inflict",
+          "4",
+          "Charge",
+          "Boost",
+          "14"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "8e32663866fd1f144a3cef5c57b71555f77b64d3f8a9e6db406fe8d1e728e8af"
+    },
+    {
+      "position": 15,
+      "party_slug": "crimson-god-ring-bleed-charge-docent",
+      "build_name": "Crimson God & Ring Bleed Charge Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Hong Lu;Faust;Sinclair;Ishmael;Gregor;Rodion",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/crimson-god-ring-bleed-charge-docent",
+      "title": "Crimson God & Ring Bleed Charge Build (Docent Rodion, 6 Members)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "lce-ego-aedd-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+            "display_text": "★★★ Gregor LCE E.G.O::AEDD Gregor Charge Rupture"
+          },
+          {
+            "source_slug": "the-ring-fauvist-docent-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-docent-rodion",
+            "display_text": "★★★ Rodion The Ring Fauvist Docent Rodion Bleed Sinking"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "2",
+          "Lust",
+          "10",
+          "5",
+          "Defense 5",
+          "Res",
+          "Sloth",
+          "0",
+          "Gluttony",
+          "3",
+          "Res",
+          "Gloom",
+          "2",
+          "Pride",
+          "1",
+          "Envy",
+          "6",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "9",
+          "Slash",
+          "50",
+          "%",
+          "6",
+          "Pierce",
+          "33",
+          "%",
+          "3",
+          "Blunt",
+          "17",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "2",
+          "Evade",
+          "33",
+          "%",
+          "2",
+          "Counter",
+          "33",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "21",
+          "Rupture",
+          "Inflict",
+          "3",
+          "Sinking",
+          "Inflict",
+          "5",
+          "Charge",
+          "Boost",
+          "11"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "4c94e9cc617242da48c984ecf61fdf4ab9daef902d4f50c8835d33f16e985792"
+    },
+    {
+      "position": 16,
+      "party_slug": "le-noir-le-rouge-tremor-charge",
+      "build_name": "Le Noir & Le Rouge Tremor Charge Build",
+      "keyword_tags": "tremor",
+      "listing_sinners": "Don Quixote;Rodion;Ryoshu;Sinclair;Ishmael;Outis;Hong Lu",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/le-noir-le-rouge-tremor-charge",
+      "title": "Le Noir & Le Rouge Tremor Charge Build",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "haute-couture-le-noir-brand-manager-don-quixote",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-brand-manager-don-quixote",
+            "display_text": "★★★ Don Quixote Haute Couture::Le Noir Brand Manager Don Quixote Charge Tremor"
+          },
+          {
+            "source_slug": "haute-couture-alteration-shop-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-alteration-shop-rodion",
+            "display_text": "★★★ Rodion Haute Couture::Alteration Shop Rodion Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-le-noir-footwear-hall-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-noir-footwear-hall-ryoshu",
+            "display_text": "★★★ Ryoshu Haute Couture::Le Noir Footwear Hall Ryōshū Tremor Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "t-corp-class-3-vdcu-staff-outis",
+            "source_url": "https://limbusdeck.com/en/database/identities/t-corp-class-3-vdcu-staff-outis",
+            "display_text": "★★★ Outis T Corp. Class 3 VDCU Staff Outis Tremor"
+          },
+          {
+            "source_slug": "district-20-yurodivy-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/district-20-yurodivy-hong-lu",
+            "display_text": "★★★ Hong Lu District 20 Yurodivy Hong Lu Tremor"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "2",
+          "Lust",
+          "5",
+          "2",
+          "Defense 2",
+          "Res",
+          "Sloth",
+          "10",
+          "5",
+          "Defense 5",
+          "Res",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "1",
+          "Pride",
+          "4",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "3",
+          "Slash",
+          "14",
+          "%",
+          "8",
+          "Pierce",
+          "38",
+          "%",
+          "10",
+          "Blunt",
+          "48",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "29",
+          "%",
+          "1",
+          "Evade",
+          "14",
+          "%",
+          "4",
+          "Counter",
+          "57",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "7",
+          "Tremor",
+          "Inflict",
+          "12",
+          "Consume",
+          "10",
+          "Charge",
+          "Boost",
+          "18"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "ec82db1e0854a757b42a60111a418d6ae45221217f9fa7a3e5eebf1ee9ff7751"
+    },
+    {
+      "position": 17,
+      "party_slug": "ring-le-rouge-bleed-charge-red-eyes",
+      "build_name": "Ring & Le Rouge Bleed Charge Build (Red Eyes & Penitence Ryōshū)",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Hong Lu;Faust;Ishmael;Sinclair;Ryoshu;Gregor",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/ring-le-rouge-bleed-charge-red-eyes",
+      "title": "Ring & Le Rouge Bleed Charge Build (Red Eyes & Penitence Ryōshū)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          },
+          {
+            "source_slug": "lobotomy-ego-red-eyes-and-penitence-ryoshu",
+            "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-red-eyes-and-penitence-ryoshu",
+            "display_text": "★★★ Ryoshu Lobotomy E.G.O::Red Eyes & Penitence Ryōshū Bleed Charge"
+          },
+          {
+            "source_slug": "lce-ego-aedd-gregor",
+            "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+            "display_text": "★★★ Gregor LCE E.G.O::AEDD Gregor Charge Rupture"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "2",
+          "Lust",
+          "10",
+          "5",
+          "Defense 5",
+          "Res",
+          "Sloth",
+          "0",
+          "Gluttony",
+          "3",
+          "Res",
+          "Gloom",
+          "2",
+          "Pride",
+          "1",
+          "Envy",
+          "6",
+          "1",
+          "Defense 1",
+          "Res"
+        ],
+        "Attack Types": [
+          "9",
+          "Slash",
+          "50",
+          "%",
+          "6",
+          "Pierce",
+          "33",
+          "%",
+          "3",
+          "Blunt",
+          "17",
+          "%"
+        ],
+        "Defense Types": [
+          "2",
+          "Guard",
+          "33",
+          "%",
+          "2",
+          "Evade",
+          "33",
+          "%",
+          "2",
+          "Counter",
+          "33",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "19",
+          "Rupture",
+          "Inflict",
+          "3",
+          "Charge",
+          "Boost",
+          "11"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "6495a5331027a54420621b0c5ea261c31c94a0b238efaaf9b2603fd6498193f6"
+    },
+    {
+      "position": 18,
+      "party_slug": "ring-kurokumo-bleed-crimson-god",
+      "build_name": "Ring & Kurokumo Bleed Build",
+      "keyword_tags": "bleed",
+      "listing_sinners": "Hong Lu;Faust;Heathcliff;Ishmael;Rodion;Sinclair",
+      "has_bench_marker": "no",
+      "source_url": "https://limbusdeck.com/en/recommended-parties/ring-kurokumo-bleed-crimson-god",
+      "title": "Ring & Kurokumo Bleed Build (Crimson God Sinclair)",
+      "roles": {
+        "Deck Members": [
+          {
+            "source_slug": "the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-nursefather-hong-lu",
+            "display_text": "★★★ Hong Lu The House of Spiders: The Ring Nursefather Hong Lu Bleed Charge"
+          },
+          {
+            "source_slug": "the-house-of-spiders-the-ring-apprentice-faust",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-house-of-spiders-the-ring-apprentice-faust",
+            "display_text": "★★★ Faust The House of Spiders: The Ring Apprentice Faust Bleed Charge"
+          },
+          {
+            "source_slug": "kurokumo-clan-wakashu-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-wakashu-heathcliff",
+            "display_text": "★★★ Heathcliff Kurokumo Clan Wakashu Heathcliff Bleed"
+          },
+          {
+            "source_slug": "kurokumo-clan-captain-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-captain-ishmael",
+            "display_text": "★★★ Ishmael Kurokumo Clan Captain Ishmael Bleed"
+          },
+          {
+            "source_slug": "the-ring-fauvist-docent-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-docent-rodion",
+            "display_text": "★★★ Rodion The Ring Fauvist Docent Rodion Bleed Sinking"
+          },
+          {
+            "source_slug": "haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-the-crimson-god-of-le-rouge-sinclair",
+            "display_text": "★★★ Sinclair Haute Couture::The Crimson God of Le Rouge Sinclair Bleed Charge"
+          }
+        ],
+        "Alternative Identities": [
+          {
+            "source_slug": "the-princess-of-la-manchaland-rodion",
+            "source_url": "https://limbusdeck.com/en/database/identities/the-princess-of-la-manchaland-rodion",
+            "display_text": "★★★ Rodion The Princess of La Manchaland Rodion Bleed Rupture"
+          },
+          {
+            "source_slug": "haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-le-rouge-king-of-needleworks-heathcliff",
+            "display_text": "★★★ Heathcliff Haute Couture::Le Rouge King of Needleworks Heathcliff Bleed Charge"
+          },
+          {
+            "source_slug": "haute-couture-boutique-du-rouge-ishmael",
+            "source_url": "https://limbusdeck.com/en/database/identities/haute-couture-boutique-du-rouge-ishmael",
+            "display_text": "★★★ Ishmael Haute Couture::Boutique du Rouge Ishmael Bleed Charge"
+          }
+        ]
+      },
+      "sections": {
+        "Sin Distribution": [
+          "Wrath",
+          "2",
+          "Lust",
+          "12",
+          "6",
+          "Defense 6",
+          "Res",
+          "Sloth",
+          "0",
+          "Gluttony",
+          "2",
+          "Gloom",
+          "1",
+          "Pride",
+          "3",
+          "Res",
+          "Envy",
+          "4",
+          "Res"
+        ],
+        "Attack Types": [
+          "12",
+          "Slash",
+          "67",
+          "%",
+          "3",
+          "Pierce",
+          "17",
+          "%",
+          "3",
+          "Blunt",
+          "17",
+          "%"
+        ],
+        "Defense Types": [
+          "1",
+          "Guard",
+          "17",
+          "%",
+          "3",
+          "Evade",
+          "50",
+          "%",
+          "2",
+          "Counter",
+          "33",
+          "%"
+        ],
+        "Keywords": [
+          "Bleed",
+          "Inflict",
+          "24",
+          "Sinking",
+          "Inflict",
+          "5",
+          "Charge",
+          "Boost",
+          "3"
+        ],
+        "Faction Synergy": [
+          "House of Spiders",
+          "2 members"
+        ]
+      },
+      "ego": [],
+      "updated_at": "2026-11-10",
+      "source_html_sha256": "a7e295dd12ad7307d53a55f6571bc717cfbe74ac94ad7027ae6b76e892c4c94b"
+    }
+  ]
+}

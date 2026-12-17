@@ -1,0 +1,40 @@
+{
+  "experiment": "support_effect_rule_based_v5",
+  "created_at_utc": "2026-11-14T14:05:35.405371+00:00",
+  "classifier_source": "src\\recommender\\support_effect_classifier.py",
+  "classifier_sha256": "ec3dde2509af407e9fd137c54e9b561c6bad50a29acf2469cff09946560e1cea",
+  "annotation_source": "data\\interim\\support_effect_annotation_sample.csv",
+  "annotation_sha256": "9420d20fe89f08a5b7b58fcdf922d37e9ff6265b034a80de354dce15519c2fe7",
+  "sample_size": 30,
+  "dataset_role": "development_diagnostic",
+  "test_suite_result": "155 passed, step 310",
+  "new_classes": [
+    "attack_power_up",
+    "defense_power_up",
+    "protection_gain",
+    "sp_loss",
+    "ammo_restore"
+  ],
+  "metrics": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 9,
+    "micro_precision": 1.0,
+    "micro_recall": 0.7906976744186046,
+    "micro_f1": 0.8831168831168831
+  },
+  "comparison": {
+    "previous_version": "v4",
+    "previous_micro_f1": 0.8055555555555556,
+    "f1_improvement_percentage_points": 7.75613275613275
+  },
+  "limitations": [
+    "The development sample was used to design rules.",
+    "These metrics do not measure unseen-data generalization.",
+    "Gold labels require independent semantic review.",
+    "Remaining effect classes are not yet implemented.",
+    "Tooltip text may cause contextual false positives.",
+    "The classifier is rule-based, not ML-trained.",
+    "The independent holdout has not been evaluated."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "source_slug": "yearning-mircalla-meursault",
+  "index_metadata": {
+    "display_name": "Yearning-Mircalla Meursault",
+    "sinner": "Meursault",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:18.149314+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Yearning-Mircalla Meursault",
+    "source_url": "https://limbusdeck.com/en/database/egos/yearning-mircalla-meursault",
+    "source_html_sha256": "9ccd513907bfc76b48ecaf66916b6898c7bf320e73a845003ecb696385c480ca",
+    "awakening": {
+      "name": "Yearning - Mircalla",
+      "description_raw": "Skills Yearning - Mircalla Lust Pierce Base Power 5 + Coin x + 4 = Max 21 Coin Power +1 for every 6 Bleed on target (max 2) [Attack End] For 3 turns, lose 10 SP at Turn End 1 . [On Hit] Inflict 2 Bleed [On Hit] At 4+ highest Reson., activate Bleed on target once (target loses 1 Bleed Count) 2 . [On Hit] Inflict 2 Bleed [On Hit] At 4+ highest Reson., activate Bleed on target once (target loses 1 Bleed Count) 3 . Unbreakable Coin [Hit after Clash Win] Inflict +2 Rose Wedge Count [On Hit] Inflict +2 Rose Wedge Count 4 . Unbreakable Coin [Hit after Clash Win] Activate the target's Bleed (1 + (highest Reson./2)) times. (3 times max; target loses Bleed Count equal to the number of times it was activated) [On Kill] When dealing excess damage past the enemy's remaining HP, deal the excess damage as fixed damage between all enemies. (min 1) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 5,
+        "coin_power": 4,
+        "coin_count": 4,
+        "max_power_displayed": 21,
+        "max_power_calculated": 21,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Yearning - Mircalla",
+      "description_raw": "Corrosion Skill Corrosion Yearning - Mircalla Lust Pierce Base Power 6 + Coin x + 4 = Max 22 [Indiscriminate] Targets randomly Coin Power +1 for every 6 ( Bleed on self + Bleed on target) (max 3) [On Use] Consume up to 10% of this unit's max HP and deal (HP consumed / 2) damage to all enemies and allies - At less than 50% of this unit's max HP, inflict and activate 5 Bleed on all allies instead (lose 1 Bleed Count). Heal HP equal to the amount of Bleed damage dealt to allies 1 . [On Hit] Inflict 3 Bleed on self and the target [On Hit] Activate Bleed on self and the target once (both lose 1 Bleed Count) 2 . [On Hit] Inflict 3 Bleed on self and the target [On Hit] Activate Bleed on self and the target once (both lose 1 Bleed Count) 3 . Unbreakable Coin [Hit after Clash Win] Inflict +2 Rose Wedge Count [On Hit] Inflict +2 Rose Wedge Count - If target did not have Rose Wedge , inflict 4 additional Rose Wedge Potency 4 . Unbreakable Coin [Hit after Clash Win] Activate the target's Bleed (1 + (highest Reson./2)) times. (3 times max; target loses Bleed Count equal to the number of times it was activated) [On Kill] When dealing excess damage past the enemy's remaining HP, deal the excess damage as fixed damage between all enemies. (min 1) Bleed (Inflict)",
+      "numeric": {
+        "base_power": 6,
+        "coin_power": 4,
+        "coin_count": 4,
+        "max_power_displayed": 22,
+        "max_power_calculated": 22,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Bloodthirsty Banquet",
+      "description_raw": "When this unit deals or takes Bleed damage, heal HP equal to the Bleed damage (max 10 per turn) - When activating a Skill/Coin effect that inflicts Bleed , if the target has Rose Wedge , inflict 1 Bleed against the target. (2 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 4,
+      "pride": 3,
+      "envy": 4
+    },
+    "sanity_display": {
+      "first_value": 10,
+      "second_value": 20,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Ineffective",
+      "sloth": "Fatal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Ineffective"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

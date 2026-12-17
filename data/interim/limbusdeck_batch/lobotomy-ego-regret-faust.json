@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-regret-faust",
+  "identity_name": "Lobotomy E.G.O::Regret Faust",
+  "meta_description": "Lobotomy E.G.O::Regret Faust is a ★★★ Faust identity in Limbus Company (Tremor). See skills, passives, resistances, HP 265 and speed 3–6, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Contracting Straight-jacket",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +3 Tremor Count [Clash Lose] Gain +3 Tremor Count 1 . [On Hit] Gain +3 Tremor Count [On Hit] Inflict +3 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=68&aid=lobotomy-ego-regret-faust~s1",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Metallic Ringing",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[Combat Start] Consume 5 Tremor Count on self and gain +1 Atk Weight for this Skill [On Use] Gain +4 Tremor Count 1 . [Heads Hit] Gain +1 Tremor Count [On Hit] Inflict 1 Offense Level Down next turn 3 . [On Hit] Inflict 5 Tremor [On Hit] Inflict 1 Plus Coin Drop next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=68&aid=lobotomy-ego-regret-faust~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Unleashed Violence",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 3,
+      "coin_count": 3,
+      "coin_power": 5,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "[Combat Start] Consume 5 Tremor Count on self and gain +1 Atk Weight for this Skill (max +2) [Clash Lose] Lose 20 SP Deal +6% damage for every type of negative effect on target (max 30%) [On Kill] Gain +2 Tremor Count 1 . [On Hit] Trigger Tremor Burst , then deal Wrath damage equal to 30% of the final Stagger Threshold raised by Tremor Burst (max 20) 2 . [On Hit] Trigger Tremor Burst , then deal Wrath damage equal to 30% of the final Stagger Threshold raised by Tremor Burst (max 20) 3 . [On Hit] Trigger Tremor Burst , then deal Wrath damage equal to 30% of the final Stagger Threshold raised by Tremor Burst (max 20) Reduce Tremor Count by 3",
+      "clash_calculator_href": "/en/clash-calculator?a=3,5,3&alv=68&aid=lobotomy-ego-regret-faust~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Gathering Spite",
+      "text": "Gloom Gathering Spite Counter Base Power 9 Coin × 1 + 6 Max 15 [On Use] Gain +6 Tremor Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Coerced Regret",
+      "text": "Combat Coerced Regret Wrath x 6 Owned , Own 6+ Wrath sin resources [ Self ] Clash Power +2 [ Enemy ] Defense +2 - In a Clash, target's Clash Power -1 for every 3 types of negative effect it has (max -2 Clash Power) - When this unit is alive, enemies affected by Tremor Burst gain 2 Defense Level Down (3 times per enemy per turn) - Mental Corruption: If at less than -25 SP at Turn End, gain 2 Bind and 1 Blunt Power Up next turn"
+    },
+    {
+      "type": "support",
+      "name": "Repression Work",
+      "text": "Support Repression Work Wrath x 5 Owned , Own 5+ Wrath sin resources [ Self ] Clash Power +1 In a Clash, if the target of the ally with the slowest Speed has 3+ types of negative effect, target's Clash Power -1"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lobotomy-ego-regret-faust",
+    "retrieved_at_utc": "2026-11-17T20:30:06.510062+00:00",
+    "sha256": "048aa546a5cf6b7da6d598af61eda9da2a6914ac15cae7b5043cd0c9a4ceab48",
+    "html_file": "data/external/limbusdeck/html/lobotomy-ego-regret-faust.html"
+  },
+  "collection_issues": []
+}

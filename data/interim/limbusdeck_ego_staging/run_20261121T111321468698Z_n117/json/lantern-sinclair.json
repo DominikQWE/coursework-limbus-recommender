@@ -1,0 +1,80 @@
+{
+  "source_slug": "lantern-sinclair",
+  "index_metadata": {
+    "display_name": "Lantern Sinclair",
+    "sinner": "Sinclair",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:54.041806+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Lantern Sinclair",
+    "source_url": "https://limbusdeck.com/en/database/egos/lantern-sinclair",
+    "source_html_sha256": "907fd9e40b104895c5782d8d700224acdf00acfeee9e9b62a0b404a616d6422e",
+    "awakening": {
+      "name": "Lantern",
+      "description_raw": "Skills Lantern Gluttony Slash Base Power 18 + Coin x + 6 = Max 24 [Before Attack] At 50%- HP, Atk Weight +2 1 . [On Hit] Inflict 3 Rupture [On Hit] Heal 2 allies with the lowest HP by 15% of Max HP. Rupture (Inflict)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 6,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Lantern",
+      "description_raw": "Corrosion Skill Corrosion Lantern Gluttony Slash Base Power 30 + Coin x -12 = Max 18 [Indiscriminate] Target the unit with the most HP [Before Attack] At 50%- HP, Atk Weight +2 1 . [On Hit] Inflict +3 Rupture Count [On Hit] Inflict 5 Defense Level Down [On Hit] Heal self by 50% of damage dealt Rupture (Inflict)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Fairy Lure",
+      "description_raw": "After defeating an enemy that mainly targets this unit at the start of the combat phase, heal (3 + (Gluttony A-Reson.))% HP",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 4,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Endured",
+      "pride": "Normal",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

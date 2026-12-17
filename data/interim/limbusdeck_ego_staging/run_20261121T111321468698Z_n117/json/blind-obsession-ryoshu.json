@@ -1,0 +1,80 @@
+{
+  "source_slug": "blind-obsession-ryoshu",
+  "index_metadata": {
+    "display_name": "Blind Obsession Ryōshū",
+    "sinner": "Ryoshu",
+    "grade": "TETH",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:29.121907+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Blind Obsession Ryōshū",
+    "source_url": "https://limbusdeck.com/en/database/egos/blind-obsession-ryoshu",
+    "source_html_sha256": "e9446800b0f7b6bb9ac619bea0e5425aeabb4dfe52c1d41c694d6cf3fb76ec4c",
+    "awakening": {
+      "name": "Blind Obsession",
+      "description_raw": "Skills Blind Obsession Pride Slash Base Power 18 + Coin x + 6 = Max 24 [Before Attack] Gain 4 Poise [Turn End] Gain 2 Poise for every unit defeated by this Skill 1 . [On Hit] Gain +2 Charge Count [On Crit] Gain +2 Charge Count Poise (Boost) Charge (Boost)",
+      "numeric": {
+        "base_power": 18,
+        "coin_power": 6,
+        "coin_count": 1,
+        "max_power_displayed": 24,
+        "max_power_calculated": 24,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Blind Obsession",
+      "description_raw": "Corrosion Skill Corrosion Blind Obsession Pride Slash Base Power 30 + Coin x -12 = Max 18 [Indiscriminate] Targets Randomly [Before Attack] Gain 4 Poise . Consume 2 Charge Count to gain 1 Poise (Max 10) [Turn End] Gain +4 Charge Count for every unit defeated by this Skill 1 . [On Hit] Gain +1 Poise Count [On Crit] At 10+ Poise , gain +30% Critical Damage Poise (Boost) Charge (Boost)",
+      "numeric": {
+        "base_power": 30,
+        "coin_power": -12,
+        "coin_count": 1,
+        "max_power_displayed": 18,
+        "max_power_calculated": 18,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Dream Devouring",
+      "description_raw": "On Crit with a Pride affinity Skill, gain 1 Poise Count (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gloom": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": 40,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Fatal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Normal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

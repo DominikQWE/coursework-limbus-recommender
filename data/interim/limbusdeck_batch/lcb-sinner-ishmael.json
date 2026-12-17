@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ishmael",
+  "identity_name": "LCB Sinner Ishmael",
+  "meta_description": "LCB Sinner Ishmael is a ★ Ishmael identity in Limbus Company (Tremor). See skills, passives, resistances, HP 253 and speed 5–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Loggerhead",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=64&aid=lcb-sinner-ishmael~s1",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Slide",
+      "sin": "Gluttony",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 9,
+      "shown_max": 15,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[Clash Win] Inflict 3 Defense Power Down 1 . [On Hit] Inflict 3 Tremor",
+      "clash_calculator_href": "/en/clash-calculator?a=6,9,1&alv=64&aid=lcb-sinner-ishmael~s2",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Shield Bash",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 8,
+      "coin_count": 1,
+      "coin_power": 12,
+      "shown_max": 20,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Consume)"
+      ],
+      "effects_text": "1 . [On Hit] Trigger Tremor Burst ; Inflict 1 Blunt Fragility",
+      "clash_calculator_href": "/en/clash-calculator?a=8,12,1&alv=64&aid=lcb-sinner-ishmael~s3",
+      "clash_calculator_alv": 64,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Wrath Guard Guard Base Power 7 Coin × 1 + 3 Max 10"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Last-ditch Struggle",
+      "text": "Combat Last-ditch Struggle Wrath x 3 Owned , Own 3+ Wrath sin resources [ Self ] Coin Power +1 [ Self ] Clash Power +1 At less than 25% HP, gain +1 clash Power in a clash."
+    },
+    {
+      "type": "support",
+      "name": "Determination to Survive",
+      "text": "Support Determination to Survive Wrath x 6 Owned , Own 6+ Wrath sin resources [ Ally ] Coin Power +1 [ Ally ] Clash Power +1 1 ally with the least HP and less than 50% of Max HP gains +1 Clash Power in a clash."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-ishmael",
+    "retrieved_at_utc": "2026-11-17T19:54:14.344017+00:00",
+    "sha256": "2e9b2f716748d16eeef2dd2eb3c2eeb7f58274692b6aefe40440d1ac4d2aed41",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-ishmael.html"
+  },
+  "collection_issues": []
+}

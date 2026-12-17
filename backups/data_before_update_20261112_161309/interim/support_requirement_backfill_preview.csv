@@ -1,0 +1,2 @@
+﻿id_code,display_name,support_passive_name,old_requirement,proposed_requirement,sin,amount,activation_type,review_status,source
+blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,Nightly Stroll,,3 Pride owned,Pride,3,owned,needs_manual_approval,tests/fixtures/nightly_stroll.html

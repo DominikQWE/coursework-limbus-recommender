@@ -1,0 +1,97 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/t-corp-class-2-collection-staff-rodion",
+  "identity_name": "T Corp. Class 2 Collection Staff Rodion",
+  "meta_description": "T Corp. Class 2 Collection Staff Rodion is a ★★ Rodion identity in Limbus Company (Tremor). See skills, passives, resistances, HP 278 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Prepare To Collect",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "[On Use] Gain +2 Tremor Count [On Use] Clash Power +1 for every 6 Tremor on target (max 2) 1 . [On Hit] Inflict 2 Tremor 2 . [On Hit] Gain +1 Tremor Count [Hit after Clash Win] Inflict +1 Tremor Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=66&aid=t-corp-class-2-collection-staff-rodion~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "T Corp. Martial Suppression",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 5,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)"
+      ],
+      "effects_text": "Deal +5% damage for every Bind on target (max 15%) [On Use] Gain +2 Tremor Count [On Use] Clash Power +1 for every 6 Tremor on target (max 2) 1 . [On Hit] Gain +2 Tremor Count [Hit after Clash Win] Inflict +3 Tremor Count 2 . [On Hit] Inflict 1 Bind next turn [On Hit] If target has 6+ Tremor , inflict 1 Bind next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=4,5,2&alv=66&aid=t-corp-class-2-collection-staff-rodion~s2",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Execute Collections",
+      "sin": "Sloth",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 2,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Tremor (Inflict)",
+        "Tremor (Consume)"
+      ],
+      "effects_text": "Deal +5% damage for every Bind on target (max 20%) [On Use] If target has 8+ Tremor , Clash Power +2 [On Use] Consume 8 Tremor Count on self to gain Coin Power +1 1 . [On Hit] Inflict +3 Tremor Count 2 . [On Hit] Inflict 1 Tremor 3 . [On Hit] Inflict 2 Tremor 4 . [On Hit] Inflict 1 Bind next turn [On Hit] If this unit consumed Tremor Count with Skill use, inflict 2 Bind next turn [On Hit] If this unit is in a Borrowed Time state, inflict 2 Time Moratorium [On Hit] Trigger Tremor Burst ; then, reduce target's Tremor Count by 1",
+      "clash_calculator_href": "/en/clash-calculator?a=2,3,4&alv=66&aid=t-corp-class-2-collection-staff-rodion~s3",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Borrow Time",
+      "text": "Sloth Borrow Time Guard Base Power 15 Coin × 1 + 4 Max 19 Tremor (Inflict) [Combat Start] If this unit is not in a Borrowed Time state, gain 3 Borrowed Time at Turn End (once per turn) [On Use] For this turn: when hit by an enemy, inflict 2 Tremor on target next turn (6 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Golden Time - Standoff",
+      "text": "Combat Golden Time - Standoff Sloth x 5 Owned , Own 5+ Sloth sin resources [ Self ] Defense +10 - Turn End: If this unit's HP is between 16% ~ 20%, instantly heal up to 60% of Max HP, and recover from Stagger. (once per Encounter) - When Clashing against targets that have Time Moratorium , Clash Power +2 - Take -10% damage from targets that have Time Moratorium"
+    },
+    {
+      "type": "support",
+      "name": "T Corp. Martial Arts",
+      "text": "Support T Corp. Martial Arts Sloth x 3 Res , 3-skill Sloth Resonance To 1 ally with the fastest Speed: Clash Power +1 when Clashing against targets that have 5+ Tremor"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/t-corp-class-2-collection-staff-rodion",
+    "retrieved_at_utc": "2026-11-17T20:35:02.188825+00:00",
+    "sha256": "4d8e62e5db2791797a41e884ad2ddceaee7ea2b58ec6341f3148cf9bdae216bc",
+    "html_file": "data/external/limbusdeck/html/t-corp-class-2-collection-staff-rodion.html"
+  },
+  "collection_issues": []
+}

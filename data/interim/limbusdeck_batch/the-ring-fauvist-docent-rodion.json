@@ -1,0 +1,113 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-docent-rodion",
+  "identity_name": "The Ring Fauvist Docent Rodion",
+  "meta_description": "The Ring Fauvist Docent Rodion is a ★★★ Rodion identity in Limbus Company (Bleed, Sinking). See skills, passives, resistances, HP 240 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Vehement Overpainting",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 6,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Deal +5% damage for every type of negative effect on target (max 15%) If target has Palette Vibrante , deal +20% damage [On Use] Clash Power +1 and Final Power +1 for every 4 ( Bleed + Sinking ) on target (max 2) 1 . If target has 4+ types of negative effect, Reuse this Coin (max once) [On Hit] Inflict +1 Bleed Count [On Hit] Inflict 1 Sinking [On Hit] Inflict 1 Mauled Color -Rouge-",
+      "clash_calculator_href": "/en/clash-calculator?a=6,7,1&alv=67&aid=the-ring-fauvist-docent-rodion~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Expression of Primary Colors",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)",
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "Deal +20% damage for every type of negative effect on target (max 60%) If target has Palette Vibrante , deal +20% damage If target has 2+ types of Mauled Color, deal +20% damage [On Use] Final Power +1 for every 4 ( Bleed + Sinking ) on target (max 2) [On Use] Coin Power +1 for every 2 types of negative effects on target (max 3) 1 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 1 Mauled Color -Rouge- 2 . [On Hit] Inflict +2 Sinking Count [On Hit] Inflict 3 Mauled Color -Bleu- [On Hit] If target has 5+ types of negative effect, inflict 1 Touche Hardie",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=the-ring-fauvist-docent-rodion~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Le Fauvisme - Déchaînement Brutal",
+      "sin": "Lust",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "Deal +20% damage for every type of negative effect on target (max 60%) If target has Palette Vibrante , deal +20% damage [Before Use] If target has 6+ types of negative effect, activate as \"Burst Forth the Pulsing Crimson under Your Skin\" (once per turn) [On Use] Coin Power +1 for every 4 ( Bleed + Sinking ) on target (max 2) 1 . [On Hit] Inflict 2 Bleed [On Hit] Inflict 1 Mauled Color -Rouge- 2 . [On Hit] Inflict +2 Bleed Count [On Hit] Inflict 1 Mauled Color -Rouge- 3 . [On Hit] Inflict 2 Sinking [On Hit] Inflict 3 Mauled Color -Bleu- 4 . [On Hit] Inflict +2 Bleed Count [On Hit] If target has 5+ types of negative effect, inflict 1 Touche Hardie next turn [On Hit] Inflict 1 Touche Hardie",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=69&aid=the-ring-fauvist-docent-rodion~s3",
+      "clash_calculator_alv": 69,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Trimming the Medium",
+      "text": "Lust Trimming the Medium Counter Base Power 5 Coin × 2 + 4 Max 13 Bleed (Inflict) Sinking (Inflict) [Clashable Counter] If target has Palette Vibrante , deal +20% damage [Before Use] If this unit does not have Réflexion and if target has 3+ types of negative effect, activate as \"Critique\" [On Use] Final Power +1 for every 4 ( Bleed + Sinking ) on target (max 2) 1 . [On Hit] Inflict 1 Bleed [On Hit] Inflict 1 Mauled Color -Rouge- - If target does not have Mauled Color -Rouge-, inflict 1 additional Mauled Color -Rouge- 2 . [On Hit] Inflict 1 Sinking [On Hit] Inflict 1 Mauled Color -Bleu- - If target does not have Mauled Color -Bleu-, inflict 1 additional Mauled Color -Bleu-"
+    },
+    {
+      "name": "Critique",
+      "text": "Lust Critique Counter Base Power 5 Coin × 1 + 4 Max 9 Bleed (Inflict) Sinking (Inflict) [Clashable Counter] Deal +10% damage for every type of negative effect on target (max 40%) If target has Palette Vibrante , deal +30% damage [On Use] If target has Palette Vibrante , gain 2 Clash Power Up [On Use] If target has 4+ ( Bleed + Sinking ), Final Power +3 [On Use] Clash Power +2 for every 2 types of negative effect on target (max 6) [Skill End] Gain 2 Réflexion 1 . Reuse this Coin for every 3 types of negative effect on target (max 2 times) [On Hit] Inflict 1 Bleed (once per Skill) [On Hit] Inflict 1 Sinking (once per Skill) [On Hit] Randomly inflict 1 Mauled Color -Rouge- or 1 Mauled Color -Bleu- [On Hit] If this Coin is the 3rd Coin used, inflict 1 Touche Hardie"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Mentorship",
+      "text": "Combat Mentorship Turn Start: Gain L'Hommage equal to the number of The Ring Student Identities on the field (once per Encounter) Turn Start: Randomly apply (# of The Ring Student Identities on the field) Offense Level Up or Defense Level Up to any 2 of The Ring Student Identities (max 2, once per Encounter. Prioritizes The Ring Fauvist Students)"
+    },
+    {
+      "type": "combat",
+      "name": "Le Fauvisme - Couleurs Sauvages",
+      "text": "Combat Le Fauvisme - Couleurs Sauvages Combat End: Inflict 1 Palette Vibrante next turn to enemies that have Mauled Color -Rouge-, Mauled Color -Bleu-, and Touche Hardie simultaneously - If target has 3+/6+/9+ Mauled Color -Rouge- and Mauled Color -Bleu- each, inflict 2/3/4 Palette Vibrante instead (amount inflicted is based on the effect that has the least Stack) Turn End: Gain 1 Le Fauvisme - Masque de Loup if any 1 of the following conditions is met - Inflicted Palette Vibrante 3 times (counts as once per turn regardless of the number of times inflicted during combat) - Used \"Critique\" 2 times - Used \"Burst Forth the Pulsing Crimson under Your Skin\""
+    },
+    {
+      "type": "combat",
+      "name": "Needs a Rougher Touch for this Part...!",
+      "text": "Combat Needs a Rougher Touch for this Part...! Lust x 2 Res , 2-skill Lust Resonance Inflict +1 more Mauled Color -Rouge-, Mauled Color -Bleu-, and Touche Hardie"
+    },
+    {
+      "type": "support",
+      "name": "Nice and Slow, Don't Let It Break...",
+      "text": "Support Nice and Slow, Don't Let It Break... Lust x 3 Res , 3-skill Lust Resonance [ Enemy ] Bleed Potency +1 [ Enemy ] Sinking Potency +1 [ Self ] Defense +1 Apply the following effects to the Identity with the earliest Deployment order: - If Lust Reson. is of an odd number, inflict +1 more Bleed Potency - If Lust Reson. is of an even number, inflict +1 more Sinking Potency - If the said Identity is in The Ring faction, it gains 1 Offense Level Up or 1 Defense Level Up at Combat Start"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-ring-fauvist-docent-rodion",
+    "retrieved_at_utc": "2026-11-17T20:36:44.957272+00:00",
+    "sha256": "222b663f524fdf8b6f3f0dbbf794960dd251d9baf1e03bad703a471f3fb7c10a",
+    "html_file": "data/external/limbusdeck/html/the-ring-fauvist-docent-rodion.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,109 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+  "identity_name": "LCE E.G.O::AEDD Gregor",
+  "meta_description": "LCE E.G.O::AEDD Gregor is a ★★★ Gregor identity in Limbus Company (Charge, Rupture). See skills, passives, resistances, HP 290 and speed 5–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Electric Release",
+      "sin": "Gluttony",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Deal +6% damage for every Charge on self (max 30%) [On Use] At 3+/5+ Charge , Coin Power +1/+2 [On Use] Clash Power +1 for every 5 Charge Count on self (max 2) [On Use] At less than 10 Charge Count, gain +2 Charge Count 1 . [On Hit] Gain +2 Charge Count [On Hit] Inflict 1 Rupture 2 . [On Hit] Gain +2 Charge Count [On Hit] Inflict 1 Rupture",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=lce-ego-aedd-gregor~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "DC Inversion",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Deal +3% damage for every Charge on self (max 15%) [On Use] At 3+/5+ Charge , Coin Power +1/+2 - At 3+ Charge , convert the final Coin into Unbreakable Coin [On Use] At 10+ Charge Count, consume 5 Charge Count to gain Base Power +1 1 . [On Hit] Gain +5 Charge Count [On Hit] Inflict +2 Rupture Count 2 . [On Hit] Gain +( Charge + 2) Charge Count (max 5) [On Hit] Inflict 2 Rupture 3 . [On Hit] Inflict 2 Photoelectricity - At 3+ Charge , inflict 3 Photoelectricity instead",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,3&alv=67&aid=lce-ego-aedd-gregor~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "High-voltage Current Discharge",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 4,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)",
+        "Charge (Boost)"
+      ],
+      "effects_text": "[Combat Start] Gain High-voltage Exoskeleton equal to Charge (max 5, once per turn) [Before Use] At 3+ Charge , activate as 'Maximum Output - Ultra High-voltage Current Discharge' (once per turn) [On Use] At 3+/5+ Charge , Coin Power +1/+2 - At 3+ Charge , convert the final Coin into Unbreakable Coin [On Use] At 10+ Charge Count, consume 10 Charge Count to gain Coin Power +2 1 . [On Hit] Gain +1 Charge Count 2 . [On Hit] Gain +2 Charge Count 3 . [On Hit] Inflict 3 Rupture and +2 Rupture Count [On Hit] Inflict 2 Photoelectricity - At 3+ Charge , inflict 3 Photoelectricity instead [On Hit] Inflict Charge d Sting equal to Charge next turn (max 5) - At 5+ Charge , inflict 5 Charge d Sting this turn and next turn instead (once per turn)",
+      "clash_calculator_href": "/en/clash-calculator?a=5,4,3&alv=68&aid=lce-ego-aedd-gregor~s3",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "This E.G.O Gift's Defensive Capability is Uniquely Superior",
+      "text": "Envy This E.G.O Gift's Defensive Capability is Uniquely Superior Guard Base Power 5 Coin × 1 + 10 Max 15 Charge (Boost) [Combat Start] Gain 2 High-voltage Exoskeleton (once per turn) [On Use] Gain Coin Power equal to Charge on self (max 5) [On Use] Gain +2 Charge Count (2 times per turn) [On Use] Gain +5 Aggro to this Skill Slot next turn"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Undying Persistence",
+      "text": "Combat Undying Persistence [ Self ] Charge Potency +1 Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter Any Charge Barrier this unit gains is converted to High-voltage Exoskeleton At 3+ Charge on self, Min & Max Speed +1 In this Encounter, when this unit takes damage that brings its HP down to 0, gain Self-charge (Gregor) equal to (5 + Charge on self x 3) (max 20, once per Encounter)"
+    },
+    {
+      "type": "combat",
+      "name": "Alternating Discharge Support",
+      "text": "Combat Alternating Discharge Support Turn Start: If there are 3+ allies wearing E.G.O Gear including this unit, all relevant allies gain 1 Offense Level Up If this unit has 12 or less Charge Count when consuming Charge Count due to AEDD Gregor's E.G.O Passive effect: On Heads Hit, instead of consuming 2 Charge Count, this unit consumes 4 Shield or HP to activate the E.G.O Passive effect - This effect triggers only when this unit is at 25%+ HP"
+    },
+    {
+      "type": "combat",
+      "name": "Take the Lead. I'll Provide You Support.",
+      "text": "Combat Take the Lead. I'll Provide You Support. Gloom x 2 Owned , Own 2+ Gloom sin resources Envy x 2 Owned , Own 2+ Envy sin resources [ Ally ] Charge Count +10 [ Ally ] Charge Count +4 Combat Start: Gain +10 Charge Count (once per Encounter) Combat End: At more than 12 Charge Count, consume excess Charge Count up to 8 and apply +(half of Charge Count consumed due to this effect) Charge Count on an ally (rounded up) - This effect prioritizes the ally that has the lowest Charge Count among allies with earlier Deployment order than this unit - If there are no allies with earlier Deployment order than this unit on the battlefield, or if this unit has 3+ Charge , deactivate this effect At 2+ Gloom or Envy Reson., apply +2 Charge Count next turn on allies with earlier Deployment order than this unit - Applies on (Higher Reson. between Gloom and Envy - 1) allies, in Deployment order (max 3 allies) - At 3+ Charge , apply +4 Charge Count on allies instead - If there are no allies with earlier Deployment order than this unit on the battlefield, gain +4 Charge Count instead"
+    },
+    {
+      "type": "support",
+      "name": "Defibrillation",
+      "text": "Support Defibrillation Envy x 4 Res , 4-skill Envy Resonance Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the sum of Charge Count and 'Unique Charge ' consumed by each of their own Attack Skills this turn, respectively) (max 10)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lce-ego-aedd-gregor",
+    "retrieved_at_utc": "2026-11-17T19:54:52.464789+00:00",
+    "sha256": "b7c6dbe698b9ef16957c2cbb536a5afcca7f74243ce9a762512c1d95ca89874b",
+    "html_file": "data/external/limbusdeck/html/lce-ego-aedd-gregor.html"
+  },
+  "collection_issues": []
+}

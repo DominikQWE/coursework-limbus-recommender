@@ -1,0 +1,81 @@
+{
+  "source_slug": "in-the-name-of-love-and-hate-don-quixote",
+  "index_metadata": {
+    "display_name": "In the Name of Love and Hate Don Quixote",
+    "sinner": "Don Quixote",
+    "grade": "WAW",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:13:51.339639+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "In the Name of Love and Hate Don Quixote",
+    "source_url": "https://limbusdeck.com/en/database/egos/in-the-name-of-love-and-hate-don-quixote",
+    "source_html_sha256": "81c7caa7e5b3fc0750f9ddacd26b735368d0e9d38322f424a8bc4300f8f1f409",
+    "awakening": {
+      "name": "In the Name of Love and Hate - Major Arcana Slave!!!",
+      "description_raw": "Skills In the Name of Love and Hate - Major Arcana Slave!!! Envy Blunt Base Power 16 + Coin x + 5 = Max 26 [Before Attack] Apply 1 Magical Girl's Chant to (1 + (Envy Reson. / 2)) random other allies (max 4 allies) - If this unit has Here Comes Magical Girl! , apply 2 Magical Girl's Chant to (1 + (Envy Reson. / 2)) random other allies instead (max 4 allies) [Before Attack] Gain +( Charge - 1) Atk Weight (max 5) - If this unit has Here Comes Magical Girl! , gain ( Charge ) Atk Weight instead (max 5) [Attack End] Consume all Charge Count on self to heal (2 + (Envy Reson. / 2)) allies with the least HP percentages by ( Charge Count consumed)% HP (max 5 allies, max 10%) [Attack End] If this unit is Lobotomy E.G.O::In the Name of Love and Hate Don Quixote, gain 1 Magical Arcana 1 . Unbreakable Coin [On Hit] Gain +2 Charge Count (10 per turn) 2 . Unbreakable Coin [On Hit] Inflict Mark of Villainy against the main target next turn [On Hit] Inflict ( Charge - 1) Rupture (max 4) - If this unit has Here Comes Magical Girl! , inflict +1 Rupture Count Rupture (Inflict) Charge (Boost)",
+      "numeric": {
+        "base_power": 16,
+        "coin_power": 5,
+        "coin_count": 2,
+        "max_power_displayed": 26,
+        "max_power_calculated": 26,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Maximized Reversed Arcana Slave - Erasure of Hatred",
+      "description_raw": "Corrosion Skill Corrosion Maximized Reversed Arcana Slave - Erasure of Hatred Envy Blunt Base Power 31 + Coin x -12 = Max 7 [Indiscriminate] Targets randomly [Before Attack] Gain +( Charge ) Atk Weight (max 5) - If this unit has Regressive Transformation - Reversed , gain +( Charge + 1) Atk Weight instead (max 5) [Before Attack] Consume all Charge Count and deal +2.5% damage for every Charge Count consumed (max 50%) [Before Attack] If the main target has Mark of Villainy , deal +5% damage for every Charge (max 25%) - If this unit has Hysteria , deal +10% damage for every Charge instead (max 50%) [Before Attack] Deal +10% damage for every 2 Envy Reson. (max 30%, rounded down) [Before Attack] Base Power -12 for every Cracked Coin (max -24) [Attack End] If this unit is a Lobotomy E.G.O::In the Name of Love and Hate Don Quixote, gain 1 Hysteria 1 . Unbreakable Coin [On Hit] Gain +2 Charge Count (14 per turn) 2 . Unbreakable Coin [On Hit] Inflict Mark of Villainy against the main target next turn [On Hit] Inflict ( Charge - 1) Sinking (max 4) - If this unit has Regressive Transformation - Reversed , inflict +1 Sinking Count Sinking (Inflict) Charge (Boost)",
+      "numeric": {
+        "base_power": 31,
+        "coin_power": -12,
+        "coin_count": 2,
+        "max_power_displayed": 7,
+        "max_power_calculated": 7,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Arcana Aptitude Circuit",
+      "description_raw": "Gain 1 Charge every time this unit consumes 10 cumulative Charge Count - If this unit already gains Charge by consuming Charge Count on self, this effect does not stack with that effect - This unit's Base Attack Skills that consume Charge Count: deal +5% damage for every Charge on self (max 25%) If this unit is Lobotomy E.G.O::In the Name of Love and Hate Don Quixote, gain 1 additional Skill 3 use",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "wrath": 2,
+      "gloom": 2,
+      "pride": 2,
+      "envy": 6
+    },
+    "sanity_display": {
+      "first_value": 30,
+      "second_value": 60,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Ineffective",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Ineffective",
+      "envy": "Endured"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

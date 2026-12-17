@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "wiki_index",
+    "source_slug": "identity-defense",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/List_of_Identities/Data",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/List_of_Identities/Data",
+    "html_file": "wiki_index--identity-defense.html.gz",
+    "sha256": "84e49214ae702e45f5658d8d6b38f911e8c3e7607c6b23d5f3f4b1f35114537d",
+    "collected_at": "2026-12-03T21:21:23.811356+00:00"
+  },
+  {
+    "kind": "wiki_index",
+    "source_slug": "ego-mode-cost",
+    "requested_url": "https://limbuscompany.wiki.gg/wiki/List_of_E.G.O/Data",
+    "source_url": "https://limbuscompany.wiki.gg/wiki/List_of_E.G.O/Data",
+    "html_file": "wiki_index--ego-mode-cost.html.gz",
+    "sha256": "931d0ab30bc37dfe8533a4a84f0c3bf98a64c7dc7a4903c5bed42073bcd0b24d",
+    "collected_at": "2026-12-03T21:21:23.806648+00:00"
+  }
+]

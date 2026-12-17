@@ -1,0 +1,111 @@
+{
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "reviewed_on": "2026-12-01",
+  "scope_note": "Підтверджено параметри опису Uptie IV. Момент зчитування Poise, округлення, фактичне спрацювання та Level 65 не встановлено. Позначка On Use належить блоку навички, без окремого індексу монети.",
+  "sources": {
+    "yi_sang_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O%3A%3AFell_Bullet_Yi_Sang#Uptie_Changes",
+      "date": "2026-12-01"
+    },
+    "yi_sang_level_four": {
+      "type": "independent",
+      "url": "https://gacha-data.com/limbus-company/characters/10113/",
+      "date": "2026-12-01"
+    },
+    "pinky_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Pinky_Sinclair#Uptie_Changes",
+      "date": "2026-12-01"
+    },
+    "outis_uptie": {
+      "type": "independent",
+      "url": "https://limbuscompany.wiki.gg/wiki/Wedge_Office_Rep_Outis#Uptie_Changes",
+      "date": "2026-12-01"
+    }
+  },
+  "records": {
+    "n-corp-ego-fell-bullet-yi-sang": {
+      "source_snapshot_sha256": "d45d8f7c31717fb4cef76dce60e1a11eb3e9bcfbe37a662d6fd34a4b3d957743",
+      "fields": {
+        "n-corp-ego-fell-bullet-yi-sang:skills:0:clause:1": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.0.effects_text","excerpt":"Coin Power +1 for every 5 Poise on self (max 2)"},
+          "target_value": {"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"yi_sang_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},"locator":"See Through Defenses / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        },
+        "n-corp-ego-fell-bullet-yi-sang:skills:1:clause:1": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.1.effects_text","excerpt":"Coin Power +1 for every 5 Poise on self (max 2)"},
+          "target_value": {"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"yi_sang_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},"locator":"Punch Through / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        },
+        "n-corp-ego-fell-bullet-yi-sang:skills:2:clause:2": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.2.effects_text","excerpt":"Coin Power +1 for every 5 Poise on self (max 2)"},
+          "target_value": {"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"yi_sang_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":5,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},"locator":"Target Readjustment Fire / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        },
+        "n-corp-ego-fell-bullet-yi-sang:defense_skills:0:clause:2": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"defense_skills.0.text","excerpt":"Coin Power +1 for every 2 Poise on self (max 3)"},
+          "target_value": {"unit":"potency","step":2,"bonus_per_step":1,"max_bonus":3,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"yi_sang_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":2,"bonus_per_step":1,"max_bonus":3,"trigger":"on_use","trigger_scope":"skill"},"locator":"Front Line Support / Uptie Changes / Tier IV / Skill Effects (max 2 at lower Uptie becomes max 3)"},
+            {"source_id":"yi_sang_level_four","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":2,"bonus_per_step":1,"max_bonus":3,"trigger":"on_use","trigger_scope":"skill"},"locator":"Front Line Support / Lv.4 / Skill Effect"}
+          ]
+        }
+      }
+    },
+    "the-house-of-spiders-the-pinky-apprentice-sinclair": {
+      "source_snapshot_sha256": "c2334ad1e801a1aab159fe468883d287412a9769f67be4571ae90a3e5b7b39e4",
+      "fields": {
+        "the-house-of-spiders-the-pinky-apprentice-sinclair:skills:0:clause:1": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.0.effects_text","excerpt":"Coin Power +1 for every 6 Poise on self (max 2) 1 ."},
+          "target_value": {"unit":"potency","step":6,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"pinky_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":6,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},"locator":"Chainstrike / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        },
+        "the-house-of-spiders-the-pinky-apprentice-sinclair:skills:2:clause:2": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"skills.2.effects_text","excerpt":"Coin Power +1 for every 4 Poise on self (max 5)"},
+          "target_value": {"unit":"potency","step":4,"bonus_per_step":1,"max_bonus":5,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"pinky_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":4,"bonus_per_step":1,"max_bonus":5,"trigger":"on_use","trigger_scope":"skill"},"locator":"Fallstar Slayer / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        }
+      }
+    },
+    "wedge-office-rep-outis": {
+      "source_snapshot_sha256": "6d768f054359c41b4feeac3bbc509b314da486bdc62c210a6075a77a9f2baccd",
+      "fields": {
+        "wedge-office-rep-outis:defense_skills:0:clause:2": {
+          "scope": "uptie",
+          "status": "verified_target",
+          "local": {"path":"defense_skills.0.text","excerpt":"Coin Power +1 for every 3 Poise Potency on self (max 2)"},
+          "target_value": {"unit":"potency","step":3,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},
+          "evidence": [
+            {"source_id":"outis_uptie","identity_level":null,"identity_uptie":4,"value":{"unit":"potency","step":3,"bonus_per_step":1,"max_bonus":2,"trigger":"on_use","trigger_scope":"skill"},"locator":"Catch Breath / Uptie Changes / Tier IV / Skill Effects"}
+          ]
+        }
+      }
+    }
+  }
+}

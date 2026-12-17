@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/w-corp-l3-cleanup-captain-outis",
+  "identity_name": "W Corp. L3 Cleanup Captain Outis",
+  "meta_description": "W Corp. L3 Cleanup Captain Outis is a ★★★ Outis identity in Limbus Company (Charge, Rupture). See skills, passives, resistances, HP 221 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Ripple",
+      "sin": "Pride",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] At 4+ Charge Count, Base Power +1 [On Use] Clash Power +1 for every 5 Charge Count on self (max 2) [On Use] Gain +2 Charge Count 2 . [On Hit] Gain +2 Charge Count",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=65&aid=w-corp-l3-cleanup-captain-outis~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Charged Leap",
+      "sin": "Envy",
+      "attack_type": "Blunt",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 17,
+      "nominal_max_check": true,
+      "tags": [
+        "Charge (Boost)"
+      ],
+      "effects_text": "[On Use] Consume 6 Charge Count on self to gain Coin Power +1 - If this unit consumed Charge Count, apply ( Charge + 2) Charge Barrier to self and 2 other allies that have the least Charge Count. (Max 8 Charge Barrier per ally. Activates 2 times per turn max) [On Use] Gain +2 Charge Count 1 . [On Hit] Gain +2 Charge Count 2 . [On Hit] Gain +2 Charge Count [On Hit] Inflict 1 Bind next turn [On Hit] If this Skill consumed Charge Count on use, inflict 2 Bind next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,2&alv=65&aid=w-corp-l3-cleanup-captain-outis~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Rip Dimension",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 4,
+      "coin_power": 3,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Rupture (Inflict)"
+      ],
+      "effects_text": "[Combat Start] To self and (highest Reson.) allies that have Charge : apply Load equal to Charge on self (Max 5 other allies) [On Use] At 2+ Charge , and 7~14 Charge Count, consume all Charge Count on self to gain Coin Power +2 [On Use] Consume 15 Charge Count to gain Coin Power +2 1 . [On Hit] Inflict 1 Rupture 2 . [On Hit] Inflict 1 Rupture 3 . [On Hit] Inflict 1 Rupture 4 . [On Hit] If this Skill consumed 15 Charge Count on use, inflict 3 Rupture [On Hit] Gain (5 - Charge ) Charge Count (Min 0)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,3,4&alv=65&aid=w-corp-l3-cleanup-captain-outis~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Deploy Plasma",
+      "text": "Pride Deploy Plasma Guard Base Power 10 Coin × 1 + 6 Max 16 Charge (Boost) [On Use] Base Power +1 for every Charge Count on self (max 10) [On Use] Gain +2 Charge Count (3 times per turn)"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Overcharge / Cleanup Order",
+      "text": "Combat Overcharge / Cleanup Order Envy x 3 Owned , Own 3+ Envy sin resources [ Ally ] Charge Potency +1 [ Ally ] Clash Power +1 Gain 1 Charge every time this unit consumes 10 cumulative Charge Count in this Encounter Turn End: Apply 1 Clash Power Up next turn to ( Charge ) W Corp. employees, including this unit, in reverse Deployment order (max: 5 allies)"
+    },
+    {
+      "type": "support",
+      "name": "Refraction",
+      "text": "Support Refraction Envy x 4 Res , 4-skill Envy Resonance [ Ally ] DMG +10% 1 ally who has the most Charge Count at Turn Start: deal +10% damage with Skills that consumed 7+ Charge Count (once per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/w-corp-l3-cleanup-captain-outis",
+    "retrieved_at_utc": "2026-11-17T20:39:05.532914+00:00",
+    "sha256": "7c2dc7788aecc259fd9653ed7c24add77feb34d07fc7315be080c7dcaa788553",
+    "html_file": "data/external/limbusdeck/html/w-corp-l3-cleanup-captain-outis.html"
+  },
+  "collection_issues": []
+}

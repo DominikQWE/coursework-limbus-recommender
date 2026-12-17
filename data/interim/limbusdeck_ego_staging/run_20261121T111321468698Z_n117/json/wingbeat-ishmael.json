@@ -1,0 +1,80 @@
+{
+  "source_slug": "wingbeat-ishmael",
+  "index_metadata": {
+    "display_name": "Wingbeat Ishmael",
+    "sinner": "Ishmael",
+    "grade": "HE",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:15.299970+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Wingbeat Ishmael",
+    "source_url": "https://limbusdeck.com/en/database/egos/wingbeat-ishmael",
+    "source_html_sha256": "010f8495cde7e392c010f67d411483919c8a26c5bb6f27e00a0cc2e69ad3d408",
+    "awakening": {
+      "name": "Wingbeat",
+      "description_raw": "Skills Wingbeat Gluttony Slash Base Power 3 + Coin x + 7 = Max 17 If this Skill's healing exceeds this unit's max HP, redirect the excess healing to 1 ally with the least HP percentage instead 1 . [On Hit] Heal 20% of Max HP on self 2 . [Heads Hit] Lose 1~2 SP [Heads Hit] Reuse this Coin (5 times per Skill) [On Hit] Heal self by 8~12% of damage dealt [On Hit] Inflict 1 Gluttony Fragility [On Hit] Inflict 1~4 Bleed",
+      "numeric": {
+        "base_power": 3,
+        "coin_power": 7,
+        "coin_count": 2,
+        "max_power_displayed": 17,
+        "max_power_calculated": 17,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": "Wingbeat",
+      "description_raw": "Corrosion Skill Corrosion Wingbeat Gluttony Slash Base Power 39 + Coin x -24 = Max 15 [Indiscriminate] Targets the unit with the least Core HP [Before Attack] Gain (# of highest Reson. - 2) Atk Weight (max 2) [Before Attack] Deal 5% HP damage to at most 5 random other allies - Heal HP on self equal to the damage dealt to allies. - If this unit dealt damage to an ally, gain 2 Attack Power Up this turn, and gain 2 Haste next turn. (Once per turn. The 'dealt damage' includes damage dealt to Shield HP. This effect can kill allies.) [Attack End] If this Skill's healing exceeds this unit's max HP, gain (excess heal/max HP) x 10 Offense Level Up next turn. (max 6 per turn) 1 . [Tails Hit] Heal self by 20% of damage dealt [Tails Hit] Inflict 3~6 Bleed [On Kill] Gain 1 Attack Power Up next turn (max 3)",
+      "numeric": {
+        "base_power": 39,
+        "coin_power": -24,
+        "coin_count": 1,
+        "max_power_displayed": 15,
+        "max_power_calculated": 15,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "passive": {
+      "name": "Gluttony",
+      "description_raw": "If the main target took HP damage this turn and isn't at max HP at Skill Use: On Hit, - When this unit is at max HP, deal +5~+10% damage. - When this unit isn't at max HP, heal 2~5 HP. (7 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "lust": 1,
+      "gluttony": 3,
+      "pride": 2
+    },
+    "sanity_display": {
+      "first_value": 25,
+      "second_value": 50,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Endured",
+      "sloth": "Normal",
+      "gluttony": "Ineffective",
+      "gloom": "Normal",
+      "pride": "Fatal",
+      "envy": "Fatal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": []
+  }
+}

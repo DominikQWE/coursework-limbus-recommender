@@ -21,6 +21,7 @@ Thumbs.db
 
 # Python build/cache
 .pytest_cache/
+/.pytest-*/
 .mypy_cache/
 .ruff_cache/
 
@@ -34,3 +35,6 @@ Thumbs.db
 # Large generated files
 data/processed/
 models/
+
+# Local battle video originals
+/data/external/battle_videos/

@@ -1,0 +1,99 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/the-pequod-first-mate-yi-sang",
+  "identity_name": "The Pequod First Mate Yi Sang",
+  "meta_description": "The Pequod First Mate Yi Sang is a ★★ Yi Sang identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 224 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Impale",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +2 Poise Count 2 . [On Hit] Inflict 1 Bind next turn [On Hit] Inflict 2 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=the-pequod-first-mate-yi-sang~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Relentless Stabbing",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain +2 Poise Count At 5+ Poise , Clash Power +3 1 . [On Hit] Gain 2 Poise 2 . [On Hit] Inflict 1 Bleed [On Crit] Reuse this Coin (3 times max)",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=67&aid=the-pequod-first-mate-yi-sang~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Ambush",
+      "sin": "Gluttony",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Gain 5 Poise At 7+ Poise , Coin Power +1 1 . [On Hit] Gain +2 Poise Count 2 . [On Hit] Inflict 4 Bleed [On Crit] Inflict +6 Bleed Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=67&aid=the-pequod-first-mate-yi-sang~s3",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Evade",
+      "text": "Pride Evade Evade Base Power 3 Coin × 1 + 10 Max 13"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "The First Mate's Harpoon",
+      "text": "Combat The First Mate's Harpoon Pride x 4 Owned , Own 4+ Pride sin resources [ Enemy ] Bleed Potency +2 On Crit, this unit inflicts +2 more Bleed Potency using its Skills (6 times per turn)"
+    },
+    {
+      "type": "support",
+      "name": "The First Mate's Acumen",
+      "text": "Support The First Mate's Acumen Pride x 4 Owned , Own 4+ Pride sin resources [ Enemy ] Bleed Potency +2 On Crit, 1 ally that has the highest Poise inflicts +2 more Bleed Potency using its Skills (6 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/the-pequod-first-mate-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:36:25.482401+00:00",
+    "sha256": "6d7ddf5d6f366f924f41079f1881f0340931ea9d506416c9a196274577c085f4",
+    "html_file": "data/external/limbusdeck/html/the-pequod-first-mate-yi-sang.html"
+  },
+  "collection_issues": []
+}

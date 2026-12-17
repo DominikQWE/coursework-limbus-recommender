@@ -1,0 +1,72 @@
+{
+  "source_slug": "representation-emitter-faust",
+  "index_metadata": {
+    "display_name": "Representation Emitter Faust",
+    "sinner": "Faust",
+    "grade": "ZAYIN",
+    "catalog_origin": "existing_2026_05_catalog"
+  },
+  "collected_at_utc": "2026-11-21T11:14:01.513741+00:00",
+  "collection_status": "basic_structure_pass",
+  "collection_issues": [],
+  "parsed": {
+    "display_name": "Representation Emitter Faust",
+    "source_url": "https://limbusdeck.com/en/database/egos/representation-emitter-faust",
+    "source_html_sha256": "8bcc4d0c697f3901988e93c57761fecbdee00cca482fda46df9f5c7636798825",
+    "awakening": {
+      "name": "Representation Emitter",
+      "description_raw": "Skills Representation Emitter Pride Blunt Base Power 19 + Coin x + 4 = Max 23 1 . [Attack End] Heal 12 SP for 4 allies with the least SP",
+      "numeric": {
+        "base_power": 19,
+        "coin_power": 4,
+        "coin_count": 1,
+        "max_power_displayed": 23,
+        "max_power_calculated": 23,
+        "power_formula_matches_display": true,
+        "source": "limbusdeck_visible_html",
+        "verified_in_game": false
+      },
+      "extraction_status": "html_visible"
+    },
+    "alternative_skills": [],
+    "corrosion": {
+      "name": null,
+      "description_raw": null,
+      "numeric": null,
+      "extraction_status": "absent_in_source"
+    },
+    "passive": {
+      "name": "Ennui",
+      "description_raw": "If the enemy is Staggered during this unit's attack, apply +2 SP Heal Efficiency next turn on the ally that has the least SP (3 times per turn)",
+      "extraction_status": "html_visible"
+    },
+    "resource_cost": {
+      "gluttony": 2,
+      "pride": 4
+    },
+    "sanity_display": {
+      "first_value": 20,
+      "second_value": null,
+      "source": "limbusdeck_hero_html",
+      "semantic_interpretation_verified": false
+    },
+    "resistance_display": {
+      "wrath": "Normal",
+      "lust": "Fatal",
+      "sloth": "Normal",
+      "gluttony": "Fatal",
+      "gloom": "Normal",
+      "pride": "Endured",
+      "envy": "Normal"
+    },
+    "source_standard": {
+      "target_threadspin": 4,
+      "source_threadspin": null,
+      "threadspin_iv_verified": false
+    },
+    "mechanics_verified": false,
+    "extraction_warnings": [
+      "missing_section:corrosion"
+    ]
+  }
+}

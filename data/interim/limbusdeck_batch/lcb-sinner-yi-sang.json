@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/lcb-sinner-yi-sang",
+  "identity_name": "LCB Sinner Yi Sang",
+  "meta_description": "LCB Sinner Yi Sang is a ★ Yi Sang identity in Limbus Company (Sinking). See skills, passives, resistances, HP 233 and speed 4–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Deflect",
+      "sin": "Gloom",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=65&aid=lcb-sinner-yi-sang~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "End-stop Stab",
+      "sin": "Envy",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "2 . [On Hit] Inflict 2 Sinking and +1 Sinking Count",
+      "clash_calculator_href": "/en/clash-calculator?a=4,4,2&alv=65&aid=lcb-sinner-yi-sang~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Enjamb",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 12,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 2 Sinking 2 . [On Hit] Inflict 1 Sinking 3 . [On Hit] If target has less than 0 SP, inflict 1 Fragile next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=6,2,3&alv=65&aid=lcb-sinner-yi-sang~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Gloom Guard Guard Base Power 7 Coin × 1 + 3 Max 10"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Information Relay",
+      "text": "Combat Information Relay Gloom x 4 Res , 4-skill Gloom Resonance Apply 1 Damage Up to 2 allies placed after this unit on the Dashboard"
+    },
+    {
+      "type": "support",
+      "name": "Information Neutralization",
+      "text": "Support Information Neutralization Gloom x 4 Owned , Own 4+ Gloom sin resources [ Ally ] SP Heal +10 Turn End: If 1 ally that has the lowest SP lost SP this turn, heal 10 SP for the said ally"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/lcb-sinner-yi-sang",
+    "retrieved_at_utc": "2026-11-17T19:54:34.805248+00:00",
+    "sha256": "5d528c60a6fb5502ecf392c6d7e889846d807e9c0d6f0e53d323987332313ec9",
+    "html_file": "data/external/limbusdeck/html/lcb-sinner-yi-sang.html"
+  },
+  "collection_issues": []
+}

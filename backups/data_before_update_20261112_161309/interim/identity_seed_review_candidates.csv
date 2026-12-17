@@ -1,0 +1,176 @@
+id_code,display_name,exists_in_manual,total_fields_compared,same_count,conflict_count,manual_empty_auto_filled_count,manual_filled_auto_empty_count,auto_unknown_count,manual_unknown_count,both_unknown_count,unknown_count,meaningful_unknown_count,expected_difference_count,auto_source_available_count,tag_set_same_count,text_similar_count,high_severity_count,review_priority,recommended_action,source_url_auto
+blade_lineage_mentor_meursault,Blade Lineage Mentor Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Mentor_Meursault
+blade_lineage_salsu_don_quixote,Blade Lineage Salsu Don Quixote,True,62,43,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Don_Quixote
+blade_lineage_salsu_faust,Blade Lineage Salsu Faust,True,62,45,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Faust
+blade_lineage_salsu_outis,Blade Lineage Salsu Outis,True,62,45,0,0,0,0,1,8,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Outis
+blade_lineage_salsu_sinclair,Blade Lineage Salsu Sinclair,True,62,44,0,0,0,0,1,8,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Sinclair
+blade_lineage_salsu_yi_sang,Blade Lineage Salsu Yi Sang,True,62,45,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Blade_Lineage_Salsu_Yi_Sang
+cheery_chickies_class_captain_yi_sang,Cheery Chickies Class Captain Yi Sang,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Class_Captain_Yi_Sang
+cheery_chickies_sinnerling_heathcliff,Cheery Chickies Sinnerling Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Heathcliff
+cheery_chickies_sinnerling_ishmael,Cheery Chickies Sinnerling Ishmael,True,62,40,0,0,0,0,0,13,13,13,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Ishmael
+cheery_chickies_sinnerling_sinclair,Cheery Chickies Sinnerling Sinclair,True,62,43,0,0,0,0,1,10,11,11,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cheery_Chickies_Sinnerling_Sinclair
+cinq_assoc_east_section_3_don_quixote,Cinq Assoc. East Section 3 Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._East_Section_3_Don_Quixote
+cinq_assoc_south_section_4_director_sinclair,Cinq Assoc. South Section 4 Director Sinclair,True,62,44,0,0,0,0,0,9,9,9,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Director_Sinclair
+cinq_assoc_south_section_4_outis,Cinq Assoc. South Section 4 Outis,True,62,40,0,0,0,0,0,12,12,12,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_4_Outis
+cinq_assoc_south_section_5_director_don_quixote,Cinq Assoc. South Section 5 Director Don Quixote,True,62,43,0,0,0,0,0,9,9,9,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._South_Section_5_Director_Don_Quixote
+cinq_assoc_west_section_3_meursault,Cinq Assoc. West Section 3 Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Cinq_Assoc._West_Section_3_Meursault
+dawn_office_fixer_sinclair,Dawn Office Fixer Sinclair,True,62,45,0,0,0,0,0,7,7,7,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair
+dead_rabbits_boss_meursault,Dead Rabbits Boss Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dead_Rabbits_Boss_Meursault
+devyat_assoc_north_section_3_rodion,Devyat' Assoc. North Section 3 Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Rodion
+devyat_assoc_north_section_3_sinclair,Devyat' Assoc. North Section 3 Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Devyat%27_Assoc._North_Section_3_Sinclair
+dieci_assoc_south_section_4_director_meursault,Dieci Assoc. South Section 4 Director Meursault,True,62,44,0,0,0,0,0,9,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Director_Meursault
+dieci_assoc_south_section_4_hong_lu,Dieci Assoc. South Section 4 Hong Lu,True,62,43,0,0,0,0,1,10,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Hong_Lu
+dieci_assoc_south_section_4_rodion,Dieci Assoc. South Section 4 Rodion,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Rodion
+dieci_assoc_south_section_4_yi_sang,Dieci Assoc. South Section 4 Yi Sang,True,62,42,0,0,0,0,0,11,11,11,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Dieci_Assoc._South_Section_4_Yi_Sang
+district_20_yurodivy_hong_lu,District 20 Yurodivy Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Hong_Lu
+district_20_yurodivy_ry_sh,District 20 Yurodivy Ryōshū,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/District_20_Yurodivy_Ry%C5%8Dsh%C5%AB
+drifting_blade_of_hongyuan_ry_sh,Drifting Blade of Hongyuan Ryōshū,True,62,43,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Drifting_Blade_of_Hongyuan_Ry%C5%8Dsh%C5%AB
+early_elephants_class_captain_faust,Early Elephants Class Captain Faust,True,62,39,0,0,0,0,1,16,17,17,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Class_Captain_Faust
+early_elephants_sinnerling_don_quixote,Early Elephants Sinnerling Don Quixote,True,62,43,0,0,0,0,1,10,11,11,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Don_Quixote
+early_elephants_sinnerling_hong_lu,Early Elephants Sinnerling Hong Lu,True,62,43,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Hong_Lu
+early_elephants_sinnerling_ry_sh,Early Elephants Sinnerling Ryōshū,True,62,42,0,0,0,0,1,12,13,13,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Early_Elephants_Sinnerling_Ry%C5%8Dsh%C5%AB
+edgar_family_butler_ishmael,Edgar Family Butler Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Butler_Ishmael
+edgar_family_chief_butler_ry_sh,Edgar Family Chief Butler Ryōshū,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Chief_Butler_Ry%C5%8Dsh%C5%AB
+edgar_family_heir_gregor,Edgar Family Heir Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Edgar_Family_Heir_Gregor
+effloresced_e_g_o_spicebush_yi_sang,Effloresced E.G.O::Spicebush Yi Sang,True,62,44,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Effloresced_E.G.O::Spicebush_Yi_Sang
+family_hierarch_candidate_ishmael,Family Hierarch Candidate Ishmael,True,62,45,0,0,0,0,0,7,7,7,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Family_Hierarch_Candidate_Ishmael
+fanghunt_office_fixer_hong_lu,Fanghunt Office Fixer Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Fanghunt_Office_Fixer_Hong_Lu
+firefist_office_survivor_gregor,Firefist Office Survivor Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor
+full_stop_office_fixer_heathcliff,Full-Stop Office Fixer Heathcliff,True,62,46,0,0,0,0,0,6,6,6,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Fixer_Heathcliff
+full_stop_office_rep_hong_lu,Full-Stop Office Rep Hong Lu,True,62,46,0,0,0,0,0,6,6,6,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Full-Stop_Office_Rep_Hong_Lu
+g_corp_head_manager_outis,G Corp. Head Manager Outis,True,62,40,0,0,0,0,0,13,13,13,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/G_Corp._Head_Manager_Outis
+g_corp_manager_corporal_gregor,G Corp. Manager Corporal Gregor,True,62,44,0,0,0,0,1,9,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/G_Corp._Manager_Corporal_Gregor
+heishou_pack_mao_branch_adept_faust,Heishou Pack - Mao Branch Adept Faust,True,62,31,14,0,0,8,3,0,11,11,1,1,0,0,14,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Adept_Faust
+heishou_pack_mao_branch_outis,Heishou Pack - Mao Branch Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Outis
+heishou_pack_mao_branch_ry_sh,Heishou Pack - Mao Branch Ryōshū,True,62,43,0,0,0,0,0,9,9,9,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Mao_Branch_Ry%C5%8Dsh%C5%AB
+heishou_pack_si_branch_gregor,Heishou Pack - Si Branch Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Gregor
+heishou_pack_si_branch_rodion,Heishou Pack - Si Branch Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Si_Branch_Rodion
+heishou_pack_wei_branch_don_quixote,Heishou Pack - Wei Branch Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wei_Branch_Don_Quixote
+heishou_pack_wu_branch_adept_yi_sang,Heishou Pack - Wu Branch Adept Yi Sang,True,62,28,18,0,0,8,3,0,11,11,1,1,0,0,18,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_Wu_Branch_Adept_Yi_Sang
+heishou_pack_you_branch_adept_heathcliff,Heishou Pack - You Branch Adept Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Adept_Heathcliff
+heishou_pack_you_branch_sinclair,Heishou Pack - You Branch Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Heishou_Pack_-_You_Branch_Sinclair
+hook_office_fixer_hong_lu,Hook Office Fixer Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Hook_Office_Fixer_Hong_Lu
+jeong_s_office_rep_ishmael,Jeong's Office Rep Ishmael,True,62,45,0,0,0,0,0,7,7,7,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Jeong%27s_Office_Rep_Ishmael
+k_corp_class_3_excision_staff_hong_lu,K Corp. Class 3 Excision Staff Hong Lu,True,62,45,0,0,0,0,0,9,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/K_Corp._Class_3_Excision_Staff_Hong_Lu
+kurokumo_clan_captain_gregor,Kurokumo Clan Captain Gregor,True,62,44,0,0,0,0,0,9,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Captain_Gregor
+kurokumo_clan_captain_ishmael,Kurokumo Clan Captain Ishmael,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Captain_Ishmael
+kurokumo_clan_wakashu_heathcliff,Kurokumo Clan Wakashu Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Heathcliff
+kurokumo_clan_wakashu_hong_lu,Kurokumo Clan Wakashu Hong Lu,True,62,44,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Hong_Lu
+kurokumo_clan_wakashu_rodion,Kurokumo Clan Wakashu Rodion,True,62,44,0,0,0,0,1,8,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Rodion
+kurokumo_clan_wakashu_ry_sh,Kurokumo Clan Wakashu Ryōshū,True,62,43,0,0,0,0,0,10,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan_Wakashu_Ry%C5%8Dsh%C5%AB
+lca_udjat_vanguard_team_3_leader_outis,LCA Udjat Vanguard Team 3 Leader Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCA_Udjat_Vanguard_Team_3_Leader_Outis
+lccb_assistant_manager_ishmael,LCCB Assistant Manager Ishmael,True,62,41,0,0,0,0,1,12,13,13,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ishmael
+lccb_assistant_manager_rodion,LCCB Assistant Manager Rodion,True,62,42,0,0,0,0,0,12,12,12,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Rodion
+lccb_assistant_manager_ry_sh,LCCB Assistant Manager Ryōshū,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCCB_Assistant_Manager_Ry%C5%8Dsh%C5%AB
+lce_e_g_o_aedd_gregor,LCE E.G.O::AEDD Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::AEDD_Gregor
+lce_e_g_o_ardor_blossom_star_faust,LCE E.G.O::Ardor Blossom Star Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Ardor_Blossom_Star_Faust
+lce_e_g_o_lantern_yi_sang,LCE E.G.O::Lantern Yi Sang,True,62,43,0,0,0,0,0,10,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/LCE_E.G.O::Lantern_Yi_Sang
+liu_assoc_south_section_3_yi_sang,Liu Assoc. South Section 3 Yi Sang,True,62,43,0,0,0,0,0,9,9,9,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_3_Yi_Sang
+liu_assoc_south_section_4_director_rodion,Liu Assoc. South Section 4 Director Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Director_Rodion
+liu_assoc_south_section_4_ishmael,Liu Assoc. South Section 4 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ishmael
+liu_assoc_south_section_5_hong_lu,Liu Assoc. South Section 5 Hong Lu,True,62,5,0,0,11,35,0,9,44,44,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_5_Hong_Lu
+liu_assoc_south_section_6_gregor,Liu Assoc. South Section 6 Gregor,True,62,5,0,0,11,33,0,11,44,44,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Gregor
+liu_assoc_south_section_6_meursault,Liu Assoc. South Section 6 Meursault,True,62,5,0,0,11,35,0,9,44,44,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_6_Meursault
+lobotomy_corp_remnant_faust,Lobotomy Corp. Remnant Faust,True,62,5,0,0,11,34,0,10,44,44,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Lobotomy_Corp._Remnant_Faust
+lobotomy_e_g_o_faint_aroma_solitude_ry_sh,Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū,True,62,4,0,0,11,38,0,7,45,45,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Faint_Aroma_%26_Solitude_Ry%C5%8Dsh%C5%AB
+lobotomy_e_g_o_hornet_alteration_meursault,Lobotomy E.G.O::Hornet【Alteration】Meursault,True,62,5,0,0,11,37,0,7,44,44,1,0,0,0,0,medium,improve_importer_parser,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Hornet%E3%80%90Alteration%E3%80%91Meursault
+lobotomy_e_g_o_in_the_name_of_love_and_hate_don_quixote,Lobotomy E.G.O::In the Name of Love and Hate Don Quixote,True,62,45,0,0,0,0,1,7,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::In_the_Name_of_Love_and_Hate_Don_Quixote
+lobotomy_e_g_o_lamp_gregor,Lobotomy E.G.O::Lamp Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lamp_Gregor
+lobotomy_e_g_o_lantern_don_quixote,Lobotomy E.G.O::Lantern Don Quixote,True,62,43,0,0,0,0,1,9,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Lantern_Don_Quixote
+lobotomy_e_g_o_magic_bullet_outis,Lobotomy E.G.O::Magic Bullet Outis,True,62,45,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Magic_Bullet_Outis
+lobotomy_e_g_o_red_eyes_penitence_ry_sh,Lobotomy E.G.O::Red Eyes & Penitence Ryōshū,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Eyes_%26_Penitence_Ry%C5%8Dsh%C5%AB
+lobotomy_e_g_o_red_sheet_sinclair,Lobotomy E.G.O::Red Sheet Sinclair,True,62,45,0,0,0,0,0,7,7,7,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Red_Sheet_Sinclair
+lobotomy_e_g_o_regret_faust,Lobotomy E.G.O::Regret Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Regret_Faust
+lobotomy_e_g_o_sloshing_ishmael,Lobotomy E.G.O::Sloshing Ishmael,True,62,41,0,0,0,0,0,12,12,12,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sloshing_Ishmael
+lobotomy_e_g_o_solemn_lament_yi_sang,Lobotomy E.G.O::Solemn Lament Yi Sang,True,62,45,0,0,0,0,0,7,7,7,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Solemn_Lament_Yi_Sang
+lobotomy_e_g_o_sunshower_heathcliff,Lobotomy E.G.O::Sunshower Heathcliff,True,62,40,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::Sunshower_Heathcliff
+lobotomy_e_g_o_the_sword_sharpened_with_tears_rodion,Lobotomy E.G.O::The Sword Sharpened with Tears Rodion,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Lobotomy_E.G.O::The_Sword_Sharpened_with_Tears_Rodion
+los_mariachis_jefe_sinclair,Los Mariachis Jefe Sinclair,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Los_Mariachis_Jefe_Sinclair
+molar_boatworks_fixer_ishmael,Molar Boatworks Fixer Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Ishmael
+molar_boatworks_fixer_sinclair,Molar Boatworks Fixer Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Boatworks_Fixer_Sinclair
+molar_office_fixer_outis,Molar Office Fixer Outis,True,62,44,0,0,0,0,0,9,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Outis
+molar_office_fixer_yi_sang,Molar Office Fixer Yi Sang,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Molar_Office_Fixer_Yi_Sang
+multicrack_office_fixer_heathcliff,MultiCrack Office Fixer Heathcliff,True,62,44,0,0,0,0,2,8,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Fixer_Heathcliff
+multicrack_office_rep_faust,MultiCrack Office Rep Faust,True,62,44,0,0,0,0,2,8,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/MultiCrack_Office_Rep_Faust
+n_corp_e_g_o_contempt_awe_ry_sh,"N Corp. E.G.O::Contempt, Awe Ryōshū",True,62,42,0,0,0,0,0,10,10,10,1,0,3,0,0,medium,keep_manual,"https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Contempt,_Awe_Ry%C5%8Dsh%C5%AB"
+n_corp_e_g_o_fell_bullet_yi_sang,N Corp. E.G.O::Fell Bullet Yi Sang,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._E.G.O::Fell_Bullet_Yi_Sang
+n_corp_gro_hammer_meursault,N Corp. Großhammer Meursault,True,62,43,0,0,0,0,0,9,9,9,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Gro%C3%9Fhammer_Meursault
+n_corp_kleinhammer_heathcliff,N Corp. Kleinhammer Heathcliff,True,62,44,0,0,0,0,0,10,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Kleinhammer_Heathcliff
+n_corp_mittelhammer_don_quixote,N Corp. Mittelhammer Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Don_Quixote
+n_corp_mittelhammer_rodion,N Corp. Mittelhammer Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/N_Corp._Mittelhammer_Rodion
+night_awls_capitano_gregor,Night Awls Capitano Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Night_Awls_Capitano_Gregor
+perky_penguins_class_captain_outis,Perky Penguins Class Captain Outis,True,62,43,0,0,0,0,1,11,12,12,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Class_Captain_Outis
+perky_penguins_sinnerling_gregor,Perky Penguins Sinnerling Gregor,True,62,40,0,0,0,0,1,13,14,14,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Gregor
+perky_penguins_sinnerling_meursault,Perky Penguins Sinnerling Meursault,True,62,40,0,0,0,0,0,14,14,14,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Meursault
+perky_penguins_sinnerling_rodion,Perky Penguins Sinnerling Rodion,True,62,43,0,0,0,0,0,11,11,11,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Perky_Penguins_Sinnerling_Rodion
+r_b_chef_de_cuisine_ry_sh,R.B. Chef de Cuisine Ryōshū,True,62,44,0,0,0,0,1,9,10,10,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Chef_de_Cuisine_Ry%C5%8Dsh%C5%AB
+r_b_sous_chef_gregor,R.B. Sous-chef Gregor,True,62,44,0,0,0,0,1,9,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R.B._Sous-chef_Gregor
+r_corp_4th_pack_rabbit_heathcliff,R Corp. 4th Pack Rabbit Heathcliff,True,62,44,0,0,0,0,3,8,11,11,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rabbit_Heathcliff
+r_corp_4th_pack_reindeer_hong_lu,R Corp. 4th Pack Reindeer Hong Lu,True,62,45,0,0,0,0,1,7,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Hong_Lu
+r_corp_4th_pack_reindeer_ishmael,R Corp. 4th Pack Reindeer Ishmael,True,62,45,0,0,0,0,1,8,9,9,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Ishmael
+r_corp_4th_pack_reindeer_rodion,R Corp. 4th Pack Reindeer Rodion,True,62,45,0,0,0,0,1,7,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Reindeer_Rodion
+r_corp_4th_pack_rhino_meursault,R Corp. 4th Pack Rhino Meursault,True,62,44,0,0,0,0,2,8,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/R_Corp._4th_Pack_Rhino_Meursault
+rosespanner_workshop_fixer_gregor,Rosespanner Workshop Fixer Gregor,True,62,40,0,0,0,0,0,13,13,13,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Gregor
+rosespanner_workshop_fixer_meursault,Rosespanner Workshop Fixer Meursault,True,62,44,0,0,0,0,0,9,9,9,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Fixer_Meursault
+rosespanner_workshop_rep_rodion,Rosespanner Workshop Rep Rodion,True,62,45,0,0,0,0,1,7,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Rosespanner_Workshop_Rep_Rodion
+seven_assoc_south_section_4_faust,Seven Assoc. South Section 4 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Faust
+seven_assoc_south_section_4_heathcliff,Seven Assoc. South Section 4 Heathcliff,True,62,43,0,0,0,0,0,10,10,10,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_4_Heathcliff
+seven_assoc_south_section_6_director_outis,Seven Assoc. South Section 6 Director Outis,True,62,45,0,0,0,0,1,7,8,8,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Director_Outis
+seven_assoc_south_section_6_ry_sh,Seven Assoc. South Section 6 Ryōshū,True,62,44,0,0,0,0,0,10,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Ry%C5%8Dsh%C5%AB
+seven_assoc_south_section_6_yi_sang,Seven Assoc. South Section 6 Yi Sang,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Yi_Sang
+shi_assoc_east_section_3_faust,Shi Assoc. East Section 3 Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._East_Section_3_Faust
+shi_assoc_south_section_5_director_don_quixote,Shi Assoc. South Section 5 Director Don Quixote,True,62,44,0,0,0,0,2,9,11,11,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Director_Don_Quixote
+shi_assoc_south_section_5_heathcliff,Shi Assoc. South Section 5 Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Heathcliff
+shi_assoc_south_section_5_ishmael,Shi Assoc. South Section 5 Ishmael,True,62,44,0,0,0,0,1,8,9,9,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Shi_Assoc._South_Section_5_Ishmael
+t_corp_class_2_collection_staff_rodion,T Corp. Class 2 Collection Staff Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_2_Collection_Staff_Rodion
+t_corp_class_3_collection_staff_don_quixote,T Corp. Class 3 Collection Staff Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_Collection_Staff_Don_Quixote
+t_corp_class_3_vdcu_staff_outis,T Corp. Class 3 VDCU Staff Outis,True,62,44,0,0,0,0,1,8,9,9,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/T_Corp._Class_3_VDCU_Staff_Outis
+the_barber_of_la_manchaland_outis,The Barber of La Manchaland Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Barber_of_La_Manchaland_Outis
+the_house_of_spiders_the_index_nursefather_yi_sang,The House of Spiders: The Index Nursefather Yi Sang,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Index_Nursefather_Yi_Sang
+the_house_of_spiders_the_middle_apprentice_ishmael,The House of Spiders: The Middle Apprentice Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Middle_Apprentice_Ishmael
+the_house_of_spiders_the_pinky_apprentice_sinclair,The House of Spiders: The Pinky Apprentice Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Pinky_Apprentice_Sinclair
+the_house_of_spiders_the_ring_apprentice_faust,The House of Spiders: The Ring Apprentice Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Apprentice_Faust
+the_house_of_spiders_the_ring_nursefather_hong_lu,The House of Spiders: The Ring Nursefather Hong Lu,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders:_The_Ring_Nursefather_Hong_Lu
+the_index_proselyte_paper_slip_faust,The Index Proselyte:【Paper Slip】Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Index_Proselyte:%E3%80%90Paper_Slip%E3%80%91Faust
+the_index_proxy_effloresced_e_g_o_procuration_don_quixote,The Index Proxy - Effloresced E.G.O::Procuration Don Quixote,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Index_Proxy_-_Effloresced_E.G.O::Procuration_Don_Quixote
+the_lord_of_hongyuan_hong_lu,The Lord of Hongyuan Hong Lu,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Lord_of_Hongyuan_Hong_Lu
+the_manager_of_la_manchaland_don_quixote,The Manager of La Manchaland Don Quixote,True,62,34,12,0,0,8,0,0,8,8,1,1,1,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Manager_of_La_Manchaland_Don_Quixote
+the_middle_big_brother_heathcliff,The Middle Big Brother Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Big_Brother_Heathcliff
+the_middle_little_brother_meursault,The Middle Little Brother Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Brother_Meursault
+the_middle_little_brother_sinclair,The Middle Little Brother Sinclair,True,62,43,0,0,0,0,1,9,10,10,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Brother_Sinclair
+the_middle_little_sister_don_quixote,The Middle Little Sister Don Quixote,True,62,44,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Middle_Little_Sister_Don_Quixote
+the_one_who_grips_faust,The One Who Grips Faust,True,62,35,13,0,0,8,0,0,8,8,1,1,1,0,13,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_One_Who_Grips_Faust
+the_one_who_shall_grip_sinclair,The One Who Shall Grip Sinclair,True,62,41,0,0,0,0,0,13,13,13,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_One_Who_Shall_Grip_Sinclair
+the_pequod_captain_ishmael,The Pequod Captain Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Captain_Ishmael
+the_pequod_first_mate_yi_sang,The Pequod First Mate Yi Sang,True,62,43,0,0,0,0,0,10,10,10,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_First_Mate_Yi_Sang
+the_pequod_harpooneer_heathcliff,The Pequod Harpooneer Heathcliff,True,62,44,0,0,0,0,0,9,9,9,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Pequod_Harpooneer_Heathcliff
+the_priest_of_la_manchaland_gregor,The Priest of La Manchaland Gregor,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Priest_of_La_Manchaland_Gregor
+the_prince_of_la_manchaland_meursault,The Prince of La Manchaland Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Prince_of_La_Manchaland_Meursault
+the_princess_of_la_manchaland_rodion,The Princess of La Manchaland Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Princess_of_La_Manchaland_Rodion
+the_ring_fauvist_docent_rodion,The Ring Fauvist Docent Rodion,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Docent_Rodion
+the_ring_fauvist_student_meursault,The Ring Fauvist Student Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Fauvist_Student_Meursault
+the_ring_pointillist_student_outis,The Ring Pointillist Student Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Outis
+the_ring_pointillist_student_yi_sang,The Ring Pointillist Student Yi Sang,True,62,37,12,0,0,7,0,0,7,7,2,0,0,0,12,high,review_conflicts,https://limbuscompany.wiki.gg/wiki/The_Ring_Pointillist_Student_Yi_Sang
+the_thumb_east_capo_iiii_meursault,The Thumb East Capo IIII Meursault,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Capo_IIII_Meursault
+the_thumb_east_soldato_ii_sinclair,The Thumb East Soldato II Sinclair,True,62,46,0,0,0,0,0,6,6,6,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/The_Thumb_East_Soldato_II_Sinclair
+tingtang_gang_gangleader_hong_lu,Tingtang Gang Gangleader Hong Lu,True,62,45,0,0,0,0,0,8,8,8,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Tingtang_Gang_Gangleader_Hong_Lu
+twinhook_pirates_first_mate_gregor,Twinhook Pirates First Mate Gregor,True,62,44,0,0,0,0,0,8,8,8,1,0,8,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Twinhook_Pirates_First_Mate_Gregor
+ufi_assoc_south_section_3_heathcliff,Öufi Assoc. South Section 3 Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/%C3%96ufi_Assoc._South_Section_3_Heathcliff
+unknown_from_source,UNKNOWN_FROM_SOURCE,False,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,new,new_identity_candidate,https://limbuscompany.wiki.gg/wiki/Liu_Assoc._South_Section_4_Ry%C5%8Dsh%C5%AB
+w_corp_l2_cleanup_agent_faust,W Corp. L2 Cleanup Agent Faust,True,62,39,0,0,0,0,2,14,16,16,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Faust
+w_corp_l2_cleanup_agent_hong_lu,W Corp. L2 Cleanup Agent Hong Lu,True,62,41,0,0,0,0,1,11,12,12,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Hong_Lu
+w_corp_l2_cleanup_agent_meursault,W Corp. L2 Cleanup Agent Meursault,True,62,45,0,0,0,0,1,7,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L2_Cleanup_Agent_Meursault
+w_corp_l3_cleanup_agent_don_quixote,W Corp. L3 Cleanup Agent Don Quixote,True,62,44,0,0,0,0,1,9,10,10,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Don_Quixote
+w_corp_l3_cleanup_agent_ry_sh,W Corp. L3 Cleanup Agent Ryōshū,True,62,42,0,0,0,0,3,10,13,13,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Ry%C5%8Dsh%C5%AB
+w_corp_l3_cleanup_agent_yi_sang,W Corp. L3 Cleanup Agent Yi Sang,True,62,45,0,0,0,0,0,7,7,7,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Agent_Yi_Sang
+w_corp_l3_cleanup_captain_outis,W Corp. L3 Cleanup Captain Outis,True,62,45,0,0,0,0,2,7,9,9,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L3_Cleanup_Captain_Outis
+w_corp_l4_cleanup_agent_cca_heathcliff,W Corp. L4 Cleanup Agent - CCA Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/W_Corp._L4_Cleanup_Agent_-_CCA_Heathcliff
+wild_hunt_heathcliff,Wild Hunt Heathcliff,True,62,44,0,0,0,0,0,8,8,8,1,0,4,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wild_Hunt_Heathcliff
+wuthering_heights_butler_faust,Wuthering Heights Butler Faust,True,62,44,0,0,0,0,0,8,8,8,1,0,6,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Butler_Faust
+wuthering_heights_chief_butler_outis,Wuthering Heights Chief Butler Outis,True,62,44,0,0,0,0,0,8,8,8,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Wuthering_Heights_Chief_Butler_Outis
+zwei_assoc_south_section_4_faust,Zwei Assoc. South Section 4 Faust,True,62,40,0,0,0,0,1,13,14,14,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Faust
+zwei_assoc_south_section_4_gregor,Zwei Assoc. South Section 4 Gregor,True,62,43,0,0,0,0,0,9,9,9,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_4_Gregor
+zwei_assoc_south_section_5_rodion,Zwei Assoc. South Section 5 Rodion,True,62,41,0,0,0,0,0,12,12,12,1,0,7,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_5_Rodion
+zwei_assoc_south_section_6_sinclair,Zwei Assoc. South Section 6 Sinclair,True,62,41,0,0,0,0,0,13,13,13,1,0,5,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._South_Section_6_Sinclair
+zwei_assoc_west_section_3_ishmael,Zwei Assoc. West Section 3 Ishmael,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Ishmael
+zwei_assoc_west_section_3_sinclair,Zwei Assoc. West Section 3 Sinclair,True,62,44,0,0,0,0,0,8,8,8,1,0,3,0,0,medium,keep_manual,https://limbuscompany.wiki.gg/wiki/Zwei_Assoc._West_Section_3_Sinclair

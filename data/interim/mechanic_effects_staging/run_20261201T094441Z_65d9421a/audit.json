@@ -1,0 +1,34 @@
+{
+  "source_file": "data\\interim\\poise_mechanics_candidates\\run_20261121T134843Z_22bfeeb8\\poise_candidates.jsonl",
+  "candidate_clauses_read": 446,
+  "split_candidate_clauses": 2,
+  "effects_created": 448,
+  "unique_effect_ids": 448,
+  "effect_types": {
+    "unknown": 260,
+    "gain": 171,
+    "apply": 15,
+    "gain_amplification": 2
+  },
+  "recipients": {
+    "unknown": 260,
+    "self": 171,
+    "ally": 17
+  },
+  "candidate_roles": {
+    "conditional_damage_or_power_candidate": 122,
+    "threshold_condition_candidate": 141,
+    "count_gain_candidate": 147,
+    "poise_gain_candidate": 179,
+    "ally_poise_application": 9,
+    "ally_transfer_candidate": 2,
+    "ally_poise_count_application": 7,
+    "ally_poise_gain_amplification": 2,
+    "self_poise_gain_from_ally_event": 1
+  },
+  "all_mechanics_verified": false,
+  "target_standard_verified": false,
+  "source_modified": false,
+  "seed_modified": false,
+  "optimizer_modified": false
+}

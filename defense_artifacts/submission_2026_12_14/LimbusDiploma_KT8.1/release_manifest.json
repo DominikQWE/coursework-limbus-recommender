@@ -1,0 +1,476 @@
+{
+  "component_audit_sha256": "2099dfd12eb6d9d4f55d6afcc4b0eb195d4e08ff464a4655230c12d064e16b6a",
+  "component_run": "data/interim/mechanic_effects_staging/run_catalog_8398cd776ce195a1",
+  "files": [
+    {
+      "path": "api/builder_details.py",
+      "sha256": "12b69f915fd78765bbf76dddcf555fac8c299b8b72878ebdb523d59add024554"
+    },
+    {
+      "path": "api/main.py",
+      "sha256": "5d3d71dc419b2dd230246592d49dcbad3dc230c4dfa5ce10508e2871f4639eac"
+    },
+    {
+      "path": "api/team_builder.py",
+      "sha256": "87e61b902557acefc2b7bd635b7a86e28ca924739073f515fed2240b4bb8ac2b"
+    },
+    {
+      "path": "control_scenarios.json",
+      "sha256": "151734464743c846b5410529188983ae82feeb234b4ee6a4f80ac8d32f4830af"
+    },
+    {
+      "path": "docs/submission.md",
+      "sha256": "52c31a9ad6fd212747ca581e98c1a9c2355922e829b6500e20730c5a600ebfbe"
+    },
+    {
+      "path": "evidence_manifest.json",
+      "sha256": "3f913a9542f55de9527044723beff592344ddf4002d43849997d60304938f3ee"
+    },
+    {
+      "path": "README.md",
+      "sha256": "52c31a9ad6fd212747ca581e98c1a9c2355922e829b6500e20730c5a600ebfbe"
+    },
+    {
+      "path": "requirements-predefense.txt",
+      "sha256": "3decc0c626ba0d724faabe0399cad47ce51fb4a6fd5de45753e3f8060ff1c1d3"
+    },
+    {
+      "path": "scripts/demo_optimize_build.py",
+      "sha256": "f947cc197be6011df23047f6851062803c3ec3901d1021cdb425b77c84f83e48"
+    },
+    {
+      "path": "scripts/package_product.py",
+      "sha256": "4f3b21faf41bb53e8b10116382b905101d25081038e213a59e42e1d6f5ecaa96"
+    },
+    {
+      "path": "scripts/verify_product.py",
+      "sha256": "23c6ba0ba249822556235c4b00d035c4dd99214341b2ff5428b2b34158ec125d"
+    },
+    {
+      "path": "src/data_import/ego_threadspin_evidence.py",
+      "sha256": "6c011e1a7a8e02c2339cc57b0e52cb6ba51894d7c76410ae3d416e9eb89ccc11"
+    },
+    {
+      "path": "src/data_import/limbusdeck_ego_parser.py",
+      "sha256": "cd5466d6f5a1d9cd489703077b22e17505e2f254b9c2e857f4323287dbe4dbd8"
+    },
+    {
+      "path": "src/data_import/limbusdeck_parser.py",
+      "sha256": "6ec88c2dfa1828bd4e02626b986dd273072f0bb07cd6926f708ab389c25ead03"
+    },
+    {
+      "path": "src/data_loader.py",
+      "sha256": "e75c809eadf0aa1d8e51b8b1bbda09bbdd8d0a09eef9b99d310c7d699d3fabea"
+    },
+    {
+      "path": "src/evaluation.py",
+      "sha256": "11291f3211143b7be89b734b6593e7a7ff2a7a2d405caf4bc0061fa6f1f9ece0"
+    },
+    {
+      "path": "src/explainer.py",
+      "sha256": "14d71f317cc26756d985bfe3ddc33c9d15c77400196201027afcfcc63806ce50"
+    },
+    {
+      "path": "src/feature_engineering.py",
+      "sha256": "3c903de3c42a2f0cbea883bcf7dd7e6f35efe4306e1df2b927a4e21ce7969b13"
+    },
+    {
+      "path": "src/mechanics/catalog_components.py",
+      "sha256": "cb35c3839d2b31c56f0ca024e62d1c3a579a3a17aac5ce50a8b9605d4e1752d2"
+    },
+    {
+      "path": "src/mechanics/catalog_semantic_reviews.py",
+      "sha256": "12f6a070fca2d122b74258917a2fbe50ea591319f17bbb3b6c615367bd8203f5"
+    },
+    {
+      "path": "src/mechanics/combat_registry.py",
+      "sha256": "b988bfab20f3724279c4d2c129a60b042ce2f3e7054c6ec12123e86d4e5bfd48"
+    },
+    {
+      "path": "src/mechanics/combat_rules.py",
+      "sha256": "06b4cc03539c670b0f875312a0950ad26167b59dec92ee9dea6a0d122ad41016"
+    },
+    {
+      "path": "src/mechanics/effect_contract.py",
+      "sha256": "aa804e3e1220e783c9cddf595cbed1be9b11ec6392130d4eaef43ad5dd743c3a"
+    },
+    {
+      "path": "src/mechanics/ego_selection.py",
+      "sha256": "418cffda45b32725365875effad77489ac27c9525bcf1a9cb52b5db68923565c"
+    },
+    {
+      "path": "src/mechanics/poise_candidate_adapter.py",
+      "sha256": "8b29e1fac4f44957b2865f388797b476530c99b16685d86b1100c8c331d95ecf"
+    },
+    {
+      "path": "src/mechanics/recommendation_evidence.py",
+      "sha256": "df90705d9cadbc3ed4321e1323aacd2ae0592fb669fde109227e7a1dff52977b"
+    },
+    {
+      "path": "src/mechanics/resource_rules.py",
+      "sha256": "40bd27560759869acb785fa96d14bccfc71ee2ddd4b044c1a34fe21b122ad983"
+    },
+    {
+      "path": "src/mechanics/scaling_effect_candidates.py",
+      "sha256": "aa932e25261c3c2365eff8f675639ce78435d483621ed93ce5eaa7517ee1fdb5"
+    },
+    {
+      "path": "src/mechanics/skill_effect_candidates.py",
+      "sha256": "df764a5f3ec163b5d45d36d5778dad1d1de1ddb542852d0230858d554b16eff2"
+    },
+    {
+      "path": "src/mechanics/skill_execution.py",
+      "sha256": "e10a9b7a91067960c570021c77d0bcca250ec93b54698aaa9e4109b68510a378"
+    },
+    {
+      "path": "src/mechanics/status_dictionary.py",
+      "sha256": "bd80e0e5552eca8617360970c6a2c0512508f3669690d7195c8fa4c41056dba4"
+    },
+    {
+      "path": "src/mechanics/team_interactions.py",
+      "sha256": "a847b048398db2f6283f1e816d507b0486be8952f2c3e9c190fed91fb8a27ba7"
+    },
+    {
+      "path": "src/recommender/__init__.py",
+      "sha256": "fb5568a85695302b0ba0aa4203c8e59b05c80e1a110353873319e755d4457e9b"
+    },
+    {
+      "path": "src/recommender/build_profiles.py",
+      "sha256": "a3e61230078f90c03aa235f3600a944d74e3801469edc0311085d2c132751fef"
+    },
+    {
+      "path": "src/recommender/catalog_team_comparison.py",
+      "sha256": "6b54fa5aee5370d4800cf1b86fda00554800c000cc32e282850488fc0e9bc58d"
+    },
+    {
+      "path": "src/recommender/combinatorial_optimizer.py",
+      "sha256": "c0539edc88fb8819f649ff72c9d7f1fada16c75d14f67d5233b828270ea2dfb8"
+    },
+    {
+      "path": "src/recommender/ego_recommender.py",
+      "sha256": "f45bf67c642e5c530a9b62c95bc88397c495c5a3050385fc2d427460da89ef56"
+    },
+    {
+      "path": "src/recommender/evaluation.py",
+      "sha256": "b32ca9c502af0a258b6b033ab1b18daaaf8bc9d8891bd20713836c24098370a6"
+    },
+    {
+      "path": "src/recommender/identity_speed_lookup.py",
+      "sha256": "4dde471575f3edf78dd8ec86d2f63166b31141925218b94ac509568829cbee3a"
+    },
+    {
+      "path": "src/recommender/ml_status_features.py",
+      "sha256": "47fe617b0051bda19e28c3fcba196c7b2565e59008fefb7b33174d36ddeb6ccd"
+    },
+    {
+      "path": "src/recommender/ml_team_features.py",
+      "sha256": "648852e31970887d469fadfb9b2b09b5ac60dd3f7b585c94510b4b576f58b1f9"
+    },
+    {
+      "path": "src/recommender/multi_sin_requirement_parser.py",
+      "sha256": "082c0a64f7dbc0dbff000960016d617e2747412f2e40aa7e821ced10c5da4462"
+    },
+    {
+      "path": "src/recommender/playability_filter.py",
+      "sha256": "7eb6680b91fbccd88c2e44be4ae0bba11d8a56be1564188ecbdef191e565d8f2"
+    },
+    {
+      "path": "src/recommender/quality_aware_recommender.py",
+      "sha256": "3637c78ce0ec267d3f6d6e099306b000dc9f0ea273e9fad976d971fc70b62f39"
+    },
+    {
+      "path": "src/recommender/sin_resource_estimator.py",
+      "sha256": "424125175247ce904a0ac3cfbc690dbf6dbc2f0e508fb14f4561055211926379"
+    },
+    {
+      "path": "src/recommender/skill_header_parser.py",
+      "sha256": "238b772a83d8a0e4a566740098490147a3129511d6713632ae8d15f181d4675f"
+    },
+    {
+      "path": "src/recommender/support_activation.py",
+      "sha256": "424f1e5a94ee8b84a8a4fdf3553a34c3ef3746833a92d2f08875823141130571"
+    },
+    {
+      "path": "src/recommender/support_ammo_classifier.py",
+      "sha256": "60fa2234f233c907df57f45a46013f970248812e48c0cca6470c4d997a952fdb"
+    },
+    {
+      "path": "src/recommender/support_ammo_identity.py",
+      "sha256": "00f5c48dc0b49b64a3627833062e7fa52a71a112e3bc1efdcd78baf67f5a5cf3"
+    },
+    {
+      "path": "src/recommender/support_ammo_speed_eligibility.py",
+      "sha256": "a7ff6dadfd5a021eb1a85bb33669cd9a8a1d93a91738bdfdf3eb985ca3155fcf"
+    },
+    {
+      "path": "src/recommender/support_compatibility.py",
+      "sha256": "cadad577ee2f2a7565e25659ed34c2cc41d07ffc13cfc9dc5387366199c8767e"
+    },
+    {
+      "path": "src/recommender/support_effect_classifier.py",
+      "sha256": "efce80608ebf7a9c00cd95278eb3a27fac1fe3d5b9f2904cf077186625bf5c16"
+    },
+    {
+      "path": "src/recommender/support_effect_evaluator.py",
+      "sha256": "f0f33ef25512d5bc0ca84c55b90ca632ba80d08a0e908e2b668eaa4a0f3cd98b"
+    },
+    {
+      "path": "src/recommender/support_effect_formula_extractor.py",
+      "sha256": "a1256dbb851228a8a6c54b37871bd853ff2feb8ee344f8d89b2fdcef8ff78d6a"
+    },
+    {
+      "path": "src/recommender/support_effect_numeric.py",
+      "sha256": "555516682358dc5599f2cf73f53f20afb39e85794713e43bd1ad12bb8252ae22"
+    },
+    {
+      "path": "src/recommender/support_effect_parser.py",
+      "sha256": "0896b36e99bc1bb0546426f68e957c36846c98681629a2a373cb29cc12f01949"
+    },
+    {
+      "path": "src/recommender/support_effect_schema.py",
+      "sha256": "c7c7a0a2dd98925b55a82866571ba312ce5c8ba0fb839f98a32910ddaacaa690"
+    },
+    {
+      "path": "src/recommender/support_effect_utility.py",
+      "sha256": "5c640260380d937f48a4b13823b39b90d6f628bc3278c24ee64da10868a80c60"
+    },
+    {
+      "path": "src/recommender/support_fastest_ally.py",
+      "sha256": "c6738b0a303599f0e83d28405d7ca22e6ee0da38499ba98729abc044611ad6aa"
+    },
+    {
+      "path": "src/recommender/support_requirement_parser.py",
+      "sha256": "96eff8fa45bde8eb25c1cbb7b07e3047472d0efc7344ddc2503244740485fc80"
+    },
+    {
+      "path": "src/recommender/support_speed_scenarios.py",
+      "sha256": "ad4c6f6f219b5132415c5ebec45e696fb9a2d632e53ce8997b566cfef215d56d"
+    },
+    {
+      "path": "src/recommender/support_team_ammo_bonus.py",
+      "sha256": "d2d842388b4d272cc2a123fa9f614aec048347c9f3d899910b36efead31157f5"
+    },
+    {
+      "path": "src/recommender/support_team_evidence.py",
+      "sha256": "444c6e4fa3709c0f6ecd06413f470e6cfdcdb706a889c73e36ca343ae82d94dc"
+    },
+    {
+      "path": "src/recommender/support_team_selector.py",
+      "sha256": "c476ad05ff2db9faf31d4bf0976648be3e856004d1d19cf31a959224697ace24"
+    },
+    {
+      "path": "src/recommender/support_team_speed_bonus.py",
+      "sha256": "0e7effc643408986d79ba80ed9159925edc49359e116e76d7a72a5e930e4a665"
+    },
+    {
+      "path": "src/recommender/team_candidate_pilot.py",
+      "sha256": "9f1333a9ad69584a67af93c6c4bfecca1d395ee1e7ab41cc3ee827b566229170"
+    },
+    {
+      "path": "src/recommender/team_mechanical_analysis.py",
+      "sha256": "398d46978693217f63f85ec6aaef07edf4992fd1db1602ec699811ea0195172e"
+    },
+    {
+      "path": "src/recommender/team_sin_profile.py",
+      "sha256": "619722cf9dc49dbdc9f3e59672476b4f629814bdacfe268eac18b7f053582e45"
+    },
+    {
+      "path": "src/recommender/unified_support_parser.py",
+      "sha256": "37df0c456e9de02d9f38e6e9633e8821db1ec4b8a799279c640219e9940a127d"
+    },
+    {
+      "path": "src/recommender.py",
+      "sha256": "a4d60a421c36d81bb04b04009dfdb118b2e82b9f809a07681c7a4d07689c1042"
+    },
+    {
+      "path": "src/scraping/__init__.py",
+      "sha256": "b78f62f20ad359ec11a9ec400fff5218d31520a8a3b13e46f6da6dcc2f57d8c8"
+    },
+    {
+      "path": "src/scraping/cache_pages.py",
+      "sha256": "e2103c3dc4640c94d66c3217831c208ee317a25e379a622f9b6c7e7ee2dfcaa5"
+    },
+    {
+      "path": "src/scraping/parse_cached_html.py",
+      "sha256": "819be9a8473107260095953359266a097c694bdd20e6397df10a20577b3c41a6"
+    },
+    {
+      "path": "src/simulator.py",
+      "sha256": "86c08382363d324ec01107cd43560f18f20de6003d5633b1626d317f02f94663"
+    },
+    {
+      "path": "tests/browser/builder_smoke.js",
+      "sha256": "301ed7801a0db215b733d8e0aa8d3a1b52b0013669f652d890ccecc58faf1526"
+    },
+    {
+      "path": "tests/browser/builder_smoke.ps1",
+      "sha256": "615322670f14c9b4fab872b572831249809e2c4be817de7dcb3d69dfec30daf1"
+    },
+    {
+      "path": "web/builder.css",
+      "sha256": "020ab402fa8fda4d2fd023d34900b218aeb660a37f8eb52b1fb9fe310d562871"
+    },
+    {
+      "path": "web/builder.html",
+      "sha256": "2817f72c1836b3c2051c8ea23f490265d0012a0aaa8eb0a17cdfe9ee2451ebea"
+    },
+    {
+      "path": "wheelhouse/annotated_doc-0.0.6-py3-none-any.whl",
+      "sha256": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53"
+    },
+    {
+      "path": "wheelhouse/annotated_types-0.8.0-py3-none-any.whl",
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    {
+      "path": "wheelhouse/anyio-4.16.0-py3-none-any.whl",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+    },
+    {
+      "path": "wheelhouse/beautifulsoup4-4.15.0-py3-none-any.whl",
+      "sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9"
+    },
+    {
+      "path": "wheelhouse/certifi-2026.10.23-py3-none-any.whl",
+      "sha256": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+    },
+    {
+      "path": "wheelhouse/charset_normalizer-3.5.2-cp314-cp314-win_amd64.whl",
+      "sha256": "e4e81e09c1578b8df602e3db08b0b3ea0a6947ad612f52bf8dc5ea8d47691f0c"
+    },
+    {
+      "path": "wheelhouse/click-8.5.1-py3-none-any.whl",
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+    },
+    {
+      "path": "wheelhouse/cloudpickle-3.1.2-py3-none-any.whl",
+      "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+    },
+    {
+      "path": "wheelhouse/colorama-0.4.6-py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    {
+      "path": "wheelhouse/fastapi-0.162.5-py3-none-any.whl",
+      "sha256": "5303c67415fde762889ca337db79d27b755b8bd09cef314fa7a4340bb30bfd2b"
+    },
+    {
+      "path": "wheelhouse/h11-0.16.0-py3-none-any.whl",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    {
+      "path": "wheelhouse/httpcore2-2.16.2-py3-none-any.whl",
+      "sha256": "16051ae2a42f776007543f32de9349a317b23d2cbb4e1456b4bac0e88b87419a"
+    },
+    {
+      "path": "wheelhouse/httpx2-2.16.2-py3-none-any.whl",
+      "sha256": "f05c13aade4c45dbf1c9060647a1058f0acad62398fad96e741269edb33d46f5"
+    },
+    {
+      "path": "wheelhouse/idna-3.20-py3-none-any.whl",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    {
+      "path": "wheelhouse/iniconfig-2.3.1-py3-none-any.whl",
+      "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+    },
+    {
+      "path": "wheelhouse/joblib-1.6.0-py3-none-any.whl",
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    },
+    {
+      "path": "wheelhouse/narwhals-2.28.0-py3-none-any.whl",
+      "sha256": "1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f"
+    },
+    {
+      "path": "wheelhouse/numpy-2.5.4-cp314-cp314-win_amd64.whl",
+      "sha256": "2ca144f15135b6212a5c47b1e2aeca6e412f102f95a2d5d88d8aec77eb255de3"
+    },
+    {
+      "path": "wheelhouse/opentelemetry_api-1.45.2-py3-none-any.whl",
+      "sha256": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"
+    },
+    {
+      "path": "wheelhouse/packaging-26.3-py3-none-any.whl",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    {
+      "path": "wheelhouse/pandas-3.1.1-cp314-cp314-win_amd64.whl",
+      "sha256": "fdd87cf4d59a3c45f17af6ec965d0bd10b9f15e1b5082d2da11a577439551bcd"
+    },
+    {
+      "path": "wheelhouse/pluggy-1.7.0-py3-none-any.whl",
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+    },
+    {
+      "path": "wheelhouse/pydantic-2.14.3-py3-none-any.whl",
+      "sha256": "3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8"
+    },
+    {
+      "path": "wheelhouse/pydantic_core-2.50.4-cp314-cp314-win_amd64.whl",
+      "sha256": "b0cdb655fbd1562c2dfc9986f9103a106f7058cd0915afc6e656d4b1d73f3387"
+    },
+    {
+      "path": "wheelhouse/pygments-2.21.0-py3-none-any.whl",
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    {
+      "path": "wheelhouse/pytest-9.2.0-py3-none-any.whl",
+      "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588"
+    },
+    {
+      "path": "wheelhouse/python_dateutil-4.0.0-py3-none-any.whl",
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+    },
+    {
+      "path": "wheelhouse/requests-2.34.2-py3-none-any.whl",
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+    },
+    {
+      "path": "wheelhouse/scikit_learn-1.9.1-cp314-cp314-win_amd64.whl",
+      "sha256": "ca9051447455dae341d4d591eece7deb2d8e3d1020298fc87a81fc51e4da8f53"
+    },
+    {
+      "path": "wheelhouse/scipy-1.18.1-cp314-cp314-win_amd64.whl",
+      "sha256": "78a0d7c918e74a232394117160e7e3db503377572a45bcef8826e4ab8a35feba"
+    },
+    {
+      "path": "wheelhouse/soupsieve-4.1-py3-none-any.whl",
+      "sha256": "e4d667b3974ce6e038e7390486b8093369854a1d345ffdd4c121dfc4a782e809"
+    },
+    {
+      "path": "wheelhouse/starlette-1.10.0-py3-none-any.whl",
+      "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+    },
+    {
+      "path": "wheelhouse/threadpoolctl-3.8.0-py3-none-any.whl",
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+    },
+    {
+      "path": "wheelhouse/truststore-0.10.5-py3-none-any.whl",
+      "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"
+    },
+    {
+      "path": "wheelhouse/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "wheelhouse/typing_inspection-0.4.5-py3-none-any.whl",
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+    },
+    {
+      "path": "wheelhouse/tzdata-2026.6-py3-none-any.whl",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+    },
+    {
+      "path": "wheelhouse/urllib3-2.8.0-py3-none-any.whl",
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "path": "wheelhouse/uvicorn-0.54.0-py3-none-any.whl",
+      "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+    }
+  ],
+  "reference_environment": "CPython 3.14.3 / Windows x64",
+  "release": "KT8.1"
+}

@@ -1,0 +1,101 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/wild-hunt-heathcliff",
+  "identity_name": "Wild Hunt Heathcliff",
+  "meta_description": "Wild Hunt Heathcliff is a ★★★ Heathcliff identity in Limbus Company (Sinking). See skills, passives, resistances, HP 236 and speed 3–8, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Beheading",
+      "sin": "Wrath",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 3,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] If target has 6+ Sinking , Clash Power +1 [On Use] Coin Power +1 for every 3 Sinking Count on target (max 2) 2 . [On Hit] Inflict 3 Sinking",
+      "clash_calculator_href": "/en/clash-calculator?a=3,4,2&alv=67&aid=wild-hunt-heathcliff~s1",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Memorial Procession",
+      "sin": "Envy",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 3,
+      "coin_power": 3,
+      "shown_max": 14,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[On Use] Coin Power +1 for every 5 Sinking on target (max 2) [On Use] Atk Weight +1 for every 4 Coffin on self (max 2) [On Use] If this unit has Dullahan , Atk Weight +1 [Attack End] If this unit has Dullahan , lose 10 SP 2 . [On Hit] Inflict 2 Sinking 3 . [On Hit] Inflict 3 Sinking [On Hit] Inflict 2 Impending Ruin next turn",
+      "clash_calculator_href": "/en/clash-calculator?a=5,3,3&alv=67&aid=wild-hunt-heathcliff~s2",
+      "clash_calculator_alv": 67,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Requiem",
+      "sin": "Gloom",
+      "attack_type": "Blunt",
+      "copies": 1,
+      "base_power": 6,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Sinking (Inflict)"
+      ],
+      "effects_text": "[Clash Win] Heal 10 SP [Before Use] If this unit has Dullahan , activate 'Lament, Mourn, and Despair' instead [On Use] Coin Power +1 for every 3 Sinking on target (max 4) Deal +12% damage for every Coffin on self (max 120%) [On Use] Gain 1 Coffin [Attack End] If this Skill attack kills the target, gain 2 Coffin 1 . [On Hit] Inflict +4 Sinking Count [On Hit] If target has Impending Ruin , inflict +2 Sinking Count 2 . [On Hit] Inflict 3 Sinking [On Kill] Inflict ( Sinking on killed target/2) Sinking on 2 random enemies (max 5)",
+      "clash_calculator_href": "/en/clash-calculator?a=6,6,2&alv=70&aid=wild-hunt-heathcliff~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "O Dullahan...!",
+      "text": "Lust O Dullahan...! Counter Base Power 5 Coin × 2 + 4 Max 13 Sinking (Inflict) [Clashable Counter] [Before Use] If this unit has Dullahan , and has 15+ SP, use 'Lament, Mourn, and Despair' as Counter (once per turn) [Combat Start] If this unit does not have Dullahan , gain 1 Dullahan next turn (once per turn) [On Use] Coin Power +1 for every 3 Sinking on target (max 2) [Clash Win] Gain Offense Level Up next turn equal to (# of Clashes/3) (max 3, once per turn) [Turn End] If this unit has Dullahan , lose Dullahan 2 . [On Hit] Inflict 2 Sinking and +1 Sinking Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Dullahan",
+      "text": "Combat Dullahan - Turn Start: if this unit has Dullahan , mount Dullahan - Lose 5 SP every time this unit mounts Dullahan - If 3+ allies have been defeated in this Encounter, gain Dullahan next turn. (once per Encounter) - If this unit gets Staggered due to damage or raised Stagger Threshold when mounting Dullahan , recover from Stagger. If the Stagger is something that cannot be naturally recovered from, this unit does not mount Dullahan . - Gain 1 Coffin when killing the target."
+    },
+    {
+      "type": "combat",
+      "name": "Call of the Erlking",
+      "text": "Combat Call of the Erlking Envy x 5 Owned , Own 5+ Envy sin resources [ Ally ] DMG +1% - Deal +1% damage for every 1 Sinking on the target (max 15%) - When, during combat, 1 ally takes damage that would kill them, consume 2 Coffin to apply Wild Hunt to them (2 times per turn) - Apply 2 Damage Up next turn to the ally that has Wild Hunt - If the said ally is from Wuthering Heights or Edgar Family, apply 1 Attack Power Up next turn as well"
+    },
+    {
+      "type": "support",
+      "name": "Endless Lamentation",
+      "text": "Support Endless Lamentation Gloom x 3 Res , 3-skill Gloom Resonance [ Ally ] DMG +5% [ Enemy ] Sinking Potency +1 1 ally that has the highest SP deals +5% damage to targets that have less than 0 SP If the target has less than 0 SP: Deal even more damage the further the target's SP is from 0 (+0.5% damage per SP, max 20%) For targets that are Non-SP Units, the said ally inflicts +1 more Sinking Potency and Count using their Skill and Coin Effects of their Attack Skills (2 times per turn)"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/wild-hunt-heathcliff",
+    "retrieved_at_utc": "2026-11-17T20:39:22.395340+00:00",
+    "sha256": "bf576c613dbdcc085f90176d2649279e4cf8b65432606a0ee0ac62934ec0fe72",
+    "html_file": "data/external/limbusdeck/html/wild-hunt-heathcliff.html"
+  },
+  "collection_issues": []
+}

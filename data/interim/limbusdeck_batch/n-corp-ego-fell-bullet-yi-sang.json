@@ -1,0 +1,104 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/n-corp-ego-fell-bullet-yi-sang",
+  "identity_name": "N Corp. E.G.O::Fell Bullet Yi Sang",
+  "meta_description": "N Corp. E.G.O::Fell Bullet Yi Sang is a ★★★ Yi Sang identity in Limbus Company (Bleed, Poise). See skills, passives, resistances, HP 214 and speed 4–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "See Through Defenses",
+      "sin": "Wrath",
+      "attack_type": "Blunt",
+      "copies": 3,
+      "base_power": 5,
+      "coin_count": 1,
+      "coin_power": 6,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "Deal +15% damage for every Torn Memory on self (max 105%) [On Use] Coin Power +1 for every 5 Poise on self (max 2) [On Use] Base Power +1 for every 3 Poise Count on self (max 2) [On Use] Gain +2 Poise Count and 1 Torn Memory 1 . [On Hit] Gain +1 Poise Count [On Crit] Inflict +1 Bleed Count [On Crit] Gain 1 Torn Memory",
+      "clash_calculator_href": "/en/clash-calculator?a=5,6,1&alv=66&aid=n-corp-ego-fell-bullet-yi-sang~s1",
+      "clash_calculator_alv": 66,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Punch Through",
+      "sin": "Lust",
+      "attack_type": "Pierce",
+      "copies": 2,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 6,
+      "shown_max": 16,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[On Use] Deal +15% damage for every Torn Memory on self (max 105%) [On Use] Coin Power +1 for every 5 Poise on self (max 2) [On Use] Gain 2 Poise 1 . [On Hit] Gain 2 Poise [On Crit] Inflict 2 Bleed 2 . Unbreakable Coin [On Hit] Gain 2 Poise [On Hit] Gain 1 Torn Memory [On Crit] Inflict 2 Bleed [On Crit] Gain 2 Torn Memory",
+      "clash_calculator_href": "/en/clash-calculator?a=4,6,2&alv=68&aid=n-corp-ego-fell-bullet-yi-sang~s2",
+      "clash_calculator_alv": 68,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Target Readjustment Fire",
+      "sin": "Pride",
+      "attack_type": "Pierce",
+      "copies": 1,
+      "base_power": 4,
+      "coin_count": 2,
+      "coin_power": 7,
+      "shown_max": 18,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)",
+        "Poise (Boost)"
+      ],
+      "effects_text": "[Combat Start] Targets the unit that has the lowest HP - At 7 Torn Memory , primarily targets among allies as the main target [Combat Start] Gain +1 Atk Weight for every 3 Torn Memory on self (max 2) [On Use] Coin Power +1 for every 5 Poise on self (max 2) [On Use] Base Power +1 for every 3 Poise Count on self (max 2) [On Use] Gain 1 Poise for every Torn Memory on self (max 7) [Attack End] Lose ( Torn Memory on self x 2) SP (max 14) [Attack End] If this unit has 7 Torn Memory at Combat Start, lose them all - If this unit lost all Torn Memory , and if an ally is killed, heal 20 SP on self 1 . Unbreakable Coin This Coin deals damage only against the main target If the main target is an ally, activate the following effects: - The main target's Pierce Resistance becomes Fatal against this attack - Deal +7% damage for every Torn Memory on self (max 49%) - +3% Damage on Critical Hit for every Poise on self (max 60%) 2 . Unbreakable Coin This Coin deals damage only against the sub-targets - However, if the main target was an enemy, deal damage against the main target - If the first Coin failed to kill an ally, 1 random sub-target takes damage Deal +20% damage for every Torn Memory on self (max 140%) - If the first Coin killed an ally, deal +40% damage for every Torn Memory on self instead (max 280%) +5% Damage on Critical Hit for every Poise Potency (max 50%) +10% Damage on Critical Hit for every Torn Memory on self (max 70%) Deal +(HP percentage the first Coin removed from the main target)% damage (max 100%) [On Hit] Inflict 3 Bleed - If the first Coin killed an ally, inflict 5 Bleed and +2 Bleed Count instead",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,2&alv=70&aid=n-corp-ego-fell-bullet-yi-sang~s3",
+      "clash_calculator_alv": 70,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Front Line Support",
+      "text": "Pride Front Line Support Counter Base Power 5 Coin × 1 + 7 Max 12 Poise (Boost) [Clashable Counter] [On Use] Coin Power +1 for every 2 Poise on self (max 3) [On Use] Gain 2 Torn Memory 1 . [On Hit] Gain 2 Poise [On Hit] Gain +2 Poise Count"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Volatilized Memory",
+      "text": "Combat Volatilized Memory Turn End: Lose all Torn Memory on self. Next turn, gain Torn Memory equal to the amount lost"
+    },
+    {
+      "type": "combat",
+      "name": "Fell Bullet",
+      "text": "Combat Fell Bullet Pride x 6 Owned , Own 6+ Pride sin resources If this unit killed an allied unit using its attack, gain Fell Bullet for the next turn (including using this unit's 'E.G.O Corrosion' and attacks against allies) If this unit uses its E.G.O ' Fell Bullet ' and consumes Torn Memory : Next turn, gain Torn Memory equal to the amount of it consumed by the end of the last turn"
+    },
+    {
+      "type": "support",
+      "name": "Designate Target",
+      "text": "Support Designate Target Pride x 4 Res , 4-skill Pride Resonance When the ally with the slowest Speed attacked an ally, Attack End: Gain 1 Damage Up next turn (2 times per turn) - If the attacked ally is killed by this attack, gain 1 Damage Up for the whole Encounter instead (max 2 per Stage per Identity) - Can gain only up to 2 Damage Up from the above effect"
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/n-corp-ego-fell-bullet-yi-sang",
+    "retrieved_at_utc": "2026-11-17T20:30:49.970891+00:00",
+    "sha256": "d45d8f7c31717fb4cef76dce60e1a11eb3e9bcfbe37a662d6fd34a4b3d957743",
+    "html_file": "data/external/limbusdeck/html/n-corp-ego-fell-bullet-yi-sang.html"
+  },
+  "collection_issues": []
+}

@@ -1,0 +1,96 @@
+{
+  "source": "LimbusDeck",
+  "source_url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-wakashu-hong-lu",
+  "identity_name": "Kurokumo Clan Wakashu Hong Lu",
+  "meta_description": "Kurokumo Clan Wakashu Hong Lu is a ★★ Hong Lu identity in Limbus Company (Bleed). See skills, passives, resistances, HP 245 and speed 3–7, plus recommended teams.",
+  "target_standard": {
+    "identity_level": 65,
+    "identity_uptie": 4
+  },
+  "target_standard_verified_by_page": false,
+  "skills": [
+    {
+      "slot": 1,
+      "name": "Cleave",
+      "sin": "Lust",
+      "attack_type": "Slash",
+      "copies": 3,
+      "base_power": 4,
+      "coin_count": 1,
+      "coin_power": 7,
+      "shown_max": 11,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "1 . [On Hit] Inflict 3 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?a=4,7,1&alv=65&aid=kurokumo-clan-wakashu-hong-lu~s1",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 2,
+      "name": "Cloud Cutter",
+      "sin": "Pride",
+      "attack_type": "Slash",
+      "copies": 2,
+      "base_power": 5,
+      "coin_count": 2,
+      "coin_power": 4,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Before Attack] If target has less than 4 Bleed Count, use Coin 1 and 2 an additional time 1 . [On Hit] Inflict 2 Bleed 2 . [On Hit] Inflict 1 Bleed",
+      "clash_calculator_href": "/en/clash-calculator?alv=65&aid=kurokumo-clan-wakashu-hong-lu~s2",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    },
+    {
+      "slot": 3,
+      "name": "Cloudburst",
+      "sin": "Sloth",
+      "attack_type": "Slash",
+      "copies": 1,
+      "base_power": 7,
+      "coin_count": 3,
+      "coin_power": 2,
+      "shown_max": 13,
+      "nominal_max_check": true,
+      "tags": [
+        "Bleed (Inflict)"
+      ],
+      "effects_text": "[Combat Start] This skill inflicts 1 additional Bleed and Paralyze 1 . [Heads Hit] Inflict 2 Bleed 2 . [Heads Hit] Inflict 2 Bleed 3 . [On Hit] Inflict 5 Paralyze",
+      "clash_calculator_href": "/en/clash-calculator?a=7,2,3&alv=65&aid=kurokumo-clan-wakashu-hong-lu~s3",
+      "clash_calculator_alv": 65,
+      "verification_status": "visible_html_unverified_level_uptie"
+    }
+  ],
+  "defense_skills": [
+    {
+      "name": "Guard",
+      "text": "Sloth Guard Guard Base Power 9 Coin × 1 + 3 Max 12"
+    }
+  ],
+  "passives": [
+    {
+      "type": "combat",
+      "name": "Hēiyúndào",
+      "text": "Combat Hēiyúndào Lust x 3 Res , 3-skill Lust Resonance [ Enemy ] Bleed Potency +3 The last Coin on the last skill in the chain inflicts 3 Bleed ."
+    },
+    {
+      "type": "support",
+      "name": "Syndicate Payback",
+      "text": "Support Syndicate Payback Lust x 4 Owned , Own 4+ Lust sin resources [ Enemy ] Bleed Potency +1 1 ally with the fastest Speed inflicts +1 Bleed ."
+    }
+  ],
+  "status": "candidate_requires_level_and_uptie_verification",
+  "source_snapshot": {
+    "url": "https://limbusdeck.com/en/database/identities/kurokumo-clan-wakashu-hong-lu",
+    "retrieved_at_utc": "2026-11-17T19:53:40.920657+00:00",
+    "sha256": "16b67cf68123620eb8fe21303d969926ff9393181dcd44e8fced1e0db8551152",
+    "html_file": "data/external/limbusdeck/html/kurokumo-clan-wakashu-hong-lu.html"
+  },
+  "collection_issues": []
+}
