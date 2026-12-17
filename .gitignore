@@ -38,3 +38,10 @@ models/
 
 # Local battle video originals
 /data/external/battle_videos/
+# Internal project documentation
+/progress_report.md
+/LimbusDiploma_WORKFLOW.md
+/figures_plan.md
+/coursework_outline.md
+/AGENTS.md
+github_link.txt
